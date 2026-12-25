@@ -1,5 +1,5 @@
 {
-  "generated_at_utc": "2026-12-25T06:37:08.941527Z",
+  "generated_at_utc": "2026-12-25T07:01:22.247678Z",
   "report_schema_version": 1,
   "commerce_render_census": {
     "schema_version": 1,
@@ -3910,7 +3910,7 @@
   },
   "brand_coherence": {
     "schema_version": 2,
-    "generated_at": "2026-12-25T06:37:08",
+    "generated_at": "2026-12-25T07:01:22",
     "brand_name": "Project Blue Book Archive Guide",
     "brand_tokens_searched": [
       "project",
