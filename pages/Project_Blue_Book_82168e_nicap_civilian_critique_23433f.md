@@ -528,8 +528,8 @@ next_link:
   permalink: /ruppelt-hynek-and-the-officers/
   short_title: Ruppelt, Hynek and the officers
   heading_title: Edward J. Ruppelt, J. Allen Hynek and the Blue Book Officers
-date: '2026-12-25 05:46:33'
-last_modified_at: '2026-12-25 05:46:33'
+date: '2026-12-25 06:13:07'
+last_modified_at: '2026-12-25 06:13:07'
 header:
   og_image: /assets/images/Project_Blue_Book_82168e_nicap_civilian_critique_23433f-overview-social-34aac415a4.jpg
   preview_image: /assets/images/Project_Blue_Book_82168e_nicap_civilian_critique_23433f-overview.webp

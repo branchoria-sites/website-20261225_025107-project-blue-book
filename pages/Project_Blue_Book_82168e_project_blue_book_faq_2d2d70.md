@@ -522,8 +522,8 @@ next_link:
   permalink: /glossary-of-project-blue-book-terms/
   short_title: Glossary
   heading_title: Glossary of Project Blue Book Terms
-date: '2026-12-25 05:46:20'
-last_modified_at: '2026-12-25 05:46:20'
+date: '2026-12-25 06:12:55'
+last_modified_at: '2026-12-25 06:12:55'
 header:
   og_image: /assets/images/Project_Blue_Book_82168e_project_blue_book_faq_2d2d70-overview-social-6c02332bd2.jpg
   preview_image: /assets/images/Project_Blue_Book_82168e_project_blue_book_faq_2d2d70-overview.webp

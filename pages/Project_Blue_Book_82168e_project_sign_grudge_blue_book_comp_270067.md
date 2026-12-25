@@ -523,8 +523,8 @@ next_link:
   permalink: /sources-and-further-reading/
   short_title: Sources
   heading_title: Sources and Further Reading
-date: '2026-12-25 05:47:05'
-last_modified_at: '2026-12-25 05:47:05'
+date: '2026-12-25 06:13:38'
+last_modified_at: '2026-12-25 06:13:38'
 header:
   og_image: /assets/images/Project_Blue_Book_82168e_project_sign_grudge_blue_book_comp_270067-overview-social-5e421a2f48.jpg
   preview_image: /assets/images/Project_Blue_Book_82168e_project_sign_grudge_blue_book_comp_270067-overview.webp

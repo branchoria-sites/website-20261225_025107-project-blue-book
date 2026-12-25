@@ -528,8 +528,8 @@ next_link:
   permalink: /nicap-and-the-civilian-critique/
   short_title: NICAP and the civilian critique
   heading_title: NICAP and the Civilian Critique of Project Blue Book
-date: '2026-12-25 05:46:51'
-last_modified_at: '2026-12-25 05:46:51'
+date: '2026-12-25 06:13:26'
+last_modified_at: '2026-12-25 06:13:26'
 header:
   og_image: /assets/images/Project_Blue_Book_82168e_key_project_blue_book_cases_a1e761-overview-social-47409c18c1.jpg
   preview_image: /assets/images/Project_Blue_Book_82168e_key_project_blue_book_cases_a1e761-overview.webp
