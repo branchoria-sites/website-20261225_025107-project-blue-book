@@ -227,7 +227,7 @@
           <tspan x="0.0" dy="0.00px">Project Sign</tspan>
         </text>
         <rect id="ITEM_1_HEAD_FRAME" x="-135" y="0" width="270" height="51" fill="none"/>
-        <text id="ITEM_1_BODY" text-anchor="middle" font-size="24.5" fill="var(--primary-text)" x="0.0" y="60.0" data-bg-id="ITEM_1_BG" style="font-size: 24.5px; font-family: 'Segoe UI Variable Text', 'Aptos', 'Inter', 'Segoe UI', Helvetica, Arial, sans-serif; font-weight: 400; font-kerning: normal; font-feature-settings: &quot;kern&quot; 1, &quot;liga&quot; 1;" data-final-font-size="24.5">
+        <text id="ITEM_1_BODY" text-anchor="middle" font-size="25" fill="var(--primary-text)" x="0.0" y="60.0" data-bg-id="ITEM_1_BG" style="font-size: 23px; font-family: 'Segoe UI Variable Text', 'Aptos', 'Inter', 'Segoe UI', Helvetica, Arial, sans-serif; font-weight: 400; font-kerning: normal; font-feature-settings: &quot;kern&quot; 1, &quot;liga&quot; 1;" data-final-font-size="23">
           <tspan x="0.0" dy="0.00px">First formal investigation</tspan>
           <tspan x="0.0" dy="26.45px">started in 1948</tspan>
         </text>
@@ -249,7 +249,7 @@
           <tspan x="0.0" dy="0.00px">Project Grudge</tspan>
         </text>
         <rect id="ITEM_2_HEAD_FRAME" x="-135" y="0" width="270" height="51" fill="none"/>
-        <text id="ITEM_2_BODY" text-anchor="middle" font-size="24.5" fill="var(--primary-text)" x="-0.5" y="60.0" data-bg-id="ITEM_2_BG" style="font-size: 24.5px; font-family: 'Segoe UI Variable Text', 'Aptos', 'Inter', 'Segoe UI', Helvetica, Arial, sans-serif; font-weight: 400; font-kerning: normal; font-feature-settings: &quot;kern&quot; 1, &quot;liga&quot; 1;" data-final-font-size="24.5">
+        <text id="ITEM_2_BODY" text-anchor="middle" font-size="25" fill="var(--primary-text)" x="-0.5" y="60.0" data-bg-id="ITEM_2_BG" style="font-size: 23px; font-family: 'Segoe UI Variable Text', 'Aptos', 'Inter', 'Segoe UI', Helvetica, Arial, sans-serif; font-weight: 400; font-kerning: normal; font-feature-settings: &quot;kern&quot; 1, &quot;liga&quot; 1;" data-final-font-size="23">
           <tspan x="-0.5" dy="0.00px">Successor with reduced</tspan>
           <tspan x="-0.5" dy="26.45px">effort and skepticism</tspan>
           <tspan x="-0.5" dy="26.45px">in 1949</tspan>
@@ -272,7 +272,7 @@
           <tspan x="0.0" dy="0.00px">Project Blue Book</tspan>
         </text>
         <rect id="ITEM_3_HEAD_FRAME" x="-135" y="0" width="270" height="51" fill="none"/>
-        <text id="ITEM_3_BODY" text-anchor="middle" font-size="24.5" fill="var(--primary-text)" x="-0.5" y="60.0" data-bg-id="ITEM_3_BG" style="font-size: 24.5px; font-family: 'Segoe UI Variable Text', 'Aptos', 'Inter', 'Segoe UI', Helvetica, Arial, sans-serif; font-weight: 400; font-kerning: normal; font-feature-settings: &quot;kern&quot; 1, &quot;liga&quot; 1;" data-final-font-size="24.5">
+        <text id="ITEM_3_BODY" text-anchor="middle" font-size="25" fill="var(--primary-text)" x="-0.5" y="60.0" data-bg-id="ITEM_3_BG" style="font-size: 23px; font-family: 'Segoe UI Variable Text', 'Aptos', 'Inter', 'Segoe UI', Helvetica, Arial, sans-serif; font-weight: 400; font-kerning: normal; font-feature-settings: &quot;kern&quot; 1, &quot;liga&quot; 1;" data-final-font-size="23">
           <tspan x="-0.5" dy="0.00px">Central office for 12,618</tspan>
           <tspan x="-0.5" dy="26.45px">cases from 1952-1969</tspan>
         </text>
@@ -294,7 +294,7 @@
           <tspan x="0.0" dy="0.00px">Condon Report</tspan>
         </text>
         <rect id="ITEM_4_HEAD_FRAME" x="-135" y="0" width="270" height="51" fill="none"/>
-        <text id="ITEM_4_BODY" text-anchor="middle" font-size="24.5" fill="var(--primary-text)" x="0.0" y="60.0" data-bg-id="ITEM_4_BG" style="font-size: 24.5px; font-family: 'Segoe UI Variable Text', 'Aptos', 'Inter', 'Segoe UI', Helvetica, Arial, sans-serif; font-weight: 400; font-kerning: normal; font-feature-settings: &quot;kern&quot; 1, &quot;liga&quot; 1;" data-final-font-size="24.5">
+        <text id="ITEM_4_BODY" text-anchor="middle" font-size="25" fill="var(--primary-text)" x="0.0" y="60.0" data-bg-id="ITEM_4_BG" style="font-size: 23px; font-family: 'Segoe UI Variable Text', 'Aptos', 'Inter', 'Segoe UI', Helvetica, Arial, sans-serif; font-weight: 400; font-kerning: normal; font-feature-settings: &quot;kern&quot; 1, &quot;liga&quot; 1;" data-final-font-size="23">
           <tspan x="0.0" dy="0.00px">Scientific study concluding</tspan>
           <tspan x="0.0" dy="26.45px">no new knowledge in 1968</tspan>
         </text>

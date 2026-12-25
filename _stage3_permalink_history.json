@@ -4,7 +4,7 @@
   "pages": {
     "Project_Blue_Book_82168e": {
       "permalink": "/project-blue-book-the-us-air-forces-ufo/",
-      "title": "Project Blue Book: The U.S. Air Force's UFO Investigation,"
+      "title": "Project Blue Book: The U.S. Air Force's UFO Investigation, 1952–1969"
     },
     "Project_Blue_Book_82168e_condon_report_end_of_blue_book_b3dbb3": {
       "permalink": "/condon-report-and-closure/",
@@ -15,8 +15,8 @@
       "title": "How to Read the AFU Specialist Archive"
     },
     "Project_Blue_Book_82168e_index": {
-      "permalink": "/project-blue-book-the-us-air-forces-ufo-investigation/contents/",
-      "title": "Project Blue Book: The U.S. Air Force's UFO Investigation, All Topics"
+      "permalink": "/project-blue-book-the-us-air-forces-ufo-investigation-19521969/contents/",
+      "title": "Project Blue Book: The U.S. Air Force's UFO Investigation, 1952–1969: All Topics"
     },
     "Project_Blue_Book_82168e_key_project_blue_book_cases_a1e761": {
       "permalink": "/key-cases-mantell-washington-1952/",
@@ -40,7 +40,7 @@
     },
     "Project_Blue_Book_82168e_project_blue_book_timeline_52b114": {
       "permalink": "/timeline-of-project-blue-book-19471969/",
-      "title": "Timeline of Project Blue Book,"
+      "title": "Timeline of Project Blue Book, 1947–1969"
     },
     "Project_Blue_Book_82168e_project_sign_grudge_blue_book_comp_270067": {
       "permalink": "/sign-grudge-and-blue-book/",
@@ -59,5 +59,13 @@
       "title": "What Was Project Blue Book?"
     }
   },
-  "records": []
+  "records": [
+    {
+      "base_name": "Project_Blue_Book_82168e_index",
+      "pairing": "base_name",
+      "status": "redirect",
+      "target": "/project-blue-book-the-us-air-forces-ufo-investigation-19521969/contents/",
+      "url": "/project-blue-book-the-us-air-forces-ufo-investigation/contents/"
+    }
+  ]
 }

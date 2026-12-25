@@ -12,9 +12,9 @@
     "primary_topic_ids": [],
     "primary_subject_ids": []
   },
-  "release_id": "release-f862c5f7c8a84dc55bcc",
+  "release_id": "release-6ce5527263b77f88d86c",
   "previous_release_id": "release-f862c5f7c8a84dc55bcc",
-  "generated_at": "2026-12-25T02:44:12Z",
+  "generated_at": "2026-12-25T03:13:49Z",
   "entity_entrypoints": [],
   "pages": [
     {
@@ -22,7 +22,7 @@
       "logical_id": "project-blue-book-82168e",
       "identity_source": "article_manifest",
       "canonical_url": "/project-blue-book-the-us-air-forces-ufo/",
-      "title": "Project Blue Book: The U.S. Air Force's UFO Investigation,",
+      "title": "Project Blue Book: The U.S. Air Force's UFO Investigation, 1952–1969",
       "summary": "Project Blue Book was the United States Air Force’s central office for receiving, checking and filing reports of unidentified flying objects between 1952 and 1969. It succeeded Projects Sign and Grudge and was closed after the University of Colorado’s Condon Report concluded that further extensive study was unlikely to advance science.",
       "hierarchy": {
         "level": 1,
@@ -37,7 +37,7 @@
       "time_periods": [],
       "topic_ids": [],
       "geography_ids": [],
-      "content_fingerprint": "sha256:b1bc27cca1e0ea7a81e68fd0b50b721129d723105dda1c751afd391444688f80",
+      "content_fingerprint": "sha256:0efcccd3e10312ff31185688b2ecc90642c5ba43c1fdb116cf1cc6e953e7648c",
       "reconciliation_fingerprint": "sha256:47540f9b0ab855ccf3ac07c3528c19f1a8f731c9e5da0bed944a6c579024d6f0",
       "updated_at": "2026-12-25T02:25:00Z"
     },
@@ -95,9 +95,9 @@
       "id": "captain-20261225-bluebook:page:068bc3b750ada6771278e390",
       "logical_id": "project-blue-book-82168e:index",
       "identity_source": "generated_parent_logical_id",
-      "canonical_url": "/project-blue-book-the-us-air-forces-ufo-investigation/contents/",
+      "canonical_url": "/project-blue-book-the-us-air-forces-ufo-investigation-19521969/contents/",
       "title": "All Topics",
-      "summary": "Guide to sub-topic pages of Project Blue Book: The U.S. Air Force's UFO Investigation,, covering Condon Report and closure, How to read the AFU archive and Key cases and more.",
+      "summary": "Guide to sub-topic pages of Project Blue Book: The U.S. Air Force's UFO Investigation, 1952–1969, covering Condon Report and closure, How to read the AFU archive and Key cases and more.",
       "hierarchy": {
         "level": 2,
         "parent_id": "captain-20261225-bluebook:page:c3485aa5db552b7e8cd3ddfd"
@@ -109,9 +109,12 @@
       "time_periods": [],
       "topic_ids": [],
       "geography_ids": [],
-      "content_fingerprint": "sha256:ae790fe1f8b53e48a7f507e4aa489d77e7583297a2771b29bedfbcc869aba08c",
+      "content_fingerprint": "sha256:88079cf8795012a5561783db11ff7b4560b3fdacf92c04c017f92faa91668d9c",
       "reconciliation_fingerprint": "sha256:0765bee8c201d00b699240ab2c4bfbb12a9afecf7dbddb530274dc0803d8bfe7",
-      "updated_at": "2026-12-25T02:43:59Z"
+      "updated_at": "2026-12-25T03:12:36Z",
+      "aliases": [
+        "/project-blue-book-the-us-air-forces-ufo-investigation/contents/"
+      ]
     },
     {
       "id": "page:key-project-blue-book-cases",
@@ -243,15 +246,14 @@
       "logical_id": "page:project-blue-book-timeline",
       "identity_source": "explicit_page_id",
       "canonical_url": "/timeline-of-project-blue-book-19471969/",
-      "title": "Timeline of Project Blue Book,",
+      "title": "Timeline 1947–1969",
       "summary": "A dated chronology of the key events in the U.S.",
       "hierarchy": {
         "level": 2,
         "parent_id": "captain-20261225-bluebook:page:c3485aa5db552b7e8cd3ddfd"
       },
       "tags": [
-        "project-blue-book",
-        "timeline"
+        "project-blue-book"
       ],
       "entities": [],
       "entity_ids": [],
@@ -259,7 +261,7 @@
       "time_periods": [],
       "topic_ids": [],
       "geography_ids": [],
-      "content_fingerprint": "sha256:c1d41659aa3561128678e064b004284964b6d3668e04781dd36af32085f30a21",
+      "content_fingerprint": "sha256:c6dee141e2eb5148d9a5b4560369ae1d76712394b3ad92abb831aaa63bd64411",
       "reconciliation_fingerprint": "sha256:da7d1041662992f0a96fea8833c30f3903ae6385b3b98ea032a7bbd7178a5532",
       "updated_at": "2026-12-25T02:25:20Z"
     },

@@ -409,86 +409,88 @@ ui_strings:
   germany_state_map_browse_label: Browse all states
   germany_state_map_label: German states map
   germany_state_map_fallback_summary: Open this German state file from the map.
+date: '2026-12-25 02:25:34'
+last_modified_at: '2026-12-25 02:25:34'
 parent_title: Project Blue Book Archive Guide
 parent_permalink: /project-blue-book-the-us-air-forces-ufo/
 parent_nav_short_title: Project Blue Book Archive Guide
-parent_heading_title: 'Project Blue Book: The U.S. Air Force''s UFO Investigation,'
+parent_heading_title: 'Project Blue Book: The U.S. Air Force''s UFO Investigation, 1952–1969'
 ancestor_links:
 - basename: Project_Blue_Book_82168e
   title: Project Blue Book Archive Guide
   permalink: /project-blue-book-the-us-air-forces-ufo/
   short_title: Project Blue Book Archive Guide
-  heading_title: 'Project Blue Book: The U.S. Air Force''s UFO Investigation,'
+  heading_title: 'Project Blue Book: The U.S. Air Force''s UFO Investigation, 1952–1969'
 breadcrumb_links:
 - basename: Project_Blue_Book_82168e
   title: Project Blue Book Archive Guide
   permalink: /project-blue-book-the-us-air-forces-ufo/
   short_title: Project Blue Book Archive Guide
-  heading_title: 'Project Blue Book: The U.S. Air Force''s UFO Investigation,'
+  heading_title: 'Project Blue Book: The U.S. Air Force''s UFO Investigation, 1952–1969'
 sibling_links:
 - basename: Project_Blue_Book_82168e_condon_report_end_of_blue_book_b3dbb3
-  title: 'Condon Report and closure | Project Blue Book: The U.S. Air Force''s UFO Investigation,'
+  title: 'Condon Report and closure | Project Blue Book: The U.S. Air Force''s UFO Investigation, 1952–1969'
   permalink: /condon-report-and-closure/
   short_title: Condon Report and closure
   heading_title: The Condon Report and the Closing of Project Blue Book
 - basename: Project_Blue_Book_82168e_ufo_evidence_standards_de6b21
-  title: 'Evidence standards | Project Blue Book: The U.S. Air Force''s UFO Investigation,'
+  title: 'Evidence standards | Project Blue Book: The U.S. Air Force''s UFO Investigation, 1952–1969'
   permalink: /evidence-standards-for-ufo-reports/
   short_title: Evidence standards
   heading_title: Evidence Standards for UFO Reports
 - basename: Project_Blue_Book_82168e_project_blue_book_faq_2d2d70
-  title: 'Frequently Asked Questions About Project Blue Book | Project Blue Book: The U.S. Air Force''s UFO Investigation,'
+  title: 'Frequently Asked Questions About Project Blue Book | Project Blue Book: The U.S. Air Force''s UFO Investigation, 1952–1969'
   permalink: /frequently-asked-questions-about-project/
   short_title: Frequently Asked Questions About Project Blue Book
   heading_title: Frequently Asked Questions About Project Blue Book
 - basename: Project_Blue_Book_82168e_project_blue_book_glossary_476f0e
-  title: 'Glossary | Project Blue Book: The U.S. Air Force''s UFO Investigation,'
+  title: 'Glossary | Project Blue Book: The U.S. Air Force''s UFO Investigation, 1952–1969'
   permalink: /glossary-of-project-blue-book-terms/
   short_title: Glossary
   heading_title: Glossary of Project Blue Book Terms
 - basename: Project_Blue_Book_82168e_how_to_read_afu_archive_c47af5
-  title: 'How to read the AFU archive | Project Blue Book: The U.S. Air Force''s UFO Investigation,'
+  title: 'How to read the AFU archive | Project Blue Book: The U.S. Air Force''s UFO Investigation, 1952–1969'
   permalink: /how-to-read-the-afu-archive/
   short_title: How to read the AFU archive
   heading_title: How to Read the AFU Specialist Archive
 - basename: Project_Blue_Book_82168e_nicap_civilian_critique_23433f
-  title: 'NICAP and the civilian critique | Project Blue Book: The U.S. Air Force''s UFO Investigation,'
+  title: 'NICAP and the civilian critique | Project Blue Book: The U.S. Air Force''s UFO Investigation, 1952–1969'
   permalink: /nicap-and-the-civilian-critique/
   short_title: NICAP and the civilian critique
   heading_title: NICAP and the Civilian Critique of Project Blue Book
 - basename: Project_Blue_Book_82168e_ruppelt_hynek_blue_book_officers_dfd9bd
-  title: 'Ruppelt, Hynek and the officers | Project Blue Book: The U.S. Air Force''s UFO Investigation,'
+  title: 'Ruppelt, Hynek and the officers | Project Blue Book: The U.S. Air Force''s UFO Investigation, 1952–1969'
   permalink: /ruppelt-hynek-and-the-officers/
   short_title: Ruppelt, Hynek and the officers
   heading_title: Edward J. Ruppelt, J. Allen Hynek and the Blue Book Officers
 - basename: Project_Blue_Book_82168e_project_sign_grudge_blue_book_comp_270067
-  title: 'Sign, Grudge and Blue Book | Project Blue Book: The U.S. Air Force''s UFO Investigation,'
+  title: 'Sign, Grudge and Blue Book | Project Blue Book: The U.S. Air Force''s UFO Investigation, 1952–1969'
   permalink: /sign-grudge-and-blue-book/
   short_title: Sign, Grudge and Blue Book
   heading_title: Project Sign, Project Grudge and Project Blue Book Compared
 - basename: Project_Blue_Book_82168e_project_blue_book_sources_6a8a7a
-  title: 'Sources | Project Blue Book: The U.S. Air Force''s UFO Investigation,'
+  title: 'Sources | Project Blue Book: The U.S. Air Force''s UFO Investigation, 1952–1969'
   permalink: /sources-and-further-reading/
   short_title: Sources
   heading_title: Sources and Further Reading
 - basename: Project_Blue_Book_82168e_project_blue_book_timeline_52b114
-  title: 'Timeline | Project Blue Book: The U.S. Air Force''s UFO Investigation,'
+  title: 'Timeline 1947–1969 | Project Blue Book: The U.S. Air Force''s UFO Investigation, 1952–1969'
   permalink: /timeline-of-project-blue-book-19471969/
-  short_title: Timeline
-  heading_title: Timeline of Project Blue Book,
+  short_title: Timeline 1947–1969
+  heading_title: Timeline of Project Blue Book, 1947–1969
 - basename: Project_Blue_Book_82168e_what_was_project_blue_book_6694ce
-  title: 'What was Blue Book? | Project Blue Book: The U.S. Air Force''s UFO Investigation,'
+  title: 'What was Blue Book? | Project Blue Book: The U.S. Air Force''s UFO Investigation, 1952–1969'
   permalink: /what-was-project-blue-book/
   short_title: What was Blue Book?
   heading_title: What Was Project Blue Book?
 branch_preview_limit: 8
-parent_contents_permalink: /project-blue-book-the-us-air-forces-ufo-investigation/contents/
+parent_contents_permalink: /project-blue-book-the-us-air-forces-ufo-investigation-19521969/contents/
 up_link:
   basename: Project_Blue_Book_82168e
-  title: 'Project Blue Book: The U.S. Air Force''s UFO Investigation,'
+  title: 'Project Blue Book: The U.S. Air Force''s UFO...'
   permalink: /project-blue-book-the-us-air-forces-ufo/
-  short_title: 'Project Blue Book: The U.S. Air Force''s UFO Investigation,'
-  heading_title: 'Project Blue Book: The U.S. Air Force''s UFO Investigation,'
+  short_title: 'Project Blue Book: The U.S. Air Force''s UFO...'
+  heading_title: 'Project Blue Book: The U.S. Air Force''s UFO Investigation, 1952–1969'
 toc_items:
 - level: 2
   text: Introduction
@@ -518,18 +520,16 @@ has_inline_related_reports_panel: true
 branch_nav_suppressed: false
 prev_link:
   basename: Project_Blue_Book_82168e_how_to_read_afu_archive_c47af5
-  title: 'How to read the AFU archive | Project Blue Book: The U.S. Air Force''s UFO Investigation,'
+  title: 'How to read the AFU archive | Project Blue Book: The U.S. Air Force''s UFO Investigation, 1952–1969'
   permalink: /how-to-read-the-afu-archive/
   short_title: How to read the AFU archive
   heading_title: How to Read the AFU Specialist Archive
 next_link:
   basename: Project_Blue_Book_82168e_nicap_civilian_critique_23433f
-  title: 'NICAP and the civilian critique | Project Blue Book: The U.S. Air Force''s UFO Investigation,'
+  title: 'NICAP and the civilian critique | Project Blue Book: The U.S. Air Force''s UFO Investigation, 1952–1969'
   permalink: /nicap-and-the-civilian-critique/
   short_title: NICAP and the civilian critique
   heading_title: NICAP and the Civilian Critique of Project Blue Book
-date: '2026-12-25 02:25:34'
-last_modified_at: '2026-12-25 02:25:34'
 header:
   og_image: /assets/images/Project_Blue_Book_82168e_key_project_blue_book_cases_a1e761-overview-social-47409c18c1.jpg
   preview_image: /assets/images/Project_Blue_Book_82168e_key_project_blue_book_cases_a1e761-overview.webp
@@ -562,11 +562,11 @@ Related pages in this guide: [Sign, Grudge and Blue Book]({{ 'sign-grudge-and-bl
 <section class="related-reports-section related-reports-section-closest">
 <h3>More in this section</h3>
 <ul>
-<li><a href="{{ '/frequently-asked-questions-about-project/' | relative_url }}" data-phoenix-title-provenance="slug"><span class="article-branch-link-short">Frequently Asked Questions About Project Blue Book</span></a></li>
-<li><a href="{{ '/nicap-and-the-civilian-critique/' | relative_url }}" data-phoenix-title-provenance="slug"><span class="article-branch-link-short">NICAP and the civilian critique</span><span class="article-branch-link-heading">NICAP and the Civilian Critique of Project Blue Book</span></a></li>
-<li><a href="{{ '/timeline-of-project-blue-book-19471969/' | relative_url }}" data-phoenix-title-provenance="slug"><span class="article-branch-link-short">Timeline</span><span class="article-branch-link-heading">Timeline of Project Blue Book,</span></a></li>
+<li><a href="{{ '/how-to-read-the-afu-archive/' | relative_url }}" data-phoenix-title-provenance="slug"><span class="article-branch-link-short">How to read the AFU archive</span><span class="article-branch-link-heading">How to Read the AFU Specialist Archive</span></a></li>
+<li><a href="{{ '/glossary-of-project-blue-book-terms/' | relative_url }}" data-phoenix-title-provenance="slug"><span class="article-branch-link-short">Glossary</span><span class="article-branch-link-heading">Glossary of Project Blue Book Terms</span></a></li>
+<li><a href="{{ '/project-blue-book-the-us-air-forces-ufo/' | relative_url }}" data-phoenix-title-provenance="title"><span class="article-branch-link-short">Project Blue Book: The U.S. Air Force&#x27;s UFO Investigation, 1952–1969</span></a></li>
 <li><a href="{{ '/sign-grudge-and-blue-book/' | relative_url }}" data-phoenix-title-provenance="slug"><span class="article-branch-link-short">Sign, Grudge and Blue Book</span><span class="article-branch-link-heading">Project Sign, Project Grudge and Project Blue Book Compared</span></a></li>
-<li><a href="{{ '/ruppelt-hynek-and-the-officers/' | relative_url }}" data-phoenix-title-provenance="slug"><span class="article-branch-link-short">Ruppelt, Hynek and the officers</span><span class="article-branch-link-heading">Edward J. Ruppelt, J. Allen Hynek and the Blue Book Officers</span></a></li>
+<li><a href="{{ '/frequently-asked-questions-about-project/' | relative_url }}" data-phoenix-title-provenance="slug"><span class="article-branch-link-short">Frequently Asked Questions About Project Blue Book</span></a></li>
 </ul>
 </section>
 </div>
@@ -655,7 +655,7 @@ Read together, the five cases show a consistent evidential pattern. Mantell reli
 
 In each case the surviving evidence supports a narrower conclusion than either enthusiasts or debunkers typically draw. The reports were made, the Air Force responded and in some cases was slow, thin or dismissive in its response. But none of the five produced the kind of reproducible measurement or recovered material that would justify an extraordinary claim. “Unidentified” remains what the Air Force said it was: a residual class of reports not resolved after checking<span class="citation-chip-wrap"><a class="citation-chip" href="https://www.archives.gov/research/military/air-force/ufos" target="_blank" rel="noopener noreferrer nofollow" aria-label="[1] View source: National Archives and Records Administration, “Project Blue Book,” Research in Military Records, https://www.archives.gov/research/military/air-force/ufos. Accessed December 25, 2026">[1]</a><span class="citation-popover" role="note"><span class="citation-popover-source">National Archives and Records Administration, “Project Blue Book,” Research in Military Records, https://www.archives.gov/research/military/air-force/ufos. Accessed December 25, 2026</span><span class="citation-popover-snippet">Source details in endnotes.</span></span></span><span class="citation-chip-wrap"><a class="citation-chip" href="https://files.ncas.org/condon/text/summary.htm" target="_blank" rel="noopener noreferrer nofollow" aria-label="[3] View source: University of Colorado, *Scientific Study of Unidentified Flying Objects* (Condon Report), Summary, https://files.ncas.org/condon/text/summary.htm. Accessed December 25, 2026">[3]</a><span class="citation-popover" role="note"><span class="citation-popover-source">University of Colorado, *Scientific Study of Unidentified Flying Objects* (Condon Report), Summary, https://files.ncas.org/condon/text/summary.htm. Accessed December 25, 2026</span><span class="citation-popover-snippet">Source details in endnotes.</span></span></span>. The cases matter because they show the machinery of official investigation and its limits—not because they settle the question.
 
-For the wider institutional context, see the Project Blue Book Archive Guide, the [Timeline of Project Blue Book, 1947–1969]({{ 'timeline-of-project-blue-book-19471969/' | relative_url }}), the comparison of [Project Sign, Project Grudge and Project Blue Book]({{ 'sign-grudge-and-blue-book/' | relative_url }}), the profiles of [Ruppelt, Hynek and the Blue Book officers]({{ 'ruppelt-hynek-and-the-officers/' | relative_url }}) and the account of [NICAP and the civilian critique]({{ 'nicap-and-the-civilian-critique/' | relative_url }}). The guide’s [Glossary of Project Blue Book Terms]({{ 'glossary-of-project-blue-book-terms/' | relative_url }}) and [Frequently Asked Questions About Project Blue Book]({{ 'frequently-asked-questions-about-project/' | relative_url }}) provide quick orientation.
+For the wider institutional context, see the [Project Blue Book Archive Guide]({{ 'project-blue-book-the-us-air-forces-ufo/' | relative_url }}), the [Timeline of Project Blue Book, 1947–1969]({{ 'timeline-of-project-blue-book-19471969/' | relative_url }}), the comparison of [Project Sign, Project Grudge and Project Blue Book]({{ 'sign-grudge-and-blue-book/' | relative_url }}), the profiles of [Ruppelt, Hynek and the Blue Book officers]({{ 'ruppelt-hynek-and-the-officers/' | relative_url }}) and the account of [NICAP and the civilian critique]({{ 'nicap-and-the-civilian-critique/' | relative_url }}). The guide’s [Glossary of Project Blue Book Terms]({{ 'glossary-of-project-blue-book-terms/' | relative_url }}) and [Frequently Asked Questions About Project Blue Book]({{ 'frequently-asked-questions-about-project/' | relative_url }}) provide quick orientation.
 
 ## Endnotes {#endnotes}
 

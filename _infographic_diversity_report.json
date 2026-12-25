@@ -1,5 +1,5 @@
 {
-  "generated_at_utc": "2026-12-25T02:44:25.419156Z",
+  "generated_at_utc": "2026-12-25T03:14:59.958226Z",
   "mode": "warn_only",
   "summary": {
     "pages_with_stage2_metadata": 13,
@@ -12,7 +12,7 @@
   "pages": [
     {
       "basename": "Project_Blue_Book_82168e_index",
-      "title": "Project Blue Book: The U.S. Air Force's UFO Investigation, All Topics",
+      "title": "Project Blue Book: The U.S. Air Force's UFO Investigation, 1952–1969: All Topics",
       "infographic_count": 0,
       "templates": [],
       "roles": [],
@@ -26,7 +26,7 @@
     },
     {
       "basename": "Project_Blue_Book_82168e",
-      "title": "Project Blue Book: The U.S. Air Force's UFO Investigation,",
+      "title": "Project Blue Book: The U.S. Air Force's UFO Investigation, 1952–1969",
       "infographic_count": 3,
       "templates": [
         "timeline_chain",
@@ -39,12 +39,12 @@
         "summary"
       ],
       "titles": [
-        "Project Blue Book Milestones",
+        "Project Blue Book Milestones 1947–1969",
         "Official vs Civilian UFO Perspectives",
         "Key Cases in Blue Book Records"
       ],
       "role_diversity_count": 2,
-      "max_title_similarity": 0.286,
+      "max_title_similarity": 0.222,
       "review_recommended": false,
       "warning_reasons": []
     },
@@ -207,18 +207,18 @@
         "summary"
       ],
       "titles": [
-        "Project Blue Book Time line",
+        "Project Blue Book Time line 1947–1969",
         "Official Records vs. AFU Periodicals",
         "Project Blue Book Data Metrics"
       ],
       "role_diversity_count": 2,
-      "max_title_similarity": 0.429,
+      "max_title_similarity": 0.333,
       "review_recommended": false,
       "warning_reasons": []
     },
     {
       "basename": "Project_Blue_Book_82168e_project_blue_book_timeline_52b114",
-      "title": "Timeline of Project Blue Book,",
+      "title": "Timeline of Project Blue Book, 1947–1969",
       "infographic_count": 3,
       "templates": [
         "timeline_snake",
@@ -231,12 +231,12 @@
         "comparison"
       ],
       "titles": [
-        "Project Blue Book Chronology",
+        "Project Blue Book Chronology 1947–1969",
         "Blue Book Data Statistics",
         "The Socorro and Michigan Disputes"
       ],
       "role_diversity_count": 3,
-      "max_title_similarity": 0.333,
+      "max_title_similarity": 0.25,
       "review_recommended": false,
       "warning_reasons": []
     },
@@ -328,7 +328,7 @@
       ],
       "titles": [
         "Blue Book Case Processing Workflow",
-        "Air Force UFO Statistics",
+        "Air Force UFO Statistics 1947–1969",
         "Project Sign vs Blue Book"
       ],
       "role_diversity_count": 2,

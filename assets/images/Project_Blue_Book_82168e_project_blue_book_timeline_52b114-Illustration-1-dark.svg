@@ -235,7 +235,7 @@
         <tspan x="0.0" dy="0.00px">Initial Wave</tspan>
       </text>
       <rect id="ITEM_1_HEAD_FRAME" x="-190" y="105" width="380" height="45" fill="none"/>
-      <text id="ITEM_1_BODY" text-anchor="middle" font-size="24.5" fill="var(--primary-text)" x="0.0" y="155.0" data-bg-id="ITEM_1_TEXT_BG" style="font-size: 24.5px; font-family: 'Segoe UI Variable Text', 'Aptos', 'Inter', 'Segoe UI', Helvetica, Arial, sans-serif; font-weight: 400; font-kerning: normal; font-feature-settings: &quot;kern&quot; 1, &quot;liga&quot; 1;" opacity="0.9" data-final-font-size="24.5">
+      <text id="ITEM_1_BODY" text-anchor="middle" font-size="19.5" fill="var(--primary-text)" x="0.0" y="155.0" data-bg-id="ITEM_1_TEXT_BG" style="font-size: 23px; font-family: 'Segoe UI Variable Text', 'Aptos', 'Inter', 'Segoe UI', Helvetica, Arial, sans-serif; font-weight: 400; font-kerning: normal; font-feature-settings: &quot;kern&quot; 1, &quot;liga&quot; 1;" opacity="0.9" data-final-font-size="23">
         <tspan x="0.0" dy="0.00px">Kenneth Arnold reports unusual</tspan>
         <tspan x="0.0" dy="26.45px">objects in 1947</tspan>
       </text>
@@ -256,7 +256,7 @@
         <tspan x="0.0" dy="0.00px">Project Sign</tspan>
       </text>
       <rect id="ITEM_2_HEAD_FRAME" x="-190" y="105" width="380" height="45" fill="none"/>
-      <text id="ITEM_2_BODY" text-anchor="middle" font-size="24.5" fill="var(--primary-text)" x="0.0" y="155.0" data-bg-id="ITEM_2_TEXT_BG" style="font-size: 24.5px; font-family: 'Segoe UI Variable Text', 'Aptos', 'Inter', 'Segoe UI', Helvetica, Arial, sans-serif; font-weight: 400; font-kerning: normal; font-feature-settings: &quot;kern&quot; 1, &quot;liga&quot; 1;" opacity="0.9" data-final-font-size="24.5">
+      <text id="ITEM_2_BODY" text-anchor="middle" font-size="19.5" fill="var(--primary-text)" x="0.0" y="155.0" data-bg-id="ITEM_2_TEXT_BG" style="font-size: 23px; font-family: 'Segoe UI Variable Text', 'Aptos', 'Inter', 'Segoe UI', Helvetica, Arial, sans-serif; font-weight: 400; font-kerning: normal; font-feature-settings: &quot;kern&quot; 1, &quot;liga&quot; 1;" opacity="0.9" data-final-font-size="23">
         <tspan x="0.0" dy="0.00px">First formal investigation begins</tspan>
         <tspan x="0.0" dy="26.45px">in January 1948</tspan>
       </text>
@@ -277,7 +277,7 @@
         <tspan x="0.0" dy="0.00px">Blue Book Era</tspan>
       </text>
       <rect id="ITEM_3_HEAD_FRAME" x="-190" y="105" width="380" height="45" fill="none"/>
-      <text id="ITEM_3_BODY" text-anchor="middle" font-size="24.5" fill="var(--primary-text)" x="0.0" y="155.0" data-bg-id="ITEM_3_TEXT_BG" style="font-size: 24.5px; font-family: 'Segoe UI Variable Text', 'Aptos', 'Inter', 'Segoe UI', Helvetica, Arial, sans-serif; font-weight: 400; font-kerning: normal; font-feature-settings: &quot;kern&quot; 1, &quot;liga&quot; 1;" opacity="0.9" data-final-font-size="24.5">
+      <text id="ITEM_3_BODY" text-anchor="middle" font-size="19.5" fill="var(--primary-text)" x="0.0" y="155.0" data-bg-id="ITEM_3_TEXT_BG" style="font-size: 23px; font-family: 'Segoe UI Variable Text', 'Aptos', 'Inter', 'Segoe UI', Helvetica, Arial, sans-serif; font-weight: 400; font-kerning: normal; font-feature-settings: &quot;kern&quot; 1, &quot;liga&quot; 1;" opacity="0.9" data-final-font-size="23">
         <tspan x="0.0" dy="0.00px">Official central clearing office</tspan>
         <tspan x="0.0" dy="26.45px">established in 1952</tspan>
       </text>
@@ -298,7 +298,7 @@
         <tspan x="0.0" dy="0.00px">Condon Study</tspan>
       </text>
       <rect id="ITEM_4_HEAD_FRAME" x="-190" y="105" width="380" height="45" fill="none"/>
-      <text id="ITEM_4_BODY" text-anchor="middle" font-size="24.5" fill="var(--primary-text)" x="0.0" y="155.0" data-bg-id="ITEM_4_TEXT_BG" style="font-size: 24.5px; font-family: 'Segoe UI Variable Text', 'Aptos', 'Inter', 'Segoe UI', Helvetica, Arial, sans-serif; font-weight: 400; font-kerning: normal; font-feature-settings: &quot;kern&quot; 1, &quot;liga&quot; 1;" opacity="0.9" data-final-font-size="24.5">
+      <text id="ITEM_4_BODY" text-anchor="middle" font-size="19.5" fill="var(--primary-text)" x="0.0" y="155.0" data-bg-id="ITEM_4_TEXT_BG" style="font-size: 23px; font-family: 'Segoe UI Variable Text', 'Aptos', 'Inter', 'Segoe UI', Helvetica, Arial, sans-serif; font-weight: 400; font-kerning: normal; font-feature-settings: &quot;kern&quot; 1, &quot;liga&quot; 1;" opacity="0.9" data-final-font-size="23">
         <tspan x="0.0" dy="0.00px">University of Colorado conducts</tspan>
         <tspan x="0.0" dy="26.45px">scientific review in 1966</tspan>
       </text>
@@ -319,7 +319,7 @@
         <tspan x="0.0" dy="0.00px">Final Closure</tspan>
       </text>
       <rect id="ITEM_5_HEAD_FRAME" x="-190" y="105" width="380" height="45" fill="none"/>
-      <text id="ITEM_5_BODY" text-anchor="middle" font-size="24.5" fill="var(--primary-text)" x="0.0" y="155.0" data-bg-id="ITEM_5_TEXT_BG" style="font-size: 24.5px; font-family: 'Segoe UI Variable Text', 'Aptos', 'Inter', 'Segoe UI', Helvetica, Arial, sans-serif; font-weight: 400; font-kerning: normal; font-feature-settings: &quot;kern&quot; 1, &quot;liga&quot; 1;" opacity="0.9" data-final-font-size="24.5">
+      <text id="ITEM_5_BODY" text-anchor="middle" font-size="19.5" fill="var(--primary-text)" x="0.0" y="155.0" data-bg-id="ITEM_5_TEXT_BG" style="font-size: 23px; font-family: 'Segoe UI Variable Text', 'Aptos', 'Inter', 'Segoe UI', Helvetica, Arial, sans-serif; font-weight: 400; font-kerning: normal; font-feature-settings: &quot;kern&quot; 1, &quot;liga&quot; 1;" opacity="0.9" data-final-font-size="23">
         <tspan x="0.0" dy="0.00px">Air Force terminates the program</tspan>
         <tspan x="0.0" dy="26.45px">in December 1969</tspan>
       </text>

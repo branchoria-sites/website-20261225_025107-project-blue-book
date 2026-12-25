@@ -2,27 +2,27 @@
  "nodes": [
   {
    "id": "/project-blue-book-the-us-air-forces-ufo/",
-   "label": "Project Blue Book: The U.S. Air Force's UFO Investigation,",
+   "label": "Project Blue Book: The U.S. Air Force's UFO Investigation, 1952–1969",
    "kind": "page",
-   "words": 1993
+   "words": 1985
   },
   {
    "id": "/condon-report-and-closure/",
    "label": "The Condon Report and the Closing of Project Blue Book",
    "kind": "page",
-   "words": 2025
+   "words": 2036
   },
   {
    "id": "/how-to-read-the-afu-archive/",
    "label": "How to Read the AFU Specialist Archive",
    "kind": "page",
-   "words": 2319
+   "words": 2323
   },
   {
    "id": "/key-cases-mantell-washington-1952/",
    "label": "Key Cases: Mantell, Washington 1952, Levelland, Socorro and Michigan",
    "kind": "page",
-   "words": 2513
+   "words": 2508
   },
   {
    "id": "/nicap-and-the-civilian-critique/",
@@ -34,23 +34,23 @@
    "id": "/frequently-asked-questions-about-project/",
    "label": "Frequently Asked Questions About Project Blue Book",
    "kind": "page",
-   "words": 1852
+   "words": 1853
   },
   {
    "id": "/glossary-of-project-blue-book-terms/",
    "label": "Glossary of Project Blue Book Terms",
    "kind": "page",
-   "words": 1470
+   "words": 1467
   },
   {
    "id": "/sources-and-further-reading/",
    "label": "Sources and Further Reading",
    "kind": "page",
-   "words": 1902
+   "words": 1899
   },
   {
    "id": "/timeline-of-project-blue-book-19471969/",
-   "label": "Timeline of Project Blue Book,",
+   "label": "Timeline of Project Blue Book, 1947–1969",
    "kind": "page",
    "words": 1880
   },
@@ -58,13 +58,13 @@
    "id": "/sign-grudge-and-blue-book/",
    "label": "Project Sign, Project Grudge and Project Blue Book Compared",
    "kind": "page",
-   "words": 2242
+   "words": 2244
   },
   {
    "id": "/ruppelt-hynek-and-the-officers/",
    "label": "Edward J. Ruppelt, J. Allen Hynek and the Blue Book Officers",
    "kind": "page",
-   "words": 2094
+   "words": 2091
   },
   {
    "id": "/evidence-standards-for-ufo-reports/",
@@ -76,7 +76,7 @@
    "id": "/what-was-project-blue-book/",
    "label": "What Was Project Blue Book?",
    "kind": "page",
-   "words": 2089
+   "words": 2083
   }
  ],
  "edges": [
@@ -142,11 +142,6 @@
   },
   {
    "source": "/condon-report-and-closure/",
-   "target": "/evidence-standards-for-ufo-reports/",
-   "kind": "links_to"
-  },
-  {
-   "source": "/condon-report-and-closure/",
    "target": "/frequently-asked-questions-about-project/",
    "kind": "links_to"
   },
@@ -172,6 +167,11 @@
   },
   {
    "source": "/condon-report-and-closure/",
+   "target": "/ruppelt-hynek-and-the-officers/",
+   "kind": "links_to"
+  },
+  {
+   "source": "/condon-report-and-closure/",
    "target": "/sign-grudge-and-blue-book/",
    "kind": "links_to"
   },
@@ -183,11 +183,6 @@
   {
    "source": "/how-to-read-the-afu-archive/",
    "target": "/condon-report-and-closure/",
-   "kind": "links_to"
-  },
-  {
-   "source": "/how-to-read-the-afu-archive/",
-   "target": "/evidence-standards-for-ufo-reports/",
    "kind": "links_to"
   },
   {
@@ -373,11 +368,6 @@
   {
    "source": "/glossary-of-project-blue-book-terms/",
    "target": "/condon-report-and-closure/",
-   "kind": "links_to"
-  },
-  {
-   "source": "/glossary-of-project-blue-book-terms/",
-   "target": "/evidence-standards-for-ufo-reports/",
    "kind": "links_to"
   },
   {
@@ -423,6 +413,11 @@
   {
    "source": "/sources-and-further-reading/",
    "target": "/condon-report-and-closure/",
+   "kind": "links_to"
+  },
+  {
+   "source": "/sources-and-further-reading/",
+   "target": "/evidence-standards-for-ufo-reports/",
    "kind": "links_to"
   },
   {
@@ -537,12 +532,12 @@
   },
   {
    "source": "/sign-grudge-and-blue-book/",
-   "target": "/key-cases-mantell-washington-1952/",
+   "target": "/how-to-read-the-afu-archive/",
    "kind": "links_to"
   },
   {
    "source": "/sign-grudge-and-blue-book/",
-   "target": "/nicap-and-the-civilian-critique/",
+   "target": "/key-cases-mantell-washington-1952/",
    "kind": "links_to"
   },
   {
@@ -566,8 +561,8 @@
    "kind": "links_to"
   },
   {
-   "source": "/sign-grudge-and-blue-book/",
-   "target": "/what-was-project-blue-book/",
+   "source": "/ruppelt-hynek-and-the-officers/",
+   "target": "/evidence-standards-for-ufo-reports/",
    "kind": "links_to"
   },
   {
@@ -662,17 +657,17 @@
   },
   {
    "source": "/what-was-project-blue-book/",
+   "target": "/evidence-standards-for-ufo-reports/",
+   "kind": "links_to"
+  },
+  {
+   "source": "/what-was-project-blue-book/",
    "target": "/frequently-asked-questions-about-project/",
    "kind": "links_to"
   },
   {
    "source": "/what-was-project-blue-book/",
    "target": "/glossary-of-project-blue-book-terms/",
-   "kind": "links_to"
-  },
-  {
-   "source": "/what-was-project-blue-book/",
-   "target": "/nicap-and-the-civilian-critique/",
    "kind": "links_to"
   },
   {
