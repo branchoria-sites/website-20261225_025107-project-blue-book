@@ -3,7 +3,7 @@ layout: default
 title: "Terms"
 permalink: /terms/
 description: "Terms of use for this informational site."
-last_modified_at: "2026-12-25 08:40:58"
+last_modified_at: "2026-12-25 09:05:16"
 structured_data_article: false
 toc_items:
   - level: 2
@@ -28,7 +28,7 @@ toc_items:
     text: "Questions"
     id: "questions"
 ---
-The information on Project Blue Book Archive Guide is published for general informational and educational purposes. It is provided as-is, without warranties of any kind, and your use of the site is at your own discretion.
+The information on Blue Book Guide is published for general informational and educational purposes. It is provided as-is, without warranties of any kind, and your use of the site is at your own discretion.
 
 ## No professional advice {#no-professional-advice}
 
@@ -44,7 +44,7 @@ Links to third-party sites (including retailer and video sites) are provided for
 
 ## Intellectual property {#intellectual-property}
 
-The compilation, original text and design of Project Blue Book Archive Guide are © 2026 Project Blue Book Archive Guide. Third-party titles, cover images, trademarks and quoted material remain the property of their respective owners and are used for identification and review purposes.
+The compilation, original text and design of Blue Book Guide are © 2026 Blue Book Guide. Third-party titles, cover images, trademarks and quoted material remain the property of their respective owners and are used for identification and review purposes.
 
 ## Limitation of liability {#limitation-of-liability}
 

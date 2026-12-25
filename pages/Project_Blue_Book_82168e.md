@@ -34,9 +34,9 @@ display_title: 'Project Blue Book: The U.S. Air Force''s UFO Investigation, 1952
 heading_title: 'Project Blue Book: The U.S. Air Force''s UFO Investigation, 1952–1969'
 page_heading_title: 'Project Blue Book: The U.S. Air Force''s UFO Investigation, 1952–1969'
 infographic_count: 3
-page_website_name: Project Blue Book Archive Guide
+page_website_name: Blue Book Guide
 page_banner_line: An evidence-led guide to the U.S. Air Force's UFO investigation, its officers and critics, its key cases, and how to read the AFU...
-site_website_name: Project Blue Book Archive Guide
+site_website_name: Blue Book Guide
 site_banner_line: An evidence-led guide to the U.S. Air Force's UFO investigation, its officers and critics, its key cases, and how to read the AFU...
 site_branding_mode: root_subtopic
 site_branding_confidence: high
@@ -505,15 +505,15 @@ toc_items:
   id: endnotes
 has_inline_related_reports_panel: true
 branch_nav_suppressed: false
-date: '2026-12-25 08:39:58'
-last_modified_at: '2026-12-25 08:39:58'
+date: '2026-12-25 09:04:16'
+last_modified_at: '2026-12-25 09:04:16'
 header:
-  og_image: /assets/images/Project_Blue_Book_82168e-overview-social-d0bddac2aa.jpg
+  og_image: /assets/images/Project_Blue_Book_82168e-overview-social-63f3515b78.jpg
   preview_image: /assets/images/Project_Blue_Book_82168e-overview.webp
   preview_image_width: 1344
   preview_image_height: 768
   hero_media_suppressed: true
-image: /assets/images/Project_Blue_Book_82168e-overview-social-d0bddac2aa.jpg
+image: /assets/images/Project_Blue_Book_82168e-overview-social-63f3515b78.jpg
 share_hook: Project Blue Book was the United States Air Force’s central office for receiving, checking and filing reports of unidentified flying objects...
 social_card_layout: image
 social_image_alt: 'Preview card for "Project Blue Book: The U.S. Air Force''s UFO Investigation, 1952–1969", with the selected article image beside the title.'

@@ -31,7 +31,7 @@ sidebar_expanded_urls:
 - /project-blue-book-the-us-air-forces-ufo/
 nav_short_title: Condon Report and closure
 title: The Condon Report and the Closing of Project Blue Book
-title_full: The Condon Report and the Closing of Project Blue Book | Project Blue Book Archive Guide
+title_full: The Condon Report and the Closing of Project Blue Book | Blue Book Guide
 display_title_short: Condon Report and closure
 display_title: Condon Report and closure
 heading_title: The Condon Report and the Closing of Project Blue Book
@@ -409,21 +409,21 @@ ui_strings:
   germany_state_map_browse_label: Browse all states
   germany_state_map_label: German states map
   germany_state_map_fallback_summary: Open this German state file from the map.
-parent_title: Project Blue Book Archive Guide
+parent_title: Blue Book Guide
 parent_permalink: /project-blue-book-the-us-air-forces-ufo/
-parent_nav_short_title: Project Blue Book Archive Guide
+parent_nav_short_title: Blue Book Guide
 parent_heading_title: 'Project Blue Book: The U.S. Air Force''s UFO Investigation, 1952–1969'
 ancestor_links:
 - basename: Project_Blue_Book_82168e
-  title: Project Blue Book Archive Guide
+  title: Blue Book Guide
   permalink: /project-blue-book-the-us-air-forces-ufo/
-  short_title: Project Blue Book Archive Guide
+  short_title: Blue Book Guide
   heading_title: 'Project Blue Book: The U.S. Air Force''s UFO Investigation, 1952–1969'
 breadcrumb_links:
 - basename: Project_Blue_Book_82168e
-  title: Project Blue Book Archive Guide
+  title: Blue Book Guide
   permalink: /project-blue-book-the-us-air-forces-ufo/
-  short_title: Project Blue Book Archive Guide
+  short_title: Blue Book Guide
   heading_title: 'Project Blue Book: The U.S. Air Force''s UFO Investigation, 1952–1969'
 sibling_links:
 - basename: Project_Blue_Book_82168e_ufo_evidence_standards_de6b21
@@ -519,15 +519,15 @@ next_link:
   permalink: /evidence-standards-for-ufo-reports/
   short_title: Evidence standards
   heading_title: Evidence Standards for UFO Reports
-date: '2026-12-25 08:40:42'
-last_modified_at: '2026-12-25 08:40:42'
+date: '2026-12-25 09:05:05'
+last_modified_at: '2026-12-25 09:05:05'
 header:
-  og_image: /assets/images/Project_Blue_Book_82168e_condon_report_end_of_blue_book_b3dbb3-overview-social-1780dc6321.jpg
+  og_image: /assets/images/Project_Blue_Book_82168e_condon_report_end_of_blue_book_b3dbb3-overview-social-e7dce2e9fe.jpg
   preview_image: /assets/images/Project_Blue_Book_82168e_condon_report_end_of_blue_book_b3dbb3-overview.webp
   preview_image_width: 1344
   preview_image_height: 768
   hero_media_suppressed: true
-image: /assets/images/Project_Blue_Book_82168e_condon_report_end_of_blue_book_b3dbb3-overview-social-1780dc6321.jpg
+image: /assets/images/Project_Blue_Book_82168e_condon_report_end_of_blue_book_b3dbb3-overview-social-e7dce2e9fe.jpg
 share_hook: Explain the University of Colorado UFO Project (1966–1968), led by physicist Edward U.
 social_card_layout: image
 social_image_alt: Preview card for "The Condon Report and the Closing of Project Blue Book", with the selected article image beside the title.
@@ -619,7 +619,7 @@ The Air Force responded by commissioning an outside study. The University of Col
 
 This was not the first official attempt to frame the issue as a matter of public order and scientific caution. The CIA-convened Robertson Panel of January 1953 had recommended monitoring and public-information measures rather than a large research programme<span class="citation-chip-wrap"><a class="citation-chip" href="https://www.cia.gov/readingroom/document/cia-rdp81r00560r000100010001-0" target="_blank" rel="noopener noreferrer nofollow" aria-label="[6] View source: CIA, *Report of Meetings of Scientific Advisory Panel on Unidentified Flying Objects* (Robertson Panel), January 1953, https://www.cia.gov/readingroom/document/cia-rdp81r00560r000100010001-0. Accessed December 25, 2026">[6]</a><span class="citation-popover" role="note"><span class="citation-popover-source">CIA, *Report of Meetings of Scientific Advisory Panel on Unidentified Flying Objects* (Robertson Panel), January 1953, https://www.cia.gov/readingroom/document/cia-rdp81r00560r000100010001-0. Accessed December 25, 2026</span><span class="citation-popover-snippet">Source details in endnotes.</span></span></span><span class="citation-chip-wrap"><a class="citation-chip" href="https://www.cia.gov/resources/csi/studies-in-intelligence/1997-issue-1/cia-s-role-in-the-study-of-ufos-1947-90/" target="_blank" rel="noopener noreferrer nofollow" aria-label="[7] View source: Gerald K. Haines, “CIA’s Role in the Study of UFOs, 1947–90,” *Studies in Intelligence*, 1997, https://www.cia.gov/resources/csi/studies-in-intelligence/1997-issue-1/cia-s-role-in-the-study-of-ufos-1947-90/. Accessed December 25, 2026">[7]</a><span class="citation-popover" role="note"><span class="citation-popover-source">Gerald K. Haines, “CIA’s Role in the Study of UFOs, 1947–90,” *Studies in Intelligence*, 1997, https://www.cia.gov/resources/csi/studies-in-intelligence/1997-issue-1/cia-s-role-in-the-study-of-ufos-1947-90/. Accessed December 25, 2026</span><span class="citation-popover-snippet">Source details in endnotes.</span></span></span>. A later French bulletin, *Lumieres dans la Nuit*, recalled a Robertson Panel recommendation to study the phenomenon discreetly while an official body carried out “demystification” and described the panel as having been created to control Blue Book’s work<span class="citation-chip-wrap"><a class="citation-chip" href="https://files.afu.se/Downloads/Magazines/France/LDLN/LDLN%20-%20No%20202.pdf" target="_blank" rel="noopener noreferrer nofollow" aria-label="[16] View source: Archives for the Unexplained / Isaac Koi archive. Attribution: Lumieres dans la Nuit via Isaac Koi archive, hosted by Archives for the Unexplained">[16]</a><span class="citation-popover" role="note"><span class="citation-popover-source">Archives for the Unexplained / Isaac Koi archive. Attribution: Lumieres dans la Nuit via Isaac Koi archive, hosted by Archives for the Unexplained</span><span class="citation-popover-title">LDLN - No 202</span></span></span>. That is a periodical interpretation of the panel’s role, not the panel’s own text; the official record remains the stronger source for what was formally recommended<span class="citation-chip-wrap"><a class="citation-chip" href="https://www.cia.gov/readingroom/document/cia-rdp81r00560r000100010001-0" target="_blank" rel="noopener noreferrer nofollow" aria-label="[6] View source: CIA, *Report of Meetings of Scientific Advisory Panel on Unidentified Flying Objects* (Robertson Panel), January 1953, https://www.cia.gov/readingroom/document/cia-rdp81r00560r000100010001-0. Accessed December 25, 2026">[6]</a><span class="citation-popover" role="note"><span class="citation-popover-source">CIA, *Report of Meetings of Scientific Advisory Panel on Unidentified Flying Objects* (Robertson Panel), January 1953, https://www.cia.gov/readingroom/document/cia-rdp81r00560r000100010001-0. Accessed December 25, 2026</span><span class="citation-popover-snippet">Source details in endnotes.</span></span></span>. It nevertheless shows how the 1953 settlement—official reassurance and limited inquiry—was remembered when the Condon study was launched.
 
-For the wider institutional background, see the [Project Blue Book Archive Guide]({{ 'project-blue-book-the-us-air-forces-ufo/' | relative_url }}) and the comparison of [Project Sign, Project Grudge and Project Blue Book]({{ 'sign-grudge-and-blue-book/' | relative_url }}). A dated chronology appears in the [Timeline of Project Blue Book, 1947–1969]({{ 'timeline-of-project-blue-book-19471969/' | relative_url }}).
+For the wider institutional background, see the [Blue Book Guide]({{ 'project-blue-book-the-us-air-forces-ufo/' | relative_url }}) and the comparison of [Project Sign, Project Grudge and Project Blue Book]({{ 'sign-grudge-and-blue-book/' | relative_url }}). A dated chronology appears in the [Timeline of Project Blue Book, 1947–1969]({{ 'timeline-of-project-blue-book-19471969/' | relative_url }}).
 
 
 

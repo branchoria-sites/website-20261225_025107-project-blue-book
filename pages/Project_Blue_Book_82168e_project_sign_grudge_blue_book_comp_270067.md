@@ -29,7 +29,7 @@ sidebar_expanded_urls:
 - /project-blue-book-the-us-air-forces-ufo/
 nav_short_title: Sign, Grudge and Blue Book
 title: Project Sign, Project Grudge and Project Blue Book Compared
-title_full: Project Sign, Project Grudge and Project Blue Book Compared | Project Blue Book Archive Guide
+title_full: Project Sign, Project Grudge and Project Blue Book Compared | Blue Book Guide
 display_title_short: Sign, Grudge and Blue Book
 display_title: Sign, Grudge and Blue Book
 heading_title: Project Sign, Project Grudge and Project Blue Book Compared
@@ -407,21 +407,21 @@ ui_strings:
   germany_state_map_browse_label: Browse all states
   germany_state_map_label: German states map
   germany_state_map_fallback_summary: Open this German state file from the map.
-parent_title: Project Blue Book Archive Guide
+parent_title: Blue Book Guide
 parent_permalink: /project-blue-book-the-us-air-forces-ufo/
-parent_nav_short_title: Project Blue Book Archive Guide
+parent_nav_short_title: Blue Book Guide
 parent_heading_title: 'Project Blue Book: The U.S. Air Force''s UFO Investigation, 1952–1969'
 ancestor_links:
 - basename: Project_Blue_Book_82168e
-  title: Project Blue Book Archive Guide
+  title: Blue Book Guide
   permalink: /project-blue-book-the-us-air-forces-ufo/
-  short_title: Project Blue Book Archive Guide
+  short_title: Blue Book Guide
   heading_title: 'Project Blue Book: The U.S. Air Force''s UFO Investigation, 1952–1969'
 breadcrumb_links:
 - basename: Project_Blue_Book_82168e
-  title: Project Blue Book Archive Guide
+  title: Blue Book Guide
   permalink: /project-blue-book-the-us-air-forces-ufo/
-  short_title: Project Blue Book Archive Guide
+  short_title: Blue Book Guide
   heading_title: 'Project Blue Book: The U.S. Air Force''s UFO Investigation, 1952–1969'
 sibling_links:
 - basename: Project_Blue_Book_82168e_condon_report_end_of_blue_book_b3dbb3
@@ -523,15 +523,15 @@ next_link:
   permalink: /sources-and-further-reading/
   short_title: Sources
   heading_title: Sources and Further Reading
-date: '2026-12-25 08:40:53'
-last_modified_at: '2026-12-25 08:40:53'
+date: '2026-12-25 09:05:11'
+last_modified_at: '2026-12-25 09:05:11'
 header:
-  og_image: /assets/images/Project_Blue_Book_82168e_project_sign_grudge_blue_book_comp_270067-overview-social-5e421a2f48.jpg
+  og_image: /assets/images/Project_Blue_Book_82168e_project_sign_grudge_blue_book_comp_270067-overview-social-b804eda1a3.jpg
   preview_image: /assets/images/Project_Blue_Book_82168e_project_sign_grudge_blue_book_comp_270067-overview.webp
   preview_image_width: 1344
   preview_image_height: 768
   hero_media_suppressed: true
-image: /assets/images/Project_Blue_Book_82168e_project_sign_grudge_blue_book_comp_270067-overview-social-5e421a2f48.jpg
+image: /assets/images/Project_Blue_Book_82168e_project_sign_grudge_blue_book_comp_270067-overview-social-b804eda1a3.jpg
 share_hook: 'Evidentiary posture: from estimate to dismissal to case files'
 social_card_layout: image
 social_image_alt: Preview card for "Project Sign, Project Grudge and Project Blue Book Compared", with the selected article image beside the title.
@@ -670,7 +670,7 @@ For readers, the comparison yields a practical rule: never treat “the Air Forc
 
 The Blue Book comparison also shows why its closure did not settle the question. The project ended in December 1969 after the University of Colorado study, and its files went to the National Archives<span class="citation-chip-wrap"><a class="citation-chip" href="https://www.archives.gov/research/military/air-force/ufos" target="_blank" rel="noopener noreferrer nofollow" aria-label="[1] View source: National Archives and Records Administration, “Project Blue Book,” Research in Military Records, https://www.archives.gov/research/military/air-force/ufos. Accessed December 25, 2026">[1]</a><span class="citation-popover" role="note"><span class="citation-popover-source">National Archives and Records Administration, “Project Blue Book,” Research in Military Records, https://www.archives.gov/research/military/air-force/ufos. Accessed December 25, 2026</span><span class="citation-popover-snippet">Source details in endnotes.</span></span></span><span class="citation-chip-wrap"><a class="citation-chip" href="https://www.afhistory.af.mil/FAQs/Fact-Sheets/Article/458957/unidentified-flying-objects-and-air-force-project-blue-book/" target="_blank" rel="noopener noreferrer nofollow" aria-label="[2] View source: Air Force Historical Support Division, “Unidentified Flying Objects and Air Force Project Blue Book,” https://www.afhistory.af.mil/FAQs/Fact-Sheets/Article/458957/unidentified-flying-objects-and-air-force-project-blue-book/. Accessed December 25, 2026">[2]</a><span class="citation-popover" role="note"><span class="citation-popover-source">Air Force Historical Support Division, “Unidentified Flying Objects and Air Force Project Blue Book,” https://www.afhistory.af.mil/FAQs/Fact-Sheets/Article/458957/unidentified-flying-objects-and-air-force-project-blue-book/. Accessed December 25, 2026</span><span class="citation-popover-snippet">Source details in endnotes.</span></span></span>. The 701 unresolved cases remained in the record; closure ended the reporting programme, not the uncertainty. The Condon Report’s historical chapter surveys the 1947–1968 period on which that record rests<span class="citation-chip-wrap"><a class="citation-chip" href="https://files.ncas.org/condon/text/s5chap02.htm" target="_blank" rel="noopener noreferrer nofollow" aria-label="[17] View source: University of Colorado, *Scientific Study of Unidentified Flying Objects* (Condon Report), “UFOs, 1947–1968,” https://files.ncas.org/condon/text/s5chap02.htm. (1968). Accessed December 25, 2026">[17]</a><span class="citation-popover" role="note"><span class="citation-popover-source">University of Colorado, *Scientific Study of Unidentified Flying Objects* (Condon Report), “UFOs, 1947–1968,” https://files.ncas.org/condon/text/s5chap02.htm. (1968). Accessed December 25, 2026</span><span class="citation-popover-snippet">Source details in endnotes.</span></span></span>. That is the central institutional lesson of the three-project sequence: each phase changed how UFO reports were managed, but none could turn a collection of witness reports and official files into a controlled scientific experiment<span class="citation-chip-wrap"><a class="citation-chip" href="https://www.archives.gov/research/military/air-force/ufos" target="_blank" rel="noopener noreferrer nofollow" aria-label="[1] View source: National Archives and Records Administration, “Project Blue Book,” Research in Military Records, https://www.archives.gov/research/military/air-force/ufos. Accessed December 25, 2026">[1]</a><span class="citation-popover" role="note"><span class="citation-popover-source">National Archives and Records Administration, “Project Blue Book,” Research in Military Records, https://www.archives.gov/research/military/air-force/ufos. Accessed December 25, 2026</span><span class="citation-popover-snippet">Source details in endnotes.</span></span></span><span class="citation-chip-wrap"><a class="citation-chip" href="https://files.ncas.org/condon/text/summary.htm" target="_blank" rel="noopener noreferrer nofollow" aria-label="[3] View source: University of Colorado, *Scientific Study of Unidentified Flying Objects* (Condon Report), Summary, https://files.ncas.org/condon/text/summary.htm. (1968). Accessed December 25, 2026">[3]</a><span class="citation-popover" role="note"><span class="citation-popover-source">University of Colorado, *Scientific Study of Unidentified Flying Objects* (Condon Report), Summary, https://files.ncas.org/condon/text/summary.htm. (1968). Accessed December 25, 2026</span><span class="citation-popover-snippet">Source details in endnotes.</span></span></span>.
 
-For narrative orientation, see the [Project Blue Book Archive Guide]({{ 'project-blue-book-the-us-air-forces-ufo/' | relative_url }}), the [Timeline of Project Blue Book, 1947–1969]({{ 'timeline-of-project-blue-book-19471969/' | relative_url }}), and the guide’s [Glossary of Project Blue Book Terms]({{ 'glossary-of-project-blue-book-terms/' | relative_url }}).
+For narrative orientation, see the [Blue Book Guide]({{ 'project-blue-book-the-us-air-forces-ufo/' | relative_url }}), the [Timeline of Project Blue Book, 1947–1969]({{ 'timeline-of-project-blue-book-19471969/' | relative_url }}), and the guide’s [Glossary of Project Blue Book Terms]({{ 'glossary-of-project-blue-book-terms/' | relative_url }}).
 
 
 

@@ -31,7 +31,7 @@ sidebar_expanded_urls:
 - /project-blue-book-the-us-air-forces-ufo/
 nav_short_title: How to read the AFU archive
 title: How to Read the AFU Specialist Archive
-title_full: How to Read the AFU Specialist Archive | Project Blue Book Archive Guide
+title_full: How to Read the AFU Specialist Archive | Blue Book Guide
 display_title_short: How to read the AFU archive
 display_title: How to read the AFU archive
 heading_title: How to Read the AFU Specialist Archive
@@ -409,21 +409,21 @@ ui_strings:
   germany_state_map_browse_label: Browse all states
   germany_state_map_label: German states map
   germany_state_map_fallback_summary: Open this German state file from the map.
-parent_title: Project Blue Book Archive Guide
+parent_title: Blue Book Guide
 parent_permalink: /project-blue-book-the-us-air-forces-ufo/
-parent_nav_short_title: Project Blue Book Archive Guide
+parent_nav_short_title: Blue Book Guide
 parent_heading_title: 'Project Blue Book: The U.S. Air Force''s UFO Investigation, 1952–1969'
 ancestor_links:
 - basename: Project_Blue_Book_82168e
-  title: Project Blue Book Archive Guide
+  title: Blue Book Guide
   permalink: /project-blue-book-the-us-air-forces-ufo/
-  short_title: Project Blue Book Archive Guide
+  short_title: Blue Book Guide
   heading_title: 'Project Blue Book: The U.S. Air Force''s UFO Investigation, 1952–1969'
 breadcrumb_links:
 - basename: Project_Blue_Book_82168e
-  title: Project Blue Book Archive Guide
+  title: Blue Book Guide
   permalink: /project-blue-book-the-us-air-forces-ufo/
-  short_title: Project Blue Book Archive Guide
+  short_title: Blue Book Guide
   heading_title: 'Project Blue Book: The U.S. Air Force''s UFO Investigation, 1952–1969'
 sibling_links:
 - basename: Project_Blue_Book_82168e_condon_report_end_of_blue_book_b3dbb3
@@ -528,15 +528,15 @@ next_link:
   permalink: /key-cases-mantell-washington-1952/
   short_title: Key cases
   heading_title: 'Key Cases: Mantell, Washington 1952, Levelland, Socorro and Michigan'
-date: '2026-12-25 08:40:17'
-last_modified_at: '2026-12-25 08:40:17'
+date: '2026-12-25 09:04:33'
+last_modified_at: '2026-12-25 09:04:33'
 header:
-  og_image: /assets/images/Project_Blue_Book_82168e_how_to_read_afu_archive_c47af5-overview-social-3cb9b5edc9.jpg
+  og_image: /assets/images/Project_Blue_Book_82168e_how_to_read_afu_archive_c47af5-overview-social-c915c8e612.jpg
   preview_image: /assets/images/Project_Blue_Book_82168e_how_to_read_afu_archive_c47af5-overview.webp
   preview_image_width: 1344
   preview_image_height: 768
   hero_media_suppressed: true
-image: /assets/images/Project_Blue_Book_82168e_how_to_read_afu_archive_c47af5-overview-social-3cb9b5edc9.jpg
+image: /assets/images/Project_Blue_Book_82168e_how_to_read_afu_archive_c47af5-overview-social-c915c8e612.jpg
 share_hook: Reading OCR and scanned periodicals
 social_card_layout: image
 social_image_alt: Preview card for "How to Read the AFU Specialist Archive", with the selected article image beside the title.
@@ -740,7 +740,7 @@ The archive cannot, by itself, prove that a sighting involved extraordinary tech
 
 The archive also cannot fill gaps by inference. If an issue has no public URL, that does not make it nonexistent or quotable from memory<span class="citation-chip-wrap"><a class="citation-chip" href="#endnote-10" target="_blank" rel="noopener noreferrer nofollow" aria-label="[10] View source: Archives for the Unexplained / Isaac Koi archive. (1972). Attribution: APRO Bulletin via Isaac Koi archive, hosted by Archives for the Unexplained">[10]</a><span class="citation-popover" role="note"><span class="citation-popover-source">Archives for the Unexplained / Isaac Koi archive. (1972). Attribution: APRO Bulletin via Isaac Koi archive, hosted by Archives for the Unexplained</span><span class="citation-popover-title">APRO - 1972 05 - May to June</span></span></span>. If a scan is illegible, the correct conclusion is that the reading is uncertain. If a metadata-only entry is all that survives, it can be recorded but not narrated. And if a periodical claim conflicts with the official file, both should be reported as part of the historical record rather than silently harmonised.
 
-Used in that way, the AFU specialist archive is most valuable as a record of argument and reception. It shows how Blue Book was discussed while it operated and how its closure was disputed afterwards. The official files show what the programme was and did; the periodicals show what contemporaries thought it was doing<span class="citation-chip-wrap"><a class="citation-chip" href="https://www.afu.se/" target="_blank" rel="noopener noreferrer nofollow" aria-label="[1] View source: Archives for the Unexplained (AFU), https://www.afu.se/. Accessed December 25, 2026">[1]</a><span class="citation-popover" role="note"><span class="citation-popover-source">Archives for the Unexplained (AFU), https://www.afu.se/. Accessed December 25, 2026</span><span class="citation-popover-snippet">Source details in endnotes.</span></span></span><span class="citation-chip-wrap"><a class="citation-chip" href="https://www.archives.gov/research/military/air-force/ufos" target="_blank" rel="noopener noreferrer nofollow" aria-label="[2] View source: National Archives and Records Administration, “Project Blue Book,” Research in Military Records, https://www.archives.gov/research/military/air-force/ufos. Accessed December 25, 2026">[2]</a><span class="citation-popover" role="note"><span class="citation-popover-source">National Archives and Records Administration, “Project Blue Book,” Research in Military Records, https://www.archives.gov/research/military/air-force/ufos. Accessed December 25, 2026</span><span class="citation-popover-snippet">Source details in endnotes.</span></span></span>. Keeping those questions separate is the difference between using the archive and being misled by it. For the programme’s institutional history, see the [Project Blue Book Archive Guide]({{ 'project-blue-book-the-us-air-forces-ufo/' | relative_url }}), [What Was Project Blue Book?]({{ 'what-was-project-blue-book/' | relative_url }}), [Project Sign, Project Grudge and Project Blue Book Compared]({{ 'sign-grudge-and-blue-book/' | relative_url }}), [Edward J. Ruppelt, J. Allen Hynek and the Blue Book Officers]({{ 'ruppelt-hynek-and-the-officers/' | relative_url }}), the [Glossary of Project Blue Book Terms]({{ 'glossary-of-project-blue-book-terms/' | relative_url }}) and the [Frequently Asked Questions About Project Blue Book]({{ 'frequently-asked-questions-about-project/' | relative_url }}).
+Used in that way, the AFU specialist archive is most valuable as a record of argument and reception. It shows how Blue Book was discussed while it operated and how its closure was disputed afterwards. The official files show what the programme was and did; the periodicals show what contemporaries thought it was doing<span class="citation-chip-wrap"><a class="citation-chip" href="https://www.afu.se/" target="_blank" rel="noopener noreferrer nofollow" aria-label="[1] View source: Archives for the Unexplained (AFU), https://www.afu.se/. Accessed December 25, 2026">[1]</a><span class="citation-popover" role="note"><span class="citation-popover-source">Archives for the Unexplained (AFU), https://www.afu.se/. Accessed December 25, 2026</span><span class="citation-popover-snippet">Source details in endnotes.</span></span></span><span class="citation-chip-wrap"><a class="citation-chip" href="https://www.archives.gov/research/military/air-force/ufos" target="_blank" rel="noopener noreferrer nofollow" aria-label="[2] View source: National Archives and Records Administration, “Project Blue Book,” Research in Military Records, https://www.archives.gov/research/military/air-force/ufos. Accessed December 25, 2026">[2]</a><span class="citation-popover" role="note"><span class="citation-popover-source">National Archives and Records Administration, “Project Blue Book,” Research in Military Records, https://www.archives.gov/research/military/air-force/ufos. Accessed December 25, 2026</span><span class="citation-popover-snippet">Source details in endnotes.</span></span></span>. Keeping those questions separate is the difference between using the archive and being misled by it. For the programme’s institutional history, see the [Blue Book Guide]({{ 'project-blue-book-the-us-air-forces-ufo/' | relative_url }}), [What Was Project Blue Book?]({{ 'what-was-project-blue-book/' | relative_url }}), [Project Sign, Project Grudge and Project Blue Book Compared]({{ 'sign-grudge-and-blue-book/' | relative_url }}), [Edward J. Ruppelt, J. Allen Hynek and the Blue Book Officers]({{ 'ruppelt-hynek-and-the-officers/' | relative_url }}), the [Glossary of Project Blue Book Terms]({{ 'glossary-of-project-blue-book-terms/' | relative_url }}) and the [Frequently Asked Questions About Project Blue Book]({{ 'frequently-asked-questions-about-project/' | relative_url }}).
 
 
 

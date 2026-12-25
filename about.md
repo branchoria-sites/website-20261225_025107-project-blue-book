@@ -1,9 +1,9 @@
 ---
 layout: default
-title: "About Project Blue Book Archive Guide"
+title: "About Blue Book Guide"
 permalink: /about/
-description: "What Project Blue Book Archive Guide covers and how its content is produced."
-last_modified_at: "2026-12-25 08:40:58"
+description: "What Blue Book Guide covers and how its content is produced."
+last_modified_at: "2026-12-25 09:05:16"
 structured_data_article: false
 toc_items:
   - level: 2
@@ -28,13 +28,13 @@ toc_items:
     text: "Contact"
     id: "contact"
 ---
-Project Blue Book Archive Guide is an independently published reference site.
+Blue Book Guide is an independently published reference site.
 
 An evidence-focused guide to Project Blue Book, the U.S. Air Force's UFO investigation from 1952 to 1969, grounded in the Archives for the Unexplained...
 
 ## Who produces this site {#who-produces-this-site}
 
-Published by Project Blue Book Archive Guide. Pages are researched and drafted with AI assistance and reviewed by the site's editorial team before publication. No individual byline is used; the publisher named here is accountable for the site.
+Published by Blue Book Guide. Pages are researched and drafted with AI assistance and reviewed by the site's editorial team before publication. No individual byline is used; the publisher named here is accountable for the site.
 
 ## How sources are selected and checked {#how-sources-are-selected-and-checked}
 

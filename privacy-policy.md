@@ -3,7 +3,7 @@ layout: default
 title: "Privacy Policy"
 permalink: /privacy-policy/
 description: "How this site handles privacy, analytics, cookies and affiliate links."
-last_modified_at: "2026-12-25 08:40:58"
+last_modified_at: "2026-12-25 09:05:16"
 structured_data_article: false
 toc_items:
   - level: 2
@@ -28,7 +28,7 @@ toc_items:
     text: "Questions"
     id: "questions"
 ---
-Project Blue Book Archive Guide is a static, informational reference site. It has no accounts, no registration, no comments and no newsletter, and it does not ask visitors for personal information.
+Blue Book Guide is a static, informational reference site. It has no accounts, no registration, no comments and no newsletter, and it does not ask visitors for personal information.
 
 ## Hosting {#hosting}
 

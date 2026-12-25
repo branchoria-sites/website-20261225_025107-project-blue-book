@@ -29,7 +29,7 @@ sidebar_expanded_urls:
 - /project-blue-book-the-us-air-forces-ufo/
 nav_short_title: Timeline 1947–1969
 title: Timeline of Project Blue Book, 1947–1969
-title_full: Timeline of Project Blue Book, 1947–1969 | Project Blue Book Archive Guide
+title_full: Timeline of Project Blue Book, 1947–1969 | Blue Book Guide
 display_title_short: Timeline 1947–1969
 display_title: Timeline 1947–1969
 heading_title: Timeline of Project Blue Book, 1947–1969
@@ -407,21 +407,21 @@ ui_strings:
   germany_state_map_browse_label: Browse all states
   germany_state_map_label: German states map
   germany_state_map_fallback_summary: Open this German state file from the map.
-parent_title: Project Blue Book Archive Guide
+parent_title: Blue Book Guide
 parent_permalink: /project-blue-book-the-us-air-forces-ufo/
-parent_nav_short_title: Project Blue Book Archive Guide
+parent_nav_short_title: Blue Book Guide
 parent_heading_title: 'Project Blue Book: The U.S. Air Force''s UFO Investigation, 1952–1969'
 ancestor_links:
 - basename: Project_Blue_Book_82168e
-  title: Project Blue Book Archive Guide
+  title: Blue Book Guide
   permalink: /project-blue-book-the-us-air-forces-ufo/
-  short_title: Project Blue Book Archive Guide
+  short_title: Blue Book Guide
   heading_title: 'Project Blue Book: The U.S. Air Force''s UFO Investigation, 1952–1969'
 breadcrumb_links:
 - basename: Project_Blue_Book_82168e
-  title: Project Blue Book Archive Guide
+  title: Blue Book Guide
   permalink: /project-blue-book-the-us-air-forces-ufo/
-  short_title: Project Blue Book Archive Guide
+  short_title: Blue Book Guide
   heading_title: 'Project Blue Book: The U.S. Air Force''s UFO Investigation, 1952–1969'
 sibling_links:
 - basename: Project_Blue_Book_82168e_condon_report_end_of_blue_book_b3dbb3
@@ -523,15 +523,15 @@ next_link:
   permalink: /what-was-project-blue-book/
   short_title: What was Blue Book?
   heading_title: What Was Project Blue Book?
-date: '2026-12-25 08:40:29'
-last_modified_at: '2026-12-25 08:40:29'
+date: '2026-12-25 09:04:52'
+last_modified_at: '2026-12-25 09:04:52'
 header:
-  og_image: /assets/images/Project_Blue_Book_82168e_project_blue_book_timeline_52b114-overview-social-493d8f7a3c.jpg
+  og_image: /assets/images/Project_Blue_Book_82168e_project_blue_book_timeline_52b114-overview-social-52f0b82516.jpg
   preview_image: /assets/images/Project_Blue_Book_82168e_project_blue_book_timeline_52b114-overview.webp
   preview_image_width: 1344
   preview_image_height: 768
   hero_media_suppressed: true
-image: /assets/images/Project_Blue_Book_82168e_project_blue_book_timeline_52b114-overview-social-493d8f7a3c.jpg
+image: /assets/images/Project_Blue_Book_82168e_project_blue_book_timeline_52b114-overview-social-52f0b82516.jpg
 share_hook: '1956–1960: NICAP and the Levelland wave'
 social_card_layout: image
 social_image_alt: Preview card for "Timeline of Project Blue Book, 1947–1969", with the selected article image beside the title.
@@ -748,7 +748,7 @@ The timeline is a record of institutional responses, not a log of confirmed exot
 
 The [AFU specialist archive]({{ 'how-to-read-the-afu-archive/' | relative_url }}) adds contemporary periodical evidence, but it must be read as such. *CRIFO Orbit* in 1955–56 identified Ruppelt as the former head of Blue Book at ATIC, Wright-Patterson, and reported his categorical denial that UFOs were an American or other earthly development<span class="citation-chip-wrap"><a class="citation-chip" href="https://files.afu.se/Downloads/Magazines/United%20States/Orbit%20(CRIFO%2C%20Leonard%20Stringfield)/Orbit%20-%20Vol%202%20-%201955-1956.pdf" target="_blank" rel="noopener noreferrer nofollow" aria-label="[15] View source: Archives for the Unexplained / Isaac Koi archive. (1955). /Orbit%20-%20Vol%202%20-%201955-1956.pdf) Attribution: CRIFO Orbit via Isaac Koi archive, hosted by Archives for the Unexplained">[15]</a><span class="citation-popover" role="note"><span class="citation-popover-source">Archives for the Unexplained / Isaac Koi archive. (1955). /Orbit%20-%20Vol%202%20-%201955-1956.pdf) Attribution: CRIFO Orbit via Isaac Koi archive, hosted by Archives for the Unexplained</span><span class="citation-popover-title">Orbit - Vol 2</span></span></span>. *Saucer News* tracked Blue Book reports and civilian publishing<span class="citation-chip-wrap"><a class="citation-chip" href="https://files.afu.se/Downloads/Magazines/United%20States/Saucer%20News%20(James%20Moseley)/Saucer%20News%20-%20Whole%20Number%2040%20-%20Vol%2007%20No%2002%20-%201960.pdf" target="_blank" rel="noopener noreferrer nofollow" aria-label="[12] View source: Archives for the Unexplained / Isaac Koi archive. (1960). /Saucer%20News%20-%20Whole%20Number%2040%20-%20Vol%2007%20No%2002%20-%201960.pdf) Attribution: Saucer News via Isaac Koi archive, hosted by Archives for the Unexplained">[12]</a><span class="citation-popover" role="note"><span class="citation-popover-source">Archives for the Unexplained / Isaac Koi archive. (1960). /Saucer%20News%20-%20Whole%20Number%2040%20-%20Vol%2007%20No%2002%20-%201960.pdf) Attribution: Saucer News via Isaac Koi archive, hosted by Archives for the Unexplained</span><span class="citation-popover-title">Saucer News - Whole Number 40 - Vol 07 No 02 - 1960</span></span></span>. *Data-Net* and *APRO Bulletin* preserve later disputes, though the available *Data-Net* scan is particularly noisy and the *APRO Bulletin* issue has no public URL<span class="citation-chip-wrap"><a class="citation-chip" href="https://files.afu.se/Downloads/Magazines/United%20States/Data%20Net/Data%20Net%20-%20No%2038%20-%201970.pdf" target="_blank" rel="noopener noreferrer nofollow" aria-label="[13] View source: Archives for the Unexplained / Isaac Koi archive. (1970). Attribution: Data-Net via Isaac Koi archive, hosted by Archives for the Unexplained">[13]</a><span class="citation-popover" role="note"><span class="citation-popover-source">Archives for the Unexplained / Isaac Koi archive. (1970). Attribution: Data-Net via Isaac Koi archive, hosted by Archives for the Unexplained</span><span class="citation-popover-title">Data Net - No 38 - 1970</span></span></span><span class="citation-chip-wrap"><a class="citation-chip" href="#endnote-11" target="_blank" rel="noopener noreferrer nofollow" aria-label="[11] View source: Archives for the Unexplained / Isaac Koi archive. (1972). Attribution: APRO Bulletin via Isaac Koi archive, hosted by Archives for the Unexplained">[11]</a><span class="citation-popover" role="note"><span class="citation-popover-source">Archives for the Unexplained / Isaac Koi archive. (1972). Attribution: APRO Bulletin via Isaac Koi archive, hosted by Archives for the Unexplained</span><span class="citation-popover-title">APRO - 1972 05 - May to June</span></span></span>. These [sources]({{ 'sources-and-further-reading/' | relative_url }}) show how claims were circulated and contested; they are not independent measurements.
 
-Where the record is thin, the timeline should say so. The Project Sign “Estimate” is known mainly through Ruppelt’s memoir; individual Blue Book case files vary greatly in depth; and civilian periodicals were advocates as well as archivists. The National Archives and the Project Blue Book Archive are the places to check case provenance, while the [Glossary of Project Blue Book Terms]({{ 'glossary-of-project-blue-book-terms/' | relative_url }}) and [Frequently Asked Questions About Project Blue Book]({{ 'frequently-asked-questions-about-project/' | relative_url }}) provide quick reference. The [Project Blue Book Archive Guide]({{ 'project-blue-book-the-us-air-forces-ufo/' | relative_url }}) places this chronology in the wider guide.
+Where the record is thin, the timeline should say so. The Project Sign “Estimate” is known mainly through Ruppelt’s memoir; individual Blue Book case files vary greatly in depth; and civilian periodicals were advocates as well as archivists. The National Archives and the Project Blue Book Archive are the places to check case provenance, while the [Glossary of Project Blue Book Terms]({{ 'glossary-of-project-blue-book-terms/' | relative_url }}) and [Frequently Asked Questions About Project Blue Book]({{ 'frequently-asked-questions-about-project/' | relative_url }}) provide quick reference. The [Blue Book Guide]({{ 'project-blue-book-the-us-air-forces-ufo/' | relative_url }}) places this chronology in the wider guide.
 
 
 

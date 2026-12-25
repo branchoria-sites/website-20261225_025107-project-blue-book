@@ -31,7 +31,7 @@ sidebar_expanded_urls:
 - /project-blue-book-the-us-air-forces-ufo/
 nav_short_title: Glossary
 title: Glossary of Project Blue Book Terms
-title_full: Glossary of Project Blue Book Terms | Project Blue Book Archive Guide
+title_full: Glossary of Project Blue Book Terms | Blue Book Guide
 display_title_short: Glossary
 display_title: Glossary of Project Blue Book Terms
 heading_title: Glossary of Project Blue Book Terms
@@ -409,21 +409,21 @@ ui_strings:
   germany_state_map_browse_label: Browse all states
   germany_state_map_label: German states map
   germany_state_map_fallback_summary: Open this German state file from the map.
-parent_title: Project Blue Book Archive Guide
+parent_title: Blue Book Guide
 parent_permalink: /project-blue-book-the-us-air-forces-ufo/
-parent_nav_short_title: Project Blue Book Archive Guide
+parent_nav_short_title: Blue Book Guide
 parent_heading_title: 'Project Blue Book: The U.S. Air Force''s UFO Investigation, 1952–1969'
 ancestor_links:
 - basename: Project_Blue_Book_82168e
-  title: Project Blue Book Archive Guide
+  title: Blue Book Guide
   permalink: /project-blue-book-the-us-air-forces-ufo/
-  short_title: Project Blue Book Archive Guide
+  short_title: Blue Book Guide
   heading_title: 'Project Blue Book: The U.S. Air Force''s UFO Investigation, 1952–1969'
 breadcrumb_links:
 - basename: Project_Blue_Book_82168e
-  title: Project Blue Book Archive Guide
+  title: Blue Book Guide
   permalink: /project-blue-book-the-us-air-forces-ufo/
-  short_title: Project Blue Book Archive Guide
+  short_title: Blue Book Guide
   heading_title: 'Project Blue Book: The U.S. Air Force''s UFO Investigation, 1952–1969'
 sibling_links:
 - basename: Project_Blue_Book_82168e_condon_report_end_of_blue_book_b3dbb3
@@ -522,15 +522,15 @@ next_link:
   permalink: /how-to-read-the-afu-archive/
   short_title: How to read the AFU archive
   heading_title: How to Read the AFU Specialist Archive
-date: '2026-12-25 08:40:29'
-last_modified_at: '2026-12-25 08:40:29'
+date: '2026-12-25 09:04:46'
+last_modified_at: '2026-12-25 09:04:46'
 header:
-  og_image: /assets/images/Project_Blue_Book_82168e_project_blue_book_glossary_476f0e-overview-social-ff7ee3d97f.jpg
+  og_image: /assets/images/Project_Blue_Book_82168e_project_blue_book_glossary_476f0e-overview-social-5930a274fb.jpg
   preview_image: /assets/images/Project_Blue_Book_82168e_project_blue_book_glossary_476f0e-overview.webp
   preview_image_width: 1344
   preview_image_height: 768
   hero_media_suppressed: true
-image: /assets/images/Project_Blue_Book_82168e_project_blue_book_glossary_476f0e-overview-social-ff7ee3d97f.jpg
+image: /assets/images/Project_Blue_Book_82168e_project_blue_book_glossary_476f0e-overview-social-5930a274fb.jpg
 share_hook: Case categories and evidence terms
 social_card_layout: image
 social_image_alt: Preview card for "Glossary of Project Blue Book Terms", with the selected article image beside the title.
@@ -720,7 +720,7 @@ This glossary defines the working vocabulary of [Project Blue Book]({{ 'project-
 
 - ***Lumieres dans la Nuit*.** A French periodical in the AFU collection, useful for European coverage of American developments<span class="citation-chip-wrap"><a class="citation-chip" href="https://files.afu.se/Downloads/Magazines/France/LDLN/LDLN%20-%20No%20202.pdf" target="_blank" rel="noopener noreferrer nofollow" aria-label="[16] View source: Archives for the Unexplained / Isaac Koi archive. Attribution: Lumieres dans la Nuit via Isaac Koi archive, hosted by Archives for the Unexplained">[16]</a><span class="citation-popover" role="note"><span class="citation-popover-source">Archives for the Unexplained / Isaac Koi archive. Attribution: Lumieres dans la Nuit via Isaac Koi archive, hosted by Archives for the Unexplained</span><span class="citation-popover-title">LDLN - No 202</span></span></span><span class="citation-chip-wrap"><a class="citation-chip" href="#endnote-18" target="_blank" rel="noopener noreferrer nofollow" aria-label="[18] View source: Archives for the Unexplained / Isaac Koi archive. Attribution: Lumieres dans la Nuit via Isaac Koi archive, hosted by Archives for the Unexplained">[18]</a><span class="citation-popover" role="note"><span class="citation-popover-source">Archives for the Unexplained / Isaac Koi archive. Attribution: Lumieres dans la Nuit via Isaac Koi archive, hosted by Archives for the Unexplained</span><span class="citation-popover-title">LDLN - No 330</span></span></span>.
 
-For narrative context, see the [Project Blue Book Archive Guide]({{ 'project-blue-book-the-us-air-forces-ufo/' | relative_url }}), [What Was Project Blue Book?]({{ 'what-was-project-blue-book/' | relative_url }}), [Project Sign, Project Grudge and Project Blue Book Compared]({{ 'sign-grudge-and-blue-book/' | relative_url }}), [How to Read the AFU Specialist Archive]({{ 'how-to-read-the-afu-archive/' | relative_url }}), the [Frequently Asked Questions About Project Blue Book]({{ 'frequently-asked-questions-about-project/' | relative_url }}) and [Sources and Further Reading]({{ 'sources-and-further-reading/' | relative_url }}).
+For narrative context, see the [Blue Book Guide]({{ 'project-blue-book-the-us-air-forces-ufo/' | relative_url }}), [What Was Project Blue Book?]({{ 'what-was-project-blue-book/' | relative_url }}), [Project Sign, Project Grudge and Project Blue Book Compared]({{ 'sign-grudge-and-blue-book/' | relative_url }}), [How to Read the AFU Specialist Archive]({{ 'how-to-read-the-afu-archive/' | relative_url }}), the [Frequently Asked Questions About Project Blue Book]({{ 'frequently-asked-questions-about-project/' | relative_url }}) and [Sources and Further Reading]({{ 'sources-and-further-reading/' | relative_url }}).
 
 
 

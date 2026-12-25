@@ -31,7 +31,7 @@ sidebar_expanded_urls:
 - /project-blue-book-the-us-air-forces-ufo/
 nav_short_title: Key cases
 title: 'Key Cases: Mantell, Washington 1952, Levelland, Socorro and Michigan'
-title_full: 'Key Cases: Mantell, Washington 1952, Levelland, Socorro and Michigan | Project Blue Book Archive Guide'
+title_full: 'Key Cases: Mantell, Washington 1952, Levelland, Socorro and Michigan | Blue Book Guide'
 display_title_short: Key cases
 display_title: 'Key Cases: Mantell, Washington 1952, Levelland, Socorro and Michigan'
 heading_title: 'Key Cases: Mantell, Washington 1952, Levelland, Socorro and Michigan'
@@ -409,21 +409,21 @@ ui_strings:
   germany_state_map_browse_label: Browse all states
   germany_state_map_label: German states map
   germany_state_map_fallback_summary: Open this German state file from the map.
-parent_title: Project Blue Book Archive Guide
+parent_title: Blue Book Guide
 parent_permalink: /project-blue-book-the-us-air-forces-ufo/
-parent_nav_short_title: Project Blue Book Archive Guide
+parent_nav_short_title: Blue Book Guide
 parent_heading_title: 'Project Blue Book: The U.S. Air Force''s UFO Investigation, 1952–1969'
 ancestor_links:
 - basename: Project_Blue_Book_82168e
-  title: Project Blue Book Archive Guide
+  title: Blue Book Guide
   permalink: /project-blue-book-the-us-air-forces-ufo/
-  short_title: Project Blue Book Archive Guide
+  short_title: Blue Book Guide
   heading_title: 'Project Blue Book: The U.S. Air Force''s UFO Investigation, 1952–1969'
 breadcrumb_links:
 - basename: Project_Blue_Book_82168e
-  title: Project Blue Book Archive Guide
+  title: Blue Book Guide
   permalink: /project-blue-book-the-us-air-forces-ufo/
-  short_title: Project Blue Book Archive Guide
+  short_title: Blue Book Guide
   heading_title: 'Project Blue Book: The U.S. Air Force''s UFO Investigation, 1952–1969'
 sibling_links:
 - basename: Project_Blue_Book_82168e_condon_report_end_of_blue_book_b3dbb3
@@ -528,15 +528,15 @@ next_link:
   permalink: /nicap-and-the-civilian-critique/
   short_title: NICAP and the civilian critique
   heading_title: NICAP and the Civilian Critique of Project Blue Book
-date: '2026-12-25 08:40:41'
-last_modified_at: '2026-12-25 08:40:41'
+date: '2026-12-25 09:04:59'
+last_modified_at: '2026-12-25 09:04:59'
 header:
-  og_image: /assets/images/Project_Blue_Book_82168e_key_project_blue_book_cases_a1e761-overview-social-47409c18c1.jpg
+  og_image: /assets/images/Project_Blue_Book_82168e_key_project_blue_book_cases_a1e761-overview-social-29b37aa02f.jpg
   preview_image: /assets/images/Project_Blue_Book_82168e_key_project_blue_book_cases_a1e761-overview.webp
   preview_image_width: 1344
   preview_image_height: 768
   hero_media_suppressed: true
-image: /assets/images/Project_Blue_Book_82168e_key_project_blue_book_cases_a1e761-overview-social-47409c18c1.jpg
+image: /assets/images/Project_Blue_Book_82168e_key_project_blue_book_cases_a1e761-overview-social-29b37aa02f.jpg
 share_hook: 'Washington, D.C., 1952: radar and visual reports'
 social_card_layout: image
 social_image_alt: 'Preview card for "Key Cases: Mantell, Washington 1952, Levelland, Socorro and Michigan", with the selected article image beside the title.'
@@ -693,7 +693,7 @@ Read together, the five cases show a consistent evidential pattern. Mantell reli
 
 In each case the surviving evidence supports a narrower conclusion than either enthusiasts or debunkers typically draw. The reports were made, the Air Force responded and in some cases was slow, thin or dismissive in its response. But none of the five produced the kind of reproducible measurement or recovered material that would justify an extraordinary claim. “Unidentified” remains what the Air Force said it was: a residual class of reports not resolved after checking<span class="citation-chip-wrap"><a class="citation-chip" href="https://www.archives.gov/research/military/air-force/ufos" target="_blank" rel="noopener noreferrer nofollow" aria-label="[1] View source: National Archives and Records Administration, “Project Blue Book,” Research in Military Records, https://www.archives.gov/research/military/air-force/ufos. Accessed December 25, 2026">[1]</a><span class="citation-popover" role="note"><span class="citation-popover-source">National Archives and Records Administration, “Project Blue Book,” Research in Military Records, https://www.archives.gov/research/military/air-force/ufos. Accessed December 25, 2026</span><span class="citation-popover-snippet">Source details in endnotes.</span></span></span><span class="citation-chip-wrap"><a class="citation-chip" href="https://files.ncas.org/condon/text/summary.htm" target="_blank" rel="noopener noreferrer nofollow" aria-label="[3] View source: University of Colorado, *Scientific Study of Unidentified Flying Objects* (Condon Report), Summary, https://files.ncas.org/condon/text/summary.htm. (1968). Accessed December 25, 2026">[3]</a><span class="citation-popover" role="note"><span class="citation-popover-source">University of Colorado, *Scientific Study of Unidentified Flying Objects* (Condon Report), Summary, https://files.ncas.org/condon/text/summary.htm. (1968). Accessed December 25, 2026</span><span class="citation-popover-snippet">Source details in endnotes.</span></span></span>. The cases matter because they show the machinery of official investigation and its limits—not because they settle the question.
 
-For the wider institutional context, see the [Project Blue Book Archive Guide]({{ 'project-blue-book-the-us-air-forces-ufo/' | relative_url }}) and the [Timeline of Project Blue Book, 1947–1969]({{ 'timeline-of-project-blue-book-19471969/' | relative_url }}). Also see the comparison of [Project Sign, Project Grudge and Project Blue Book]({{ 'sign-grudge-and-blue-book/' | relative_url }}), the profiles of [Ruppelt, Hynek and the Blue Book officers]({{ 'ruppelt-hynek-and-the-officers/' | relative_url }}) and the account of [NICAP and the civilian critique]({{ 'nicap-and-the-civilian-critique/' | relative_url }}). The guide’s [Glossary of Project Blue Book Terms]({{ 'glossary-of-project-blue-book-terms/' | relative_url }}) and [Frequently Asked Questions About Project Blue Book]({{ 'frequently-asked-questions-about-project/' | relative_url }}) provide quick orientation.
+For the wider institutional context, see the [Blue Book Guide]({{ 'project-blue-book-the-us-air-forces-ufo/' | relative_url }}) and the [Timeline of Project Blue Book, 1947–1969]({{ 'timeline-of-project-blue-book-19471969/' | relative_url }}). Also see the comparison of [Project Sign, Project Grudge and Project Blue Book]({{ 'sign-grudge-and-blue-book/' | relative_url }}), the profiles of [Ruppelt, Hynek and the Blue Book officers]({{ 'ruppelt-hynek-and-the-officers/' | relative_url }}) and the account of [NICAP and the civilian critique]({{ 'nicap-and-the-civilian-critique/' | relative_url }}). The guide’s [Glossary of Project Blue Book Terms]({{ 'glossary-of-project-blue-book-terms/' | relative_url }}) and [Frequently Asked Questions About Project Blue Book]({{ 'frequently-asked-questions-about-project/' | relative_url }}) provide quick orientation.
 
 
 

@@ -29,7 +29,7 @@ sidebar_expanded_urls:
 - /project-blue-book-the-us-air-forces-ufo/
 nav_short_title: Ruppelt, Hynek and the officers
 title: Edward J. Ruppelt, J. Allen Hynek and the Blue Book Officers
-title_full: Edward J. Ruppelt, J. Allen Hynek and the Blue Book Officers | Project Blue Book Archive Guide
+title_full: Edward J. Ruppelt, J. Allen Hynek and the Blue Book Officers | Blue Book Guide
 display_title_short: Ruppelt, Hynek and the officers
 display_title: Ruppelt, Hynek and the officers
 heading_title: Edward J. Ruppelt, J. Allen Hynek and the Blue Book Officers
@@ -407,21 +407,21 @@ ui_strings:
   germany_state_map_browse_label: Browse all states
   germany_state_map_label: German states map
   germany_state_map_fallback_summary: Open this German state file from the map.
-parent_title: Project Blue Book Archive Guide
+parent_title: Blue Book Guide
 parent_permalink: /project-blue-book-the-us-air-forces-ufo/
-parent_nav_short_title: Project Blue Book Archive Guide
+parent_nav_short_title: Blue Book Guide
 parent_heading_title: 'Project Blue Book: The U.S. Air Force''s UFO Investigation, 1952–1969'
 ancestor_links:
 - basename: Project_Blue_Book_82168e
-  title: Project Blue Book Archive Guide
+  title: Blue Book Guide
   permalink: /project-blue-book-the-us-air-forces-ufo/
-  short_title: Project Blue Book Archive Guide
+  short_title: Blue Book Guide
   heading_title: 'Project Blue Book: The U.S. Air Force''s UFO Investigation, 1952–1969'
 breadcrumb_links:
 - basename: Project_Blue_Book_82168e
-  title: Project Blue Book Archive Guide
+  title: Blue Book Guide
   permalink: /project-blue-book-the-us-air-forces-ufo/
-  short_title: Project Blue Book Archive Guide
+  short_title: Blue Book Guide
   heading_title: 'Project Blue Book: The U.S. Air Force''s UFO Investigation, 1952–1969'
 sibling_links:
 - basename: Project_Blue_Book_82168e_condon_report_end_of_blue_book_b3dbb3
@@ -523,15 +523,15 @@ next_link:
   permalink: /sign-grudge-and-blue-book/
   short_title: Sign, Grudge and Blue Book
   heading_title: Project Sign, Project Grudge and Project Blue Book Compared
-date: '2026-12-25 08:40:50'
-last_modified_at: '2026-12-25 08:40:50'
+date: '2026-12-25 09:05:08'
+last_modified_at: '2026-12-25 09:05:08'
 header:
-  og_image: /assets/images/Project_Blue_Book_82168e_ruppelt_hynek_blue_book_officers_dfd9bd-overview-social-d9a2d0ccba.jpg
+  og_image: /assets/images/Project_Blue_Book_82168e_ruppelt_hynek_blue_book_officers_dfd9bd-overview-social-40d7ca7ddb.jpg
   preview_image: /assets/images/Project_Blue_Book_82168e_ruppelt_hynek_blue_book_officers_dfd9bd-overview.webp
   preview_image_width: 1344
   preview_image_height: 768
   hero_media_suppressed: true
-image: /assets/images/Project_Blue_Book_82168e_ruppelt_hynek_blue_book_officers_dfd9bd-overview-social-d9a2d0ccba.jpg
+image: /assets/images/Project_Blue_Book_82168e_ruppelt_hynek_blue_book_officers_dfd9bd-overview-social-40d7ca7ddb.jpg
 share_hook: 'Profile the people who ran and advised Project Blue Book: Edward J.'
 social_card_layout: image
 social_image_alt: Preview card for "Edward J. Ruppelt, J. Allen Hynek and the Blue Book Officers", with the selected article image beside the title.
@@ -680,7 +680,7 @@ Later civilian critiques offer a different view from outside. A 1972 *APRO Bulle
 
 The balanced conclusion is that Blue Book’s officers were neither passive clerks nor independent scientists. They filtered evidence, made judgments under command pressure and communicated those judgments to a public that often wanted stronger answers than the files could support. Ruppelt’s memoir, Hynek’s later criticism and the surviving case files each illuminate part of that process. None of them should be read alone.
 
-For the surrounding institutional history, see the [Project Blue Book Archive Guide]({{ 'project-blue-book-the-us-air-forces-ufo/' | relative_url }}), [What Was Project Blue Book?]({{ 'what-was-project-blue-book/' | relative_url }}), the [Timeline of Project Blue Book, 1947–1969]({{ 'timeline-of-project-blue-book-19471969/' | relative_url }}) and [Project Sign, Project Grudge and Project Blue Book Compared]({{ 'sign-grudge-and-blue-book/' | relative_url }}). The guide’s [Glossary of Project Blue Book Terms]({{ 'glossary-of-project-blue-book-terms/' | relative_url }}) and [Frequently Asked Questions About Project Blue Book]({{ 'frequently-asked-questions-about-project/' | relative_url }}) provide quick orientation.
+For the surrounding institutional history, see the [Blue Book Guide]({{ 'project-blue-book-the-us-air-forces-ufo/' | relative_url }}), [What Was Project Blue Book?]({{ 'what-was-project-blue-book/' | relative_url }}), the [Timeline of Project Blue Book, 1947–1969]({{ 'timeline-of-project-blue-book-19471969/' | relative_url }}) and [Project Sign, Project Grudge and Project Blue Book Compared]({{ 'sign-grudge-and-blue-book/' | relative_url }}). The guide’s [Glossary of Project Blue Book Terms]({{ 'glossary-of-project-blue-book-terms/' | relative_url }}) and [Frequently Asked Questions About Project Blue Book]({{ 'frequently-asked-questions-about-project/' | relative_url }}) provide quick orientation.
 
 
 

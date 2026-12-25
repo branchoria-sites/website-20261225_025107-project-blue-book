@@ -18,8 +18,8 @@ description: 'Guide to sub-topic pages of Project Blue Book: The U.S. Air Force'
   AFU archive and Key cases and more.'
 breadcrumb_title: 'Project Blue Book: The U.S. Air Force''s UFO Investigation, 1952–1969:
   All Topics'
-date: '2026-12-25 08:39:25'
-last_modified_at: '2026-12-25 08:39:25'
+date: '2026-12-25 09:03:55'
+last_modified_at: '2026-12-25 09:03:55'
 media_optional: true
 layout: default
 is_topic_index: true
@@ -35,7 +35,7 @@ parent_nav_short_title: 'Project Blue Book: The U.S. Air Force''s UFO Investigat
 parent_permalink: /project-blue-book-the-us-air-forces-ufo/
 seo_title: 'Project Blue Book: The U.S. Air Force''s UFO Investigation'
 header:
-  og_image: /assets/images/Project_Blue_Book_82168e-overview-social-d0bddac2aa.jpg
+  og_image: /assets/images/Project_Blue_Book_82168e-overview-social-63f3515b78.jpg
 social_image_alt: 'Preview card for "Project Blue Book: The U.S. Air Force''s UFO
   Investigation, 1952–1969", with the selected article image beside the title.'
 ---

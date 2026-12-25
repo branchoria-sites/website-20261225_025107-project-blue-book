@@ -31,7 +31,7 @@ sidebar_expanded_urls:
 - /project-blue-book-the-us-air-forces-ufo/
 nav_short_title: Evidence standards
 title: Evidence Standards for UFO Reports
-title_full: Evidence Standards for UFO Reports | Project Blue Book Archive Guide
+title_full: Evidence Standards for UFO Reports | Blue Book Guide
 display_title_short: Evidence standards
 display_title: Evidence Standards for UFO Reports
 heading_title: Evidence Standards for UFO Reports
@@ -409,21 +409,21 @@ ui_strings:
   germany_state_map_browse_label: Browse all states
   germany_state_map_label: German states map
   germany_state_map_fallback_summary: Open this German state file from the map.
-parent_title: Project Blue Book Archive Guide
+parent_title: Blue Book Guide
 parent_permalink: /project-blue-book-the-us-air-forces-ufo/
-parent_nav_short_title: Project Blue Book Archive Guide
+parent_nav_short_title: Blue Book Guide
 parent_heading_title: 'Project Blue Book: The U.S. Air Force''s UFO Investigation, 1952–1969'
 ancestor_links:
 - basename: Project_Blue_Book_82168e
-  title: Project Blue Book Archive Guide
+  title: Blue Book Guide
   permalink: /project-blue-book-the-us-air-forces-ufo/
-  short_title: Project Blue Book Archive Guide
+  short_title: Blue Book Guide
   heading_title: 'Project Blue Book: The U.S. Air Force''s UFO Investigation, 1952–1969'
 breadcrumb_links:
 - basename: Project_Blue_Book_82168e
-  title: Project Blue Book Archive Guide
+  title: Blue Book Guide
   permalink: /project-blue-book-the-us-air-forces-ufo/
-  short_title: Project Blue Book Archive Guide
+  short_title: Blue Book Guide
   heading_title: 'Project Blue Book: The U.S. Air Force''s UFO Investigation, 1952–1969'
 sibling_links:
 - basename: Project_Blue_Book_82168e_condon_report_end_of_blue_book_b3dbb3
@@ -537,15 +537,15 @@ next_link:
   permalink: /frequently-asked-questions-about-project/
   short_title: Frequently Asked Questions About Project Blue Book
   heading_title: Frequently Asked Questions About Project Blue Book
-date: '2026-12-25 08:40:14'
-last_modified_at: '2026-12-25 08:40:14'
+date: '2026-12-25 09:04:28'
+last_modified_at: '2026-12-25 09:04:28'
 header:
-  og_image: /assets/images/Project_Blue_Book_82168e_ufo_evidence_standards_de6b21-overview-social-fdfde2a3a7.jpg
+  og_image: /assets/images/Project_Blue_Book_82168e_ufo_evidence_standards_de6b21-overview-social-0f23678095.jpg
   preview_image: /assets/images/Project_Blue_Book_82168e_ufo_evidence_standards_de6b21-overview.webp
   preview_image_width: 1344
   preview_image_height: 768
   hero_media_suppressed: true
-image: /assets/images/Project_Blue_Book_82168e_ufo_evidence_standards_de6b21-overview-social-fdfde2a3a7.jpg
+image: /assets/images/Project_Blue_Book_82168e_ufo_evidence_standards_de6b21-overview-social-0f23678095.jpg
 share_hook: Witness testimony and perception
 social_card_layout: image
 social_image_alt: Preview card for "Evidence Standards for UFO Reports", with the selected article image beside the title.
@@ -748,7 +748,7 @@ Use these five questions to check whether you can apply the standards above. Ope
 <p>Say so. Label the uncertainty, state which checks cannot now be made, and avoid treating an unresolved file as proof of either an ordinary or an extraordinary cause.</p>
 </details>
 
-For the wider setting, see the [Project Blue Book Archive Guide]({{ 'project-blue-book-the-us-air-forces-ufo/' | relative_url }}), [What Was Project Blue Book?]({{ 'what-was-project-blue-book/' | relative_url }}), [Project Sign, Project Grudge and Project Blue Book Compared]({{ 'sign-grudge-and-blue-book/' | relative_url }}), the guide’s [Glossary of Project Blue Book Terms]({{ 'glossary-of-project-blue-book-terms/' | relative_url }}) and [Frequently Asked Questions About Project Blue Book]({{ 'frequently-asked-questions-about-project/' | relative_url }}).
+For the wider setting, see the [Blue Book Guide]({{ 'project-blue-book-the-us-air-forces-ufo/' | relative_url }}), [What Was Project Blue Book?]({{ 'what-was-project-blue-book/' | relative_url }}), [Project Sign, Project Grudge and Project Blue Book Compared]({{ 'sign-grudge-and-blue-book/' | relative_url }}), the guide’s [Glossary of Project Blue Book Terms]({{ 'glossary-of-project-blue-book-terms/' | relative_url }}) and [Frequently Asked Questions About Project Blue Book]({{ 'frequently-asked-questions-about-project/' | relative_url }}).
 
 
 

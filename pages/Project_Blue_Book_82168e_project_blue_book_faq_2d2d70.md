@@ -31,7 +31,7 @@ sidebar_expanded_urls:
 - /project-blue-book-the-us-air-forces-ufo/
 nav_short_title: Frequently Asked Questions About Project Blue Book
 title: Frequently Asked Questions About Project Blue Book
-title_full: Frequently Asked Questions About Project Blue Book | Project Blue Book Archive Guide
+title_full: Frequently Asked Questions About Project Blue Book | Blue Book Guide
 display_title_short: Frequently Asked Questions About Project Blue Book
 display_title: Frequently Asked Questions About Project Blue Book
 heading_title: Frequently Asked Questions About Project Blue Book
@@ -409,21 +409,21 @@ ui_strings:
   germany_state_map_browse_label: Browse all states
   germany_state_map_label: German states map
   germany_state_map_fallback_summary: Open this German state file from the map.
-parent_title: Project Blue Book Archive Guide
+parent_title: Blue Book Guide
 parent_permalink: /project-blue-book-the-us-air-forces-ufo/
-parent_nav_short_title: Project Blue Book Archive Guide
+parent_nav_short_title: Blue Book Guide
 parent_heading_title: 'Project Blue Book: The U.S. Air Force''s UFO Investigation, 1952–1969'
 ancestor_links:
 - basename: Project_Blue_Book_82168e
-  title: Project Blue Book Archive Guide
+  title: Blue Book Guide
   permalink: /project-blue-book-the-us-air-forces-ufo/
-  short_title: Project Blue Book Archive Guide
+  short_title: Blue Book Guide
   heading_title: 'Project Blue Book: The U.S. Air Force''s UFO Investigation, 1952–1969'
 breadcrumb_links:
 - basename: Project_Blue_Book_82168e
-  title: Project Blue Book Archive Guide
+  title: Blue Book Guide
   permalink: /project-blue-book-the-us-air-forces-ufo/
-  short_title: Project Blue Book Archive Guide
+  short_title: Blue Book Guide
   heading_title: 'Project Blue Book: The U.S. Air Force''s UFO Investigation, 1952–1969'
 sibling_links:
 - basename: Project_Blue_Book_82168e_condon_report_end_of_blue_book_b3dbb3
@@ -522,15 +522,15 @@ next_link:
   permalink: /glossary-of-project-blue-book-terms/
   short_title: Glossary
   heading_title: Glossary of Project Blue Book Terms
-date: '2026-12-25 08:40:04'
-last_modified_at: '2026-12-25 08:40:04'
+date: '2026-12-25 09:04:26'
+last_modified_at: '2026-12-25 09:04:26'
 header:
-  og_image: /assets/images/Project_Blue_Book_82168e_project_blue_book_faq_2d2d70-overview-social-6c02332bd2.jpg
+  og_image: /assets/images/Project_Blue_Book_82168e_project_blue_book_faq_2d2d70-overview-social-a88620e13f.jpg
   preview_image: /assets/images/Project_Blue_Book_82168e_project_blue_book_faq_2d2d70-overview.webp
   preview_image_width: 1344
   preview_image_height: 768
   hero_media_suppressed: true
-image: /assets/images/Project_Blue_Book_82168e_project_blue_book_faq_2d2d70-overview-social-6c02332bd2.jpg
+image: /assets/images/Project_Blue_Book_82168e_project_blue_book_faq_2d2d70-overview-social-a88620e13f.jpg
 share_hook: What did the 701 unidentified cases mean?
 social_card_layout: image
 social_image_alt: Preview card for "Frequently Asked Questions About Project Blue Book", with the selected article image beside the title.
@@ -538,14 +538,14 @@ archetype: historical
 page_role: primary_sources
 role_data:
   sources:
-  - title: Project Blue Book Archive Guide
+  - title: Blue Book Guide
     kind: Source
     date: ''
     author: ''
     archive: ''
     url: /project-blue-book-the-us-air-forces-ufo/
-    excerpt: For the wider picture, see the Project Blue Book Archive Guide, What Was Project Blue Book?, Project Sign, Project Grudge and Project Blue Book Compared, How to Read the AFU Specialist Archive, the Glossary of Project Blue Book Terms and Sources and Further Reading.
-    shows: For the wider picture, see the Project Blue Book Archive Guide, What Was Project Blue Book?, Project Sign, Project Grudge and Project Blue Book Compared, How to Read the AFU Specialist Archive, the Glossary of Project Blue Book Terms and Sources and Further Reading.
+    excerpt: For the wider picture, see the Blue Book Guide, What Was Project Blue Book?, Project Sign, Project Grudge and Project Blue Book Compared, How to Read the AFU Specialist Archive, the Glossary of Project Blue Book Terms and Sources and Further Reading.
+    shows: For the wider picture, see the Blue Book Guide, What Was Project Blue Book?, Project Sign, Project Grudge and Project Blue Book Compared, How to Read the AFU Specialist Archive, the Glossary of Project Blue Book Terms and Sources and Further Reading.
   count: 1
   key_facts:
   - Project Blue Book was the US Air Force’s central office for receiving, comparing, filing and answering questions about unidentified flying objects between 1952 and 1969, at Wright-Patterson Air Force Base in Ohio.
@@ -670,7 +670,7 @@ Citation practice follows the archive’s rules. Give series, issue, date and pa
 
 Several gaps should be reported rather than filled. The Project Sign “Estimate” survives only as memoir testimony<span class="citation-chip-wrap"><a class="citation-chip" href="https://www.sacred-texts.com/ufo/ruppelt/index.htm" target="_blank" rel="noopener noreferrer nofollow" aria-label="[4] View source: Edward J. Ruppelt, *The Report on Unidentified Flying Objects* (1956), https://www.sacred-texts.com/ufo/ruppelt/index.htm. Accessed December 25, 2026">[4]</a><span class="citation-popover" role="note"><span class="citation-popover-source">Edward J. Ruppelt, *The Report on Unidentified Flying Objects* (1956), https://www.sacred-texts.com/ufo/ruppelt/index.htm. Accessed December 25, 2026</span><span class="citation-popover-snippet">Source details in endnotes.</span></span></span>. Some AFU issues have no public URL, and several scans are badly OCR’d, notably the *Data-Net* and *CRIFO Orbit* items<span class="citation-chip-wrap"><a class="citation-chip" href="#endnote-11" target="_blank" rel="noopener noreferrer nofollow" aria-label="[11] View source: Archives for the Unexplained / Isaac Koi archive. (1972). Attribution: APRO Bulletin via Isaac Koi archive, hosted by Archives for the Unexplained">[11]</a><span class="citation-popover" role="note"><span class="citation-popover-source">Archives for the Unexplained / Isaac Koi archive. (1972). Attribution: APRO Bulletin via Isaac Koi archive, hosted by Archives for the Unexplained</span><span class="citation-popover-title">APRO - 1972 05 - May to June</span></span></span><span class="citation-chip-wrap"><a class="citation-chip" href="https://files.afu.se/Downloads/Magazines/United%20States/Orbit%20(CRIFO%2C%20Leonard%20Stringfield)/Orbit%20-%20Vol%202%20-%201955-1956.pdf" target="_blank" rel="noopener noreferrer nofollow" aria-label="[13] View source: Archives for the Unexplained / Isaac Koi archive. (1955). /Orbit%20-%20Vol%202%20-%201955-1956.pdf) Attribution: CRIFO Orbit via Isaac Koi archive, hosted by Archives for the Unexplained">[13]</a><span class="citation-popover" role="note"><span class="citation-popover-source">Archives for the Unexplained / Isaac Koi archive. (1955). /Orbit%20-%20Vol%202%20-%201955-1956.pdf) Attribution: CRIFO Orbit via Isaac Koi archive, hosted by Archives for the Unexplained</span><span class="citation-popover-title">Orbit - Vol 2</span></span></span><span class="citation-chip-wrap"><a class="citation-chip" href="https://files.afu.se/Downloads/Magazines/United%20States/Data%20Net/Data%20Net%20-%20No%2038%20-%201970.pdf" target="_blank" rel="noopener noreferrer nofollow" aria-label="[14] View source: Archives for the Unexplained / Isaac Koi archive. (1970). Attribution: Data-Net via Isaac Koi archive, hosted by Archives for the Unexplained">[14]</a><span class="citation-popover" role="note"><span class="citation-popover-source">Archives for the Unexplained / Isaac Koi archive. (1970). Attribution: Data-Net via Isaac Koi archive, hosted by Archives for the Unexplained</span><span class="citation-popover-title">Data Net - No 38 - 1970</span></span></span>. Roswell is not documented here as a Blue Book case, and the Air Force’s 1947 material and later reviews lie outside this page’s evidence . Blue Book case files vary widely in depth, and digitised collections are finding aids rather than proof of provenance<span class="citation-chip-wrap"><a class="citation-chip" href="https://www.bluebookarchive.org/" target="_blank" rel="noopener noreferrer nofollow" aria-label="[10] View source: Project Blue Book Archive, https://www.bluebookarchive.org/. Accessed December 25, 2026">[10]</a><span class="citation-popover" role="note"><span class="citation-popover-source">Project Blue Book Archive, https://www.bluebookarchive.org/. Accessed December 25, 2026</span><span class="citation-popover-snippet">Source details in endnotes.</span></span></span>.
 
-For the wider picture, see the [Project Blue Book Archive Guide]({{ 'project-blue-book-the-us-air-forces-ufo/' | relative_url }}), [What Was Project Blue Book?]({{ 'what-was-project-blue-book/' | relative_url }}), [Project Sign, Project Grudge and Project Blue Book Compared]({{ 'sign-grudge-and-blue-book/' | relative_url }}), [How to Read the AFU Specialist Archive]({{ 'how-to-read-the-afu-archive/' | relative_url }}), the [Glossary of Project Blue Book Terms]({{ 'glossary-of-project-blue-book-terms/' | relative_url }}) and [Sources and Further Reading]({{ 'sources-and-further-reading/' | relative_url }}).
+For the wider picture, see the [Blue Book Guide]({{ 'project-blue-book-the-us-air-forces-ufo/' | relative_url }}), [What Was Project Blue Book?]({{ 'what-was-project-blue-book/' | relative_url }}), [Project Sign, Project Grudge and Project Blue Book Compared]({{ 'sign-grudge-and-blue-book/' | relative_url }}), [How to Read the AFU Specialist Archive]({{ 'how-to-read-the-afu-archive/' | relative_url }}), the [Glossary of Project Blue Book Terms]({{ 'glossary-of-project-blue-book-terms/' | relative_url }}) and [Sources and Further Reading]({{ 'sources-and-further-reading/' | relative_url }}).
 
 ## Endnotes {#endnotes}
 

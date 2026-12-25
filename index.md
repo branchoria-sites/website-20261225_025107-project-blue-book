@@ -5,7 +5,7 @@ page_heading_title: "Project Blue Book: The U.S. Air Force's UFO Investigation, 
 heading_title: "Project Blue Book: The U.S. Air Force's UFO Investigation, 1952\u20131969"
 permalink: /
 home: true
-last_modified_at: "2026-12-25 08:40:59"
+last_modified_at: "2026-12-25 09:05:17"
 structured_data_article: false
 homepage_audience_mode: production
 homepage_copy_policy: polished
@@ -370,10 +370,10 @@ ui_strings:
   germany_state_map_fallback_summary: Open this German state file from the map.
 interactive_map: false
 header:
-  og_image: /assets/images/social-preview-social-dd84478b24.jpg
-  preview_image: /assets/images/social-preview-social-dd84478b24.jpg
-image: /assets/images/social-preview-social-dd84478b24.jpg
-social_image_alt: 'Preview card for "Project Blue Book: The U.S. Air Force''s UFO Investigation, 1952–1969", with the article title in Project Blue Book Archive Guide branding.'
+  og_image: /assets/images/social-preview-social-8928a432b1.jpg
+  preview_image: /assets/images/social-preview-social-8928a432b1.jpg
+image: /assets/images/social-preview-social-8928a432b1.jpg
+social_image_alt: 'Preview card for "Project Blue Book: The U.S. Air Force''s UFO Investigation, 1952–1969", with the article title in Blue Book Guide branding.'
 social_card_layout: image
 ---
 <section class="home-structure-intro home-structure-intro--public-compact home-structure-intro--branch-index" data-home-public-intro>
@@ -424,19 +424,19 @@ social_card_layout: image
 <div class="home-vertical-node-row">
 <span class="home-vertical-toggle-spacer home-vertical-toggle-spacer-locked" aria-hidden="true"></span>
 <div class="home-vertical-card home-vertical-bubble ct-node ct-node-root" data-depth="1" data-level="1" data-node-id="node-project-blue-book-82168e" data-node-kind="root" data-semantic-level="root">
-<a class="ct-node-link home-vertical-primary-link" href="{{ 'project-blue-book-the-us-air-forces-ufo/' | relative_url }}" title="Project Blue Book Archive Guide">
+<a class="ct-node-link home-vertical-primary-link" href="{{ 'project-blue-book-the-us-air-forces-ufo/' | relative_url }}" title="Blue Book Guide">
 <div class="ct-node-thumb">
 <img src="{{ 'assets/images/Project_Blue_Book_82168e-Illustration-1-dark.svg' | relative_url }}" alt="" loading="lazy" decoding="async" fetchpriority="low">
 </div>
 <span class="ct-node-content">
-<span class="ct-node-label">Project Blue Book Archive Guide</span>
+<span class="ct-node-label">Blue Book Guide</span>
 <span class="ct-node-title-full">Project Blue Book: The U.S. Air Force&#x27;s UFO Investigation, 1952–1969</span>
 <span class="ct-node-summary">Project Blue Book was the United States Air Force’s central office for receiving, checking and filing reports of unidentified flying objects between 1952 and 1969. It succeeded Projects Sign and Grudge and was closed after the University of Colorado’s Condon Report concluded that further extensive study was unlikely to advance science.</span>
 </span>
 </a>
 <span class="ct-node-badge" title="13 pages" aria-label="13 pages">13 pages</span>
 <div class="home-vertical-card-actions">
-<a class="topic-card-link home-vertical-read-more" href="{{ 'project-blue-book-the-us-air-forces-ufo/' | relative_url }}" title="Project Blue Book Archive Guide" aria-label="Browse the topic hub for Project Blue Book Archive Guide">Browse the topic hub for Project Blue Book…</a>
+<a class="topic-card-link home-vertical-read-more" href="{{ 'project-blue-book-the-us-air-forces-ufo/' | relative_url }}" title="Blue Book Guide" aria-label="Browse the topic hub for Blue Book Guide">Browse the topic hub for Blue Book Guide</a>
 </div>
 </div>
 </div>
@@ -445,7 +445,7 @@ social_card_layout: image
 <div class="home-vertical-node-row">
 <span class="home-vertical-toggle-spacer" aria-hidden="true"></span>
 <div class="home-vertical-card home-vertical-bubble ct-node ct-node-xl" data-depth="2" data-level="2" data-node-id="node-project-blue-book-82168e-condon-report-end-of-blue-book-b3dbb3" data-node-kind="branch" data-semantic-level="l1">
-<a class="ct-node-link home-vertical-primary-link" href="{{ 'condon-report-and-closure/' | relative_url }}" title="The Condon Report and the Closing of Project Blue Book | Project Blue Book Archive Guide">
+<a class="ct-node-link home-vertical-primary-link" href="{{ 'condon-report-and-closure/' | relative_url }}" title="The Condon Report and the Closing of Project Blue Book | Blue Book Guide">
 <div class="ct-node-thumb">
 <img src="{{ 'assets/images/Project_Blue_Book_82168e_condon_report_end_of_blue_book_b3dbb3-Illustration-1-dark.svg' | relative_url }}" alt="" loading="lazy" decoding="async" fetchpriority="low">
 </div>
@@ -456,7 +456,7 @@ social_card_layout: image
 </span>
 </a>
 <div class="home-vertical-card-actions">
-<a class="topic-card-link home-vertical-read-more" href="{{ 'condon-report-and-closure/' | relative_url }}" title="The Condon Report and the Closing of Project Blue Book | Project Blue Book Archive Guide" aria-label="Browse the topic hub for Condon Report and closure">Browse the topic hub for Condon Report…</a>
+<a class="topic-card-link home-vertical-read-more" href="{{ 'condon-report-and-closure/' | relative_url }}" title="The Condon Report and the Closing of Project Blue Book | Blue Book Guide" aria-label="Browse the topic hub for Condon Report and closure">Browse the topic hub for Condon Report…</a>
 </div>
 </div>
 </div>
@@ -465,7 +465,7 @@ social_card_layout: image
 <div class="home-vertical-node-row">
 <span class="home-vertical-toggle-spacer" aria-hidden="true"></span>
 <div class="home-vertical-card home-vertical-bubble ct-node ct-node-xl" data-depth="2" data-level="2" data-node-id="node-project-blue-book-82168e-ufo-evidence-standards-de6b21" data-node-kind="branch" data-semantic-level="l1">
-<a class="ct-node-link home-vertical-primary-link" href="{{ 'evidence-standards-for-ufo-reports/' | relative_url }}" title="Evidence Standards for UFO Reports | Project Blue Book Archive Guide">
+<a class="ct-node-link home-vertical-primary-link" href="{{ 'evidence-standards-for-ufo-reports/' | relative_url }}" title="Evidence Standards for UFO Reports | Blue Book Guide">
 <div class="ct-node-thumb">
 <img src="{{ 'assets/images/Project_Blue_Book_82168e_ufo_evidence_standards_de6b21-Illustration-1-dark.svg' | relative_url }}" alt="" loading="lazy" decoding="async" fetchpriority="low">
 </div>
@@ -476,7 +476,7 @@ social_card_layout: image
 </span>
 </a>
 <div class="home-vertical-card-actions">
-<a class="topic-card-link home-vertical-read-more" href="{{ 'evidence-standards-for-ufo-reports/' | relative_url }}" title="Evidence Standards for UFO Reports | Project Blue Book Archive Guide" aria-label="Browse the topic hub for Evidence standards">Browse the topic hub for Evidence standards</a>
+<a class="topic-card-link home-vertical-read-more" href="{{ 'evidence-standards-for-ufo-reports/' | relative_url }}" title="Evidence Standards for UFO Reports | Blue Book Guide" aria-label="Browse the topic hub for Evidence standards">Browse the topic hub for Evidence standards</a>
 </div>
 </div>
 </div>
@@ -485,7 +485,7 @@ social_card_layout: image
 <div class="home-vertical-node-row">
 <span class="home-vertical-toggle-spacer" aria-hidden="true"></span>
 <div class="home-vertical-card home-vertical-bubble ct-node ct-node-xl" data-depth="2" data-level="2" data-node-id="node-project-blue-book-82168e-project-blue-book-faq-2d2d70" data-node-kind="branch" data-semantic-level="l1">
-<a class="ct-node-link home-vertical-primary-link" href="{{ 'frequently-asked-questions-about-project/' | relative_url }}" title="Frequently Asked Questions About Project Blue Book | Project Blue Book Archive Guide">
+<a class="ct-node-link home-vertical-primary-link" href="{{ 'frequently-asked-questions-about-project/' | relative_url }}" title="Frequently Asked Questions About Project Blue Book | Blue Book Guide">
 <div class="ct-node-thumb">
 <img src="{{ 'assets/images/Project_Blue_Book_82168e_project_blue_book_faq_2d2d70-Illustration-1-dark.svg' | relative_url }}" alt="" loading="lazy" decoding="async" fetchpriority="low">
 </div>
@@ -495,7 +495,7 @@ social_card_layout: image
 </span>
 </a>
 <div class="home-vertical-card-actions">
-<a class="topic-card-link home-vertical-read-more" href="{{ 'frequently-asked-questions-about-project/' | relative_url }}" title="Frequently Asked Questions About Project Blue Book | Project Blue Book Archive Guide" aria-label="Browse the topic hub for Frequently Asked Questions About Project Blue Book">Browse the topic hub for Frequently Asked…</a>
+<a class="topic-card-link home-vertical-read-more" href="{{ 'frequently-asked-questions-about-project/' | relative_url }}" title="Frequently Asked Questions About Project Blue Book | Blue Book Guide" aria-label="Browse the topic hub for Frequently Asked Questions About Project Blue Book">Browse the topic hub for Frequently Asked…</a>
 </div>
 </div>
 </div>
@@ -504,7 +504,7 @@ social_card_layout: image
 <div class="home-vertical-node-row">
 <span class="home-vertical-toggle-spacer" aria-hidden="true"></span>
 <div class="home-vertical-card home-vertical-bubble ct-node ct-node-xl" data-depth="2" data-level="2" data-node-id="node-project-blue-book-82168e-project-blue-book-glossary-476f0e" data-node-kind="branch" data-semantic-level="l1">
-<a class="ct-node-link home-vertical-primary-link" href="{{ 'glossary-of-project-blue-book-terms/' | relative_url }}" title="Glossary of Project Blue Book Terms | Project Blue Book Archive Guide">
+<a class="ct-node-link home-vertical-primary-link" href="{{ 'glossary-of-project-blue-book-terms/' | relative_url }}" title="Glossary of Project Blue Book Terms | Blue Book Guide">
 <div class="ct-node-thumb">
 <img src="{{ 'assets/images/Project_Blue_Book_82168e_project_blue_book_glossary_476f0e-Illustration-1-dark.svg' | relative_url }}" alt="" loading="lazy" decoding="async" fetchpriority="low">
 </div>
@@ -515,7 +515,7 @@ social_card_layout: image
 </span>
 </a>
 <div class="home-vertical-card-actions">
-<a class="topic-card-link home-vertical-read-more" href="{{ 'glossary-of-project-blue-book-terms/' | relative_url }}" title="Glossary of Project Blue Book Terms | Project Blue Book Archive Guide" aria-label="Browse the topic hub for Glossary">Browse the topic hub for Glossary</a>
+<a class="topic-card-link home-vertical-read-more" href="{{ 'glossary-of-project-blue-book-terms/' | relative_url }}" title="Glossary of Project Blue Book Terms | Blue Book Guide" aria-label="Browse the topic hub for Glossary">Browse the topic hub for Glossary</a>
 </div>
 </div>
 </div>
@@ -524,7 +524,7 @@ social_card_layout: image
 <div class="home-vertical-node-row">
 <span class="home-vertical-toggle-spacer" aria-hidden="true"></span>
 <div class="home-vertical-card home-vertical-bubble ct-node ct-node-xl" data-depth="2" data-level="2" data-node-id="node-project-blue-book-82168e-how-to-read-afu-archive-c47af5" data-node-kind="branch" data-semantic-level="l1">
-<a class="ct-node-link home-vertical-primary-link" href="{{ 'how-to-read-the-afu-archive/' | relative_url }}" title="How to Read the AFU Specialist Archive | Project Blue Book Archive Guide">
+<a class="ct-node-link home-vertical-primary-link" href="{{ 'how-to-read-the-afu-archive/' | relative_url }}" title="How to Read the AFU Specialist Archive | Blue Book Guide">
 <div class="ct-node-thumb">
 <img src="{{ 'assets/images/Project_Blue_Book_82168e_how_to_read_afu_archive_c47af5-Illustration-1-dark.svg' | relative_url }}" alt="" loading="lazy" decoding="async" fetchpriority="low">
 </div>
@@ -535,7 +535,7 @@ social_card_layout: image
 </span>
 </a>
 <div class="home-vertical-card-actions">
-<a class="topic-card-link home-vertical-read-more" href="{{ 'how-to-read-the-afu-archive/' | relative_url }}" title="How to Read the AFU Specialist Archive | Project Blue Book Archive Guide" aria-label="Browse the topic hub for How to read the AFU archive">Browse the topic hub for How to read the AFU…</a>
+<a class="topic-card-link home-vertical-read-more" href="{{ 'how-to-read-the-afu-archive/' | relative_url }}" title="How to Read the AFU Specialist Archive | Blue Book Guide" aria-label="Browse the topic hub for How to read the AFU archive">Browse the topic hub for How to read the AFU…</a>
 </div>
 </div>
 </div>
@@ -544,7 +544,7 @@ social_card_layout: image
 <div class="home-vertical-node-row">
 <span class="home-vertical-toggle-spacer" aria-hidden="true"></span>
 <div class="home-vertical-card home-vertical-bubble ct-node ct-node-xl" data-depth="2" data-level="2" data-node-id="node-project-blue-book-82168e-key-project-blue-book-cases-a1e761" data-node-kind="branch" data-semantic-level="l1">
-<a class="ct-node-link home-vertical-primary-link" href="{{ 'key-cases-mantell-washington-1952/' | relative_url }}" title="Key Cases: Mantell, Washington 1952, Levelland, Socorro and Michigan | Project Blue Book Archive Guide">
+<a class="ct-node-link home-vertical-primary-link" href="{{ 'key-cases-mantell-washington-1952/' | relative_url }}" title="Key Cases: Mantell, Washington 1952, Levelland, Socorro and Michigan | Blue Book Guide">
 <div class="ct-node-thumb">
 <img src="{{ 'assets/images/Project_Blue_Book_82168e_key_project_blue_book_cases_a1e761-Illustration-1-dark.svg' | relative_url }}" alt="" loading="lazy" decoding="async" fetchpriority="low">
 </div>
@@ -555,7 +555,7 @@ social_card_layout: image
 </span>
 </a>
 <div class="home-vertical-card-actions">
-<a class="topic-card-link home-vertical-read-more" href="{{ 'key-cases-mantell-washington-1952/' | relative_url }}" title="Key Cases: Mantell, Washington 1952, Levelland, Socorro and Michigan | Project Blue Book Archive Guide" aria-label="Browse the topic hub for Key cases">Browse the topic hub for Key cases</a>
+<a class="topic-card-link home-vertical-read-more" href="{{ 'key-cases-mantell-washington-1952/' | relative_url }}" title="Key Cases: Mantell, Washington 1952, Levelland, Socorro and Michigan | Blue Book Guide" aria-label="Browse the topic hub for Key cases">Browse the topic hub for Key cases</a>
 </div>
 </div>
 </div>
@@ -564,7 +564,7 @@ social_card_layout: image
 <div class="home-vertical-node-row">
 <span class="home-vertical-toggle-spacer" aria-hidden="true"></span>
 <div class="home-vertical-card home-vertical-bubble ct-node ct-node-xl" data-depth="2" data-level="2" data-node-id="node-project-blue-book-82168e-nicap-civilian-critique-23433f" data-node-kind="branch" data-semantic-level="l1">
-<a class="ct-node-link home-vertical-primary-link" href="{{ 'nicap-and-the-civilian-critique/' | relative_url }}" title="NICAP and the Civilian Critique of Project Blue Book | Project Blue Book Archive Guide">
+<a class="ct-node-link home-vertical-primary-link" href="{{ 'nicap-and-the-civilian-critique/' | relative_url }}" title="NICAP and the Civilian Critique of Project Blue Book | Blue Book Guide">
 <div class="ct-node-thumb">
 <img src="{{ 'assets/images/Project_Blue_Book_82168e_nicap_civilian_critique_23433f-Illustration-1-dark.svg' | relative_url }}" alt="" loading="lazy" decoding="async" fetchpriority="low">
 </div>
@@ -575,7 +575,7 @@ social_card_layout: image
 </span>
 </a>
 <div class="home-vertical-card-actions">
-<a class="topic-card-link home-vertical-read-more" href="{{ 'nicap-and-the-civilian-critique/' | relative_url }}" title="NICAP and the Civilian Critique of Project Blue Book | Project Blue Book Archive Guide" aria-label="Browse the topic hub for NICAP and the civilian critique">Browse the topic hub for NICAP…</a>
+<a class="topic-card-link home-vertical-read-more" href="{{ 'nicap-and-the-civilian-critique/' | relative_url }}" title="NICAP and the Civilian Critique of Project Blue Book | Blue Book Guide" aria-label="Browse the topic hub for NICAP and the civilian critique">Browse the topic hub for NICAP…</a>
 </div>
 </div>
 </div>
@@ -584,7 +584,7 @@ social_card_layout: image
 <div class="home-vertical-node-row">
 <span class="home-vertical-toggle-spacer" aria-hidden="true"></span>
 <div class="home-vertical-card home-vertical-bubble ct-node ct-node-xl" data-depth="2" data-level="2" data-node-id="node-project-blue-book-82168e-ruppelt-hynek-blue-book-officers-dfd9bd" data-node-kind="branch" data-semantic-level="l1">
-<a class="ct-node-link home-vertical-primary-link" href="{{ 'ruppelt-hynek-and-the-officers/' | relative_url }}" title="Edward J. Ruppelt, J. Allen Hynek and the Blue Book Officers | Project Blue Book Archive Guide">
+<a class="ct-node-link home-vertical-primary-link" href="{{ 'ruppelt-hynek-and-the-officers/' | relative_url }}" title="Edward J. Ruppelt, J. Allen Hynek and the Blue Book Officers | Blue Book Guide">
 <div class="ct-node-thumb">
 <img src="{{ 'assets/images/Project_Blue_Book_82168e_ruppelt_hynek_blue_book_officers_dfd9bd-Illustration-1-dark.svg' | relative_url }}" alt="" loading="lazy" decoding="async" fetchpriority="low">
 </div>
@@ -595,7 +595,7 @@ social_card_layout: image
 </span>
 </a>
 <div class="home-vertical-card-actions">
-<a class="topic-card-link home-vertical-read-more" href="{{ 'ruppelt-hynek-and-the-officers/' | relative_url }}" title="Edward J. Ruppelt, J. Allen Hynek and the Blue Book Officers | Project Blue Book Archive Guide" aria-label="Browse the topic hub for Ruppelt, Hynek and the officers">Browse the topic hub for Ruppelt, Hynek…</a>
+<a class="topic-card-link home-vertical-read-more" href="{{ 'ruppelt-hynek-and-the-officers/' | relative_url }}" title="Edward J. Ruppelt, J. Allen Hynek and the Blue Book Officers | Blue Book Guide" aria-label="Browse the topic hub for Ruppelt, Hynek and the officers">Browse the topic hub for Ruppelt, Hynek…</a>
 </div>
 </div>
 </div>
@@ -604,7 +604,7 @@ social_card_layout: image
 <div class="home-vertical-node-row">
 <span class="home-vertical-toggle-spacer" aria-hidden="true"></span>
 <div class="home-vertical-card home-vertical-bubble ct-node ct-node-xl" data-depth="2" data-level="2" data-node-id="node-project-blue-book-82168e-project-sign-grudge-blue-book-comp-270067" data-node-kind="branch" data-semantic-level="l1">
-<a class="ct-node-link home-vertical-primary-link" href="{{ 'sign-grudge-and-blue-book/' | relative_url }}" title="Project Sign, Project Grudge and Project Blue Book Compared | Project Blue Book Archive Guide">
+<a class="ct-node-link home-vertical-primary-link" href="{{ 'sign-grudge-and-blue-book/' | relative_url }}" title="Project Sign, Project Grudge and Project Blue Book Compared | Blue Book Guide">
 <div class="ct-node-thumb">
 <img src="{{ 'assets/images/Project_Blue_Book_82168e_project_sign_grudge_blue_book_comp_270067-Illustration-1-dark.svg' | relative_url }}" alt="" loading="lazy" decoding="async" fetchpriority="low">
 </div>
@@ -615,7 +615,7 @@ social_card_layout: image
 </span>
 </a>
 <div class="home-vertical-card-actions">
-<a class="topic-card-link home-vertical-read-more" href="{{ 'sign-grudge-and-blue-book/' | relative_url }}" title="Project Sign, Project Grudge and Project Blue Book Compared | Project Blue Book Archive Guide" aria-label="Browse the topic hub for Sign, Grudge and Blue Book">Browse the topic hub for Sign, Grudge and Blue…</a>
+<a class="topic-card-link home-vertical-read-more" href="{{ 'sign-grudge-and-blue-book/' | relative_url }}" title="Project Sign, Project Grudge and Project Blue Book Compared | Blue Book Guide" aria-label="Browse the topic hub for Sign, Grudge and Blue Book">Browse the topic hub for Sign, Grudge and Blue…</a>
 </div>
 </div>
 </div>
@@ -624,7 +624,7 @@ social_card_layout: image
 <div class="home-vertical-node-row">
 <span class="home-vertical-toggle-spacer" aria-hidden="true"></span>
 <div class="home-vertical-card home-vertical-bubble ct-node ct-node-xl" data-depth="2" data-level="2" data-node-id="node-project-blue-book-82168e-project-blue-book-sources-6a8a7a" data-node-kind="branch" data-semantic-level="l1">
-<a class="ct-node-link home-vertical-primary-link" href="{{ 'sources-and-further-reading/' | relative_url }}" title="Sources and Further Reading | Project Blue Book Archive Guide">
+<a class="ct-node-link home-vertical-primary-link" href="{{ 'sources-and-further-reading/' | relative_url }}" title="Sources and Further Reading | Blue Book Guide">
 <div class="ct-node-thumb">
 <img src="{{ 'assets/images/Project_Blue_Book_82168e_project_blue_book_sources_6a8a7a-Illustration-1-dark.svg' | relative_url }}" alt="" loading="lazy" decoding="async" fetchpriority="low">
 </div>
@@ -635,7 +635,7 @@ social_card_layout: image
 </span>
 </a>
 <div class="home-vertical-card-actions">
-<a class="topic-card-link home-vertical-read-more" href="{{ 'sources-and-further-reading/' | relative_url }}" title="Sources and Further Reading | Project Blue Book Archive Guide" aria-label="Browse the topic hub for Sources">Browse the topic hub for Sources</a>
+<a class="topic-card-link home-vertical-read-more" href="{{ 'sources-and-further-reading/' | relative_url }}" title="Sources and Further Reading | Blue Book Guide" aria-label="Browse the topic hub for Sources">Browse the topic hub for Sources</a>
 </div>
 </div>
 </div>
@@ -644,7 +644,7 @@ social_card_layout: image
 <div class="home-vertical-node-row">
 <span class="home-vertical-toggle-spacer" aria-hidden="true"></span>
 <div class="home-vertical-card home-vertical-bubble ct-node ct-node-xl" data-depth="2" data-level="2" data-node-id="node-project-blue-book-82168e-project-blue-book-timeline-52b114" data-node-kind="branch" data-semantic-level="l1">
-<a class="ct-node-link home-vertical-primary-link" href="{{ 'timeline-of-project-blue-book-19471969/' | relative_url }}" title="Timeline of Project Blue Book, 1947–1969 | Project Blue Book Archive Guide">
+<a class="ct-node-link home-vertical-primary-link" href="{{ 'timeline-of-project-blue-book-19471969/' | relative_url }}" title="Timeline of Project Blue Book, 1947–1969 | Blue Book Guide">
 <div class="ct-node-thumb">
 <img src="{{ 'assets/images/Project_Blue_Book_82168e_project_blue_book_timeline_52b114-Illustration-1-dark.svg' | relative_url }}" alt="" loading="lazy" decoding="async" fetchpriority="low">
 </div>
@@ -655,7 +655,7 @@ social_card_layout: image
 </span>
 </a>
 <div class="home-vertical-card-actions">
-<a class="topic-card-link home-vertical-read-more" href="{{ 'timeline-of-project-blue-book-19471969/' | relative_url }}" title="Timeline of Project Blue Book, 1947–1969 | Project Blue Book Archive Guide" aria-label="Browse the topic hub for Timeline 1947–1969">Browse the topic hub for Timeline 1947–1969</a>
+<a class="topic-card-link home-vertical-read-more" href="{{ 'timeline-of-project-blue-book-19471969/' | relative_url }}" title="Timeline of Project Blue Book, 1947–1969 | Blue Book Guide" aria-label="Browse the topic hub for Timeline 1947–1969">Browse the topic hub for Timeline 1947–1969</a>
 </div>
 </div>
 </div>
@@ -664,7 +664,7 @@ social_card_layout: image
 <div class="home-vertical-node-row">
 <span class="home-vertical-toggle-spacer" aria-hidden="true"></span>
 <div class="home-vertical-card home-vertical-bubble ct-node ct-node-xl" data-depth="2" data-level="2" data-node-id="node-project-blue-book-82168e-what-was-project-blue-book-6694ce" data-node-kind="branch" data-semantic-level="l1">
-<a class="ct-node-link home-vertical-primary-link" href="{{ 'what-was-project-blue-book/' | relative_url }}" title="What Was Project Blue Book? | Project Blue Book Archive Guide">
+<a class="ct-node-link home-vertical-primary-link" href="{{ 'what-was-project-blue-book/' | relative_url }}" title="What Was Project Blue Book? | Blue Book Guide">
 <div class="ct-node-thumb">
 <img src="{{ 'assets/images/Project_Blue_Book_82168e_what_was_project_blue_book_6694ce-Illustration-1-dark.svg' | relative_url }}" alt="" loading="lazy" decoding="async" fetchpriority="low">
 </div>
@@ -675,7 +675,7 @@ social_card_layout: image
 </span>
 </a>
 <div class="home-vertical-card-actions">
-<a class="topic-card-link home-vertical-read-more" href="{{ 'what-was-project-blue-book/' | relative_url }}" title="What Was Project Blue Book? | Project Blue Book Archive Guide" aria-label="Browse the topic hub for What was Blue Book">Browse the topic hub for What was Blue Book</a>
+<a class="topic-card-link home-vertical-read-more" href="{{ 'what-was-project-blue-book/' | relative_url }}" title="What Was Project Blue Book? | Blue Book Guide" aria-label="Browse the topic hub for What was Blue Book">Browse the topic hub for What was Blue Book</a>
 </div>
 </div>
 </div>
@@ -683,7 +683,7 @@ social_card_layout: image
 </div>
 </div>
 </div>
-<script type="application/json" data-home-vertical-data>{"mode": "cluster-diagram", "nodes": [{"id": "node-project-blue-book-82168e", "kind": "root", "depth": 0, "level": 1, "basename": "Project_Blue_Book_82168e", "label": "Project Blue Book Archive Guide", "display_label": "Project Blue Book Archive Guide", "full_label": "Project Blue Book Archive Guide", "catchy_title": "Project Blue Book: The U.S. Air Force's UFO Investigation, 1952–1969", "url": "{{ 'project-blue-book-the-us-air-forces-ufo/' | relative_url }}", "parent_id": "", "count": 13, "semantic_level": "root", "child_total": 12, "level_label": "Overview", "summary": "Project Blue Book was the United States Air Force’s central office for receiving, checking and filing reports of unidentified flying objects between 1952 and 1969. It succeeded Projects Sign and Grudge and was closed after the University", "image": "{{ 'assets/images/Project_Blue_Book_82168e-Illustration-1-dark.svg' | relative_url }}", "cta_text": "Browse the topic hub for Project Blue Book…", "cta_aria": "Browse the topic hub for Project Blue Book Archive Guide"}, {"id": "node-project-blue-book-82168e-condon-report-end-of-blue-book-b3dbb3", "kind": "branch", "depth": 1, "level": 2, "basename": "Project_Blue_Book_82168e_condon_report_end_of_blue_book_b3dbb3", "label": "Condon Report and closure", "display_label": "Condon Report and closure", "full_label": "The Condon Report and the Closing of Project Blue Book | Project Blue Book Archive Guide", "catchy_title": "The Condon Report and the Closing of Project Blue Book", "url": "{{ 'condon-report-and-closure/' | relative_url }}", "parent_id": "node-project-blue-book-82168e", "count": 1, "semantic_level": "l1", "child_total": 0, "level_label": "Topic", "slot_index": 0, "summary": "Explain the University of Colorado UFO Project (1966–1968), led by physicist Edward U.", "image": "{{ 'assets/images/Project_Blue_Book_82168e_condon_report_end_of_blue_book_b3dbb3-Illustration-1-dark.svg' | relative_url }}", "cta_text": "Browse the topic hub for Condon Report…", "cta_aria": "Browse the topic hub for Condon Report and closure"}, {"id": "node-project-blue-book-82168e-ufo-evidence-standards-de6b21", "kind": "branch", "depth": 1, "level": 2, "basename": "Project_Blue_Book_82168e_ufo_evidence_standards_de6b21", "label": "Evidence standards", "display_label": "Evidence standards", "full_label": "Evidence Standards for UFO Reports | Project Blue Book Archive Guide", "catchy_title": "Evidence Standards for UFO Reports", "url": "{{ 'evidence-standards-for-ufo-reports/' | relative_url }}", "parent_id": "node-project-blue-book-82168e", "count": 1, "semantic_level": "l1", "child_total": 0, "level_label": "Topic", "slot_index": 1, "summary": "Set out the evidential standards that should be applied to UFO reports and assess where Project Blue Book met or fell short of them: witness...", "image": "{{ 'assets/images/Project_Blue_Book_82168e_ufo_evidence_standards_de6b21-Illustration-1-dark.svg' | relative_url }}", "cta_text": "Browse the topic hub for Evidence standards"}, {"id": "node-project-blue-book-82168e-project-blue-book-faq-2d2d70", "kind": "branch", "depth": 1, "level": 2, "basename": "Project_Blue_Book_82168e_project_blue_book_faq_2d2d70", "label": "Frequently Asked Questions About Project Blue Book", "display_label": "Frequently Asked Questions About Project Blue Book", "full_label": "Frequently Asked Questions About Project Blue Book | Project Blue Book Archive Guide", "catchy_title": "Frequently Asked Questions About Project Blue Book", "url": "{{ 'frequently-asked-questions-about-project/' | relative_url }}", "parent_id": "node-project-blue-book-82168e", "count": 1, "semantic_level": "l1", "child_total": 0, "level_label": "Topic", "slot_index": 2, "summary": "Answer the questions readers ask most about Project Blue Book: Was it a cover-up? What did the 701 unidentified cases mean? Did Blue Book...", "image": "{{ 'assets/images/Project_Blue_Book_82168e_project_blue_book_faq_2d2d70-Illustration-1-dark.svg' | relative_url }}", "cta_text": "Browse the topic hub for Frequently Asked…", "cta_aria": "Browse the topic hub for Frequently Asked Questions About Project Blue Book"}, {"id": "node-project-blue-book-82168e-project-blue-book-glossary-476f0e", "kind": "branch", "depth": 1, "level": 2, "basename": "Project_Blue_Book_82168e_project_blue_book_glossary_476f0e", "label": "Glossary", "display_label": "Glossary", "full_label": "Glossary of Project Blue Book Terms | Project Blue Book Archive Guide", "catchy_title": "Glossary of Project Blue Book Terms", "url": "{{ 'glossary-of-project-blue-book-terms/' | relative_url }}", "parent_id": "node-project-blue-book-82168e", "count": 1, "semantic_level": "l1", "child_total": 0, "level_label": "Topic", "slot_index": 3, "summary": "Define at least 15 key terms and acronyms a reader needs for Project Blue Book: Project Sign, Project Grudge, Project Blue Book, ATIC,...", "image": "{{ 'assets/images/Project_Blue_Book_82168e_project_blue_book_glossary_476f0e-Illustration-1-dark.svg' | relative_url }}", "cta_text": "Browse the topic hub for Glossary"}, {"id": "node-project-blue-book-82168e-how-to-read-afu-archive-c47af5", "kind": "branch", "depth": 1, "level": 2, "basename": "Project_Blue_Book_82168e_how_to_read_afu_archive_c47af5", "label": "How to read the AFU archive", "display_label": "How to read the AFU archive", "full_label": "How to Read the AFU Specialist Archive | Project Blue Book Archive Guide", "catchy_title": "How to Read the AFU Specialist Archive", "url": "{{ 'how-to-read-the-afu-archive/' | relative_url }}", "parent_id": "node-project-blue-book-82168e", "count": 1, "semantic_level": "l1", "child_total": 0, "level_label": "Topic", "slot_index": 4, "summary": "Read the Archives for the Unexplained (AFU) specialist collection as contemporary periodical evidence, not as a substitute for the official Blue...", "image": "{{ 'assets/images/Project_Blue_Book_82168e_how_to_read_afu_archive_c47af5-Illustration-1-dark.svg' | relative_url }}", "cta_text": "Browse the topic hub for How to read the AFU…", "cta_aria": "Browse the topic hub for How to read the AFU archive"}, {"id": "node-project-blue-book-82168e-key-project-blue-book-cases-a1e761", "kind": "branch", "depth": 1, "level": 2, "basename": "Project_Blue_Book_82168e_key_project_blue_book_cases_a1e761", "label": "Key cases", "display_label": "Key cases", "full_label": "Key Cases: Mantell, Washington 1952, Levelland, Socorro and Michigan | Project Blue Book Archive Guide", "catchy_title": "Key Cases: Mantell, Washington 1952, Levelland, Socorro and Michigan", "url": "{{ 'key-cases-mantell-washington-1952/' | relative_url }}", "parent_id": "node-project-blue-book-82168e", "count": 1, "semantic_level": "l1", "child_total": 0, "level_label": "Topic", "slot_index": 5, "summary": "Examine the cases that defined Project Blue Book and its predecessors: the 1948 Mantell incident (Captain Thomas F. Mantell Jr.), the 1952...", "image": "{{ 'assets/images/Project_Blue_Book_82168e_key_project_blue_book_cases_a1e761-Illustration-1-dark.svg' | relative_url }}", "cta_text": "Browse the topic hub for Key cases"}, {"id": "node-project-blue-book-82168e-nicap-civilian-critique-23433f", "kind": "branch", "depth": 1, "level": 2, "basename": "Project_Blue_Book_82168e_nicap_civilian_critique_23433f", "label": "NICAP and the civilian critique", "display_label": "NICAP and the civilian critique", "full_label": "NICAP and the Civilian Critique of Project Blue Book | Project Blue Book Archive Guide", "catchy_title": "NICAP and the Civilian Critique of Project Blue Book", "url": "{{ 'nicap-and-the-civilian-critique/' | relative_url }}", "parent_id": "node-project-blue-book-82168e", "count": 1, "semantic_level": "l1", "child_total": 0, "level_label": "Topic", "slot_index": 6, "summary": "Explain how civilian research groups, especially the National Investigations Committee on Aerial Phenomena (NICAP) and its director Donald Keyhoe,...", "image": "{{ 'assets/images/Project_Blue_Book_82168e_nicap_civilian_critique_23433f-Illustration-1-dark.svg' | relative_url }}", "cta_text": "Browse the topic hub for NICAP…", "cta_aria": "Browse the topic hub for NICAP and the civilian critique"}, {"id": "node-project-blue-book-82168e-ruppelt-hynek-blue-book-officers-dfd9bd", "kind": "branch", "depth": 1, "level": 2, "basename": "Project_Blue_Book_82168e_ruppelt_hynek_blue_book_officers_dfd9bd", "label": "Ruppelt, Hynek and the officers", "display_label": "Ruppelt, Hynek and the officers", "full_label": "Edward J. Ruppelt, J. Allen Hynek and the Blue Book Officers | Project Blue Book Archive Guide", "catchy_title": "Edward J. Ruppelt, J. Allen Hynek and the Blue Book Officers", "url": "{{ 'ruppelt-hynek-and-the-officers/' | relative_url }}", "parent_id": "node-project-blue-book-82168e", "count": 1, "semantic_level": "l1", "child_total": 0, "level_label": "Topic", "slot_index": 7, "summary": "Profile the people who ran and advised Project Blue Book: Edward J.", "image": "{{ 'assets/images/Project_Blue_Book_82168e_ruppelt_hynek_blue_book_officers_dfd9bd-Illustration-1-dark.svg' | relative_url }}", "cta_text": "Browse the topic hub for Ruppelt, Hynek…", "cta_aria": "Browse the topic hub for Ruppelt, Hynek and the officers"}, {"id": "node-project-blue-book-82168e-project-sign-grudge-blue-book-comp-270067", "kind": "branch", "depth": 1, "level": 2, "basename": "Project_Blue_Book_82168e_project_sign_grudge_blue_book_comp_270067", "label": "Sign, Grudge and Blue Book", "display_label": "Sign, Grudge and Blue Book", "full_label": "Project Sign, Project Grudge and Project Blue Book Compared | Project Blue Book Archive Guide", "catchy_title": "Project Sign, Project Grudge and Project Blue Book Compared", "url": "{{ 'sign-grudge-and-blue-book/' | relative_url }}", "parent_id": "node-project-blue-book-82168e", "count": 1, "semantic_level": "l1", "child_total": 0, "level_label": "Topic", "slot_index": 8, "summary": "Compare the Air Force's three successive UFO projects — Project Sign (1948), Project Grudge (1949) and Project Blue Book (1952–1969) — on mandate,...", "image": "{{ 'assets/images/Project_Blue_Book_82168e_project_sign_grudge_blue_book_comp_270067-Illustration-1-dark.svg' | relative_url }}", "cta_text": "Browse the topic hub for Sign, Grudge and Blue…", "cta_aria": "Browse the topic hub for Sign, Grudge and Blue Book"}, {"id": "node-project-blue-book-82168e-project-blue-book-sources-6a8a7a", "kind": "branch", "depth": 1, "level": 2, "basename": "Project_Blue_Book_82168e_project_blue_book_sources_6a8a7a", "label": "Sources", "display_label": "Sources", "full_label": "Sources and Further Reading | Project Blue Book Archive Guide", "catchy_title": "Sources and Further Reading", "url": "{{ 'sources-and-further-reading/' | relative_url }}", "parent_id": "node-project-blue-book-82168e", "count": 1, "semantic_level": "l1", "child_total": 0, "level_label": "Topic", "slot_index": 9, "summary": "A source register for the site: the AFU archive series used (Saucer News, UFO Newsclipping Service, APRO Bulletin, CRIFO Orbit, CSI New York, Data...", "image": "{{ 'assets/images/Project_Blue_Book_82168e_project_blue_book_sources_6a8a7a-Illustration-1-dark.svg' | relative_url }}", "cta_text": "Browse the topic hub for Sources"}, {"id": "node-project-blue-book-82168e-project-blue-book-timeline-52b114", "kind": "branch", "depth": 1, "level": 2, "basename": "Project_Blue_Book_82168e_project_blue_book_timeline_52b114", "label": "Timeline 1947–1969", "display_label": "Timeline 1947–1969", "full_label": "Timeline of Project Blue Book, 1947–1969 | Project Blue Book Archive Guide", "catchy_title": "Timeline of Project Blue Book, 1947–1969", "url": "{{ 'timeline-of-project-blue-book-19471969/' | relative_url }}", "parent_id": "node-project-blue-book-82168e", "count": 1, "semantic_level": "l1", "child_total": 0, "level_label": "Topic", "slot_index": 10, "summary": "A dated chronology of the key events in the U.S.", "image": "{{ 'assets/images/Project_Blue_Book_82168e_project_blue_book_timeline_52b114-Illustration-1-dark.svg' | relative_url }}", "cta_text": "Browse the topic hub for Timeline 1947–1969"}, {"id": "node-project-blue-book-82168e-what-was-project-blue-book-6694ce", "kind": "branch", "depth": 1, "level": 2, "basename": "Project_Blue_Book_82168e_what_was_project_blue_book_6694ce", "label": "What was Blue Book?", "display_label": "What was Blue Book?", "full_label": "What Was Project Blue Book? | Project Blue Book Archive Guide", "catchy_title": "What Was Project Blue Book?", "url": "{{ 'what-was-project-blue-book/' | relative_url }}", "parent_id": "node-project-blue-book-82168e", "count": 1, "semantic_level": "l1", "child_total": 0, "level_label": "Topic", "slot_index": 11, "summary": "Explain what Project Blue Book was: the U.S. Air Force's official UFO investigation from 1952 to 1969, its origins in Project Sign (1948)...", "image": "{{ 'assets/images/Project_Blue_Book_82168e_what_was_project_blue_book_6694ce-Illustration-1-dark.svg' | relative_url }}", "cta_text": "Browse the topic hub for What was Blue Book"}]}</script>
+<script type="application/json" data-home-vertical-data>{"mode": "cluster-diagram", "nodes": [{"id": "node-project-blue-book-82168e", "kind": "root", "depth": 0, "level": 1, "basename": "Project_Blue_Book_82168e", "label": "Blue Book Guide", "display_label": "Blue Book Guide", "full_label": "Blue Book Guide", "catchy_title": "Project Blue Book: The U.S. Air Force's UFO Investigation, 1952–1969", "url": "{{ 'project-blue-book-the-us-air-forces-ufo/' | relative_url }}", "parent_id": "", "count": 13, "semantic_level": "root", "child_total": 12, "level_label": "Overview", "summary": "Project Blue Book was the United States Air Force’s central office for receiving, checking and filing reports of unidentified flying objects between 1952 and 1969. It succeeded Projects Sign and Grudge and was closed after the University", "image": "{{ 'assets/images/Project_Blue_Book_82168e-Illustration-1-dark.svg' | relative_url }}", "cta_text": "Browse the topic hub for Blue Book Guide"}, {"id": "node-project-blue-book-82168e-condon-report-end-of-blue-book-b3dbb3", "kind": "branch", "depth": 1, "level": 2, "basename": "Project_Blue_Book_82168e_condon_report_end_of_blue_book_b3dbb3", "label": "Condon Report and closure", "display_label": "Condon Report and closure", "full_label": "The Condon Report and the Closing of Project Blue Book | Blue Book Guide", "catchy_title": "The Condon Report and the Closing of Project Blue Book", "url": "{{ 'condon-report-and-closure/' | relative_url }}", "parent_id": "node-project-blue-book-82168e", "count": 1, "semantic_level": "l1", "child_total": 0, "level_label": "Topic", "slot_index": 0, "summary": "Explain the University of Colorado UFO Project (1966–1968), led by physicist Edward U.", "image": "{{ 'assets/images/Project_Blue_Book_82168e_condon_report_end_of_blue_book_b3dbb3-Illustration-1-dark.svg' | relative_url }}", "cta_text": "Browse the topic hub for Condon Report…", "cta_aria": "Browse the topic hub for Condon Report and closure"}, {"id": "node-project-blue-book-82168e-ufo-evidence-standards-de6b21", "kind": "branch", "depth": 1, "level": 2, "basename": "Project_Blue_Book_82168e_ufo_evidence_standards_de6b21", "label": "Evidence standards", "display_label": "Evidence standards", "full_label": "Evidence Standards for UFO Reports | Blue Book Guide", "catchy_title": "Evidence Standards for UFO Reports", "url": "{{ 'evidence-standards-for-ufo-reports/' | relative_url }}", "parent_id": "node-project-blue-book-82168e", "count": 1, "semantic_level": "l1", "child_total": 0, "level_label": "Topic", "slot_index": 1, "summary": "Set out the evidential standards that should be applied to UFO reports and assess where Project Blue Book met or fell short of them: witness...", "image": "{{ 'assets/images/Project_Blue_Book_82168e_ufo_evidence_standards_de6b21-Illustration-1-dark.svg' | relative_url }}", "cta_text": "Browse the topic hub for Evidence standards"}, {"id": "node-project-blue-book-82168e-project-blue-book-faq-2d2d70", "kind": "branch", "depth": 1, "level": 2, "basename": "Project_Blue_Book_82168e_project_blue_book_faq_2d2d70", "label": "Frequently Asked Questions About Project Blue Book", "display_label": "Frequently Asked Questions About Project Blue Book", "full_label": "Frequently Asked Questions About Project Blue Book | Blue Book Guide", "catchy_title": "Frequently Asked Questions About Project Blue Book", "url": "{{ 'frequently-asked-questions-about-project/' | relative_url }}", "parent_id": "node-project-blue-book-82168e", "count": 1, "semantic_level": "l1", "child_total": 0, "level_label": "Topic", "slot_index": 2, "summary": "Answer the questions readers ask most about Project Blue Book: Was it a cover-up? What did the 701 unidentified cases mean? Did Blue Book...", "image": "{{ 'assets/images/Project_Blue_Book_82168e_project_blue_book_faq_2d2d70-Illustration-1-dark.svg' | relative_url }}", "cta_text": "Browse the topic hub for Frequently Asked…", "cta_aria": "Browse the topic hub for Frequently Asked Questions About Project Blue Book"}, {"id": "node-project-blue-book-82168e-project-blue-book-glossary-476f0e", "kind": "branch", "depth": 1, "level": 2, "basename": "Project_Blue_Book_82168e_project_blue_book_glossary_476f0e", "label": "Glossary", "display_label": "Glossary", "full_label": "Glossary of Project Blue Book Terms | Blue Book Guide", "catchy_title": "Glossary of Project Blue Book Terms", "url": "{{ 'glossary-of-project-blue-book-terms/' | relative_url }}", "parent_id": "node-project-blue-book-82168e", "count": 1, "semantic_level": "l1", "child_total": 0, "level_label": "Topic", "slot_index": 3, "summary": "Define at least 15 key terms and acronyms a reader needs for Project Blue Book: Project Sign, Project Grudge, Project Blue Book, ATIC,...", "image": "{{ 'assets/images/Project_Blue_Book_82168e_project_blue_book_glossary_476f0e-Illustration-1-dark.svg' | relative_url }}", "cta_text": "Browse the topic hub for Glossary"}, {"id": "node-project-blue-book-82168e-how-to-read-afu-archive-c47af5", "kind": "branch", "depth": 1, "level": 2, "basename": "Project_Blue_Book_82168e_how_to_read_afu_archive_c47af5", "label": "How to read the AFU archive", "display_label": "How to read the AFU archive", "full_label": "How to Read the AFU Specialist Archive | Blue Book Guide", "catchy_title": "How to Read the AFU Specialist Archive", "url": "{{ 'how-to-read-the-afu-archive/' | relative_url }}", "parent_id": "node-project-blue-book-82168e", "count": 1, "semantic_level": "l1", "child_total": 0, "level_label": "Topic", "slot_index": 4, "summary": "Read the Archives for the Unexplained (AFU) specialist collection as contemporary periodical evidence, not as a substitute for the official Blue...", "image": "{{ 'assets/images/Project_Blue_Book_82168e_how_to_read_afu_archive_c47af5-Illustration-1-dark.svg' | relative_url }}", "cta_text": "Browse the topic hub for How to read the AFU…", "cta_aria": "Browse the topic hub for How to read the AFU archive"}, {"id": "node-project-blue-book-82168e-key-project-blue-book-cases-a1e761", "kind": "branch", "depth": 1, "level": 2, "basename": "Project_Blue_Book_82168e_key_project_blue_book_cases_a1e761", "label": "Key cases", "display_label": "Key cases", "full_label": "Key Cases: Mantell, Washington 1952, Levelland, Socorro and Michigan | Blue Book Guide", "catchy_title": "Key Cases: Mantell, Washington 1952, Levelland, Socorro and Michigan", "url": "{{ 'key-cases-mantell-washington-1952/' | relative_url }}", "parent_id": "node-project-blue-book-82168e", "count": 1, "semantic_level": "l1", "child_total": 0, "level_label": "Topic", "slot_index": 5, "summary": "Examine the cases that defined Project Blue Book and its predecessors: the 1948 Mantell incident (Captain Thomas F. Mantell Jr.), the 1952...", "image": "{{ 'assets/images/Project_Blue_Book_82168e_key_project_blue_book_cases_a1e761-Illustration-1-dark.svg' | relative_url }}", "cta_text": "Browse the topic hub for Key cases"}, {"id": "node-project-blue-book-82168e-nicap-civilian-critique-23433f", "kind": "branch", "depth": 1, "level": 2, "basename": "Project_Blue_Book_82168e_nicap_civilian_critique_23433f", "label": "NICAP and the civilian critique", "display_label": "NICAP and the civilian critique", "full_label": "NICAP and the Civilian Critique of Project Blue Book | Blue Book Guide", "catchy_title": "NICAP and the Civilian Critique of Project Blue Book", "url": "{{ 'nicap-and-the-civilian-critique/' | relative_url }}", "parent_id": "node-project-blue-book-82168e", "count": 1, "semantic_level": "l1", "child_total": 0, "level_label": "Topic", "slot_index": 6, "summary": "Explain how civilian research groups, especially the National Investigations Committee on Aerial Phenomena (NICAP) and its director Donald Keyhoe,...", "image": "{{ 'assets/images/Project_Blue_Book_82168e_nicap_civilian_critique_23433f-Illustration-1-dark.svg' | relative_url }}", "cta_text": "Browse the topic hub for NICAP…", "cta_aria": "Browse the topic hub for NICAP and the civilian critique"}, {"id": "node-project-blue-book-82168e-ruppelt-hynek-blue-book-officers-dfd9bd", "kind": "branch", "depth": 1, "level": 2, "basename": "Project_Blue_Book_82168e_ruppelt_hynek_blue_book_officers_dfd9bd", "label": "Ruppelt, Hynek and the officers", "display_label": "Ruppelt, Hynek and the officers", "full_label": "Edward J. Ruppelt, J. Allen Hynek and the Blue Book Officers | Blue Book Guide", "catchy_title": "Edward J. Ruppelt, J. Allen Hynek and the Blue Book Officers", "url": "{{ 'ruppelt-hynek-and-the-officers/' | relative_url }}", "parent_id": "node-project-blue-book-82168e", "count": 1, "semantic_level": "l1", "child_total": 0, "level_label": "Topic", "slot_index": 7, "summary": "Profile the people who ran and advised Project Blue Book: Edward J.", "image": "{{ 'assets/images/Project_Blue_Book_82168e_ruppelt_hynek_blue_book_officers_dfd9bd-Illustration-1-dark.svg' | relative_url }}", "cta_text": "Browse the topic hub for Ruppelt, Hynek…", "cta_aria": "Browse the topic hub for Ruppelt, Hynek and the officers"}, {"id": "node-project-blue-book-82168e-project-sign-grudge-blue-book-comp-270067", "kind": "branch", "depth": 1, "level": 2, "basename": "Project_Blue_Book_82168e_project_sign_grudge_blue_book_comp_270067", "label": "Sign, Grudge and Blue Book", "display_label": "Sign, Grudge and Blue Book", "full_label": "Project Sign, Project Grudge and Project Blue Book Compared | Blue Book Guide", "catchy_title": "Project Sign, Project Grudge and Project Blue Book Compared", "url": "{{ 'sign-grudge-and-blue-book/' | relative_url }}", "parent_id": "node-project-blue-book-82168e", "count": 1, "semantic_level": "l1", "child_total": 0, "level_label": "Topic", "slot_index": 8, "summary": "Compare the Air Force's three successive UFO projects — Project Sign (1948), Project Grudge (1949) and Project Blue Book (1952–1969) — on mandate,...", "image": "{{ 'assets/images/Project_Blue_Book_82168e_project_sign_grudge_blue_book_comp_270067-Illustration-1-dark.svg' | relative_url }}", "cta_text": "Browse the topic hub for Sign, Grudge and Blue…", "cta_aria": "Browse the topic hub for Sign, Grudge and Blue Book"}, {"id": "node-project-blue-book-82168e-project-blue-book-sources-6a8a7a", "kind": "branch", "depth": 1, "level": 2, "basename": "Project_Blue_Book_82168e_project_blue_book_sources_6a8a7a", "label": "Sources", "display_label": "Sources", "full_label": "Sources and Further Reading | Blue Book Guide", "catchy_title": "Sources and Further Reading", "url": "{{ 'sources-and-further-reading/' | relative_url }}", "parent_id": "node-project-blue-book-82168e", "count": 1, "semantic_level": "l1", "child_total": 0, "level_label": "Topic", "slot_index": 9, "summary": "A source register for the site: the AFU archive series used (Saucer News, UFO Newsclipping Service, APRO Bulletin, CRIFO Orbit, CSI New York, Data...", "image": "{{ 'assets/images/Project_Blue_Book_82168e_project_blue_book_sources_6a8a7a-Illustration-1-dark.svg' | relative_url }}", "cta_text": "Browse the topic hub for Sources"}, {"id": "node-project-blue-book-82168e-project-blue-book-timeline-52b114", "kind": "branch", "depth": 1, "level": 2, "basename": "Project_Blue_Book_82168e_project_blue_book_timeline_52b114", "label": "Timeline 1947–1969", "display_label": "Timeline 1947–1969", "full_label": "Timeline of Project Blue Book, 1947–1969 | Blue Book Guide", "catchy_title": "Timeline of Project Blue Book, 1947–1969", "url": "{{ 'timeline-of-project-blue-book-19471969/' | relative_url }}", "parent_id": "node-project-blue-book-82168e", "count": 1, "semantic_level": "l1", "child_total": 0, "level_label": "Topic", "slot_index": 10, "summary": "A dated chronology of the key events in the U.S.", "image": "{{ 'assets/images/Project_Blue_Book_82168e_project_blue_book_timeline_52b114-Illustration-1-dark.svg' | relative_url }}", "cta_text": "Browse the topic hub for Timeline 1947–1969"}, {"id": "node-project-blue-book-82168e-what-was-project-blue-book-6694ce", "kind": "branch", "depth": 1, "level": 2, "basename": "Project_Blue_Book_82168e_what_was_project_blue_book_6694ce", "label": "What was Blue Book?", "display_label": "What was Blue Book?", "full_label": "What Was Project Blue Book? | Blue Book Guide", "catchy_title": "What Was Project Blue Book?", "url": "{{ 'what-was-project-blue-book/' | relative_url }}", "parent_id": "node-project-blue-book-82168e", "count": 1, "semantic_level": "l1", "child_total": 0, "level_label": "Topic", "slot_index": 11, "summary": "Explain what Project Blue Book was: the U.S. Air Force's official UFO investigation from 1952 to 1969, its origins in Project Sign (1948)...", "image": "{{ 'assets/images/Project_Blue_Book_82168e_what_was_project_blue_book_6694ce-Illustration-1-dark.svg' | relative_url }}", "cta_text": "Browse the topic hub for What was Blue Book"}]}</script>
 </section>
 </section>
 <div class="home-adaptive-utility home-adaptive-utility--full">

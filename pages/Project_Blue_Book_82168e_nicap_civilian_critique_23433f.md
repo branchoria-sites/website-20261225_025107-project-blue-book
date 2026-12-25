@@ -31,7 +31,7 @@ sidebar_expanded_urls:
 - /project-blue-book-the-us-air-forces-ufo/
 nav_short_title: NICAP and the civilian critique
 title: NICAP and the Civilian Critique of Project Blue Book
-title_full: NICAP and the Civilian Critique of Project Blue Book | Project Blue Book Archive Guide
+title_full: NICAP and the Civilian Critique of Project Blue Book | Blue Book Guide
 display_title_short: NICAP and the civilian critique
 display_title: NICAP and the Civilian Critique of Project Blue Book
 heading_title: NICAP and the Civilian Critique of Project Blue Book
@@ -409,21 +409,21 @@ ui_strings:
   germany_state_map_browse_label: Browse all states
   germany_state_map_label: German states map
   germany_state_map_fallback_summary: Open this German state file from the map.
-parent_title: Project Blue Book Archive Guide
+parent_title: Blue Book Guide
 parent_permalink: /project-blue-book-the-us-air-forces-ufo/
-parent_nav_short_title: Project Blue Book Archive Guide
+parent_nav_short_title: Blue Book Guide
 parent_heading_title: 'Project Blue Book: The U.S. Air Force''s UFO Investigation, 1952–1969'
 ancestor_links:
 - basename: Project_Blue_Book_82168e
-  title: Project Blue Book Archive Guide
+  title: Blue Book Guide
   permalink: /project-blue-book-the-us-air-forces-ufo/
-  short_title: Project Blue Book Archive Guide
+  short_title: Blue Book Guide
   heading_title: 'Project Blue Book: The U.S. Air Force''s UFO Investigation, 1952–1969'
 breadcrumb_links:
 - basename: Project_Blue_Book_82168e
-  title: Project Blue Book Archive Guide
+  title: Blue Book Guide
   permalink: /project-blue-book-the-us-air-forces-ufo/
-  short_title: Project Blue Book Archive Guide
+  short_title: Blue Book Guide
   heading_title: 'Project Blue Book: The U.S. Air Force''s UFO Investigation, 1952–1969'
 sibling_links:
 - basename: Project_Blue_Book_82168e_condon_report_end_of_blue_book_b3dbb3
@@ -528,15 +528,15 @@ next_link:
   permalink: /ruppelt-hynek-and-the-officers/
   short_title: Ruppelt, Hynek and the officers
   heading_title: Edward J. Ruppelt, J. Allen Hynek and the Blue Book Officers
-date: '2026-12-25 08:40:16'
-last_modified_at: '2026-12-25 08:40:16'
+date: '2026-12-25 09:04:39'
+last_modified_at: '2026-12-25 09:04:39'
 header:
-  og_image: /assets/images/Project_Blue_Book_82168e_nicap_civilian_critique_23433f-overview-social-34aac415a4.jpg
+  og_image: /assets/images/Project_Blue_Book_82168e_nicap_civilian_critique_23433f-overview-social-41ceaaf6d4.jpg
   preview_image: /assets/images/Project_Blue_Book_82168e_nicap_civilian_critique_23433f-overview.webp
   preview_image_width: 1344
   preview_image_height: 768
   hero_media_suppressed: true
-image: /assets/images/Project_Blue_Book_82168e_nicap_civilian_critique_23433f-overview-social-34aac415a4.jpg
+image: /assets/images/Project_Blue_Book_82168e_nicap_civilian_critique_23433f-overview-social-41ceaaf6d4.jpg
 share_hook: Pilot, radar and photographic evidence in the civilian critique
 social_card_layout: image
 social_image_alt: Preview card for "NICAP and the Civilian Critique of Project Blue Book", with the selected article image beside the title.
@@ -667,7 +667,7 @@ The undocumented leap is from “inadequate investigation” to “proof of extr
 
 NICAP’s own record also needs careful reading. Its *UFO Evidence* and periodical network preserved testimony that official summaries compressed, which makes them valuable<span class="citation-chip-wrap"><a class="citation-chip" href="https://www.nicap.org/ufoe/contents.htm" target="_blank" rel="noopener noreferrer nofollow" aria-label="[8] View source: National Investigations Committee on Aerial Phenomena, *The UFO Evidence* (1964), Contents, https://www.nicap.org/ufoe/contents.htm. Accessed December 25, 2026">[8]</a><span class="citation-popover" role="note"><span class="citation-popover-source">National Investigations Committee on Aerial Phenomena, *The UFO Evidence* (1964), Contents, https://www.nicap.org/ufoe/contents.htm. Accessed December 25, 2026</span><span class="citation-popover-snippet">Source details in endnotes.</span></span></span>. But they were compiled to persuade, and they sometimes treated unresolved cases as stronger than the underlying evidence allowed. The Archives for the Unexplained (AFU) holdings are useful in the same way. *Saucer News* shows Blue Book reports entering Cold War debate<span class="citation-chip-wrap"><a class="citation-chip" href="https://files.afu.se/Downloads/Magazines/United%20States/Saucer%20News%20(James%20Moseley)/Saucer%20News%20-%20Whole%20Number%2040%20-%20Vol%2007%20No%2002%20-%201960.pdf" target="_blank" rel="noopener noreferrer nofollow" aria-label="[17] View source: Archives for the Unexplained / Isaac Koi archive. (1960). /Saucer%20News%20-%20Whole%20Number%2040%20-%20Vol%2007%20No%2002%20-%201960.pdf) Attribution: Saucer News via Isaac Koi archive, hosted by Archives for the Unexplained">[17]</a><span class="citation-popover" role="note"><span class="citation-popover-source">Archives for the Unexplained / Isaac Koi archive. (1960). /Saucer%20News%20-%20Whole%20Number%2040%20-%20Vol%2007%20No%2002%20-%201960.pdf) Attribution: Saucer News via Isaac Koi archive, hosted by Archives for the Unexplained</span><span class="citation-popover-title">Saucer News - Whole Number 40 - Vol 07 No 02 - 1960</span></span></span>, *CRIFO Orbit* records Ruppelt’s denial of secret technology<span class="citation-chip-wrap"><a class="citation-chip" href="https://files.afu.se/Downloads/Magazines/United%20States/Orbit%20(CRIFO%2C%20Leonard%20Stringfield)/Orbit%20-%20Vol%202%20-%201955-1956.pdf" target="_blank" rel="noopener noreferrer nofollow" aria-label="[16] View source: Archives for the Unexplained / Isaac Koi archive. (1955). /Orbit%20-%20Vol%202%20-%201955-1956.pdf) Attribution: CRIFO Orbit via Isaac Koi archive, hosted by Archives for the Unexplained">[16]</a><span class="citation-popover" role="note"><span class="citation-popover-source">Archives for the Unexplained / Isaac Koi archive. (1955). /Orbit%20-%20Vol%202%20-%201955-1956.pdf) Attribution: CRIFO Orbit via Isaac Koi archive, hosted by Archives for the Unexplained</span><span class="citation-popover-title">Orbit - Vol 2</span></span></span>, and *APRO Bulletin* and *Data-Net* preserve later accusations<span class="citation-chip-wrap"><a class="citation-chip" href="#endnote-13" target="_blank" rel="noopener noreferrer nofollow" aria-label="[13] View source: Archives for the Unexplained / Isaac Koi archive. (1972). Attribution: APRO Bulletin via Isaac Koi archive, hosted by Archives for the Unexplained">[13]</a><span class="citation-popover" role="note"><span class="citation-popover-source">Archives for the Unexplained / Isaac Koi archive. (1972). Attribution: APRO Bulletin via Isaac Koi archive, hosted by Archives for the Unexplained</span><span class="citation-popover-title">APRO - 1972 05 - May to June</span></span></span><span class="citation-chip-wrap"><a class="citation-chip" href="https://files.afu.se/Downloads/Magazines/United%20States/Data%20Net/Data%20Net%20-%20No%2038%20-%201970.pdf" target="_blank" rel="noopener noreferrer nofollow" aria-label="[14] View source: Archives for the Unexplained / Isaac Koi archive. (1970). Attribution: Data-Net via Isaac Koi archive, hosted by Archives for the Unexplained">[14]</a><span class="citation-popover" role="note"><span class="citation-popover-source">Archives for the Unexplained / Isaac Koi archive. (1970). Attribution: Data-Net via Isaac Koi archive, hosted by Archives for the Unexplained</span><span class="citation-popover-title">Data Net - No 38 - 1970</span></span></span>. They are evidence of how the argument was conducted, not independent measurements of what witnesses saw.
 
-The balanced judgment is that NICAP forced a public accounting of Blue Book’s methods and helped push the Air Force toward the Condon study. It did not, however, establish its strongest claims about secrecy or extraordinary technology. The dispute remains a case study in how official archives, advocacy files and later memory can each capture part of a problem while none supplies a complete verdict. For the wider setting, see the [Project Blue Book Archive Guide]({{ 'project-blue-book-the-us-air-forces-ufo/' | relative_url }}) and the [Timeline of Project Blue Book, 1947–1969]({{ 'timeline-of-project-blue-book-19471969/' | relative_url }}). Also see [Project Sign, Project Grudge and Project Blue Book Compared]({{ 'sign-grudge-and-blue-book/' | relative_url }}) and [The Condon Report and the Closing of Project Blue Book]({{ 'condon-report-and-closure/' | relative_url }}).
+The balanced judgment is that NICAP forced a public accounting of Blue Book’s methods and helped push the Air Force toward the Condon study. It did not, however, establish its strongest claims about secrecy or extraordinary technology. The dispute remains a case study in how official archives, advocacy files and later memory can each capture part of a problem while none supplies a complete verdict. For the wider setting, see the [Blue Book Guide]({{ 'project-blue-book-the-us-air-forces-ufo/' | relative_url }}) and the [Timeline of Project Blue Book, 1947–1969]({{ 'timeline-of-project-blue-book-19471969/' | relative_url }}). Also see [Project Sign, Project Grudge and Project Blue Book Compared]({{ 'sign-grudge-and-blue-book/' | relative_url }}) and [The Condon Report and the Closing of Project Blue Book]({{ 'condon-report-and-closure/' | relative_url }}).
 
 
 

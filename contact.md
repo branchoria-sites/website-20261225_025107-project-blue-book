@@ -2,15 +2,15 @@
 layout: default
 title: "Contact"
 permalink: /contact/
-description: "How to contact the publishers of Project Blue Book Archive Guide."
-last_modified_at: "2026-12-25 08:40:58"
+description: "How to contact the publishers of Blue Book Guide."
+last_modified_at: "2026-12-25 09:05:16"
 structured_data_article: false
 toc_items:
   - level: 2
     text: "What to include in a correction request"
     id: "what-to-include-in-a-correction-request"
 ---
-Project Blue Book Archive Guide is an independent editorial project. The most reliable way to reach the people behind it is through the contact route below.
+Blue Book Guide is an independent editorial project. The most reliable way to reach the people behind it is through the contact route below.
 
 **Issue tracker:** https://github.com/branchoria-sites/website-20261225_025107-project-blue-book/issues
 
