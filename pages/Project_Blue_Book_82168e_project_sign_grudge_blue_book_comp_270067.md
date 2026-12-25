@@ -523,8 +523,8 @@ next_link:
   permalink: /sources-and-further-reading/
   short_title: Sources
   heading_title: Sources and Further Reading
-date: '2026-12-25 16:46:02'
-last_modified_at: '2026-12-25 16:46:02'
+date: '2026-12-25 22:52:05'
+last_modified_at: '2026-12-25 22:52:05'
 header:
   og_image: /assets/images/Project_Blue_Book_82168e_project_sign_grudge_blue_book_comp_270067-overview-social-b804eda1a3.jpg
   preview_image: /assets/images/Project_Blue_Book_82168e_project_sign_grudge_blue_book_comp_270067-overview.webp
@@ -546,12 +546,85 @@ role_data:
   intro: If the question is whether Project Sign, Project Grudge and Project Blue Book were the same Air Force UFO office under three names, the answer is no. They shared a home at Wright-Patterson Air Force Base in Ohio and drew on the same small intelligence community, but their mandates and evidentiary postures changed. Project Sign (1948) was a short-lived intelligence assessment.
   heading: Project Sign, Project Grudge and Project Blue Book Compared
 source_count: 16
+site_identity:
+  version: 1
+  key: archive
+  label: Archive
+  kicker: Archive
+  aria_label: Archive navigation
+  at_a_glance: Archive at a glance
+  nav:
+    branch_kicker: Archive navigation
+    branch_heading: Continue through the archive
+  role: overview
+  heading: In this archive
+  position_label: Archive page 3 of 14
+  chronology: []
+  chronology_total: 0
+  years: ''
+  steps:
+  - title: NICAP and the civilian critique
+    permalink: /nicap-and-the-civilian-critique/
+    role: overview
+    current: false
+  - title: 'Project Blue Book: The U.S. Air Force''s UFO...'
+    permalink: /project-blue-book-the-us-air-forces-ufo/
+    role: overview
+    current: false
+  - title: Sign, Grudge and Blue Book
+    permalink: /sign-grudge-and-blue-book/
+    role: overview
+    current: true
+  - title: Timeline 1947–1969
+    permalink: /timeline-of-project-blue-book-19471969/
+    role: timeline
+    current: false
+  - title: Condon Report and closure
+    permalink: /condon-report-and-closure/
+    role: cause_effect
+    current: false
+  - title: Key cases
+    permalink: /key-cases-mantell-washington-1952/
+    role: cause_effect
+    current: false
+  - title: Ruppelt, Hynek and the officers
+    permalink: /ruppelt-hynek-and-the-officers/
+    role: cause_effect
+    current: false
+  - title: What was Blue Book?
+    permalink: /what-was-project-blue-book/
+    role: cause_effect
+    current: false
+  - title: Evidence standards
+    permalink: /evidence-standards-for-ufo-reports/
+    role: primary_sources
+    current: false
+  - title: Frequently Asked Questions About Project Blue Book
+    permalink: /frequently-asked-questions-about-project/
+    role: primary_sources
+    current: false
+  - title: How to read the AFU archive
+    permalink: /how-to-read-the-afu-archive/
+    role: primary_sources
+    current: false
+  - title: Sources
+    permalink: /sources-and-further-reading/
+    role: primary_sources
+    current: false
+  - title: Glossary
+    permalink: /glossary-of-project-blue-book-terms/
+    role: whos_who
+    current: false
+  - title: All Topics
+    permalink: /project-blue-book-the-us-air-forces-ufo-investigation-19521969/contents/
+    role: ''
+    current: false
 ---
 <p class="article-attribution" data-article-attribution="1"><span class="attribution-updated" data-attribution-updated="1">Updated 25 December 2026</span></p>
 
 <!-- phoenix-provider: api model=deepseek-v4.1-flash mode=thinking requested_mode=thinking retrieval=enabled sources=11 grounding=retrieved citations=from-retrieved-sources -->
 
-Related pages in this guide: [Timeline 1947–1969]({{ 'timeline-of-project-blue-book-19471969/' | relative_url }}), [Glossary]({{ 'glossary-of-project-blue-book-terms/' | relative_url }}) and [FAQ]({{ 'frequently-asked-questions-about-project/' | relative_url }}).
+Also in the archive: [Timeline 1947–1969]({{ 'timeline-of-project-blue-book-19471969/' | relative_url }}), [Glossary]({{ 'glossary-of-project-blue-book-terms/' | relative_url }}) and [FAQ]({{ 'frequently-asked-questions-about-project/' | relative_url }}).
 
 
 
@@ -565,16 +638,16 @@ If the question is whether Project Sign, Project Grudge and [Project Blue Book](
 
 <!-- HIERARCHY_NAV_START -->
 
-<aside class="related-reports" aria-label="Related pages">
-<h2>Follow this branch</h2>
+<aside class="related-reports" aria-label="Archive navigation">
+<h2>Continue through the archive</h2>
 <div class="related-reports-grid">
 <section class="related-reports-section related-reports-section-closest">
-<h3>More in this section</h3>
+<h3>More from this archive</h3>
 <ul>
-<li><a href="{{ '/key-cases-mantell-washington-1952/' | relative_url }}" data-phoenix-title-provenance="slug"><span class="article-branch-link-short">Key cases</span><span class="article-branch-link-heading">Key Cases: Mantell, Washington 1952, Levelland, Socorro and Michigan</span></a></li>
-<li><a href="{{ '/glossary-of-project-blue-book-terms/' | relative_url }}" data-phoenix-title-provenance="slug"><span class="article-branch-link-short">Glossary</span><span class="article-branch-link-heading">Glossary of Project Blue Book Terms</span></a></li>
-<li><a href="{{ '/sources-and-further-reading/' | relative_url }}" data-phoenix-title-provenance="slug"><span class="article-branch-link-short">Sources</span><span class="article-branch-link-heading">Sources and Further Reading</span></a></li>
 <li><a href="{{ '/frequently-asked-questions-about-project/' | relative_url }}" data-phoenix-title-provenance="slug"><span class="article-branch-link-short">Frequently Asked Questions About Project Blue Book</span></a></li>
+<li><a href="{{ '/nicap-and-the-civilian-critique/' | relative_url }}" data-phoenix-title-provenance="slug"><span class="article-branch-link-short">NICAP and the civilian critique</span><span class="article-branch-link-heading">NICAP and the Civilian Critique of Project Blue Book</span></a></li>
+<li><a href="{{ '/condon-report-and-closure/' | relative_url }}" data-phoenix-title-provenance="slug"><span class="article-branch-link-short">Condon Report and closure</span><span class="article-branch-link-heading">The Condon Report and the Closing of Project Blue Book</span></a></li>
+<li><a href="{{ '/timeline-of-project-blue-book-19471969/' | relative_url }}" data-phoenix-title-provenance="slug"><span class="article-branch-link-short">Timeline 1947–1969</span><span class="article-branch-link-heading">Timeline of Project Blue Book, 1947–1969</span></a></li>
 <li><a href="{{ '/what-was-project-blue-book/' | relative_url }}" data-phoenix-title-provenance="slug"><span class="article-branch-link-short">What was Blue Book?</span><span class="article-branch-link-heading">What Was Project Blue Book?</span></a></li>
 </ul>
 </section>
@@ -694,3 +767,91 @@ For narrative orientation, see the [Blue Book Guide]({{ 'project-blue-book-the-u
 14. <a id="endnote-14"></a> Center for UFO Studies (CUFOS), [https://cufos.org/](https://cufos.org/). Accessed December 25, 2026.
 15. <a id="endnote-15"></a> National Archives Catalog, “Phoenix, Arizona, July 1947” (Project Blue Book case file, T1206 Roll 1), [https://catalog.archives.gov/id/28929539](https://catalog.archives.gov/id/28929539). (1947). Accessed December 25, 2026.
 16. <a id="endnote-16"></a> National Archives Catalog, “Detroit, Michigan, 1963” (Project Blue Book case file, T1206 Roll 47), [https://catalog.archives.gov/id/29000171](https://catalog.archives.gov/id/29000171). (1963). Accessed December 25, 2026.
+
+
+<section class="research-sources-panel" id="research-sources" data-research-sources-panel aria-labelledby="research-sources-title" data-rs-total="11" data-rs-page-size="12"><div class="rs-header"><h2 class="rs-title" id="research-sources-title">Sources and further reading</h2><p class="rs-summary"><span class="rs-summary-count">11 resources</span><span class="rs-summary-part">11 cited</span><span class="rs-summary-part">0 further reading</span><span class="rs-summary-part">0 video</span><span class="rs-summary-part rs-summary-missing">4 with no recorded date</span></p><div class="rs-controls" role="group" aria-label="Filter and search sources"><label class="rs-search-label" for="research-sources-search">Search sources</label><input class="rs-search" id="research-sources-search" type="search" data-rs-search-input autocomplete="off" placeholder="Search titles, summaries, publishers or URLs..."><div class="rs-filters" role="group" aria-label="Filter by relationship"><button type="button" class="rs-filter" data-rs-filter="all" aria-pressed="true">All</button><button type="button" class="rs-filter" data-rs-filter="cited" aria-pressed="false">Cited</button><button type="button" class="rs-filter" data-rs-filter="additional" aria-pressed="false">Further reading</button><button type="button" class="rs-filter" data-rs-filter="direct" aria-pressed="false">Direct</button><button type="button" class="rs-filter" data-rs-filter="indirect" aria-pressed="false">Indirect</button><button type="button" class="rs-filter" data-rs-filter="video" aria-pressed="false">Video</button></div><label class="rs-type-label" for="research-sources-type">Resource type</label><select class="rs-type-filter" id="research-sources-type" data-rs-type-filter><option value="all" selected>All types</option><option value="archive">Archive</option></select></div><p class="rs-results" data-rs-results role="status" aria-live="polite">11 shown</p><div class="rs-group" data-rs-group="cited"><h3 class="rs-group-title">Cited in this article<span class="rs-group-count">(11)</span></h3><article class="rs-card" data-rs-card data-rs-card-index="0" data-rs-bucket="cited" data-rs-relevance="unknown" data-rs-type="archive" data-rs-video="0" data-rs-text="ldln - no 330 (archives du project blue book) 317 18.11.51, washington d.c. (archives du project blue book) 317 18.11.51, washington d.c."><header class="rs-card-head"><h3 class="rs-card-title">LDLN - No 330</h3><div class="rs-badges"><span class="rs-badge rs-badge-type rs-type-archive">Archive</span><span class="rs-badge rs-badge-relevance rs-relevance-unknown">Relevance not recorded</span><span class="rs-badge rs-badge-status rs-status-cited">Cited in article</span></div></header><p class="rs-meta"><span class="rs-publisher rs-meta-missing">No publisher recorded</span><span class="rs-meta-sep" aria-hidden="true">·</span><span class="rs-date rs-date-missing">Date not recorded</span></p><p class="rs-snippet">(Archives du project 
+Blue Book) 
+317 
+18.11.51, Washington D.C. (Archives du project 
+Blue Book) 
+317 
+18.11.51, Washington D.C.</p><details class="rs-provenance"><summary>Provenance</summary><dl class="rs-provenance-list"><dt>Retrieval outcome</dt><dd>bundle</dd></dl></details></article><article class="rs-card" data-rs-card data-rs-card-index="1" data-rs-bucket="cited" data-rs-relevance="unknown" data-rs-type="archive" data-rs-video="0" data-rs-text="apro - 1972 05 - may to june on the project that ufos were misperceptions, 3) the pentagon frowned on the subject and 4) a “don’t rock the boat” attitude predom­ inated the blue book staff. on the project that ufos were misperceptions, 3) the pentagon frowned on the subject and 4) a “don’t rock the boat” attitude predom­ inated the blue book staff."><header class="rs-card-head"><h3 class="rs-card-title">APRO - 1972 05 - May to June</h3><div class="rs-badges"><span class="rs-badge rs-badge-type rs-type-archive">Archive</span><span class="rs-badge rs-badge-relevance rs-relevance-unknown">Relevance not recorded</span><span class="rs-badge rs-badge-status rs-status-cited">Cited in article</span></div></header><p class="rs-meta"><span class="rs-publisher rs-meta-missing">No publisher recorded</span><span class="rs-meta-sep" aria-hidden="true">·</span><span class="rs-date">Published 1972</span></p><p class="rs-snippet">on the project 
+that UFOs were misperceptions, 3) the 
+Pentagon frowned on the subject and 4) a 
+“don’t rock the boat” attitude predom­
+inated the Blue Book staff. on the project 
+that UFOs were misperceptions, 3) the 
+Pentagon frowned on the subject and 4) a 
+“don’t rock the boat” attitude predom­
+inated the Blue Book staff.</p><details class="rs-provenance"><summary>Provenance</summary><dl class="rs-provenance-list"><dt>Retrieval outcome</dt><dd>bundle</dd></dl></details></article><article class="rs-card" data-rs-card data-rs-card-index="2" data-rs-bucket="cited" data-rs-relevance="unknown" data-rs-type="archive" data-rs-video="0" data-rs-text="saucer news - whole number 40 - vol 07 no 02 - 1960 leon davidson, publisher of the air force project blue book special report #14 and author of several articles for saucer news, has an­ nounced the forthcoming publication of a book entitled &quot;flying saucers: weapons of the cold war&quot;. leon davidson, publisher of the air force project blue book special report #14 and author of several articles for saucer news, has an­ nounced the forthcoming publication of a book entitled &quot;flying saucers: weapons of the cold war&quot;. https://files.afu.se/downloads/magazines/united%20states/saucer%20news%20(james%20moseley)/saucer%20news%20-%20whole%20number%2040%20-%20vol%2007%20no%2002%20-%201960.pdf"><header class="rs-card-head"><h3 class="rs-card-title"><a class="rs-card-link" href="https://files.afu.se/Downloads/Magazines/United%20States/Saucer%20News%20(James%20Moseley)/Saucer%20News%20-%20Whole%20Number%2040%20-%20Vol%2007%20No%2002%20-%201960.pdf" target="_blank" rel="noopener noreferrer nofollow">Saucer News - Whole Number 40 - Vol 07 No</a></h3><div class="rs-badges"><span class="rs-badge rs-badge-type rs-type-archive">Archive</span><span class="rs-badge rs-badge-relevance rs-relevance-unknown">Relevance not recorded</span><span class="rs-badge rs-badge-status rs-status-cited">Cited in article</span></div></header><p class="rs-meta"><span class="rs-publisher rs-meta-missing">No publisher recorded</span><span class="rs-meta-sep" aria-hidden="true">·</span><span class="rs-date">Published 1960</span></p><p class="rs-snippet">Leon Davidson, publisher of the Air Force Project Blue Book 
+Special Report #14 and author of several articles for SAUCER NEWS, has an­
+nounced the forthcoming publication of a book entitled &quot;Flying Saucers: 
+Weapons of the Cold War&quot;. Leon Davidson, publisher of the Air Force Project Blue Book 
+Special Report #14 and author of several articles for SAUCER NEWS, has an­
+nounced the forthcoming publication of a book entitled &quot;Flying Saucers: 
+Weapons of the Cold War&quot;.</p><details class="rs-provenance"><summary>Provenance</summary><dl class="rs-provenance-list"><dt>Canonical URL</dt><dd><a href="https://files.afu.se/Downloads/Magazines/United%20States/Saucer%20News%20(James%20Moseley)/Saucer%20News%20-%20Whole%20Number%2040%20-%20Vol%2007%20No%2002%20-%201960.pdf" target="_blank" rel="noopener noreferrer nofollow">https://files.afu.se/Downloads/Magazines/United%20States/Saucer%20News%20(James%20Moseley)/Saucer%20News%20-%20Whole%20Number%2040%20-%20Vol%2007%20No%2002%20-%201960.pdf</a></dd><dt>Retrieval outcome</dt><dd>live</dd></dl></details></article><article class="rs-card" data-rs-card data-rs-card-index="3" data-rs-bucket="cited" data-rs-relevance="unknown" data-rs-type="archive" data-rs-video="0" data-rs-text="data net - no 38 - 1970 project blue book was discontihued last · year on the recommendation of the colorado report which concluded that most sighti~gs were s&#x27;uch ordinary- things as&quot; airplanes, satellites, weather bal.loons• &quot;clouds; plan·ets ·and birds~ &quot; · · . project blue book was discontihued last · year on the recommendation of the colorado report which concluded that most sighti~gs were s&#x27;uch ordinary- things as&quot; airplanes, satellites, weather bal.loons• &quot;clouds; plan·ets ·and birds~ &quot; · · . &quot; · from project blue book, which made up the bulk of the condon committeevs raw material&#x27; were carefully &quot;selecte https://files.afu.se/downloads/magazines/united%20states/data%20net/data%20net%20-%20no%2038%20-%201970.pdf"><header class="rs-card-head"><h3 class="rs-card-title"><a class="rs-card-link" href="https://files.afu.se/Downloads/Magazines/United%20States/Data%20Net/Data%20Net%20-%20No%2038%20-%201970.pdf" target="_blank" rel="noopener noreferrer nofollow">Data Net - No</a></h3><div class="rs-badges"><span class="rs-badge rs-badge-type rs-type-archive">Archive</span><span class="rs-badge rs-badge-relevance rs-relevance-unknown">Relevance not recorded</span><span class="rs-badge rs-badge-status rs-status-cited">Cited in article</span></div></header><p class="rs-meta"><span class="rs-publisher rs-meta-missing">No publisher recorded</span><span class="rs-meta-sep" aria-hidden="true">·</span><span class="rs-date">Published 1970</span></p><p class="rs-snippet">Project Blue Book was discontihued last · year on the recommendation of the Colorado 
+report which concluded that most sighti~gs were s&#x27;uch ordinary- things as&quot; airplanes, 
+satellites, weather bal.loons• &quot;clouds; plan·ets ·and birds~ &quot; · · . Project Blue Book was discontihued last · year on the recommendation of the Colorado 
+report which concluded that most sighti~gs were s&#x27;uch ordinary- things as&quot; airplanes, 
+satellites, weather bal.loons• &quot;clouds; plan·ets ·and birds~ &quot; · · . &quot; · 
+from Project Blue Book, which made up the bulk of the Condon Committeevs raw material&#x27; 
+were carefully &quot;selecte</p><details class="rs-provenance"><summary>Provenance</summary><dl class="rs-provenance-list"><dt>Canonical URL</dt><dd><a href="https://files.afu.se/Downloads/Magazines/United%20States/Data%20Net/Data%20Net%20-%20No%2038%20-%201970.pdf" target="_blank" rel="noopener noreferrer nofollow">https://files.afu.se/Downloads/Magazines/United%20States/Data%20Net/Data%20Net%20-%20No%2038%20-%201970.pdf</a></dd><dt>Retrieval outcome</dt><dd>live</dd></dl></details></article><article class="rs-card" data-rs-card data-rs-card-index="4" data-rs-bucket="cited" data-rs-relevance="unknown" data-rs-type="archive" data-rs-video="0" data-rs-text="ldln - no 202 venant à l&#x27;appui de cette information, il me faut citer une des &quot;recommandations&quot; faites par la commission robert­ son, qui fut créée pour contrôler le travail du project blue book, dont je reparlerai plus loin, et.qui disait ceci: &quot;//serait souhaitable d&#x27;étudier le phénomène discrètement, pendant qu&#x27;une commission officielle ferait_ un travah de démystification&quot; (8). venant à l&#x27;appui de cette information, il me faut citer une des &quot;recommandations&quot; faites par la commission robert­ son, qui fut créée pour contrôler le travail du project blue book, dont je reparlerai plus loin, et.qui disait https://files.afu.se/downloads/magazines/france/ldln/ldln%20-%20no%20202.pdf"><header class="rs-card-head"><h3 class="rs-card-title"><a class="rs-card-link" href="https://files.afu.se/Downloads/Magazines/France/LDLN/LDLN%20-%20No%20202.pdf" target="_blank" rel="noopener noreferrer nofollow">LDLN - No 202</a></h3><div class="rs-badges"><span class="rs-badge rs-badge-type rs-type-archive">Archive</span><span class="rs-badge rs-badge-relevance rs-relevance-unknown">Relevance not recorded</span><span class="rs-badge rs-badge-status rs-status-cited">Cited in article</span></div></header><p class="rs-meta"><span class="rs-publisher rs-meta-missing">No publisher recorded</span><span class="rs-meta-sep" aria-hidden="true">·</span><span class="rs-date rs-date-missing">Date not recorded</span></p><p class="rs-snippet">Venant à 
+l&#x27;appui de cette information, il me faut citer une des &quot;recommandations&quot; faites par la Commission Robert­
+son, qui fut créée pour contrôler le travail du Project BLUE BOOK, dont je reparlerai plus loin, et.qui disait 
+ceci: &quot;//serait souhaitable d&#x27;étudier le phénomène discrètement, pendant qu&#x27;une commission officielle 
+ferait_ un travaH de démystification&quot; (8). Venant à 
+l&#x27;appui de cette information, il me faut citer une des &quot;recommandations&quot; faites par la Commission Robert­
+son, qui fut créée pour contrôler le travail du Project BLUE BOOK, dont je reparlerai plus loin, et.qui disait</p><details class="rs-provenance"><summary>Provenance</summary><dl class="rs-provenance-list"><dt>Canonical URL</dt><dd><a href="https://files.afu.se/Downloads/Magazines/France/LDLN/LDLN%20-%20No%20202.pdf" target="_blank" rel="noopener noreferrer nofollow">https://files.afu.se/Downloads/Magazines/France/LDLN/LDLN%20-%20No%20202.pdf</a></dd><dt>Retrieval outcome</dt><dd>live</dd></dl></details></article><article class="rs-card" data-rs-card data-rs-card-index="5" data-rs-bucket="cited" data-rs-relevance="unknown" data-rs-type="archive" data-rs-video="0" data-rs-text="orbit - vol 2 - 1955-1956 ruppelt, formerly head of project blue book, a tic, wright-patterson field, 11 ••• as for their (uf0 1 s) being a u.s., or any worldly development, i can categorically deny this. ruppelt, formerly head of project blue book, a tic, wright-patterson field, 11 ••• as for their (uf0 1 s) being a u.s., or any worldly development, i can categorically deny this. ruppelt, now a research engineer .for northr op aircr aft, was formerly chief of project blue book -set. ruppelt, now a research engineer .for northr op aircr aft, was formerly chief of project blue book -set. https://files.afu.se/downloads/magazines/united%20states/orbit%20(crifo%2c%20leonard%20stringfield)/orbit%20-%20vol%202%20-%201955-1956.pdf"><header class="rs-card-head"><h3 class="rs-card-title"><a class="rs-card-link" href="https://files.afu.se/Downloads/Magazines/United%20States/Orbit%20(CRIFO%2C%20Leonard%20Stringfield)/Orbit%20-%20Vol%202%20-%201955-1956.pdf" target="_blank" rel="noopener noreferrer nofollow">Orbit - Vol</a></h3><div class="rs-badges"><span class="rs-badge rs-badge-type rs-type-archive">Archive</span><span class="rs-badge rs-badge-relevance rs-relevance-unknown">Relevance not recorded</span><span class="rs-badge rs-badge-status rs-status-cited">Cited in article</span></div></header><p class="rs-meta"><span class="rs-publisher rs-meta-missing">No publisher recorded</span><span class="rs-meta-sep" aria-hidden="true">·</span><span class="rs-date">Published 1955</span></p><p class="rs-snippet">Ruppelt, formerly head of Project Blue Book, A TIC, Wright-Patterson Field, 11 ••• 
+As for their (UF0 1 s) being a U.S., or any worldly development, I can categorically 
+deny this. Ruppelt, formerly head of Project Blue Book, A TIC, Wright-Patterson Field, 11 ••• 
+As for their (UF0 1 s) being a U.S., or any worldly development, I can categorically 
+deny this. Ruppelt, now a research engineer .for Northr op Aircr aft, 
+was formerly chief of Project Blue Book -set. Ruppelt, now a research engineer .for Northr op Aircr aft, 
+was formerly chief of Project Blue Book -set.</p><details class="rs-provenance"><summary>Provenance</summary><dl class="rs-provenance-list"><dt>Canonical URL</dt><dd><a href="https://files.afu.se/Downloads/Magazines/United%20States/Orbit%20(CRIFO%2C%20Leonard%20Stringfield)/Orbit%20-%20Vol%202%20-%201955-1956.pdf" target="_blank" rel="noopener noreferrer nofollow">https://files.afu.se/Downloads/Magazines/United%20States/Orbit%20(CRIFO%2C%20Leonard%20Stringfield)/Orbit%20-%20Vol%202%20-%201955-1956.pdf</a></dd><dt>Retrieval outcome</dt><dd>live</dd></dl></details></article><article class="rs-card" data-rs-card data-rs-card-index="6" data-rs-bucket="cited" data-rs-relevance="unknown" data-rs-type="archive" data-rs-video="0" data-rs-text="ufo newsclipping service - 1994 04 - no 297 responded that &quot;we have not located any documents related ·to this event in the (air force&#x27;s) project blue book records or in any other pertinent defense department records in our custo­ dy.&quot; project blue book was the air force&#x27;s 21-year study of ufos. responded that &quot;we have not located any documents related ·to this event in the (air force&#x27;s) project blue book records or in any other pertinent defense department records in our custo­ dy.&quot; project blue book was the air force&#x27;s 21-year study of ufos. https://files.afu.se/downloads/magazines/united%20states/ufo%20newsclipping%20service/ufo%20newsclipping%20service%20-%201994%2004%20-%20no%20297.pdf"><header class="rs-card-head"><h3 class="rs-card-title"><a class="rs-card-link" href="https://files.afu.se/Downloads/Magazines/United%20States/UFO%20Newsclipping%20Service/UFO%20Newsclipping%20Service%20-%201994%2004%20-%20no%20297.pdf" target="_blank" rel="noopener noreferrer nofollow">UFO Newsclipping Service - 1994 04 - no 297</a></h3><div class="rs-badges"><span class="rs-badge rs-badge-type rs-type-archive">Archive</span><span class="rs-badge rs-badge-relevance rs-relevance-unknown">Relevance not recorded</span><span class="rs-badge rs-badge-status rs-status-cited">Cited in article</span></div></header><p class="rs-meta"><span class="rs-publisher rs-meta-missing">No publisher recorded</span><span class="rs-meta-sep" aria-hidden="true">·</span><span class="rs-date">Published 1994</span></p><p class="rs-snippet">responded that &quot;we have not 
+located any documents related ·to this 
+event in the (Air Force&#x27;s) Project Blue 
+Book records or in any other pertinent 
+Defense Department records in our custo­
+dy.&quot; 
+Project Blue Book was the Air Force&#x27;s 
+21-year study of UFOs. responded that &quot;we have not 
+located any documents related ·to this 
+event in the (Air Force&#x27;s) Project Blue 
+Book records or in any other pertinent 
+Defense Department records in our custo­
+dy.&quot; 
+Project Blue Book was the Air Force&#x27;s 
+21-year study of UFOs.</p><details class="rs-provenance"><summary>Provenance</summary><dl class="rs-provenance-list"><dt>Canonical URL</dt><dd><a href="https://files.afu.se/Downloads/Magazines/United%20States/UFO%20Newsclipping%20Service/UFO%20Newsclipping%20Service%20-%201994%2004%20-%20no%20297.pdf" target="_blank" rel="noopener noreferrer nofollow">https://files.afu.se/Downloads/Magazines/United%20States/UFO%20Newsclipping%20Service/UFO%20Newsclipping%20Service%20-%201994%2004%20-%20no%20297.pdf</a></dd><dt>Retrieval outcome</dt><dd>live</dd></dl></details></article><article class="rs-card" data-rs-card data-rs-card-index="7" data-rs-bucket="cited" data-rs-relevance="unknown" data-rs-type="archive" data-rs-video="0" data-rs-text="larry hatch - full text 0 : town &amp;city 707: 1947/06/27 21:00 3 151:17:00 e 33:54:00 s 3323 ocn aus nsw 6:6 bondi beach,nsw:1 obs:hum or drone:pale blue blimp-cgr ovhd:away into dark sky ref#171 aldrich,jan: project 1947 (research) page no. 0 : town &amp;city 707: 1947/06/27 21:00 3 151:17:00 e 33:54:00 s 3323 ocn aus nsw 6:6 bondi beach,nsw:1 obs:hum or drone:pale blue blimp-cgr ovhd:away into dark sky ref#171 aldrich,jan: project 1947 (research) page no. 121 : town &amp;city 1173: 1947/07/20 18:00 2 60:18:00 w 36:53:00 s 3333 sam arg bna 7:8 nr olavarria,arg:svrl/farm:&quot; https://files.afu.se/downloads/databases/larry%20hatch/derivations/larry%20hatch%20-%20full%20text.pdf"><header class="rs-card-head"><h3 class="rs-card-title"><a class="rs-card-link" href="https://files.afu.se/Downloads/Databases/Larry%20Hatch/derivations/Larry%20Hatch%20-%20full%20text.pdf" target="_blank" rel="noopener noreferrer nofollow">Larry Hatch - full text</a></h3><div class="rs-badges"><span class="rs-badge rs-badge-type rs-type-archive">Archive</span><span class="rs-badge rs-badge-relevance rs-relevance-unknown">Relevance not recorded</span><span class="rs-badge rs-badge-status rs-status-cited">Cited in article</span></div></header><p class="rs-meta"><span class="rs-publisher rs-meta-missing">No publisher recorded</span><span class="rs-meta-sep" aria-hidden="true">·</span><span class="rs-date rs-date-missing">Date not recorded</span></p><p class="rs-snippet">0 : TOWN &amp;CITY  
+ 
+  707: 1947/06/27 21:00     3  151:17:00 E  33:54:00 S 3323 OCN AUS NSW 6:6 
+BONDI BEACH,NSW:1 OBS:HUM or DRONE:PALE BLUE BLIMP-CGR OVHD:AWAY into DARK SKY  
+Ref#171 ALDRICH,Jan: PROJECT 1947 (research)       Page No. 0 : TOWN &amp;CITY  
+ 
+  707: 1947/06/27 21:00     3  151:17:00 E  33:54:00 S 3323 OCN AUS NSW 6:6 
+BONDI BEACH,NSW:1 OBS:HUM or DRONE:PALE BLUE BLIMP-CGR OVHD:AWAY into DARK SKY  
+Ref#171 ALDRICH,Jan: PROJECT 1947 (research)       Page No. 121 : TOWN &amp;CITY  
+ 
+ 1173: 1947/07/20 18:00     2   60:18:00 W  36:53:00 S 3333 SAM ARG BNA 7:8 
+nr OLAVARRIA,ARG:SVRL/FARM:&quot;</p><details class="rs-provenance"><summary>Provenance</summary><dl class="rs-provenance-list"><dt>Canonical URL</dt><dd><a href="https://files.afu.se/Downloads/Databases/Larry%20Hatch/derivations/Larry%20Hatch%20-%20full%20text.pdf" target="_blank" rel="noopener noreferrer nofollow">https://files.afu.se/Downloads/Databases/Larry%20Hatch/derivations/Larry%20Hatch%20-%20full%20text.pdf</a></dd><dt>Retrieval outcome</dt><dd>live</dd></dl></details></article><article class="rs-card" data-rs-card data-rs-card-index="8" data-rs-bucket="cited" data-rs-relevance="unknown" data-rs-type="archive" data-rs-video="0" data-rs-text="civlilian saucer intellligence of new york - no 18 saucer investigator tuists air force 1 s arm and publicizes blue book report the air force&#x27;s project blue book report no. saucer investigator tuists air force 1 s arm and publicizes blue book report the air force&#x27;s project blue book report no. https://files.afu.se/downloads/magazines/united%20states/civilian%20saucer%20intelligence%20(csi%20new%20york)/civlilian%20saucer%20intellligence%20of%20new%20york%20-%20no%2018.pdf"><header class="rs-card-head"><h3 class="rs-card-title"><a class="rs-card-link" href="https://files.afu.se/Downloads/Magazines/United%20States/Civilian%20Saucer%20Intelligence%20(CSI%20New%20York)/Civlilian%20Saucer%20Intellligence%20of%20New%20York%20-%20No%2018.pdf" target="_blank" rel="noopener noreferrer nofollow">Civlilian Saucer Intellligence of New York - No 18</a></h3><div class="rs-badges"><span class="rs-badge rs-badge-type rs-type-archive">Archive</span><span class="rs-badge rs-badge-relevance rs-relevance-unknown">Relevance not recorded</span><span class="rs-badge rs-badge-status rs-status-cited">Cited in article</span></div></header><p class="rs-meta"><span class="rs-publisher rs-meta-missing">No publisher recorded</span><span class="rs-meta-sep" aria-hidden="true">·</span><span class="rs-date rs-date-missing">Date not recorded</span></p><p class="rs-snippet">SAUCER INVESTIGATOR TUISTS AIR FORCE 1 S ARM 
+AND PUBLICIZES BLUE BOOK REPORT 
+The Air Force&#x27;s Project Blue Book Report No. SAUCER INVESTIGATOR TUISTS AIR FORCE 1 S ARM 
+AND PUBLICIZES BLUE BOOK REPORT 
+The Air Force&#x27;s Project Blue Book Report No.</p><details class="rs-provenance"><summary>Provenance</summary><dl class="rs-provenance-list"><dt>Canonical URL</dt><dd><a href="https://files.afu.se/Downloads/Magazines/United%20States/Civilian%20Saucer%20Intelligence%20(CSI%20New%20York)/Civlilian%20Saucer%20Intellligence%20of%20New%20York%20-%20No%2018.pdf" target="_blank" rel="noopener noreferrer nofollow">https://files.afu.se/Downloads/Magazines/United%20States/Civilian%20Saucer%20Intelligence%20(CSI%20New%20York)/Civlilian%20Saucer%20Intellligence%20of%20New%20York%20-%20No%2018.pdf</a></dd><dt>Retrieval outcome</dt><dd>live</dd></dl></details></article><article class="rs-card" data-rs-card data-rs-card-index="9" data-rs-bucket="cited" data-rs-relevance="unknown" data-rs-type="archive" data-rs-video="0" data-rs-text="apro - 1971 07 - july to august to simplify presentation, the abbreviation bbfc (blue book final catalogue) will be used to indicate project blue book’s final statistics. to simplify presentation, the abbreviation bbfc (blue book final catalogue) will be used to indicate project blue book’s final statistics."><header class="rs-card-head"><h3 class="rs-card-title">APRO - 1971 07 - July to August</h3><div class="rs-badges"><span class="rs-badge rs-badge-type rs-type-archive">Archive</span><span class="rs-badge rs-badge-relevance rs-relevance-unknown">Relevance not recorded</span><span class="rs-badge rs-badge-status rs-status-cited">Cited in article</span></div></header><p class="rs-meta"><span class="rs-publisher rs-meta-missing">No publisher recorded</span><span class="rs-meta-sep" aria-hidden="true">·</span><span class="rs-date">Published 1971</span></p><p class="rs-snippet">To simplify presentation, the abbreviation BBFC (Blue Book Final Catalogue) will be used to indicate Project Blue Book’s final 
+statistics. To simplify presentation, the abbreviation BBFC (Blue Book Final Catalogue) will be used to indicate Project Blue Book’s final 
+statistics.</p><details class="rs-provenance"><summary>Provenance</summary><dl class="rs-provenance-list"><dt>Retrieval outcome</dt><dd>bundle</dd></dl></details></article><article class="rs-card" data-rs-card data-rs-card-index="10" data-rs-bucket="cited" data-rs-relevance="unknown" data-rs-type="archive" data-rs-video="0" data-rs-text="ufo newsclipping service - 1979 03 - no 116 in­ vestigations also played a part in canceling project blue book. in­ vestigations also played a part in canceling project blue book. in 1969 the secretary of the air force announced termination of project blue book. in 1969 the secretary of the air force announced termination of project blue book. air force investigation of ufos began in 1948 and was known variously as project sign , project grudge, and fmally project blue book in 1953. air force investigation of ufos began in 1948 and was known variously as project sign , project grudge, and fmally project blue book in 1953. https://files.afu.se/downloads/magazines/united%20states/ufo%20newsclipping%20service/ufo%20newsclipping%20service%20-%201979%2003%20-%20no%20116.pdf"><header class="rs-card-head"><h3 class="rs-card-title"><a class="rs-card-link" href="https://files.afu.se/Downloads/Magazines/United%20States/UFO%20Newsclipping%20Service/UFO%20Newsclipping%20Service%20-%201979%2003%20-%20no%20116.pdf" target="_blank" rel="noopener noreferrer nofollow">UFO Newsclipping Service - 1979 03 - no 116</a></h3><div class="rs-badges"><span class="rs-badge rs-badge-type rs-type-archive">Archive</span><span class="rs-badge rs-badge-relevance rs-relevance-unknown">Relevance not recorded</span><span class="rs-badge rs-badge-status rs-status-cited">Cited in article</span></div></header><p class="rs-meta"><span class="rs-publisher rs-meta-missing">No publisher recorded</span><span class="rs-meta-sep" aria-hidden="true">·</span><span class="rs-date">Published 1979</span></p><p class="rs-snippet">in­
+vestigations also played a part in 
+canceling Project Blue Book. in­
+vestigations also played a part in 
+canceling Project Blue Book. In 1969 the Secretary of the Air 
+Force announced termination of 
+Project Blue Book. In 1969 the Secretary of the Air 
+Force announced termination of 
+Project Blue Book. Air Force investigation of UFOs began in 1948 
+and was known variously as Project Sign , 
+Project Grudge, and fmally Project Blue Book in 
+1953. Air Force investigation of UFOs began in 1948 
+
+and was known variously as Project Sign , 
+Project Grudge, and fmally Project Blue Book in 
+1953.</p><details class="rs-provenance"><summary>Provenance</summary><dl class="rs-provenance-list"><dt>Canonical URL</dt><dd><a href="https://files.afu.se/Downloads/Magazines/United%20States/UFO%20Newsclipping%20Service/UFO%20Newsclipping%20Service%20-%201979%2003%20-%20no%20116.pdf" target="_blank" rel="noopener noreferrer nofollow">https://files.afu.se/Downloads/Magazines/United%20States/UFO%20Newsclipping%20Service/UFO%20Newsclipping%20Service%20-%201979%2003%20-%20no%20116.pdf</a></dd><dt>Retrieval outcome</dt><dd>live</dd></dl></details></article></div><div class="rs-group" data-rs-group="additional"><h3 class="rs-group-title">Further reading<span class="rs-group-count">(0)</span></h3><p class="rs-group-empty">No additional further reading.</p></div><p class="rs-empty" data-rs-empty hidden>No sources match your search or filters.</p><div class="rs-load-more"><button type="button" class="rs-load-more-button" data-rs-load-more>Show more sources</button></div><link rel="stylesheet" href="{{ '/assets/css/research-sources-panel.css' | relative_url }}?v=17cb084907d7"><script src="{{ '/assets/js/research-sources-panel.js' | relative_url }}?v=50eec75adaf1" defer></script></section>
+

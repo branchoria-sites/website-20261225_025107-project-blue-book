@@ -3,7 +3,7 @@ layout: default
 title: "Contact"
 permalink: /contact/
 description: "How to contact the publishers of Blue Book Guide."
-last_modified_at: "2026-12-25 16:46:19"
+last_modified_at: "2026-12-25 22:52:25"
 structured_data_article: false
 toc_items:
   - level: 2

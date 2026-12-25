@@ -8,6 +8,8 @@
   "home_shape_selection_strategy": "legacy-resolvers",
   "copy_policy": "polished",
   "hero_title": "Project Blue Book: The U.S. Air Force's UFO Investigation, 1952–1969",
-  "hero_description": "A practical guide to Project Blue Book: The U.S. Air Force's UFO Investigation, 1952–1969, from the main overview to focused routes through the topic.",
-  "weak_landing_copy": []
+  "hero_description": "Project Blue Book was the United States Air Force’s central office for receiving, checking and filing reports of unidentified flying objects between 1952 and 1969. It succeeded Projects Sign and Grudge and was closed after the University of Colorado’s Condon Report concluded that further extensive study was unlikely to advance science.",
+  "weak_landing_copy": [
+    "unbalanced curly single quote in lead copy (0 opening, 2 closing)"
+  ]
 }

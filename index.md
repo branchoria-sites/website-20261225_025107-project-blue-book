@@ -5,7 +5,7 @@ page_heading_title: "Project Blue Book: The U.S. Air Force's UFO Investigation, 
 heading_title: "Project Blue Book: The U.S. Air Force's UFO Investigation, 1952\u20131969"
 permalink: /
 home: true
-last_modified_at: "2026-12-25 16:46:41"
+last_modified_at: "2026-12-25 22:52:32"
 structured_data_article: false
 homepage_audience_mode: production
 homepage_copy_policy: polished
@@ -370,11 +370,17 @@ ui_strings:
   germany_state_map_fallback_summary: Open this German state file from the map.
 interactive_map: false
 header:
-  og_image: /assets/images/social-preview-social-8928a432b1.jpg
-  preview_image: /assets/images/social-preview-social-8928a432b1.jpg
-image: /assets/images/social-preview-social-8928a432b1.jpg
+  og_image: /assets/images/social-preview-social-112d15f721.jpg
+  preview_image: /assets/images/social-preview-social-112d15f721.jpg
+image: /assets/images/social-preview-social-112d15f721.jpg
 social_image_alt: 'Preview card for "Project Blue Book: The U.S. Air Force''s UFO Investigation, 1952–1969", with the article title in Blue Book Guide branding.'
 social_card_layout: image
+site_identity:
+  version: 1
+  key: archive
+  label: Archive
+  kicker: Archive
+  role: home
 ---
 <section class="home-structure-intro home-structure-intro--public-compact home-structure-intro--branch-index" data-home-public-intro>
 <div class="home-structure-intro-copy">

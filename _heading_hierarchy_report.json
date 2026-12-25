@@ -30,80 +30,164 @@
           },
           {
             "level": 2,
-            "text": "Follow this branch",
-            "position": 5030,
+            "text": "Continue through the archive",
+            "position": 5035,
             "id": null
           },
           {
             "level": 3,
-            "text": "More in this section",
-            "position": 5175,
+            "text": "More from this archive",
+            "position": 5190,
             "id": null
           },
           {
             "level": 2,
             "text": "Turning points from 1947 to 1969",
-            "position": 12683,
+            "position": 12700,
             "id": null
           },
           {
             "level": 2,
             "text": "Sign, Grudge and Blue Book : different names, different postures",
-            "position": 23944,
+            "position": 23946,
             "id": null
           },
           {
             "level": 2,
             "text": "Who ran the files",
-            "position": 30205,
+            "position": 30207,
             "id": null
           },
           {
             "level": 2,
             "text": "NICAP and the civilian critique",
-            "position": 36193,
+            "position": 36195,
             "id": null
           },
           {
             "level": 2,
             "text": "Cases that defined the public argument",
-            "position": 41984,
+            "position": 41986,
             "id": null
           },
           {
             "level": 2,
             "text": "The Condon Report and the end of Blue Book",
-            "position": 53638,
+            "position": 53685,
             "id": null
           },
           {
             "level": 2,
             "text": "What the archive can—and cannot—settle",
-            "position": 61837,
+            "position": 61884,
             "id": null
           },
           {
             "level": 2,
             "text": "What this guide covers—and leaves out",
-            "position": 70348,
+            "position": 70395,
             "id": null
           },
           {
             "level": 2,
             "text": "How to use this guide",
-            "position": 71539,
+            "position": 71586,
             "id": null
           },
           {
             "level": 3,
             "text": "Start here: a five-step reading path",
-            "position": 71570,
+            "position": 71617,
             "id": null
           },
           {
             "level": 2,
             "text": "Endnotes",
-            "position": 73754,
+            "position": 73799,
+            "id": null
+          },
+          {
+            "level": 2,
+            "text": "Sources and further reading",
+            "position": 81506,
+            "id": "research-sources-title"
+          },
+          {
+            "level": 3,
+            "text": "Cited in this article (11)",
+            "position": 83285,
+            "id": null
+          },
+          {
+            "level": 3,
+            "text": "LDLN - No 330",
+            "position": 83714,
+            "id": null
+          },
+          {
+            "level": 3,
+            "text": "APRO - 1972 05 - May to June",
+            "position": 85104,
+            "id": null
+          },
+          {
+            "level": 3,
+            "text": "Saucer News - Whole Number 40 - Vol 07 No 02 - 1960",
+            "position": 87046,
+            "id": null
+          },
+          {
+            "level": 3,
+            "text": "Data Net - No 38 - 1970",
+            "position": 89938,
+            "id": null
+          },
+          {
+            "level": 3,
+            "text": "LDLN - No 202",
+            "position": 92735,
+            "id": null
+          },
+          {
+            "level": 3,
+            "text": "Orbit - Vol 2 - 1955-1956",
+            "position": 95439,
+            "id": null
+          },
+          {
+            "level": 3,
+            "text": "UFO Newsclipping Service - 1994 04 - no 297",
+            "position": 98254,
+            "id": null
+          },
+          {
+            "level": 3,
+            "text": "Larry Hatch - full text",
+            "position": 101051,
+            "id": null
+          },
+          {
+            "level": 3,
+            "text": "Civlilian Saucer Intellligence of New York - No 18",
+            "position": 103560,
+            "id": null
+          },
+          {
+            "level": 3,
+            "text": "APRO - 1971 07 - July to August",
+            "position": 105799,
+            "id": null
+          },
+          {
+            "level": 3,
+            "text": "UFO Newsclipping Service - 1979 03 - no 116",
+            "position": 107768,
+            "id": null
+          },
+          {
+            "level": 3,
+            "text": "Further reading (0)",
+            "position": 109774,
             "id": null
           }
         ],
@@ -116,7 +200,7 @@
           "no_subsection_after_h1": []
         },
         "summary": {
-          "total_headings": 16,
+          "total_headings": 30,
           "violation_count": 0,
           "h1_count": 1
         }
@@ -135,56 +219,140 @@
           },
           {
             "level": 2,
-            "text": "Follow this branch",
-            "position": 1340,
+            "text": "Continue through the archive",
+            "position": 1337,
             "id": null
           },
           {
             "level": 3,
-            "text": "More in this section",
-            "position": 1485,
+            "text": "More from this archive",
+            "position": 1492,
             "id": null
           },
           {
             "level": 2,
             "text": "Introduction",
-            "position": 2971,
+            "position": 3004,
             "id": null
           },
           {
             "level": 2,
             "text": "Michigan, Congress and the decision to buy an outside review",
-            "position": 11369,
+            "position": 11323,
             "id": null
           },
           {
             "level": 2,
             "text": "How the Colorado project worked—and what it did not examine",
-            "position": 28785,
+            "position": 28739,
             "id": null
           },
           {
             "level": 2,
             "text": "What the Condon Report concluded",
-            "position": 40230,
+            "position": 40166,
             "id": null
           },
           {
             "level": 2,
             "text": "The fight over method and selection",
-            "position": 52625,
+            "position": 52561,
             "id": null
           },
           {
             "level": 2,
             "text": "December 1969: what closure settled and what it left open",
-            "position": 63667,
+            "position": 63679,
             "id": null
           },
           {
             "level": 2,
             "text": "Endnotes",
-            "position": 75101,
+            "position": 75113,
+            "id": null
+          },
+          {
+            "level": 2,
+            "text": "Sources and further reading",
+            "position": 81521,
+            "id": "research-sources-title"
+          },
+          {
+            "level": 3,
+            "text": "Cited in this article (11)",
+            "position": 83300,
+            "id": null
+          },
+          {
+            "level": 3,
+            "text": "LDLN - No 330",
+            "position": 83729,
+            "id": null
+          },
+          {
+            "level": 3,
+            "text": "APRO - 1972 05 - May to June",
+            "position": 85119,
+            "id": null
+          },
+          {
+            "level": 3,
+            "text": "Saucer News - Whole Number 40 - Vol 07 No 02 - 1960",
+            "position": 87061,
+            "id": null
+          },
+          {
+            "level": 3,
+            "text": "Data Net - No 38 - 1970",
+            "position": 89953,
+            "id": null
+          },
+          {
+            "level": 3,
+            "text": "LDLN - No 202",
+            "position": 92750,
+            "id": null
+          },
+          {
+            "level": 3,
+            "text": "Orbit - Vol 2 - 1955-1956",
+            "position": 95454,
+            "id": null
+          },
+          {
+            "level": 3,
+            "text": "UFO Newsclipping Service - 1994 04 - no 297",
+            "position": 98269,
+            "id": null
+          },
+          {
+            "level": 3,
+            "text": "Larry Hatch - full text",
+            "position": 101066,
+            "id": null
+          },
+          {
+            "level": 3,
+            "text": "Civlilian Saucer Intellligence of New York - No 18",
+            "position": 103575,
+            "id": null
+          },
+          {
+            "level": 3,
+            "text": "APRO - 1971 07 - July to August",
+            "position": 105814,
+            "id": null
+          },
+          {
+            "level": 3,
+            "text": "UFO Newsclipping Service - 1979 03 - no 116",
+            "position": 107783,
+            "id": null
+          },
+          {
+            "level": 3,
+            "text": "Further reading (0)",
+            "position": 109789,
             "id": null
           }
         ],
@@ -197,7 +365,7 @@
           "no_subsection_after_h1": []
         },
         "summary": {
-          "total_headings": 10,
+          "total_headings": 24,
           "violation_count": 0,
           "h1_count": 1
         }
@@ -217,61 +385,145 @@
           {
             "level": 2,
             "text": "Introduction",
-            "position": 1279,
+            "position": 1271,
             "id": null
           },
           {
             "level": 2,
-            "text": "Follow this branch",
-            "position": 5372,
+            "text": "Continue through the archive",
+            "position": 5369,
             "id": null
           },
           {
             "level": 3,
-            "text": "More in this section",
-            "position": 5517,
+            "text": "More from this archive",
+            "position": 5524,
             "id": null
           },
           {
             "level": 2,
             "text": "What the AFU archive is",
-            "position": 6960,
+            "position": 7004,
             "id": null
           },
           {
             "level": 2,
             "text": "The series that document Blue Book",
-            "position": 13460,
+            "position": 13504,
             "id": null
           },
           {
             "level": 2,
             "text": "Reading OCR and scanned periodicals",
-            "position": 25616,
+            "position": 25660,
             "id": null
           },
           {
             "level": 2,
             "text": "Rights, attribution and citation practice",
-            "position": 32049,
+            "position": 32093,
             "id": null
           },
           {
             "level": 2,
             "text": "Verifying a quote against the scan",
-            "position": 39503,
+            "position": 39547,
             "id": null
           },
           {
             "level": 2,
             "text": "What the archive can and cannot prove",
-            "position": 47038,
+            "position": 47082,
             "id": null
           },
           {
             "level": 2,
             "text": "Endnotes",
-            "position": 60990,
+            "position": 61034,
+            "id": null
+          },
+          {
+            "level": 2,
+            "text": "Sources and further reading",
+            "position": 67318,
+            "id": "research-sources-title"
+          },
+          {
+            "level": 3,
+            "text": "Cited in this article (11)",
+            "position": 69097,
+            "id": null
+          },
+          {
+            "level": 3,
+            "text": "LDLN - No 330",
+            "position": 69526,
+            "id": null
+          },
+          {
+            "level": 3,
+            "text": "APRO - 1972 05 - May to June",
+            "position": 70916,
+            "id": null
+          },
+          {
+            "level": 3,
+            "text": "Saucer News - Whole Number 40 - Vol 07 No 02 - 1960",
+            "position": 72858,
+            "id": null
+          },
+          {
+            "level": 3,
+            "text": "Data Net - No 38 - 1970",
+            "position": 75750,
+            "id": null
+          },
+          {
+            "level": 3,
+            "text": "LDLN - No 202",
+            "position": 78547,
+            "id": null
+          },
+          {
+            "level": 3,
+            "text": "Orbit - Vol 2 - 1955-1956",
+            "position": 81251,
+            "id": null
+          },
+          {
+            "level": 3,
+            "text": "UFO Newsclipping Service - 1994 04 - no 297",
+            "position": 84066,
+            "id": null
+          },
+          {
+            "level": 3,
+            "text": "Larry Hatch - full text",
+            "position": 86863,
+            "id": null
+          },
+          {
+            "level": 3,
+            "text": "Civlilian Saucer Intellligence of New York - No 18",
+            "position": 89372,
+            "id": null
+          },
+          {
+            "level": 3,
+            "text": "APRO - 1971 07 - July to August",
+            "position": 91611,
+            "id": null
+          },
+          {
+            "level": 3,
+            "text": "UFO Newsclipping Service - 1979 03 - no 116",
+            "position": 93580,
+            "id": null
+          },
+          {
+            "level": 3,
+            "text": "Further reading (0)",
+            "position": 95586,
             "id": null
           }
         ],
@@ -284,7 +536,7 @@
           "no_subsection_after_h1": []
         },
         "summary": {
-          "total_headings": 11,
+          "total_headings": 25,
           "violation_count": 0,
           "h1_count": 1
         }
@@ -337,67 +589,151 @@
           {
             "level": 2,
             "text": "Introduction",
-            "position": 1412,
+            "position": 1404,
             "id": null
           },
           {
             "level": 2,
-            "text": "Follow this branch",
-            "position": 2390,
+            "text": "Continue through the archive",
+            "position": 2387,
             "id": null
           },
           {
             "level": 3,
-            "text": "More in this section",
-            "position": 2535,
+            "text": "More from this archive",
+            "position": 2542,
             "id": null
           },
           {
             "level": 2,
             "text": "How to read a Blue Book case",
-            "position": 3967,
+            "position": 3957,
             "id": null
           },
           {
             "level": 2,
             "text": "Mantell, 1948: a fatal chase",
-            "position": 25608,
+            "position": 25598,
             "id": null
           },
           {
             "level": 2,
             "text": "Washington, D.C., 1952: radar and visual reports",
-            "position": 36905,
+            "position": 36895,
             "id": null
           },
           {
             "level": 2,
             "text": "Levelland, 1957: vehicles and a wave",
-            "position": 51472,
+            "position": 51462,
             "id": null
           },
           {
             "level": 2,
             "text": "Socorro, 1964: a landed object?",
-            "position": 60953,
+            "position": 60943,
             "id": null
           },
           {
             "level": 2,
             "text": "Michigan, 1966: swamp gas and its aftermath",
-            "position": 71152,
+            "position": 71142,
             "id": null
           },
           {
             "level": 2,
             "text": "What the five cases add up to",
-            "position": 84904,
+            "position": 84894,
             "id": null
           },
           {
             "level": 2,
             "text": "Endnotes",
-            "position": 90671,
+            "position": 90661,
+            "id": null
+          },
+          {
+            "level": 2,
+            "text": "Sources and further reading",
+            "position": 99837,
+            "id": "research-sources-title"
+          },
+          {
+            "level": 3,
+            "text": "Cited in this article (11)",
+            "position": 101616,
+            "id": null
+          },
+          {
+            "level": 3,
+            "text": "LDLN - No 330",
+            "position": 102045,
+            "id": null
+          },
+          {
+            "level": 3,
+            "text": "APRO - 1972 05 - May to June",
+            "position": 103435,
+            "id": null
+          },
+          {
+            "level": 3,
+            "text": "Saucer News - Whole Number 40 - Vol 07 No 02 - 1960",
+            "position": 105377,
+            "id": null
+          },
+          {
+            "level": 3,
+            "text": "Data Net - No 38 - 1970",
+            "position": 108269,
+            "id": null
+          },
+          {
+            "level": 3,
+            "text": "LDLN - No 202",
+            "position": 111066,
+            "id": null
+          },
+          {
+            "level": 3,
+            "text": "Orbit - Vol 2 - 1955-1956",
+            "position": 113770,
+            "id": null
+          },
+          {
+            "level": 3,
+            "text": "UFO Newsclipping Service - 1994 04 - no 297",
+            "position": 116585,
+            "id": null
+          },
+          {
+            "level": 3,
+            "text": "Larry Hatch - full text",
+            "position": 119382,
+            "id": null
+          },
+          {
+            "level": 3,
+            "text": "Civlilian Saucer Intellligence of New York - No 18",
+            "position": 121891,
+            "id": null
+          },
+          {
+            "level": 3,
+            "text": "APRO - 1971 07 - July to August",
+            "position": 124130,
+            "id": null
+          },
+          {
+            "level": 3,
+            "text": "UFO Newsclipping Service - 1979 03 - no 116",
+            "position": 126099,
+            "id": null
+          },
+          {
+            "level": 3,
+            "text": "Further reading (0)",
+            "position": 128105,
             "id": null
           }
         ],
@@ -410,7 +746,7 @@
           "no_subsection_after_h1": []
         },
         "summary": {
-          "total_headings": 12,
+          "total_headings": 26,
           "violation_count": 0,
           "h1_count": 1
         }
@@ -430,61 +766,145 @@
           {
             "level": 2,
             "text": "Introduction",
-            "position": 1396,
+            "position": 1388,
             "id": null
           },
           {
             "level": 2,
-            "text": "Follow this branch",
-            "position": 7219,
+            "text": "Continue through the archive",
+            "position": 7216,
             "id": null
           },
           {
             "level": 3,
-            "text": "More in this section",
-            "position": 7364,
+            "text": "More from this archive",
+            "position": 7371,
             "id": null
           },
           {
             "level": 2,
             "text": "The rise of civilian UFO research",
-            "position": 8860,
+            "position": 8869,
             "id": null
           },
           {
             "level": 2,
             "text": "NICAP's case against Blue Book",
-            "position": 17808,
+            "position": 17817,
             "id": null
           },
           {
             "level": 2,
             "text": "Pilot, radar and photographic evidence",
-            "position": 31774,
+            "position": 31783,
             "id": null
           },
           {
             "level": 2,
             "text": "The Air Force response",
-            "position": 45840,
+            "position": 45849,
             "id": null
           },
           {
             "level": 2,
             "text": "The 1966 hearings and the road to Condon",
-            "position": 55678,
+            "position": 55687,
             "id": null
           },
           {
             "level": 2,
             "text": "Documented criticism versus later myth",
-            "position": 68135,
+            "position": 68144,
             "id": null
           },
           {
             "level": 2,
             "text": "Endnotes",
-            "position": 84869,
+            "position": 84878,
+            "id": null
+          },
+          {
+            "level": 2,
+            "text": "Sources and further reading",
+            "position": 90917,
+            "id": "research-sources-title"
+          },
+          {
+            "level": 3,
+            "text": "Cited in this article (11)",
+            "position": 92696,
+            "id": null
+          },
+          {
+            "level": 3,
+            "text": "LDLN - No 330",
+            "position": 93125,
+            "id": null
+          },
+          {
+            "level": 3,
+            "text": "APRO - 1972 05 - May to June",
+            "position": 94515,
+            "id": null
+          },
+          {
+            "level": 3,
+            "text": "Saucer News - Whole Number 40 - Vol 07 No 02 - 1960",
+            "position": 96457,
+            "id": null
+          },
+          {
+            "level": 3,
+            "text": "Data Net - No 38 - 1970",
+            "position": 99349,
+            "id": null
+          },
+          {
+            "level": 3,
+            "text": "LDLN - No 202",
+            "position": 102146,
+            "id": null
+          },
+          {
+            "level": 3,
+            "text": "Orbit - Vol 2 - 1955-1956",
+            "position": 104850,
+            "id": null
+          },
+          {
+            "level": 3,
+            "text": "UFO Newsclipping Service - 1994 04 - no 297",
+            "position": 107665,
+            "id": null
+          },
+          {
+            "level": 3,
+            "text": "Larry Hatch - full text",
+            "position": 110462,
+            "id": null
+          },
+          {
+            "level": 3,
+            "text": "Civlilian Saucer Intellligence of New York - No 18",
+            "position": 112971,
+            "id": null
+          },
+          {
+            "level": 3,
+            "text": "APRO - 1971 07 - July to August",
+            "position": 115210,
+            "id": null
+          },
+          {
+            "level": 3,
+            "text": "UFO Newsclipping Service - 1979 03 - no 116",
+            "position": 117179,
+            "id": null
+          },
+          {
+            "level": 3,
+            "text": "Further reading (0)",
+            "position": 119185,
             "id": null
           }
         ],
@@ -497,7 +917,7 @@
           "no_subsection_after_h1": []
         },
         "summary": {
-          "total_headings": 11,
+          "total_headings": 25,
           "violation_count": 0,
           "h1_count": 1
         }
@@ -516,68 +936,152 @@
           },
           {
             "level": 2,
-            "text": "Follow this branch",
-            "position": 1175,
+            "text": "Continue through the archive",
+            "position": 1173,
             "id": null
           },
           {
             "level": 3,
-            "text": "More in this section",
-            "position": 1320,
+            "text": "More from this archive",
+            "position": 1328,
             "id": null
           },
           {
             "level": 2,
             "text": "Introduction",
-            "position": 2829,
+            "position": 2839,
             "id": null
           },
           {
             "level": 2,
             "text": "Was Project Blue Book a cover-up?",
-            "position": 7996,
+            "position": 8006,
             "id": null
           },
           {
             "level": 2,
             "text": "What did the 701 unidentified cases mean?",
-            "position": 25905,
+            "position": 25915,
             "id": null
           },
           {
             "level": 2,
             "text": "Did Blue Book investigate Roswell?",
-            "position": 34096,
+            "position": 35122,
             "id": null
           },
           {
             "level": 2,
             "text": "How did Sign, Grudge and Blue Book differ?",
-            "position": 39477,
+            "position": 40503,
             "id": null
           },
           {
             "level": 2,
             "text": "Why did Blue Book close?",
-            "position": 49623,
+            "position": 49687,
             "id": null
           },
           {
             "level": 2,
             "text": "What can the AFU archive prove?",
-            "position": 59469,
+            "position": 59533,
             "id": null
           },
           {
             "level": 2,
             "text": "Where the record is thin",
-            "position": 72954,
+            "position": 73018,
             "id": null
           },
           {
             "level": 2,
             "text": "Endnotes",
-            "position": 79666,
+            "position": 79730,
+            "id": null
+          },
+          {
+            "level": 2,
+            "text": "Sources and further reading",
+            "position": 86796,
+            "id": "research-sources-title"
+          },
+          {
+            "level": 3,
+            "text": "Cited in this article (11)",
+            "position": 88575,
+            "id": null
+          },
+          {
+            "level": 3,
+            "text": "LDLN - No 330",
+            "position": 89004,
+            "id": null
+          },
+          {
+            "level": 3,
+            "text": "APRO - 1972 05 - May to June",
+            "position": 90394,
+            "id": null
+          },
+          {
+            "level": 3,
+            "text": "Saucer News - Whole Number 40 - Vol 07 No 02 - 1960",
+            "position": 92336,
+            "id": null
+          },
+          {
+            "level": 3,
+            "text": "Data Net - No 38 - 1970",
+            "position": 95228,
+            "id": null
+          },
+          {
+            "level": 3,
+            "text": "LDLN - No 202",
+            "position": 98025,
+            "id": null
+          },
+          {
+            "level": 3,
+            "text": "Orbit - Vol 2 - 1955-1956",
+            "position": 100729,
+            "id": null
+          },
+          {
+            "level": 3,
+            "text": "UFO Newsclipping Service - 1994 04 - no 297",
+            "position": 103544,
+            "id": null
+          },
+          {
+            "level": 3,
+            "text": "Larry Hatch - full text",
+            "position": 106341,
+            "id": null
+          },
+          {
+            "level": 3,
+            "text": "Civlilian Saucer Intellligence of New York - No 18",
+            "position": 108850,
+            "id": null
+          },
+          {
+            "level": 3,
+            "text": "APRO - 1971 07 - July to August",
+            "position": 111089,
+            "id": null
+          },
+          {
+            "level": 3,
+            "text": "UFO Newsclipping Service - 1979 03 - no 116",
+            "position": 113058,
+            "id": null
+          },
+          {
+            "level": 3,
+            "text": "Further reading (0)",
+            "position": 115064,
             "id": null
           }
         ],
@@ -590,7 +1094,7 @@
           "no_subsection_after_h1": []
         },
         "summary": {
-          "total_headings": 12,
+          "total_headings": 26,
           "violation_count": 0,
           "h1_count": 1
         }
@@ -610,49 +1114,133 @@
           {
             "level": 2,
             "text": "Introduction",
-            "position": 1202,
+            "position": 1194,
             "id": null
           },
           {
             "level": 2,
-            "text": "Follow this branch",
-            "position": 5988,
+            "text": "Continue through the archive",
+            "position": 5985,
             "id": null
           },
           {
             "level": 3,
-            "text": "More in this section",
-            "position": 6133,
+            "text": "More from this archive",
+            "position": 6140,
             "id": null
           },
           {
             "level": 2,
             "text": "Projects and organisations",
-            "position": 7608,
+            "position": 7591,
             "id": null
           },
           {
             "level": 2,
             "text": "Case categories and evidence terms",
-            "position": 26526,
+            "position": 26509,
             "id": null
           },
           {
             "level": 2,
             "text": "People, panels and reports",
-            "position": 45544,
+            "position": 45527,
             "id": null
           },
           {
             "level": 2,
             "text": "Archive and rights terms",
-            "position": 60360,
+            "position": 60343,
             "id": null
           },
           {
             "level": 2,
             "text": "Endnotes",
-            "position": 73716,
+            "position": 73699,
+            "id": null
+          },
+          {
+            "level": 2,
+            "text": "Sources and further reading",
+            "position": 80590,
+            "id": "research-sources-title"
+          },
+          {
+            "level": 3,
+            "text": "Cited in this article (11)",
+            "position": 82369,
+            "id": null
+          },
+          {
+            "level": 3,
+            "text": "LDLN - No 330",
+            "position": 82798,
+            "id": null
+          },
+          {
+            "level": 3,
+            "text": "APRO - 1972 05 - May to June",
+            "position": 84188,
+            "id": null
+          },
+          {
+            "level": 3,
+            "text": "Saucer News - Whole Number 40 - Vol 07 No 02 - 1960",
+            "position": 86130,
+            "id": null
+          },
+          {
+            "level": 3,
+            "text": "Data Net - No 38 - 1970",
+            "position": 89022,
+            "id": null
+          },
+          {
+            "level": 3,
+            "text": "LDLN - No 202",
+            "position": 91819,
+            "id": null
+          },
+          {
+            "level": 3,
+            "text": "Orbit - Vol 2 - 1955-1956",
+            "position": 94523,
+            "id": null
+          },
+          {
+            "level": 3,
+            "text": "UFO Newsclipping Service - 1994 04 - no 297",
+            "position": 97338,
+            "id": null
+          },
+          {
+            "level": 3,
+            "text": "Larry Hatch - full text",
+            "position": 100135,
+            "id": null
+          },
+          {
+            "level": 3,
+            "text": "Civlilian Saucer Intellligence of New York - No 18",
+            "position": 102644,
+            "id": null
+          },
+          {
+            "level": 3,
+            "text": "APRO - 1971 07 - July to August",
+            "position": 104883,
+            "id": null
+          },
+          {
+            "level": 3,
+            "text": "UFO Newsclipping Service - 1979 03 - no 116",
+            "position": 106852,
+            "id": null
+          },
+          {
+            "level": 3,
+            "text": "Further reading (0)",
+            "position": 108858,
             "id": null
           }
         ],
@@ -665,7 +1253,7 @@
           "no_subsection_after_h1": []
         },
         "summary": {
-          "total_headings": 9,
+          "total_headings": 23,
           "violation_count": 0,
           "h1_count": 1
         }
@@ -685,61 +1273,145 @@
           {
             "level": 2,
             "text": "Introduction",
-            "position": 1266,
+            "position": 1258,
             "id": null
           },
           {
             "level": 2,
-            "text": "Follow this branch",
-            "position": 6596,
+            "text": "Continue through the archive",
+            "position": 6593,
             "id": null
           },
           {
             "level": 3,
-            "text": "More in this section",
-            "position": 6741,
+            "text": "More from this archive",
+            "position": 6748,
             "id": null
           },
           {
             "level": 2,
             "text": "How to use this source register",
-            "position": 8247,
+            "position": 8250,
             "id": null
           },
           {
             "level": 2,
             "text": "AFU archive series cited",
-            "position": 18853,
+            "position": 18856,
             "id": null
           },
           {
             "level": 2,
             "text": "Official records and archives",
-            "position": 29367,
+            "position": 29370,
             "id": null
           },
           {
             "level": 2,
             "text": "Books, reports and memoirs",
-            "position": 42141,
+            "position": 42144,
             "id": null
           },
           {
             "level": 2,
             "text": "Rights, attribution and citation",
-            "position": 50511,
+            "position": 50514,
             "id": null
           },
           {
             "level": 2,
             "text": "Known gaps in the record",
-            "position": 55780,
+            "position": 55783,
             "id": null
           },
           {
             "level": 2,
             "text": "Endnotes",
-            "position": 69185,
+            "position": 69188,
+            "id": null
+          },
+          {
+            "level": 2,
+            "text": "Sources and further reading",
+            "position": 78560,
+            "id": "research-sources-title"
+          },
+          {
+            "level": 3,
+            "text": "Cited in this article (11)",
+            "position": 80339,
+            "id": null
+          },
+          {
+            "level": 3,
+            "text": "LDLN - No 330",
+            "position": 80768,
+            "id": null
+          },
+          {
+            "level": 3,
+            "text": "APRO - 1972 05 - May to June",
+            "position": 82158,
+            "id": null
+          },
+          {
+            "level": 3,
+            "text": "Saucer News - Whole Number 40 - Vol 07 No 02 - 1960",
+            "position": 84100,
+            "id": null
+          },
+          {
+            "level": 3,
+            "text": "Data Net - No 38 - 1970",
+            "position": 86992,
+            "id": null
+          },
+          {
+            "level": 3,
+            "text": "LDLN - No 202",
+            "position": 89789,
+            "id": null
+          },
+          {
+            "level": 3,
+            "text": "Orbit - Vol 2 - 1955-1956",
+            "position": 92493,
+            "id": null
+          },
+          {
+            "level": 3,
+            "text": "UFO Newsclipping Service - 1994 04 - no 297",
+            "position": 95308,
+            "id": null
+          },
+          {
+            "level": 3,
+            "text": "Larry Hatch - full text",
+            "position": 98105,
+            "id": null
+          },
+          {
+            "level": 3,
+            "text": "Civlilian Saucer Intellligence of New York - No 18",
+            "position": 100614,
+            "id": null
+          },
+          {
+            "level": 3,
+            "text": "APRO - 1971 07 - July to August",
+            "position": 102853,
+            "id": null
+          },
+          {
+            "level": 3,
+            "text": "UFO Newsclipping Service - 1979 03 - no 116",
+            "position": 104822,
+            "id": null
+          },
+          {
+            "level": 3,
+            "text": "Further reading (0)",
+            "position": 106828,
             "id": null
           }
         ],
@@ -752,7 +1424,7 @@
           "no_subsection_after_h1": []
         },
         "summary": {
-          "total_headings": 11,
+          "total_headings": 25,
           "violation_count": 0,
           "h1_count": 1
         }
@@ -772,61 +1444,145 @@
           {
             "level": 2,
             "text": "Introduction",
-            "position": 1066,
+            "position": 1058,
             "id": null
           },
           {
             "level": 2,
-            "text": "Follow this branch",
-            "position": 6507,
+            "text": "Continue through the archive",
+            "position": 6504,
             "id": null
           },
           {
             "level": 3,
-            "text": "More in this section",
-            "position": 6652,
+            "text": "More from this archive",
+            "position": 6659,
             "id": null
           },
           {
             "level": 2,
             "text": "1947–1949: From the first wave to Project Grudge",
-            "position": 8077,
+            "position": 8167,
             "id": null
           },
           {
             "level": 2,
             "text": "1951–1953: Ruppelt, Blue Book and the Robertson Panel",
-            "position": 22037,
+            "position": 22127,
             "id": null
           },
           {
             "level": 2,
             "text": "1956–1960: NICAP and the Levelland wave",
-            "position": 32158,
+            "position": 32248,
             "id": null
           },
           {
             "level": 2,
             "text": "1964–1966: Socorro, Michigan and the hearings",
-            "position": 37978,
+            "position": 38068,
             "id": null
           },
           {
             "level": 2,
             "text": "1968–1969: The Condon Report and closure",
-            "position": 45851,
+            "position": 45941,
             "id": null
           },
           {
             "level": 2,
             "text": "What the chronology does—and does not—establish",
-            "position": 54483,
+            "position": 54573,
             "id": null
           },
           {
             "level": 2,
             "text": "Endnotes",
-            "position": 61388,
+            "position": 61478,
+            "id": null
+          },
+          {
+            "level": 2,
+            "text": "Sources and further reading",
+            "position": 67012,
+            "id": "research-sources-title"
+          },
+          {
+            "level": 3,
+            "text": "Cited in this article (11)",
+            "position": 68791,
+            "id": null
+          },
+          {
+            "level": 3,
+            "text": "LDLN - No 330",
+            "position": 69220,
+            "id": null
+          },
+          {
+            "level": 3,
+            "text": "APRO - 1972 05 - May to June",
+            "position": 70610,
+            "id": null
+          },
+          {
+            "level": 3,
+            "text": "Saucer News - Whole Number 40 - Vol 07 No 02 - 1960",
+            "position": 72552,
+            "id": null
+          },
+          {
+            "level": 3,
+            "text": "Data Net - No 38 - 1970",
+            "position": 75444,
+            "id": null
+          },
+          {
+            "level": 3,
+            "text": "LDLN - No 202",
+            "position": 78241,
+            "id": null
+          },
+          {
+            "level": 3,
+            "text": "Orbit - Vol 2 - 1955-1956",
+            "position": 80945,
+            "id": null
+          },
+          {
+            "level": 3,
+            "text": "UFO Newsclipping Service - 1994 04 - no 297",
+            "position": 83760,
+            "id": null
+          },
+          {
+            "level": 3,
+            "text": "Larry Hatch - full text",
+            "position": 86557,
+            "id": null
+          },
+          {
+            "level": 3,
+            "text": "Civlilian Saucer Intellligence of New York - No 18",
+            "position": 89066,
+            "id": null
+          },
+          {
+            "level": 3,
+            "text": "APRO - 1971 07 - July to August",
+            "position": 91305,
+            "id": null
+          },
+          {
+            "level": 3,
+            "text": "UFO Newsclipping Service - 1979 03 - no 116",
+            "position": 93274,
+            "id": null
+          },
+          {
+            "level": 3,
+            "text": "Further reading (0)",
+            "position": 95280,
             "id": null
           }
         ],
@@ -839,7 +1595,7 @@
           "no_subsection_after_h1": []
         },
         "summary": {
-          "total_headings": 11,
+          "total_headings": 25,
           "violation_count": 0,
           "h1_count": 1
         }
@@ -859,55 +1615,139 @@
           {
             "level": 2,
             "text": "Introduction",
-            "position": 1310,
+            "position": 1302,
             "id": null
           },
           {
             "level": 2,
-            "text": "Follow this branch",
-            "position": 4676,
+            "text": "Continue through the archive",
+            "position": 4673,
             "id": null
           },
           {
             "level": 3,
-            "text": "More in this section",
-            "position": 4821,
+            "text": "More from this archive",
+            "position": 4828,
             "id": null
           },
           {
             "level": 2,
             "text": "The verdict: one problem, three different instruments",
-            "position": 9576,
+            "position": 9650,
             "id": null
           },
           {
             "level": 2,
             "text": "Mandate and leadership compared",
-            "position": 19329,
+            "position": 19403,
             "id": null
           },
           {
             "level": 2,
             "text": "Evidentiary posture: from estimate to dismissal to case files",
-            "position": 29705,
+            "position": 29779,
             "id": null
           },
           {
             "level": 2,
             "text": "Case handling and public communication",
-            "position": 40794,
+            "position": 40868,
             "id": null
           },
           {
             "level": 2,
             "text": "Outcomes and what changed—and what did not",
-            "position": 56660,
+            "position": 56734,
             "id": null
           },
           {
             "level": 2,
             "text": "Endnotes",
-            "position": 71115,
+            "position": 71189,
+            "id": null
+          },
+          {
+            "level": 2,
+            "text": "Sources and further reading",
+            "position": 76717,
+            "id": "research-sources-title"
+          },
+          {
+            "level": 3,
+            "text": "Cited in this article (11)",
+            "position": 78496,
+            "id": null
+          },
+          {
+            "level": 3,
+            "text": "LDLN - No 330",
+            "position": 78925,
+            "id": null
+          },
+          {
+            "level": 3,
+            "text": "APRO - 1972 05 - May to June",
+            "position": 80315,
+            "id": null
+          },
+          {
+            "level": 3,
+            "text": "Saucer News - Whole Number 40 - Vol 07 No 02 - 1960",
+            "position": 82257,
+            "id": null
+          },
+          {
+            "level": 3,
+            "text": "Data Net - No 38 - 1970",
+            "position": 85149,
+            "id": null
+          },
+          {
+            "level": 3,
+            "text": "LDLN - No 202",
+            "position": 87946,
+            "id": null
+          },
+          {
+            "level": 3,
+            "text": "Orbit - Vol 2 - 1955-1956",
+            "position": 90650,
+            "id": null
+          },
+          {
+            "level": 3,
+            "text": "UFO Newsclipping Service - 1994 04 - no 297",
+            "position": 93465,
+            "id": null
+          },
+          {
+            "level": 3,
+            "text": "Larry Hatch - full text",
+            "position": 96262,
+            "id": null
+          },
+          {
+            "level": 3,
+            "text": "Civlilian Saucer Intellligence of New York - No 18",
+            "position": 98771,
+            "id": null
+          },
+          {
+            "level": 3,
+            "text": "APRO - 1971 07 - July to August",
+            "position": 101010,
+            "id": null
+          },
+          {
+            "level": 3,
+            "text": "UFO Newsclipping Service - 1979 03 - no 116",
+            "position": 102979,
+            "id": null
+          },
+          {
+            "level": 3,
+            "text": "Further reading (0)",
+            "position": 104985,
             "id": null
           }
         ],
@@ -920,7 +1760,7 @@
           "no_subsection_after_h1": []
         },
         "summary": {
-          "total_headings": 10,
+          "total_headings": 24,
           "violation_count": 0,
           "h1_count": 1
         }
@@ -939,56 +1779,140 @@
           },
           {
             "level": 2,
-            "text": "Follow this branch",
-            "position": 1372,
+            "text": "Continue through the archive",
+            "position": 1369,
             "id": null
           },
           {
             "level": 3,
-            "text": "More in this section",
-            "position": 1517,
+            "text": "More from this archive",
+            "position": 1524,
             "id": null
           },
           {
             "level": 2,
             "text": "Introduction",
-            "position": 2993,
+            "position": 2924,
             "id": null
           },
           {
             "level": 2,
             "text": "The officers behind the files",
-            "position": 8355,
+            "position": 8286,
             "id": null
           },
           {
             "level": 2,
             "text": "Edward J. Ruppelt: reformer and insider chronicler",
-            "position": 19734,
+            "position": 19665,
             "id": null
           },
           {
             "level": 2,
             "text": "J. Allen Hynek: from sceptical adviser to critic",
-            "position": 31908,
+            "position": 31839,
             "id": null
           },
           {
             "level": 2,
             "text": "The 1966 Michigan controversy",
-            "position": 44758,
+            "position": 44689,
             "id": null
           },
           {
             "level": 2,
             "text": "Successors and the view from inside",
-            "position": 56473,
+            "position": 56404,
             "id": null
           },
           {
             "level": 2,
             "text": "Endnotes",
-            "position": 70855,
+            "position": 70786,
+            "id": null
+          },
+          {
+            "level": 2,
+            "text": "Sources and further reading",
+            "position": 75366,
+            "id": "research-sources-title"
+          },
+          {
+            "level": 3,
+            "text": "Cited in this article (11)",
+            "position": 77145,
+            "id": null
+          },
+          {
+            "level": 3,
+            "text": "LDLN - No 330",
+            "position": 77574,
+            "id": null
+          },
+          {
+            "level": 3,
+            "text": "APRO - 1972 05 - May to June",
+            "position": 78964,
+            "id": null
+          },
+          {
+            "level": 3,
+            "text": "Saucer News - Whole Number 40 - Vol 07 No 02 - 1960",
+            "position": 80906,
+            "id": null
+          },
+          {
+            "level": 3,
+            "text": "Data Net - No 38 - 1970",
+            "position": 83798,
+            "id": null
+          },
+          {
+            "level": 3,
+            "text": "LDLN - No 202",
+            "position": 86595,
+            "id": null
+          },
+          {
+            "level": 3,
+            "text": "Orbit - Vol 2 - 1955-1956",
+            "position": 89299,
+            "id": null
+          },
+          {
+            "level": 3,
+            "text": "UFO Newsclipping Service - 1994 04 - no 297",
+            "position": 92114,
+            "id": null
+          },
+          {
+            "level": 3,
+            "text": "Larry Hatch - full text",
+            "position": 94911,
+            "id": null
+          },
+          {
+            "level": 3,
+            "text": "Civlilian Saucer Intellligence of New York - No 18",
+            "position": 97420,
+            "id": null
+          },
+          {
+            "level": 3,
+            "text": "APRO - 1971 07 - July to August",
+            "position": 99659,
+            "id": null
+          },
+          {
+            "level": 3,
+            "text": "UFO Newsclipping Service - 1979 03 - no 116",
+            "position": 101628,
+            "id": null
+          },
+          {
+            "level": 3,
+            "text": "Further reading (0)",
+            "position": 103634,
             "id": null
           }
         ],
@@ -1001,7 +1925,7 @@
           "no_subsection_after_h1": []
         },
         "summary": {
-          "total_headings": 10,
+          "total_headings": 24,
           "violation_count": 0,
           "h1_count": 1
         }
@@ -1020,86 +1944,170 @@
           },
           {
             "level": 2,
-            "text": "Follow this branch",
-            "position": 1334,
+            "text": "Continue through the archive",
+            "position": 1331,
             "id": null
           },
           {
             "level": 3,
-            "text": "More in this section",
-            "position": 1479,
+            "text": "More from this archive",
+            "position": 1486,
             "id": null
           },
           {
             "level": 2,
             "text": "Introduction",
-            "position": 2957,
+            "position": 2994,
             "id": null
           },
           {
             "level": 2,
             "text": "What a claim must clear before it becomes extraordinary",
-            "position": 8384,
+            "position": 8421,
             "id": null
           },
           {
             "level": 2,
             "text": "What witness testimony can and cannot establish",
-            "position": 19652,
+            "position": 19689,
             "id": null
           },
           {
             "level": 2,
             "text": "Radar, photographs and physical traces",
-            "position": 34333,
+            "position": 34370,
             "id": null
           },
           {
             "level": 2,
             "text": "Base rates, confounding causes and the problem of selection",
-            "position": 53729,
+            "position": 53766,
             "id": null
           },
           {
             "level": 2,
             "text": "Records, chain of custody and missing data",
-            "position": 63592,
+            "position": 63629,
             "id": null
           },
           {
             "level": 2,
             "text": "Where Project Blue Book met the standard and where it fell short",
-            "position": 77956,
+            "position": 77993,
             "id": null
           },
           {
             "level": 2,
             "text": "“Unidentified” is not a conclusion of extraordinary origin",
-            "position": 94217,
+            "position": 94254,
             "id": null
           },
           {
             "level": 2,
             "text": "A practical checklist for evaluating a UFO claim",
-            "position": 100009,
+            "position": 100046,
             "id": null
           },
           {
             "level": 2,
             "text": "Evidence-standards checklist for a Blue Book case",
-            "position": 109521,
+            "position": 109558,
             "id": "decision-checklist-0-heading"
           },
           {
             "level": 2,
             "text": "Test your understanding",
-            "position": 115166,
+            "position": 115203,
             "id": null
           },
           {
             "level": 2,
             "text": "Endnotes",
-            "position": 117612,
+            "position": 117649,
+            "id": null
+          },
+          {
+            "level": 2,
+            "text": "Sources and further reading",
+            "position": 127869,
+            "id": "research-sources-title"
+          },
+          {
+            "level": 3,
+            "text": "Cited in this article (11)",
+            "position": 129648,
+            "id": null
+          },
+          {
+            "level": 3,
+            "text": "LDLN - No 330",
+            "position": 130077,
+            "id": null
+          },
+          {
+            "level": 3,
+            "text": "APRO - 1972 05 - May to June",
+            "position": 131467,
+            "id": null
+          },
+          {
+            "level": 3,
+            "text": "Saucer News - Whole Number 40 - Vol 07 No 02 - 1960",
+            "position": 133409,
+            "id": null
+          },
+          {
+            "level": 3,
+            "text": "Data Net - No 38 - 1970",
+            "position": 136301,
+            "id": null
+          },
+          {
+            "level": 3,
+            "text": "LDLN - No 202",
+            "position": 139098,
+            "id": null
+          },
+          {
+            "level": 3,
+            "text": "Orbit - Vol 2 - 1955-1956",
+            "position": 141802,
+            "id": null
+          },
+          {
+            "level": 3,
+            "text": "UFO Newsclipping Service - 1994 04 - no 297",
+            "position": 144617,
+            "id": null
+          },
+          {
+            "level": 3,
+            "text": "Larry Hatch - full text",
+            "position": 147414,
+            "id": null
+          },
+          {
+            "level": 3,
+            "text": "Civlilian Saucer Intellligence of New York - No 18",
+            "position": 149923,
+            "id": null
+          },
+          {
+            "level": 3,
+            "text": "APRO - 1971 07 - July to August",
+            "position": 152162,
+            "id": null
+          },
+          {
+            "level": 3,
+            "text": "UFO Newsclipping Service - 1979 03 - no 116",
+            "position": 154131,
+            "id": null
+          },
+          {
+            "level": 3,
+            "text": "Further reading (0)",
+            "position": 156137,
             "id": null
           }
         ],
@@ -1112,7 +2120,7 @@
           "no_subsection_after_h1": []
         },
         "summary": {
-          "total_headings": 15,
+          "total_headings": 29,
           "violation_count": 0,
           "h1_count": 1
         }
@@ -1132,61 +2140,145 @@
           {
             "level": 2,
             "text": "Introduction",
-            "position": 1290,
+            "position": 1282,
             "id": null
           },
           {
             "level": 2,
-            "text": "Follow this branch",
-            "position": 5917,
+            "text": "Continue through the archive",
+            "position": 5914,
             "id": null
           },
           {
             "level": 3,
-            "text": "More in this section",
-            "position": 6062,
+            "text": "More from this archive",
+            "position": 6069,
             "id": null
           },
           {
             "level": 2,
             "text": "The short answer",
-            "position": 7871,
+            "position": 7792,
             "id": null
           },
           {
             "level": 2,
             "text": "From Project Sign and Project Grudge to Blue Book",
-            "position": 16667,
+            "position": 16588,
             "id": null
           },
           {
             "level": 2,
             "text": "How a sighting became a Blue Book case",
-            "position": 27340,
+            "position": 27261,
             "id": null
           },
           {
             "level": 2,
             "text": "What the case totals do and do not mean",
-            "position": 38272,
+            "position": 38193,
             "id": null
           },
           {
             "level": 2,
             "text": "What Blue Book was not",
-            "position": 44761,
+            "position": 44682,
             "id": null
           },
           {
             "level": 2,
             "text": "Why Blue Book still matters",
-            "position": 52547,
+            "position": 52468,
             "id": null
           },
           {
             "level": 2,
             "text": "Endnotes",
-            "position": 61275,
+            "position": 61196,
+            "id": null
+          },
+          {
+            "level": 2,
+            "text": "Sources and further reading",
+            "position": 66509,
+            "id": "research-sources-title"
+          },
+          {
+            "level": 3,
+            "text": "Cited in this article (11)",
+            "position": 68288,
+            "id": null
+          },
+          {
+            "level": 3,
+            "text": "LDLN - No 330",
+            "position": 68717,
+            "id": null
+          },
+          {
+            "level": 3,
+            "text": "APRO - 1972 05 - May to June",
+            "position": 70107,
+            "id": null
+          },
+          {
+            "level": 3,
+            "text": "Saucer News - Whole Number 40 - Vol 07 No 02 - 1960",
+            "position": 72049,
+            "id": null
+          },
+          {
+            "level": 3,
+            "text": "Data Net - No 38 - 1970",
+            "position": 74941,
+            "id": null
+          },
+          {
+            "level": 3,
+            "text": "LDLN - No 202",
+            "position": 77738,
+            "id": null
+          },
+          {
+            "level": 3,
+            "text": "Orbit - Vol 2 - 1955-1956",
+            "position": 80442,
+            "id": null
+          },
+          {
+            "level": 3,
+            "text": "UFO Newsclipping Service - 1994 04 - no 297",
+            "position": 83257,
+            "id": null
+          },
+          {
+            "level": 3,
+            "text": "Larry Hatch - full text",
+            "position": 86054,
+            "id": null
+          },
+          {
+            "level": 3,
+            "text": "Civlilian Saucer Intellligence of New York - No 18",
+            "position": 88563,
+            "id": null
+          },
+          {
+            "level": 3,
+            "text": "APRO - 1971 07 - July to August",
+            "position": 90802,
+            "id": null
+          },
+          {
+            "level": 3,
+            "text": "UFO Newsclipping Service - 1979 03 - no 116",
+            "position": 92771,
+            "id": null
+          },
+          {
+            "level": 3,
+            "text": "Further reading (0)",
+            "position": 94777,
             "id": null
           }
         ],
@@ -1199,7 +2291,7 @@
           "no_subsection_after_h1": []
         },
         "summary": {
-          "total_headings": 11,
+          "total_headings": 25,
           "violation_count": 0,
           "h1_count": 1
         }

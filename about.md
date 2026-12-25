@@ -3,7 +3,7 @@ layout: default
 title: "About Blue Book Guide"
 permalink: /about/
 description: "What Blue Book Guide covers and how its content is produced."
-last_modified_at: "2026-12-25 16:46:19"
+last_modified_at: "2026-12-25 22:52:25"
 structured_data_article: false
 toc_items:
   - level: 2
