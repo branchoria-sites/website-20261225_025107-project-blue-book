@@ -519,8 +519,8 @@ next_link:
   permalink: /evidence-standards-for-ufo-reports/
   short_title: Evidence standards
   heading_title: Evidence Standards for UFO Reports
-date: '2026-12-25 08:12:12'
-last_modified_at: '2026-12-25 08:12:12'
+date: '2026-12-25 08:40:42'
+last_modified_at: '2026-12-25 08:40:42'
 header:
   og_image: /assets/images/Project_Blue_Book_82168e_condon_report_end_of_blue_book_b3dbb3-overview-social-1780dc6321.jpg
   preview_image: /assets/images/Project_Blue_Book_82168e_condon_report_end_of_blue_book_b3dbb3-overview.webp
@@ -607,7 +607,7 @@ The Condon Report is the reason [Project Blue Book]({{ 'project-blue-book-the-us
 
 
 
-<div class="youtube-embed-container youtube-embed-fallback"><div class="youtube-embed-card"><div class="youtube-embed-frame"><iframe src="https://www.youtube-nocookie.com/embed/2d1V82KJwvQ" title="Why Project Blue Book Never Truly Ended | UAP: Death of the UFO | Full Documentary" loading="lazy" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen></iframe></div><div class="youtube-embed-footer"><p class="youtube-embed-title"><a href="https://www.youtube.com/watch?v=2d1V82KJwvQ" target="_blank" rel="noopener noreferrer">Why Project Blue Book Never Truly Ended | UAP: Death of the UFO | Full Documentary</a></p><p class="youtube-embed-meta">Channel: Sci-Fi Central</p><p class="youtube-embed-actions"><a class="youtube-embed-watch-link" href="https://www.youtube.com/watch?v=2d1V82KJwvQ" target="_blank" rel="noopener noreferrer" title="https://www.youtube.com/watch?v=2d1V82KJwvQ">Open on YouTube</a></p></div></div></div>
+<div class="youtube-embed-container youtube-embed-fallback"><div class="youtube-embed-card"><div class="youtube-embed-frame"><iframe src="https://www.youtube-nocookie.com/embed/QXXeVdMNzmY" title="Project Blue Book, the UFO Propaganda Wing" loading="lazy" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen></iframe></div><div class="youtube-embed-footer"><p class="youtube-embed-title"><a href="https://www.youtube.com/watch?v=QXXeVdMNzmY" target="_blank" rel="noopener noreferrer">Project Blue Book, the UFO Propaganda Wing</a></p><p class="youtube-embed-meta">Channel: Red Panda Koala</p><p class="youtube-embed-actions"><a class="youtube-embed-watch-link" href="https://www.youtube.com/watch?v=QXXeVdMNzmY" target="_blank" rel="noopener noreferrer" title="https://www.youtube.com/watch?v=QXXeVdMNzmY">Open on YouTube</a></p></div></div></div>
 
 ## Michigan, Congress and the decision to buy an outside review {#michigan-congress-and-the-decision-to-buy-an-outside-review}
 
@@ -637,7 +637,7 @@ The Condon project therefore stood between two records: the official case files 
 
 
 
-<div class="youtube-embed-container youtube-embed-fallback"><div class="youtube-embed-card"><div class="youtube-embed-frame"><iframe src="https://www.youtube-nocookie.com/embed/U4EmfM9isHo" title="New UFO Drama Series &quot;Project Blue Book&quot;: First Look Trailer I HISTORY" loading="lazy" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen></iframe></div><div class="youtube-embed-footer"><p class="youtube-embed-title"><a href="https://www.youtube.com/watch?v=U4EmfM9isHo" target="_blank" rel="noopener noreferrer">New UFO Drama Series &quot;Project Blue Book&quot;: First Look Trailer I HISTORY</a></p><p class="youtube-embed-meta">Channel: HISTORY</p><p class="youtube-embed-actions"><a class="youtube-embed-watch-link" href="https://www.youtube.com/watch?v=U4EmfM9isHo" target="_blank" rel="noopener noreferrer" title="https://www.youtube.com/watch?v=U4EmfM9isHo">Open on YouTube</a></p></div></div></div>
+<div class="youtube-embed-container youtube-embed-fallback"><div class="youtube-embed-card"><div class="youtube-embed-frame"><iframe src="https://www.youtube-nocookie.com/embed/UKzI3uu_oTQ" title="Project Blue Book: Declassified - The True Story of the D.C. UFO Sightings | History" loading="lazy" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen></iframe></div><div class="youtube-embed-footer"><p class="youtube-embed-title"><a href="https://www.youtube.com/watch?v=UKzI3uu_oTQ" target="_blank" rel="noopener noreferrer">Project Blue Book: Declassified - The True Story of the D.C. UFO Sightings | History</a></p><p class="youtube-embed-meta">Channel: HISTORY</p><p class="youtube-embed-actions"><a class="youtube-embed-watch-link" href="https://www.youtube.com/watch?v=UKzI3uu_oTQ" target="_blank" rel="noopener noreferrer" title="https://www.youtube.com/watch?v=UKzI3uu_oTQ">Open on YouTube</a></p></div></div></div>
 
 ## What the Condon Report concluded {#what-the-condon-report-concluded}
 
@@ -671,7 +671,7 @@ The Air Force and the report’s defenders replied that the study had been condu
 
 
 
-<div class="youtube-embed-container youtube-embed-fallback"><div class="youtube-embed-card"><div class="youtube-embed-frame"><iframe src="https://www.youtube-nocookie.com/embed/QXXeVdMNzmY" title="Project Blue Book, the UFO Propaganda Wing" loading="lazy" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen></iframe></div><div class="youtube-embed-footer"><p class="youtube-embed-title"><a href="https://www.youtube.com/watch?v=QXXeVdMNzmY" target="_blank" rel="noopener noreferrer">Project Blue Book, the UFO Propaganda Wing</a></p><p class="youtube-embed-meta">Channel: Red Panda Koala</p><p class="youtube-embed-actions"><a class="youtube-embed-watch-link" href="https://www.youtube.com/watch?v=QXXeVdMNzmY" target="_blank" rel="noopener noreferrer" title="https://www.youtube.com/watch?v=QXXeVdMNzmY">Open on YouTube</a></p></div></div></div>
+<div class="youtube-embed-container youtube-embed-fallback"><div class="youtube-embed-card"><div class="youtube-embed-frame"><iframe src="https://www.youtube-nocookie.com/embed/U4EmfM9isHo" title="New UFO Drama Series &quot;Project Blue Book&quot;: First Look Trailer I HISTORY" loading="lazy" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen></iframe></div><div class="youtube-embed-footer"><p class="youtube-embed-title"><a href="https://www.youtube.com/watch?v=U4EmfM9isHo" target="_blank" rel="noopener noreferrer">New UFO Drama Series &quot;Project Blue Book&quot;: First Look Trailer I HISTORY</a></p><p class="youtube-embed-meta">Channel: HISTORY</p><p class="youtube-embed-actions"><a class="youtube-embed-watch-link" href="https://www.youtube.com/watch?v=U4EmfM9isHo" target="_blank" rel="noopener noreferrer" title="https://www.youtube.com/watch?v=U4EmfM9isHo">Open on YouTube</a></p></div></div></div>
 
 ## December 1969: what closure settled and what it left open {#december-1969-what-closure-settled-and-what-it-left-open}
 

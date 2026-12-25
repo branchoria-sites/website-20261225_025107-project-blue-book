@@ -505,8 +505,8 @@ toc_items:
   id: endnotes
 has_inline_related_reports_panel: true
 branch_nav_suppressed: false
-date: '2026-12-25 08:11:23'
-last_modified_at: '2026-12-25 08:11:23'
+date: '2026-12-25 08:39:58'
+last_modified_at: '2026-12-25 08:39:58'
 header:
   og_image: /assets/images/Project_Blue_Book_82168e-overview-social-d0bddac2aa.jpg
   preview_image: /assets/images/Project_Blue_Book_82168e-overview.webp

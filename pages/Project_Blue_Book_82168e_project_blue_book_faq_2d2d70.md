@@ -522,8 +522,8 @@ next_link:
   permalink: /glossary-of-project-blue-book-terms/
   short_title: Glossary
   heading_title: Glossary of Project Blue Book Terms
-date: '2026-12-25 08:11:28'
-last_modified_at: '2026-12-25 08:11:28'
+date: '2026-12-25 08:40:04'
+last_modified_at: '2026-12-25 08:40:04'
 header:
   og_image: /assets/images/Project_Blue_Book_82168e_project_blue_book_faq_2d2d70-overview-social-6c02332bd2.jpg
   preview_image: /assets/images/Project_Blue_Book_82168e_project_blue_book_faq_2d2d70-overview.webp
@@ -618,6 +618,7 @@ It is also wrong to treat the 701 as a representative sample. Reports reached th
 
 
 
+<div class="youtube-embed-container youtube-embed-fallback"><div class="youtube-embed-card"><div class="youtube-embed-frame"><iframe src="https://www.youtube-nocookie.com/embed/2d1V82KJwvQ" title="Why Project Blue Book Never Truly Ended | UAP: Death of the UFO | Full Documentary" loading="lazy" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen></iframe></div><div class="youtube-embed-footer"><p class="youtube-embed-title"><a href="https://www.youtube.com/watch?v=2d1V82KJwvQ" target="_blank" rel="noopener noreferrer">Why Project Blue Book Never Truly Ended | UAP: Death of the UFO | Full Documentary</a></p><p class="youtube-embed-meta">Channel: Sci-Fi Central</p><p class="youtube-embed-actions"><a class="youtube-embed-watch-link" href="https://www.youtube.com/watch?v=2d1V82KJwvQ" target="_blank" rel="noopener noreferrer" title="https://www.youtube.com/watch?v=2d1V82KJwvQ">Open on YouTube</a></p></div></div></div>
 
 ## Did Blue Book investigate Roswell? {#did-blue-book-investigate-roswell}
 

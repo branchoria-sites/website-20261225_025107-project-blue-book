@@ -523,8 +523,8 @@ next_link:
   permalink: /what-was-project-blue-book/
   short_title: What was Blue Book?
   heading_title: What Was Project Blue Book?
-date: '2026-12-25 08:11:58'
-last_modified_at: '2026-12-25 08:11:58'
+date: '2026-12-25 08:40:29'
+last_modified_at: '2026-12-25 08:40:29'
 header:
   og_image: /assets/images/Project_Blue_Book_82168e_project_blue_book_timeline_52b114-overview-social-493d8f7a3c.jpg
   preview_image: /assets/images/Project_Blue_Book_82168e_project_blue_book_timeline_52b114-overview.webp

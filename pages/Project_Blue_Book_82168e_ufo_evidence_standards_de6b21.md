@@ -537,8 +537,8 @@ next_link:
   permalink: /frequently-asked-questions-about-project/
   short_title: Frequently Asked Questions About Project Blue Book
   heading_title: Frequently Asked Questions About Project Blue Book
-date: '2026-12-25 08:11:34'
-last_modified_at: '2026-12-25 08:11:34'
+date: '2026-12-25 08:40:14'
+last_modified_at: '2026-12-25 08:40:14'
 header:
   og_image: /assets/images/Project_Blue_Book_82168e_ufo_evidence_standards_de6b21-overview-social-fdfde2a3a7.jpg
   preview_image: /assets/images/Project_Blue_Book_82168e_ufo_evidence_standards_de6b21-overview.webp
