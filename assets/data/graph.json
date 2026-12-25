@@ -46,7 +46,7 @@
    "id": "/sources-and-further-reading/",
    "label": "Sources and Further Reading",
    "kind": "page",
-   "words": 1796
+   "words": 1867
   },
   {
    "id": "/timeline-of-project-blue-book-19471969/",
@@ -2913,6 +2913,21 @@
   {
    "source": "/sources-and-further-reading/",
    "target": "https://www.bluebookarchive.org/",
+   "kind": "cites"
+  },
+  {
+   "source": "/sources-and-further-reading/",
+   "target": "https://vault.fbi.gov/UFO",
+   "kind": "cites"
+  },
+  {
+   "source": "/sources-and-further-reading/",
+   "target": "https://www.nsa.gov/Helpful-Links/NSA-FOIA/Declassification-Transparency-Initiatives/Historical-Releases/UFO/",
+   "kind": "cites"
+  },
+  {
+   "source": "/sources-and-further-reading/",
+   "target": "https://www.theblackvault.com/documentarchive/project-blue-book/",
    "kind": "cites"
   },
   {

@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "links_scanned": 242,
+  "links_scanned": 245,
   "unreadable_destination_total": 197,
   "links": [
     {
@@ -1127,6 +1127,27 @@
       "page": "Project_Blue_Book_82168e_project_blue_book_sources_6a8a7a.md",
       "anchor": "https://www.britannica.com/biography/J-Allen-Hynek",
       "target": "https://www.britannica.com/biography/J-Allen-Hynek",
+      "generic": false,
+      "probable_mismatch": false
+    },
+    {
+      "page": "Project_Blue_Book_82168e_project_blue_book_sources_6a8a7a.md",
+      "anchor": "https://vault.fbi.gov/UFO",
+      "target": "https://vault.fbi.gov/UFO",
+      "generic": false,
+      "probable_mismatch": false
+    },
+    {
+      "page": "Project_Blue_Book_82168e_project_blue_book_sources_6a8a7a.md",
+      "anchor": "https://www.nsa.gov/Helpful-Links/NSA-FOIA/Declassification-Transparency-Initiatives/Historical-Releases/UFO/",
+      "target": "https://www.nsa.gov/Helpful-Links/NSA-FOIA/Declassification-Transparency-Initiatives/Historical-Releases/UFO/",
+      "generic": false,
+      "probable_mismatch": false
+    },
+    {
+      "page": "Project_Blue_Book_82168e_project_blue_book_sources_6a8a7a.md",
+      "anchor": "https://www.theblackvault.com/documentarchive/project-blue-book/",
+      "target": "https://www.theblackvault.com/documentarchive/project-blue-book/",
       "generic": false,
       "probable_mismatch": false
     },

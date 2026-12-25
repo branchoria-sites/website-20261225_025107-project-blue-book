@@ -522,8 +522,8 @@ next_link:
   permalink: /how-to-read-the-afu-archive/
   short_title: How to read the AFU archive
   heading_title: How to Read the AFU Specialist Archive
-date: '2026-12-25 09:04:46'
-last_modified_at: '2026-12-25 09:04:46'
+date: '2026-12-25 09:27:56'
+last_modified_at: '2026-12-25 09:27:56'
 header:
   og_image: /assets/images/Project_Blue_Book_82168e_project_blue_book_glossary_476f0e-overview-social-5930a274fb.jpg
   preview_image: /assets/images/Project_Blue_Book_82168e_project_blue_book_glossary_476f0e-overview.webp

@@ -1,7 +1,7 @@
 {
  "schema": "phoenix-knowledge/1",
  "page_count": 13,
- "source_count": 42,
+ "source_count": 45,
  "pages": [
   {
    "url": "/project-blue-book-the-us-air-forces-ufo/",
@@ -370,7 +370,7 @@
    "url": "/sources-and-further-reading/",
    "title": "Sources and Further Reading",
    "description": "A source register for the site: the AFU archive series used (Saucer News, UFO Newsclipping Service, APRO Bulletin, CRIFO Orbit, CSI New York, Data Net),...",
-   "word_count": 1796,
+   "word_count": 1867,
    "section_count": 8,
    "sections": [
     {
@@ -406,10 +406,10 @@
      "text": "Endnotes"
     }
    ],
-   "citation_count": 46,
-   "unique_sources": 21,
+   "citation_count": 49,
+   "unique_sources": 24,
    "modality_counts": {
-    "statement": 77,
+    "statement": 82,
     "disputed": 2,
     "inference": 3,
     "reported_fact": 10,
@@ -915,6 +915,24 @@
    "href": "https://files.ncas.org/condon/text/s4chap01.htm",
    "label": "University of Colorado, *Scientific Study of Unidentified Flying Objects* (Condon Report), “Case Studies Predating the Term of the Project,” https://files.ncas.org/condon/text/s4chap01.htm. (1968). Accessed December 25, 2026",
    "domain": "files.ncas.org",
+   "cited_by": 1
+  },
+  {
+   "href": "https://vault.fbi.gov/UFO",
+   "label": "Federal Bureau of Investigation, “UFO,” FBI Vault, https://vault.fbi.gov/UFO. Accessed December 25, 2026",
+   "domain": "vault.fbi.gov",
+   "cited_by": 1
+  },
+  {
+   "href": "https://www.nsa.gov/Helpful-Links/NSA-FOIA/Declassification-Transparency-Initiatives/Historical-Releases/UFO/",
+   "label": "National Security Agency, “UFO,” Historical Releases, https://www.nsa.gov/Helpful-Links/NSA-FOIA/Declassification-Transparency-Initiatives/Historical-Releases/UFO/. Accessed December 25, 2026",
+   "domain": "nsa.gov",
+   "cited_by": 1
+  },
+  {
+   "href": "https://www.theblackvault.com/documentarchive/project-blue-book/",
+   "label": "The Black Vault, “Project Blue Book,” Document Archive, https://www.theblackvault.com/documentarchive/project-blue-book/. Accessed December 25, 2026",
+   "domain": "theblackvault.com",
    "cited_by": 1
   },
   {
@@ -7373,6 +7391,54 @@
     13
    ],
    "refs": []
+  },
+  {
+   "page": "/sources-and-further-reading/",
+   "text": "The FBI’s UFO file releases are available through the FBI Vault .",
+   "modality": "statement",
+   "markers": [
+    24
+   ],
+   "refs": [
+    {
+     "marker": 24,
+     "href": "https://vault.fbi.gov/UFO",
+     "domain": "vault.fbi.gov",
+     "label": "Federal Bureau of Investigation, “UFO,” FBI Vault, https://vault.fbi.gov/UFO. Accessed December 25, 2026"
+    }
+   ]
+  },
+  {
+   "page": "/sources-and-further-reading/",
+   "text": "The National Security Agency’s historical UFO releases are listed on its declassification page .",
+   "modality": "statement",
+   "markers": [
+    25
+   ],
+   "refs": [
+    {
+     "marker": 25,
+     "href": "https://www.nsa.gov/Helpful-Links/NSA-FOIA/Declassification-Transparency-Initiatives/Historical-Releases/UFO/",
+     "domain": "nsa.gov",
+     "label": "National Security Agency, “UFO,” Historical Releases, https://www.nsa.gov/Helpful-Links/NSA-FOIA/Declassification-Transparency-Initiatives/Historical-Releases/UFO/. Accessed December 25, 2026"
+    }
+   ]
+  },
+  {
+   "page": "/sources-and-further-reading/",
+   "text": "The Black Vault’s Project Blue Book document archive provides a privately digitised collection of case files .",
+   "modality": "statement",
+   "markers": [
+    26
+   ],
+   "refs": [
+    {
+     "marker": 26,
+     "href": "https://www.theblackvault.com/documentarchive/project-blue-book/",
+     "domain": "theblackvault.com",
+     "label": "The Black Vault, “Project Blue Book,” Document Archive, https://www.theblackvault.com/documentarchive/project-blue-book/. Accessed December 25, 2026"
+    }
+   ]
   },
   {
    "page": "/timeline-of-project-blue-book-19471969/",

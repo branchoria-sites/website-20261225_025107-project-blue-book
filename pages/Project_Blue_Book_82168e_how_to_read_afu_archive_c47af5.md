@@ -528,8 +528,8 @@ next_link:
   permalink: /key-cases-mantell-washington-1952/
   short_title: Key cases
   heading_title: 'Key Cases: Mantell, Washington 1952, Levelland, Socorro and Michigan'
-date: '2026-12-25 09:04:33'
-last_modified_at: '2026-12-25 09:04:33'
+date: '2026-12-25 09:27:43'
+last_modified_at: '2026-12-25 09:27:43'
 header:
   og_image: /assets/images/Project_Blue_Book_82168e_how_to_read_afu_archive_c47af5-overview-social-c915c8e612.jpg
   preview_image: /assets/images/Project_Blue_Book_82168e_how_to_read_afu_archive_c47af5-overview.webp

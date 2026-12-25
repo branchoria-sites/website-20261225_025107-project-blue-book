@@ -523,8 +523,8 @@ next_link:
   permalink: /sign-grudge-and-blue-book/
   short_title: Sign, Grudge and Blue Book
   heading_title: Project Sign, Project Grudge and Project Blue Book Compared
-date: '2026-12-25 09:05:08'
-last_modified_at: '2026-12-25 09:05:08'
+date: '2026-12-25 09:28:20'
+last_modified_at: '2026-12-25 09:28:20'
 header:
   og_image: /assets/images/Project_Blue_Book_82168e_ruppelt_hynek_blue_book_officers_dfd9bd-overview-social-40d7ca7ddb.jpg
   preview_image: /assets/images/Project_Blue_Book_82168e_ruppelt_hynek_blue_book_officers_dfd9bd-overview.webp
