@@ -1,5 +1,5 @@
 {
-  "generated_at_utc": "2026-12-25T07:01:22.247678Z",
+  "generated_at_utc": "2026-12-25T07:39:26.519736Z",
   "report_schema_version": 1,
   "commerce_render_census": {
     "schema_version": 1,
@@ -66,11 +66,11 @@
     "counters_unreadable": 0,
     "pages_with_conflict_signals": 13,
     "pages_with_unattributed_signals": 8,
-    "total_conflict_signal_sentences": 75,
+    "total_conflict_signal_sentences": 77,
     "total_uncertainty_marked_sentences": 20,
     "total_uncertainty_hedges_outside_conflict_sentences": 24,
     "total_unattributed_conflict_sentences": 18,
-    "total_attributed_conflict_sentences": 57,
+    "total_attributed_conflict_sentences": 59,
     "total_sentences_below_floor": 105,
     "total_conflict_signals_below_floor": 1,
     "total_markup_spans_removed": 10693,
@@ -114,7 +114,7 @@
         "basename": "Project_Blue_Book_82168e",
         "permalink": "/project-blue-book-the-us-air-forces-ufo/",
         "unattributed": 1,
-        "signals": 7
+        "signals": 9
       },
       {
         "basename": "Project_Blue_Book_82168e_project_sign_grudge_blue_book_comp_270067",
@@ -269,7 +269,7 @@
     "pages_failed": 0,
     "total_entity_encoded_liquid_hits": 0,
     "pages_hidden_from_navigation": 0,
-    "average_word_count": 4637,
+    "average_word_count": 4639,
     "median_readability_grade": 20.679413240159167,
     "pages_with_endnotes_heading": 13,
     "pages_with_structured_content_panels": 0,
@@ -324,12 +324,12 @@
       "basename": "Project_Blue_Book_82168e",
       "title": "Project Blue Book: The U.S. Air Force's UFO Investigation, 1952\u20131969",
       "permalink": "/project-blue-book-the-us-air-forces-ufo/",
-      "word_count": 4592,
+      "word_count": 4625,
       "word_count_source": "joined_page_body_lines_visible_text",
-      "word_count_input_sha256": "7831e615797209b95764ebdddbc85b43456805891a12960993f0d510b2e4a689",
-      "char_count": 74307,
-      "readability_grade": 20.04067113628518,
-      "line_count": 122,
+      "word_count_input_sha256": "f898d8de7f5d5a62f9d4d3865686949d79918b6af3264a81c9496ce6d6904d13",
+      "char_count": 74540,
+      "readability_grade": 19.9928004319281,
+      "line_count": 128,
       "heading_count": 13,
       "h2_count": 12,
       "h3_count": 1,
@@ -360,7 +360,7 @@
       "conclusion_unsupported_certainty": false,
       "evidence_table_candidate_regions": 0,
       "source_conflict_status": "conflict_unattributed",
-      "source_conflict_signal_count": 7,
+      "source_conflict_signal_count": 9,
       "source_conflict_unattributed_count": 1,
       "source_conflict_sentences_below_floor": 6,
       "source_conflict_conflict_signals_below_floor": 0,
@@ -383,13 +383,13 @@
       "commercial_landing_marker": false,
       "commercial_unit_count": 0,
       "commercial_unit_density_per_1k": 0.0,
-      "commercial_word_count": 4592,
+      "commercial_word_count": 4625,
       "measurement": "measured_clear",
       "measurement_reason": "",
       "density_word_count_basis": {
         "field": "commercial_word_count",
         "source": "count_visible_words",
-        "raw_word_count": 4592
+        "raw_word_count": 4625
       },
       "density_unit_count_basis": {
         "field": "commercial_unit_count",
@@ -560,8 +560,8 @@
         "endnote_entry_count": 24,
         "uncited_endnote_count": 0,
         "uncited_endnote_ids": [],
-        "body_word_count": 2368,
-        "citations_per_100_body_words": 2.703,
+        "body_word_count": 2401,
+        "citations_per_100_body_words": 2.666,
         "max_consecutive_cited_sentences": 4,
         "reference_block_boundary": "## Endnotes\n"
       },
@@ -573,9 +573,9 @@
         }
       ],
       "citation_balance_claim_citation_coverage": {
-        "sentences_total": 120,
+        "sentences_total": 122,
         "sentences_cited": 46,
-        "uncited_sentence_count": 74,
+        "uncited_sentence_count": 76,
         "uncited_examples": [
           "<!-- phoenix-provider: api model=deepseek-v4.1-flash mode=thinking requested_mode=thinking retrieval=enabled sources=11 ",
           "Project Blue Book was the United States Air Force\u2019s central office for receiving, checking and filing reports of unident",
@@ -584,13 +584,13 @@
       },
       "citation_balance_grants_authority": false,
       "content_distinctiveness": {
-        "tokens": 5104,
-        "type_token_ratio": 0.1769,
-        "prose_sentences": 168,
-        "distinct_prose_sentences": 149,
+        "tokens": 5137,
+        "type_token_ratio": 0.1766,
+        "prose_sentences": 170,
+        "distinct_prose_sentences": 151,
         "worst_repeated_sentence": "saucer 20news 20 20whole 20number 2040 20 20vol 2007 20no 2002 20 201960 pdf  attribution  saucer news via isaac koi archive  hosted by archives for the unexpla",
         "worst_repeat_count": 2,
-        "repeated_span_token_share": 0.0145,
+        "repeated_span_token_share": 0.0144,
         "judged": true,
         "filler_suspect": false
       },
@@ -1148,10 +1148,10 @@
       "permalink": "/key-cases-mantell-washington-1952/",
       "word_count": 5801,
       "word_count_source": "joined_page_body_lines_visible_text",
-      "word_count_input_sha256": "45a89e8c7eaf2b22f7097eb44c48ea9361cec32a5ef2c99ccda06ca6b132e2ad",
-      "char_count": 91611,
+      "word_count_input_sha256": "5a93ec0adc85b8a5f970cc4ea9142518008c515f88b60218bc5441d4accebe2b",
+      "char_count": 91614,
       "readability_grade": 19.250903792706293,
-      "line_count": 122,
+      "line_count": 124,
       "heading_count": 9,
       "h2_count": 9,
       "h3_count": 0,
@@ -1386,14 +1386,14 @@
         ],
         "body_word_count": 2843,
         "citations_per_100_body_words": 2.814,
-        "max_consecutive_cited_sentences": 6,
+        "max_consecutive_cited_sentences": 4,
         "reference_block_boundary": "## Endnotes\n"
       },
       "citation_balance_flags": [
         {
           "type": "citation_run",
-          "detail": "6 consecutive body sentences each carry an inline citation",
-          "run_length": 6
+          "detail": "4 consecutive body sentences each carry an inline citation",
+          "run_length": 4
         }
       ],
       "citation_balance_claim_citation_coverage": {
@@ -3910,7 +3910,7 @@
   },
   "brand_coherence": {
     "schema_version": 2,
-    "generated_at": "2026-12-25T07:01:22",
+    "generated_at": "2026-12-25T07:39:26",
     "brand_name": "Project Blue Book Archive Guide",
     "brand_tokens_searched": [
       "project",
