@@ -519,8 +519,8 @@ next_link:
   permalink: /evidence-standards-for-ufo-reports/
   short_title: Evidence standards
   heading_title: Evidence Standards for UFO Reports
-date: '2026-12-25 07:38:18'
-last_modified_at: '2026-12-25 07:38:18'
+date: '2026-12-25 08:12:12'
+last_modified_at: '2026-12-25 08:12:12'
 header:
   og_image: /assets/images/Project_Blue_Book_82168e_condon_report_end_of_blue_book_b3dbb3-overview-social-1780dc6321.jpg
   preview_image: /assets/images/Project_Blue_Book_82168e_condon_report_end_of_blue_book_b3dbb3-overview.webp

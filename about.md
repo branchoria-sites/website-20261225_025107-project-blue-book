@@ -3,7 +3,7 @@ layout: default
 title: "About Project Blue Book Archive Guide"
 permalink: /about/
 description: "What Project Blue Book Archive Guide covers and how its content is produced."
-last_modified_at: "2026-12-25 07:38:28"
+last_modified_at: "2026-12-25 08:12:22"
 structured_data_article: false
 toc_items:
   - level: 2

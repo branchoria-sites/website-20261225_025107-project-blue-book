@@ -528,8 +528,8 @@ next_link:
   permalink: /nicap-and-the-civilian-critique/
   short_title: NICAP and the civilian critique
   heading_title: NICAP and the Civilian Critique of Project Blue Book
-date: '2026-12-25 07:38:12'
-last_modified_at: '2026-12-25 07:38:12'
+date: '2026-12-25 08:12:05'
+last_modified_at: '2026-12-25 08:12:05'
 header:
   og_image: /assets/images/Project_Blue_Book_82168e_key_project_blue_book_cases_a1e761-overview-social-47409c18c1.jpg
   preview_image: /assets/images/Project_Blue_Book_82168e_key_project_blue_book_cases_a1e761-overview.webp
@@ -632,7 +632,6 @@ What remains unresolved is not whether Mantell died—he did—but how much conf
 
 
 
-<div class="youtube-embed-container youtube-embed-fallback"><div class="youtube-embed-card"><div class="youtube-embed-frame"><iframe src="https://www.youtube-nocookie.com/embed/U4EmfM9isHo" title="New UFO Drama Series &quot;Project Blue Book&quot;: First Look Trailer I HISTORY" loading="lazy" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen></iframe></div><div class="youtube-embed-footer"><p class="youtube-embed-title"><a href="https://www.youtube.com/watch?v=U4EmfM9isHo" target="_blank" rel="noopener noreferrer">New UFO Drama Series &quot;Project Blue Book&quot;: First Look Trailer I HISTORY</a></p><p class="youtube-embed-meta">Channel: HISTORY</p><p class="youtube-embed-actions"><a class="youtube-embed-watch-link" href="https://www.youtube.com/watch?v=U4EmfM9isHo" target="_blank" rel="noopener noreferrer" title="https://www.youtube.com/watch?v=U4EmfM9isHo">Open on YouTube</a></p></div></div></div>
 
 ## Washington, D.C., 1952: radar and visual reports {#washington-dc-1952-radar-and-visual-reports}
 
@@ -668,7 +667,6 @@ Socorro is a genuine unresolved case: a trained observer with a detailed account
 
 
 
-<div class="youtube-embed-container youtube-embed-fallback"><div class="youtube-embed-card"><div class="youtube-embed-frame"><iframe src="https://www.youtube-nocookie.com/embed/QXXeVdMNzmY" title="Project Blue Book, the UFO Propaganda Wing" loading="lazy" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen></iframe></div><div class="youtube-embed-footer"><p class="youtube-embed-title"><a href="https://www.youtube.com/watch?v=QXXeVdMNzmY" target="_blank" rel="noopener noreferrer">Project Blue Book, the UFO Propaganda Wing</a></p><p class="youtube-embed-meta">Channel: Red Panda Koala</p><p class="youtube-embed-actions"><a class="youtube-embed-watch-link" href="https://www.youtube.com/watch?v=QXXeVdMNzmY" target="_blank" rel="noopener noreferrer" title="https://www.youtube.com/watch?v=QXXeVdMNzmY">Open on YouTube</a></p></div></div></div>
 
 ## Michigan, 1966: swamp gas and its aftermath {#michigan-1966-swamp-gas-and-its-aftermath}
 
@@ -680,7 +678,6 @@ The evidentiary issue in Michigan is less about the lights than about explanatio
 
 
 
-<div class="youtube-embed-container youtube-embed-fallback"><div class="youtube-embed-card"><div class="youtube-embed-frame"><iframe src="https://www.youtube-nocookie.com/embed/2d1V82KJwvQ" title="Why Project Blue Book Never Truly Ended | UAP: Death of the UFO | Full Documentary" loading="lazy" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen></iframe></div><div class="youtube-embed-footer"><p class="youtube-embed-title"><a href="https://www.youtube.com/watch?v=2d1V82KJwvQ" target="_blank" rel="noopener noreferrer">Why Project Blue Book Never Truly Ended | UAP: Death of the UFO | Full Documentary</a></p><p class="youtube-embed-meta">Channel: Sci-Fi Central</p><p class="youtube-embed-actions"><a class="youtube-embed-watch-link" href="https://www.youtube.com/watch?v=2d1V82KJwvQ" target="_blank" rel="noopener noreferrer" title="https://www.youtube.com/watch?v=2d1V82KJwvQ">Open on YouTube</a></p></div></div></div>
 
 ## What the five cases add up to {#what-the-five-cases-add-up-to}
 

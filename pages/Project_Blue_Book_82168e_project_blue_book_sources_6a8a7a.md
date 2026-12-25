@@ -525,8 +525,8 @@ next_link:
   permalink: /timeline-of-project-blue-book-19471969/
   short_title: Timeline 1947–1969
   heading_title: Timeline of Project Blue Book, 1947–1969
-date: '2026-12-25 07:37:59'
-last_modified_at: '2026-12-25 07:37:59'
+date: '2026-12-25 08:11:48'
+last_modified_at: '2026-12-25 08:11:48'
 header:
   og_image: /assets/images/Project_Blue_Book_82168e_project_blue_book_sources_6a8a7a-overview-social-d91c4165ef.jpg
   preview_image: /assets/images/Project_Blue_Book_82168e_project_blue_book_sources_6a8a7a-overview.webp
