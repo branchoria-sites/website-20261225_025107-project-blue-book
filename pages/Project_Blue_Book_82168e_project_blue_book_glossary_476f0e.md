@@ -409,8 +409,6 @@ ui_strings:
   germany_state_map_browse_label: Browse all states
   germany_state_map_label: German states map
   germany_state_map_fallback_summary: Open this German state file from the map.
-date: '2026-12-25 02:25:20'
-last_modified_at: '2026-12-25 02:25:20'
 parent_title: Project Blue Book Archive Guide
 parent_permalink: /project-blue-book-the-us-air-forces-ufo/
 parent_nav_short_title: Project Blue Book Archive Guide
@@ -524,6 +522,8 @@ next_link:
   permalink: /how-to-read-the-afu-archive/
   short_title: How to read the AFU archive
   heading_title: How to Read the AFU Specialist Archive
+date: '2026-12-25 05:46:38'
+last_modified_at: '2026-12-25 05:46:38'
 header:
   og_image: /assets/images/Project_Blue_Book_82168e_project_blue_book_glossary_476f0e-overview-social-ff7ee3d97f.jpg
   preview_image: /assets/images/Project_Blue_Book_82168e_project_blue_book_glossary_476f0e-overview.webp
@@ -567,7 +567,7 @@ role_data:
     dates: ''
     significance: A numbered Blue Book special publication. A 1960 Saucer News item linked it to civilian writer Leon Davidson and the Cold War debate.
   count: 7
-  heading: Project Blue Book project blue book glossary
+  heading: Glossary of Project Blue Book Terms
 source_count: 21
 ---
 <p class="article-attribution" data-article-attribution="1"><span class="attribution-updated" data-attribution-updated="1">Updated</span></p>

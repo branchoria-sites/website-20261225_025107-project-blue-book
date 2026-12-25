@@ -5,7 +5,7 @@ permalink: /search/
 search_page: true
 robots: noindex, nofollow
 sitemap: false
-description: "Practical guides on Project Blue Book Archive Guide, organized for fast browsing and comparison."
+description: "An evidence-focused guide to Project Blue Book, the U.S. Air Force's UFO investigation from 1952 to 1969, grounded in the Archives for the Unexplained..."
 ---
 <section class="search-page" data-search-page>
 <h1 class="search-page-title">Search</h1>

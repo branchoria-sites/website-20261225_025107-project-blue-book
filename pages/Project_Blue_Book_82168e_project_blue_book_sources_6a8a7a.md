@@ -409,8 +409,6 @@ ui_strings:
   germany_state_map_browse_label: Browse all states
   germany_state_map_label: German states map
   germany_state_map_fallback_summary: Open this German state file from the map.
-date: '2026-12-25 02:25:15'
-last_modified_at: '2026-12-25 02:25:15'
 parent_title: Project Blue Book Archive Guide
 parent_permalink: /project-blue-book-the-us-air-forces-ufo/
 parent_nav_short_title: Project Blue Book Archive Guide
@@ -527,6 +525,8 @@ next_link:
   permalink: /timeline-of-project-blue-book-19471969/
   short_title: Timeline 1947–1969
   heading_title: Timeline of Project Blue Book, 1947–1969
+date: '2026-12-25 05:46:38'
+last_modified_at: '2026-12-25 05:46:38'
 header:
   og_image: /assets/images/Project_Blue_Book_82168e_project_blue_book_sources_6a8a7a-overview-social-d91c4165ef.jpg
   preview_image: /assets/images/Project_Blue_Book_82168e_project_blue_book_sources_6a8a7a-overview.webp
@@ -590,7 +590,7 @@ role_data:
     excerpt: For the guide’s institutional and case-study context, see the Project Blue Book Archive Guide, What Was Project Blue Book?, Project Sign, Project Grudge and Project Blue Book Compared, the Glossary of Project Blue Book Terms and Frequently Asked Questions About Project Blue Book.
     shows: For the guide’s institutional and case-study context, see the Project Blue Book Archive Guide, What Was Project Blue Book?, Project Sign, Project Grudge and Project Blue Book Compared, the Glossary of Project Blue Book Terms and Frequently Asked Questions About Project Blue Book.
   count: 6
-  heading: Project Blue Book project blue book sources
+  heading: Sources and Further Reading
 source_count: 23
 ---
 <p class="article-attribution" data-article-attribution="1"><span class="attribution-updated" data-attribution-updated="1">Updated</span></p>

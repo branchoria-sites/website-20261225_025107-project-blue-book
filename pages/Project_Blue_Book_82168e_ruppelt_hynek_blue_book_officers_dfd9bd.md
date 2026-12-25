@@ -407,8 +407,6 @@ ui_strings:
   germany_state_map_browse_label: Browse all states
   germany_state_map_label: German states map
   germany_state_map_fallback_summary: Open this German state file from the map.
-date: '2026-12-25 02:25:44'
-last_modified_at: '2026-12-25 02:25:44'
 parent_title: Project Blue Book Archive Guide
 parent_permalink: /project-blue-book-the-us-air-forces-ufo/
 parent_nav_short_title: Project Blue Book Archive Guide
@@ -525,6 +523,8 @@ next_link:
   permalink: /sign-grudge-and-blue-book/
   short_title: Sign, Grudge and Blue Book
   heading_title: Project Sign, Project Grudge and Project Blue Book Compared
+date: '2026-12-25 05:47:04'
+last_modified_at: '2026-12-25 05:47:04'
 header:
   og_image: /assets/images/Project_Blue_Book_82168e_ruppelt_hynek_blue_book_officers_dfd9bd-overview-social-d9a2d0ccba.jpg
   preview_image: /assets/images/Project_Blue_Book_82168e_ruppelt_hynek_blue_book_officers_dfd9bd-overview.webp
@@ -535,6 +535,36 @@ image: /assets/images/Project_Blue_Book_82168e_ruppelt_hynek_blue_book_officers_
 share_hook: 'Profile the people who ran and advised Project Blue Book: Edward J.'
 social_card_layout: image
 social_image_alt: Preview card for "Edward J. Ruppelt, J. Allen Hynek and the Blue Book Officers", with the selected article image beside the title.
+archetype: historical
+page_role: cause_effect
+role_data:
+  chains:
+  - cause: The officers who ran it were
+    effect: managers of evidence as much as investigators.
+    consequence: ''
+    evidence: The officers who ran it were therefore managers of evidence as much as investigators.
+  - cause: His tenure covered the July 1952 Washington, D.C. radar and visual reports, which brought national press attention and
+    effect: the project to answer a public controversy as well as an intelligence question.
+    consequence: ''
+    evidence: His tenure covered the July 1952 Washington, D.C. radar and visual reports, which brought national press attention and forced the project to answer a public controversy as well as an intelligence question.
+  - cause: It also created a lasting ambiguity
+    effect: “unidentified” sounds more dramatic than “not yet explained.” Ruppelt’s book helped establish both the neutral vocabulary and the public image of Blue Book as a serious but beleaguered office.
+    consequence: ''
+    evidence: It also created a lasting ambiguity, because “unidentified” sounds more dramatic than “not yet explained.” Ruppelt’s book helped establish both the neutral vocabulary and the public image of Blue Book as a serious but beleaguered office.
+  - cause: It supplies many of the best-known inside stories, including the claim that Project Sign had
+    effect: an “Estimate of the Situation” favouring an interplanetary explanation, which senior officers rejected.
+    consequence: ''
+    evidence: It supplies many of the best-known inside stories, including the claim that Project Sign had produced an “Estimate of the Situation” favouring an interplanetary explanation, which senior officers rejected.
+  - cause: But it became the public face of the project
+    effect: it was memorable, dismissive and delivered in a context of intense media attention.
+    consequence: ''
+    evidence: But it became the public face of the project because it was memorable, dismissive and delivered in a context of intense media attention.
+  - cause: Researchers should
+    effect: avoid treating Ruppelt’s account as a portrait of Blue Book throughout its entire 17-year life.
+    consequence: ''
+    evidence: Researchers should therefore avoid treating Ruppelt’s account as a portrait of Blue Book throughout its entire 17-year life.
+  count: 6
+  heading: Edward J. Ruppelt, J. Allen Hynek and the Blue Book Officers
 source_count: 14
 ---
 <p class="article-attribution" data-article-attribution="1"><span class="attribution-updated" data-attribution-updated="1">Updated</span></p>

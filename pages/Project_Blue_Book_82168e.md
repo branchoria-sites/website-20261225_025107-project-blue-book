@@ -401,8 +401,6 @@ ui_strings:
   germany_state_map_browse_label: Browse all states
   germany_state_map_label: German states map
   germany_state_map_fallback_summary: Open this German state file from the map.
-date: '2026-12-25 02:25:00'
-last_modified_at: '2026-12-25 02:25:00'
 child_links:
 - basename: Project_Blue_Book_82168e_index
   title: 'All Topics | Project Blue Book: The U.S. Air Force''s UFO Investigation, 1952–1969'
@@ -507,6 +505,8 @@ toc_items:
   id: endnotes
 has_inline_related_reports_panel: true
 branch_nav_suppressed: false
+date: '2026-12-25 05:46:15'
+last_modified_at: '2026-12-25 05:46:15'
 header:
   og_image: /assets/images/Project_Blue_Book_82168e-overview-social-d0bddac2aa.jpg
   preview_image: /assets/images/Project_Blue_Book_82168e-overview.webp

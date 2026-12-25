@@ -407,8 +407,6 @@ ui_strings:
   germany_state_map_browse_label: Browse all states
   germany_state_map_label: German states map
   germany_state_map_fallback_summary: Open this German state file from the map.
-date: '2026-12-25 02:25:29'
-last_modified_at: '2026-12-25 02:25:29'
 parent_title: Project Blue Book Archive Guide
 parent_permalink: /project-blue-book-the-us-air-forces-ufo/
 parent_nav_short_title: Project Blue Book Archive Guide
@@ -522,6 +520,8 @@ prev_link:
   permalink: /timeline-of-project-blue-book-19471969/
   short_title: Timeline 1947–1969
   heading_title: Timeline of Project Blue Book, 1947–1969
+date: '2026-12-25 05:46:51'
+last_modified_at: '2026-12-25 05:46:51'
 header:
   og_image: /assets/images/Project_Blue_Book_82168e_what_was_project_blue_book_6694ce-overview-social-2d26f9a94f.jpg
   preview_image: /assets/images/Project_Blue_Book_82168e_what_was_project_blue_book_6694ce-overview.webp
@@ -532,6 +532,28 @@ image: /assets/images/Project_Blue_Book_82168e_what_was_project_blue_book_6694ce
 share_hook: How a sighting became a Blue Book case
 social_card_layout: image
 social_image_alt: Preview card for "What Was Project Blue Book?", with the selected article image beside the title.
+archetype: historical
+page_role: cause_effect
+role_data:
+  chains:
+  - cause: Blue Book’s surviving files
+    effect: remain evidence of how reports were received and evaluated, not proof that any particular report had an extraordinary cause.
+    consequence: ''
+    evidence: Blue Book’s surviving files therefore remain evidence of how reports were received and evaluated, not proof that any particular report had an extraordinary cause.
+  - cause: Ruppelt, who directed the project in its early years, later wrote that Project Sign had
+    effect: an “Estimate of the Situation” favouring an interplanetary interpretation, which senior officers rejected.
+    consequence: ''
+    evidence: Ruppelt, who directed the project in its early years, later wrote that Project Sign had produced an “Estimate of the Situation” favouring an interplanetary interpretation, which senior officers rejected.
+  - cause: A thin or poorly documented report could remain unresolved simply
+    effect: the data were insufficient.
+    consequence: ''
+    evidence: A thin or poorly documented report could remain unresolved simply because the data were insufficient.
+  - cause: Blue Book remains important
+    effect: it left the longest official case series on UFO reports in the United States.
+    consequence: ''
+    evidence: Blue Book remains important because it left the longest official case series on UFO reports in the United States.
+  count: 4
+  heading: What Was Project Blue Book?
 source_count: 15
 ---
 <p class="article-attribution" data-article-attribution="1"><span class="attribution-updated" data-attribution-updated="1">Updated</span></p>

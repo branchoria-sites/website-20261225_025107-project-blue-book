@@ -409,8 +409,6 @@ ui_strings:
   germany_state_map_browse_label: Browse all states
   germany_state_map_label: German states map
   germany_state_map_fallback_summary: Open this German state file from the map.
-date: '2026-12-25 02:25:34'
-last_modified_at: '2026-12-25 02:25:34'
 parent_title: Project Blue Book Archive Guide
 parent_permalink: /project-blue-book-the-us-air-forces-ufo/
 parent_nav_short_title: Project Blue Book Archive Guide
@@ -521,6 +519,8 @@ next_link:
   permalink: /evidence-standards-for-ufo-reports/
   short_title: Evidence standards
   heading_title: Evidence Standards for UFO Reports
+date: '2026-12-25 05:46:59'
+last_modified_at: '2026-12-25 05:46:59'
 header:
   og_image: /assets/images/Project_Blue_Book_82168e_condon_report_end_of_blue_book_b3dbb3-overview-social-1780dc6321.jpg
   preview_image: /assets/images/Project_Blue_Book_82168e_condon_report_end_of_blue_book_b3dbb3-overview.webp
@@ -560,7 +560,7 @@ role_data:
     consequence: ''
     evidence: The Condon Report became the standard citation for the view that UFO reports had not produced scientific knowledge, and it shaped how later official bodies approached the subject.
   count: 6
-  heading: Project Blue Book condon report end of blue book
+  heading: The Condon Report and the Closing of Project Blue Book
 source_count: 18
 ---
 <p class="article-attribution" data-article-attribution="1"><span class="attribution-updated" data-attribution-updated="1">Updated</span></p>

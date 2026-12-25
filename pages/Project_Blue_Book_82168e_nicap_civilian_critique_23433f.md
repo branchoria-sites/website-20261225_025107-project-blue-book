@@ -409,8 +409,6 @@ ui_strings:
   germany_state_map_browse_label: Browse all states
   germany_state_map_label: German states map
   germany_state_map_fallback_summary: Open this German state file from the map.
-date: '2026-12-25 02:25:06'
-last_modified_at: '2026-12-25 02:25:06'
 parent_title: Project Blue Book Archive Guide
 parent_permalink: /project-blue-book-the-us-air-forces-ufo/
 parent_nav_short_title: Project Blue Book Archive Guide
@@ -530,6 +528,8 @@ next_link:
   permalink: /ruppelt-hynek-and-the-officers/
   short_title: Ruppelt, Hynek and the officers
   heading_title: Edward J. Ruppelt, J. Allen Hynek and the Blue Book Officers
+date: '2026-12-25 05:46:33'
+last_modified_at: '2026-12-25 05:46:33'
 header:
   og_image: /assets/images/Project_Blue_Book_82168e_nicap_civilian_critique_23433f-overview-social-34aac415a4.jpg
   preview_image: /assets/images/Project_Blue_Book_82168e_nicap_civilian_critique_23433f-overview.webp
@@ -543,8 +543,14 @@ social_image_alt: Preview card for "NICAP and the Civilian Critique of Project B
 archetype: historical
 page_role: overview
 role_data:
+  key_facts:
+  - Premature explanation. Critics argued that Blue Book often settled on a conventional cause without adequate field investigation or technical testing. The most famous example came in 1966, when J. Allen Hynek suggested “swamp gas” for…
+  - Failure to pursue strong reports. NICAP maintained that cases involving trained observers, multiple witnesses, radar returns or photographs were too often left unresolved without sustained follow-up. Its 1964 compilation was intended to…
+  - 'Secrecy and withheld information. Civilian researchers complained that classified files, restricted reports and limited access prevented independent checking. Some restrictions were real: Blue Book sat within Air Force intelligence, and…'
+  - Lack of independent science. NICAP and allied critics argued that a military intelligence office could not be an impartial scientific body. Blue Book had scientific advice, notably from Hynek, but no independent laboratory, no large field…
+  - 'Treatment of witnesses. Civilian groups argued that Blue Book’s public posture discouraged witnesses and made reporting seem foolish. The 1966 Michigan controversy gave that complaint a vivid symbol: a scientific adviser’s brief…'
   summary: 'The National Investigations Committee on Aerial Phenomena (NICAP), founded in 1956 and led from the late 1950s by Donald Keyhoe, was the best-known civilian critic of Project Blue Book. Its central argument was not simply that UFOs were extraterrestrial. It was that the US Air Force ran a narrow, secretive and often dismissive investigation: credible pilot, radar and police reports were closed too quickly, evidence…'
-  heading: Project Blue Book nicap civilian critique
+  heading: NICAP and the Civilian Critique of Project Blue Book
 source_count: 18
 ---
 <p class="article-attribution" data-article-attribution="1"><span class="attribution-updated" data-attribution-updated="1">Updated</span></p>

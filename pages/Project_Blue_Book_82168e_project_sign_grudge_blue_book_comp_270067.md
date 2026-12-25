@@ -407,8 +407,6 @@ ui_strings:
   germany_state_map_browse_label: Browse all states
   germany_state_map_label: German states map
   germany_state_map_fallback_summary: Open this German state file from the map.
-date: '2026-12-25 02:25:49'
-last_modified_at: '2026-12-25 02:25:49'
 parent_title: Project Blue Book Archive Guide
 parent_permalink: /project-blue-book-the-us-air-forces-ufo/
 parent_nav_short_title: Project Blue Book Archive Guide
@@ -525,6 +523,8 @@ next_link:
   permalink: /sources-and-further-reading/
   short_title: Sources
   heading_title: Sources and Further Reading
+date: '2026-12-25 05:47:05'
+last_modified_at: '2026-12-25 05:47:05'
 header:
   og_image: /assets/images/Project_Blue_Book_82168e_project_sign_grudge_blue_book_comp_270067-overview-social-5e421a2f48.jpg
   preview_image: /assets/images/Project_Blue_Book_82168e_project_sign_grudge_blue_book_comp_270067-overview.webp
@@ -538,8 +538,12 @@ social_image_alt: Preview card for "Project Sign, Project Grudge and Project Blu
 archetype: historical
 page_role: overview
 role_data:
+  key_facts:
+  - Project Sign (1948) was an early attempt to establish whether UFO reports represented a real intelligence problem. Its public record is thin, and its most famous claim—that an “Estimate of the Situation” favoured an interplanetary…
+  - Project Grudge (1949) was the shorter, more sceptical successor. The historical accounts and Ruppelt’s memoir associate it with a reduced investigative effort and a strong inclination to account for reports through known phenomena and…
+  - 'Project Blue Book (1952–1969) restored a central reporting system and maintained the Air Force’s most complete case series. It had two stated aims: to decide whether UFOs posed a threat to national security, and to analyse UFO-related data…'
   summary: If the question is whether Project Sign, Project Grudge and Project Blue Book were the same Air Force UFO office under three names, the answer is no. They shared a home at Wright-Patterson Air Force Base in Ohio and drew on the same small intelligence community, but their mandates and evidentiary postures changed. Project Sign (1948) was a short-lived intelligence assessment; Project Grudge (1949) was a reduced and…
-  heading: Project Blue Book project sign grudge blue book comp
+  heading: Project Sign, Project Grudge and Project Blue Book Compared
 source_count: 17
 ---
 <p class="article-attribution" data-article-attribution="1"><span class="attribution-updated" data-attribution-updated="1">Updated</span></p>

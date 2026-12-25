@@ -409,8 +409,6 @@ ui_strings:
   germany_state_map_browse_label: Browse all states
   germany_state_map_label: German states map
   germany_state_map_fallback_summary: Open this German state file from the map.
-date: '2026-12-25 02:24:50'
-last_modified_at: '2026-12-25 02:24:50'
 parent_title: Project Blue Book Archive Guide
 parent_permalink: /project-blue-book-the-us-air-forces-ufo/
 parent_nav_short_title: Project Blue Book Archive Guide
@@ -524,6 +522,8 @@ next_link:
   permalink: /glossary-of-project-blue-book-terms/
   short_title: Glossary
   heading_title: Glossary of Project Blue Book Terms
+date: '2026-12-25 05:46:20'
+last_modified_at: '2026-12-25 05:46:20'
 header:
   og_image: /assets/images/Project_Blue_Book_82168e_project_blue_book_faq_2d2d70-overview-social-6c02332bd2.jpg
   preview_image: /assets/images/Project_Blue_Book_82168e_project_blue_book_faq_2d2d70-overview.webp

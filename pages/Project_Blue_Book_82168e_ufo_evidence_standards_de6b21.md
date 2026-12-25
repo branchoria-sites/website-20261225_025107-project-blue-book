@@ -409,8 +409,6 @@ ui_strings:
   germany_state_map_browse_label: Browse all states
   germany_state_map_label: German states map
   germany_state_map_fallback_summary: Open this German state file from the map.
-date: '2026-12-25 02:24:49'
-last_modified_at: '2026-12-25 02:24:49'
 parent_title: Project Blue Book Archive Guide
 parent_permalink: /project-blue-book-the-us-air-forces-ufo/
 parent_nav_short_title: Project Blue Book Archive Guide
@@ -539,6 +537,8 @@ next_link:
   permalink: /frequently-asked-questions-about-project/
   short_title: Frequently Asked Questions About Project Blue Book
   heading_title: Frequently Asked Questions About Project Blue Book
+date: '2026-12-25 05:46:26'
+last_modified_at: '2026-12-25 05:46:26'
 header:
   og_image: /assets/images/Project_Blue_Book_82168e_ufo_evidence_standards_de6b21-overview-social-fdfde2a3a7.jpg
   preview_image: /assets/images/Project_Blue_Book_82168e_ufo_evidence_standards_de6b21-overview.webp
@@ -562,7 +562,7 @@ role_data:
     excerpt: The correct practice is to cite the official record for what Blue Book did and the periodical for what contemporaries said. The guide’s How to Read the AFU Specialist Archive sets out the citation and verification method in detail.
     shows: The correct practice is to cite the official record for what Blue Book did and the periodical for what contemporaries said. The guide’s How to Read the AFU Specialist Archive sets out the citation and verification method in detail.
   count: 1
-  heading: Project Blue Book UFO evidence standards
+  heading: Evidence Standards for UFO Reports
 source_count: 26
 ---
 <p class="article-attribution" data-article-attribution="1"><span class="attribution-updated" data-attribution-updated="1">Updated</span></p>

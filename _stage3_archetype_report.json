@@ -23,7 +23,14 @@
     },
     {
       "archetype": "historical",
-      "item_count": 0,
+      "item_count": 3,
+      "page_role": "cause_effect",
+      "source": "front_matter",
+      "title": "Key Cases: Mantell, Washington 1952, Levelland, Socorro and Michigan"
+    },
+    {
+      "archetype": "historical",
+      "item_count": 5,
       "page_role": "overview",
       "source": "front_matter",
       "title": "NICAP and the Civilian Critique of Project Blue Book"
@@ -58,10 +65,17 @@
     },
     {
       "archetype": "historical",
-      "item_count": 0,
+      "item_count": 3,
       "page_role": "overview",
       "source": "front_matter",
       "title": "Project Sign, Project Grudge and Project Blue Book Compared"
+    },
+    {
+      "archetype": "historical",
+      "item_count": 6,
+      "page_role": "cause_effect",
+      "source": "front_matter",
+      "title": "Edward J. Ruppelt, J. Allen Hynek and the Blue Book Officers"
     },
     {
       "archetype": "historical",
@@ -69,10 +83,17 @@
       "page_role": "primary_sources",
       "source": "front_matter",
       "title": "Evidence Standards for UFO Reports"
+    },
+    {
+      "archetype": "historical",
+      "item_count": 4,
+      "page_role": "cause_effect",
+      "source": "front_matter",
+      "title": "What Was Project Blue Book?"
     }
   ],
   "role_counts": {
-    "cause_effect": 1,
+    "cause_effect": 4,
     "overview": 3,
     "primary_sources": 4,
     "timeline": 1,

@@ -407,8 +407,6 @@ ui_strings:
   germany_state_map_browse_label: Browse all states
   germany_state_map_label: German states map
   germany_state_map_fallback_summary: Open this German state file from the map.
-date: '2026-12-25 02:25:20'
-last_modified_at: '2026-12-25 02:25:20'
 parent_title: Project Blue Book Archive Guide
 parent_permalink: /project-blue-book-the-us-air-forces-ufo/
 parent_nav_short_title: Project Blue Book Archive Guide
@@ -525,6 +523,8 @@ next_link:
   permalink: /what-was-project-blue-book/
   short_title: What was Blue Book?
   heading_title: What Was Project Blue Book?
+date: '2026-12-25 05:46:47'
+last_modified_at: '2026-12-25 05:46:47'
 header:
   og_image: /assets/images/Project_Blue_Book_82168e_project_blue_book_timeline_52b114-overview-social-493d8f7a3c.jpg
   preview_image: /assets/images/Project_Blue_Book_82168e_project_blue_book_timeline_52b114-overview.webp
@@ -603,7 +603,7 @@ role_data:
     title: '69'
     description: 'Project Blue Book terminated. The Air Force announced the termination of Blue Book and transferred its files to the National Archives. Why it mattered: it ended the reporting programme, but it did not resolve the 701 unidentified cases.'
   count: 21
-  heading: Project Blue Book project blue book timeline
+  heading: Timeline of Project Blue Book, 1947–1969
 source_count: 15
 ---
 <p class="article-attribution" data-article-attribution="1"><span class="attribution-updated" data-attribution-updated="1">Updated</span></p>

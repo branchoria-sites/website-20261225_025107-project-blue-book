@@ -2,7 +2,7 @@ title: 'Project Blue Book Archive Guide'
 short_title: 'Project Blue Book Archive Guide'
 brand_name: 'Project Blue Book Archive Guide'
 brand_domain: 'branchoria.com'
-description: 'Practical guides on Project Blue Book Archive Guide, organized for fast browsing and comparison.'
+description: 'An evidence-focused guide to Project Blue Book, the U.S. Air Force''s UFO investigation from 1952 to 1969, grounded in the Archives for the Unexplained...'
 tagline: 'An evidence-led guide to the U.S. Air Force''s UFO investigation, its officers and critics, its key cases, and how to read the AFU...'
 encoding: utf-8
 lang: 'en'
@@ -47,7 +47,7 @@ homepage_copy_policy: 'polished'
 home_layout_mode: 'vertical'
 auto_home_layout_mode: 'catalog'
 hierarchy_viz_mode: 'cluster-diagram'
-ui_bundle_version: 'build-1798168429'
+ui_bundle_version: 'build-1798177627'
 google_site_verification: ''
 phoenix_network_hub_url: ''
 phoenix_network_hub_label: ''
@@ -63,7 +63,6 @@ defaults:
       path: ""
     values:
       layout: default
-      image: '/assets/images/social-preview-social-7568acd086.jpg'
 ui_strings:
   home: Home
   overview: Overview

@@ -409,8 +409,6 @@ ui_strings:
   germany_state_map_browse_label: Browse all states
   germany_state_map_label: German states map
   germany_state_map_fallback_summary: Open this German state file from the map.
-date: '2026-12-25 02:25:34'
-last_modified_at: '2026-12-25 02:25:34'
 parent_title: Project Blue Book Archive Guide
 parent_permalink: /project-blue-book-the-us-air-forces-ufo/
 parent_nav_short_title: Project Blue Book Archive Guide
@@ -530,6 +528,8 @@ next_link:
   permalink: /nicap-and-the-civilian-critique/
   short_title: NICAP and the civilian critique
   heading_title: NICAP and the Civilian Critique of Project Blue Book
+date: '2026-12-25 05:46:51'
+last_modified_at: '2026-12-25 05:46:51'
 header:
   og_image: /assets/images/Project_Blue_Book_82168e_key_project_blue_book_cases_a1e761-overview-social-47409c18c1.jpg
   preview_image: /assets/images/Project_Blue_Book_82168e_key_project_blue_book_cases_a1e761-overview.webp
@@ -540,6 +540,24 @@ image: /assets/images/Project_Blue_Book_82168e_key_project_blue_book_cases_a1e76
 share_hook: 'Washington, D.C., 1952: radar and visual reports'
 social_card_layout: image
 social_image_alt: 'Preview card for "Key Cases: Mantell, Washington 1952, Levelland, Socorro and Michigan", with the selected article image beside the title.'
+archetype: historical
+page_role: cause_effect
+role_data:
+  chains:
+  - cause: Hynek interviewed witnesses and suggested that “swamp gas”—marsh gas, methane
+    effect: by decaying vegetation and occasionally glowing—might explain some of the reports.
+    consequence: ''
+    evidence: Hynek interviewed witnesses and suggested that “swamp gas”—marsh gas, methane produced by decaying vegetation and occasionally glowing—might explain some of the reports.
+  - cause: But none of the five
+    effect: the kind of reproducible measurement or recovered material that would justify an extraordinary claim.
+    consequence: ''
+    evidence: But none of the five produced the kind of reproducible measurement or recovered material that would justify an extraordinary claim.
+  - cause: The cases matter
+    effect: they show the machinery of official investigation and its limits—not because they settle the question.
+    consequence: ''
+    evidence: The cases matter because they show the machinery of official investigation and its limits—not because they settle the question.
+  count: 3
+  heading: 'Key Cases: Mantell, Washington 1952, Levelland, Socorro and Michigan'
 source_count: 25
 ---
 <p class="article-attribution" data-article-attribution="1"><span class="attribution-updated" data-attribution-updated="1">Updated</span></p>
