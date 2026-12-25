@@ -1,14 +1,14 @@
 {
-  "generated_at": "2026-12-25T03:01:13",
+  "generated_at": "2026-12-25T05:16:05",
   "gate": "stage4_built_site_commerce",
   "mode": "fail",
   "passed": true,
   "measured": true,
   "reason": "",
   "site_roots": [
-    "D:\\Pholi2\\worktrees\\pm-bluebook\\output\\_WORKFLOW_2026-12-25_003519\\_stage4_publish_repo_20261225_030047\\_site_local_smoke"
+    "D:\\Pholi2\\worktrees\\pm-bluebook\\output\\_WORKFLOW_2026-12-25_003519\\_stage4_publish_repo_20261225_051547\\_site_local_smoke"
   ],
-  "html_pages": 21,
+  "html_pages": 22,
   "rendered_totals": {
     "amazon_book_cards": 0,
     "ebay_listing_cards": 0,
@@ -22,5 +22,8 @@
     "total_rendered_commerce_units": 0
   },
   "census_status": "commerce_disabled",
-  "defect": ""
+  "defect": "",
+  "commerce_intent": false,
+  "commerce_intent_reason": "brief_does_not_request_commerce",
+  "waived_commerce_findings": []
 }

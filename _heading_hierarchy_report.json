@@ -1,5 +1,5 @@
 {
-  "site_id": "captain-20261225-bluebook",
+  "site_id": "project-blue-book-archive-guide",
   "status": "measured",
   "pages_read": 14,
   "pages_with_violations": 0,
@@ -24,80 +24,86 @@
           },
           {
             "level": 2,
+            "text": "The short answer: an Air Force filter, not a verdict",
+            "position": 1307,
+            "id": null
+          },
+          {
+            "level": 2,
             "text": "Follow this branch",
-            "position": 1371,
+            "position": 4733,
             "id": null
           },
           {
             "level": 3,
             "text": "More in this section",
-            "position": 1516,
-            "id": null
-          },
-          {
-            "level": 2,
-            "text": "The short answer: an Air Force filter, not a verdict",
-            "position": 2977,
+            "position": 4878,
             "id": null
           },
           {
             "level": 2,
             "text": "Turning points from 1947 to 1969",
-            "position": 12563,
+            "position": 12595,
             "id": null
           },
           {
             "level": 2,
             "text": "Sign, Grudge and Blue Book : different names, different postures",
-            "position": 23446,
+            "position": 23494,
             "id": null
           },
           {
             "level": 2,
             "text": "Who ran the files",
-            "position": 29592,
+            "position": 29640,
             "id": null
           },
           {
             "level": 2,
             "text": "NICAP and the civilian critique",
-            "position": 36286,
+            "position": 35608,
             "id": null
           },
           {
             "level": 2,
             "text": "Cases that defined the public argument",
-            "position": 41122,
+            "position": 41170,
             "id": null
           },
           {
             "level": 2,
             "text": "The Condon Report and the end of Blue Book",
-            "position": 51469,
+            "position": 52308,
             "id": null
           },
           {
             "level": 2,
             "text": "What the archive can—and cannot—settle",
-            "position": 57606,
+            "position": 60296,
             "id": null
           },
           {
             "level": 2,
             "text": "What this guide covers—and leaves out",
-            "position": 64419,
+            "position": 68809,
             "id": null
           },
           {
             "level": 2,
             "text": "How to use this guide",
-            "position": 65583,
+            "position": 69988,
+            "id": null
+          },
+          {
+            "level": 3,
+            "text": "Start here: a five-step reading path",
+            "position": 70019,
             "id": null
           },
           {
             "level": 2,
             "text": "Endnotes",
-            "position": 67651,
+            "position": 72184,
             "id": null
           }
         ],
@@ -110,7 +116,7 @@
           "no_subsection_after_h1": []
         },
         "summary": {
-          "total_headings": 15,
+          "total_headings": 16,
           "violation_count": 0,
           "h1_count": 1
         }
@@ -130,55 +136,55 @@
           {
             "level": 2,
             "text": "Follow this branch",
-            "position": 1158,
+            "position": 1145,
             "id": null
           },
           {
             "level": 3,
             "text": "More in this section",
-            "position": 1303,
+            "position": 1282,
             "id": null
           },
           {
             "level": 2,
-            "text": "Introduction",
-            "position": 2813,
+            "text": "Introduction {#introduction}",
+            "position": 2750,
             "id": null
           },
           {
             "level": 2,
-            "text": "Michigan, Congress and the decision to buy an outside review",
-            "position": 7489,
+            "text": "Michigan, Congress and the decision to buy an outside review {#michigan-congress-and-the-decision-to-buy-an-outside-review}",
+            "position": 7441,
             "id": null
           },
           {
             "level": 2,
-            "text": "How the Colorado project worked—and what it did not examine",
-            "position": 24197,
+            "text": "How the Colorado project worked—and what it did not examine {#how-the-colorado-project-workedand-what-it-did-not-examine}",
+            "position": 24203,
             "id": null
           },
           {
             "level": 2,
-            "text": "What the Condon Report concluded",
-            "position": 35022,
+            "text": "What the Condon Report concluded {#what-the-condon-report-concluded}",
+            "position": 35083,
             "id": null
           },
           {
             "level": 2,
-            "text": "The fight over method and selection",
-            "position": 46925,
+            "text": "The fight over method and selection {#the-fight-over-method-and-selection}",
+            "position": 47015,
             "id": null
           },
           {
             "level": 2,
-            "text": "December 1969: what closure settled and what it left open",
-            "position": 57206,
+            "text": "December 1969: what closure settled and what it left open {#december-1969-what-closure-settled-and-what-it-left-open}",
+            "position": 57319,
             "id": null
           },
           {
             "level": 2,
-            "text": "Endnotes",
-            "position": 67097,
+            "text": "Endnotes {#endnotes}",
+            "position": 67264,
             "id": null
           }
         ],
@@ -210,62 +216,62 @@
           },
           {
             "level": 2,
-            "text": "Introduction",
-            "position": 957,
+            "text": "Introduction {#introduction}",
+            "position": 946,
             "id": null
           },
           {
             "level": 2,
             "text": "Follow this branch",
-            "position": 5245,
+            "position": 5262,
             "id": null
           },
           {
             "level": 3,
             "text": "More in this section",
-            "position": 5390,
+            "position": 5399,
             "id": null
           },
           {
             "level": 2,
-            "text": "What the AFU archive is",
-            "position": 6868,
+            "text": "What the AFU archive is {#what-the-afu-archive-is}",
+            "position": 6835,
             "id": null
           },
           {
             "level": 2,
-            "text": "The series that document Blue Book",
-            "position": 13473,
+            "text": "The series that document Blue Book {#the-series-that-document-blue-book}",
+            "position": 13452,
             "id": null
           },
           {
             "level": 2,
-            "text": "Reading OCR and scanned periodicals",
-            "position": 23424,
+            "text": "Reading OCR and scanned periodicals {#reading-ocr-and-scanned-periodicals}",
+            "position": 27012,
             "id": null
           },
           {
             "level": 2,
-            "text": "Rights, attribution and citation practice",
-            "position": 30189,
+            "text": "Rights, attribution and citation practice {#rights-attribution-and-citation-practice}",
+            "position": 33764,
             "id": null
           },
           {
             "level": 2,
-            "text": "Verifying a quote against the scan",
-            "position": 38939,
+            "text": "Verifying a quote against the scan {#verifying-a-quote-against-the-scan}",
+            "position": 42556,
             "id": null
           },
           {
             "level": 2,
-            "text": "What the archive can and cannot prove",
-            "position": 46678,
+            "text": "What the archive can and cannot prove {#what-the-archive-can-and-cannot-prove}",
+            "position": 50310,
             "id": null
           },
           {
             "level": 2,
-            "text": "Endnotes",
-            "position": 62246,
+            "text": "Endnotes {#endnotes}",
+            "position": 65922,
             "id": null
           }
         ],
@@ -330,68 +336,68 @@
           },
           {
             "level": 2,
+            "text": "Introduction {#introduction}",
+            "position": 1065,
+            "id": null
+          },
+          {
+            "level": 2,
             "text": "Follow this branch",
-            "position": 1140,
+            "position": 2065,
             "id": null
           },
           {
             "level": 3,
             "text": "More in this section",
-            "position": 1285,
-            "id": null
-          },
-          {
-            "level": 2,
-            "text": "Introduction",
-            "position": 2698,
+            "position": 2202,
             "id": null
           },
           {
             "level": 2,
             "text": "How to read a Blue Book case",
-            "position": 3620,
+            "position": 3573,
             "id": null
           },
           {
             "level": 2,
-            "text": "Mantell, 1948: a fatal chase",
-            "position": 17409,
+            "text": "Mantell, 1948: a fatal chase {#mantell-1948-a-fatal-chase}",
+            "position": 21643,
             "id": null
           },
           {
             "level": 2,
-            "text": "Washington, D.C., 1952: radar and visual reports",
-            "position": 27891,
+            "text": "Washington, D.C., 1952: radar and visual reports {#washington-dc-1952-radar-and-visual-reports}",
+            "position": 33889,
             "id": null
           },
           {
             "level": 2,
-            "text": "Levelland, 1957: vehicles and a wave",
-            "position": 40513,
+            "text": "Levelland, 1957: vehicles and a wave {#levelland-1957-vehicles-and-a-wave}",
+            "position": 47552,
             "id": null
           },
           {
             "level": 2,
-            "text": "Socorro, 1964: a landed object?",
-            "position": 49423,
+            "text": "Socorro, 1964: a landed object? {#socorro-1964-a-landed-object}",
+            "position": 55558,
             "id": null
           },
           {
             "level": 2,
-            "text": "Michigan, 1966: swamp gas and its aftermath",
-            "position": 59613,
+            "text": "Michigan, 1966: swamp gas and its aftermath {#michigan-1966-swamp-gas-and-its-aftermath}",
+            "position": 65900,
             "id": null
           },
           {
             "level": 2,
-            "text": "What the five cases add up to",
-            "position": 73244,
+            "text": "What the five cases add up to {#what-the-five-cases-add-up-to}",
+            "position": 79582,
             "id": null
           },
           {
             "level": 2,
-            "text": "Endnotes",
-            "position": 77011,
+            "text": "Endnotes {#endnotes}",
+            "position": 85338,
             "id": null
           }
         ],
@@ -423,8 +429,8 @@
           },
           {
             "level": 2,
-            "text": "Introduction",
-            "position": 1072,
+            "text": "Introduction {#introduction}",
+            "position": 1061,
             "id": null
           },
           {
@@ -436,49 +442,49 @@
           {
             "level": 3,
             "text": "More in this section",
-            "position": 6768,
+            "position": 6760,
             "id": null
           },
           {
             "level": 2,
-            "text": "The rise of civilian UFO research",
-            "position": 8264,
+            "text": "The rise of civilian UFO research {#the-rise-of-civilian-ufo-research}",
+            "position": 8214,
             "id": null
           },
           {
             "level": 2,
-            "text": "NICAP's case against Blue Book",
-            "position": 17238,
+            "text": "NICAP's case against Blue Book {#nicaps-case-against-blue-book}",
+            "position": 17210,
             "id": null
           },
           {
             "level": 2,
-            "text": "Pilot, radar and photographic evidence",
-            "position": 31534,
+            "text": "Pilot, radar and photographic evidence {#pilot-radar-and-photographic-evidence}",
+            "position": 30525,
             "id": null
           },
           {
             "level": 2,
-            "text": "The Air Force response",
-            "position": 44203,
+            "text": "The Air Force response {#the-air-force-response}",
+            "position": 43227,
             "id": null
           },
           {
             "level": 2,
-            "text": "The 1966 hearings and the road to Condon",
-            "position": 54855,
+            "text": "The 1966 hearings and the road to Condon {#the-1966-hearings-and-the-road-to-condon}",
+            "position": 52869,
             "id": null
           },
           {
             "level": 2,
-            "text": "Documented criticism versus later myth",
-            "position": 67418,
+            "text": "Documented criticism versus later myth {#documented-criticism-versus-later-myth}",
+            "position": 64521,
             "id": null
           },
           {
             "level": 2,
-            "text": "Endnotes",
-            "position": 83831,
+            "text": "Endnotes {#endnotes}",
+            "position": 80931,
             "id": null
           }
         ],
@@ -541,37 +547,37 @@
           {
             "level": 2,
             "text": "Did Blue Book investigate Roswell?",
-            "position": 32428,
+            "position": 31412,
             "id": null
           },
           {
             "level": 2,
             "text": "How did Sign, Grudge and Blue Book differ?",
-            "position": 37047,
+            "position": 36031,
             "id": null
           },
           {
             "level": 2,
             "text": "Why did Blue Book close?",
-            "position": 47198,
+            "position": 46182,
             "id": null
           },
           {
             "level": 2,
             "text": "What can the AFU archive prove?",
-            "position": 56642,
+            "position": 55626,
             "id": null
           },
           {
             "level": 2,
             "text": "Where the record is thin",
-            "position": 70377,
+            "position": 69361,
             "id": null
           },
           {
             "level": 2,
             "text": "Endnotes",
-            "position": 75137,
+            "position": 74121,
             "id": null
           }
         ],
@@ -603,50 +609,50 @@
           },
           {
             "level": 2,
-            "text": "Introduction",
-            "position": 758,
+            "text": "Introduction {#introduction}",
+            "position": 747,
             "id": null
           },
           {
             "level": 2,
             "text": "Follow this branch",
-            "position": 5468,
+            "position": 5469,
             "id": null
           },
           {
             "level": 3,
             "text": "More in this section",
-            "position": 5613,
+            "position": 5606,
             "id": null
           },
           {
             "level": 2,
-            "text": "Projects and organisations",
-            "position": 7062,
+            "text": "Projects and organisations {#projects-and-organisations}",
+            "position": 7013,
             "id": null
           },
           {
             "level": 2,
-            "text": "Case categories and evidence terms",
-            "position": 25771,
+            "text": "Case categories and evidence terms {#case-categories-and-evidence-terms}",
+            "position": 25739,
             "id": null
           },
           {
             "level": 2,
-            "text": "People, panels and reports",
-            "position": 43690,
+            "text": "People, panels and reports {#people-panels-and-reports}",
+            "position": 42671,
             "id": null
           },
           {
             "level": 2,
-            "text": "Archive and rights terms",
-            "position": 59340,
+            "text": "Archive and rights terms {#archive-and-rights-terms}",
+            "position": 57300,
             "id": null
           },
           {
             "level": 2,
-            "text": "Endnotes",
-            "position": 71998,
+            "text": "Endnotes {#endnotes}",
+            "position": 68972,
             "id": null
           }
         ],
@@ -678,62 +684,62 @@
           },
           {
             "level": 2,
-            "text": "Introduction",
-            "position": 928,
+            "text": "Introduction {#introduction}",
+            "position": 917,
             "id": null
           },
           {
             "level": 2,
             "text": "Follow this branch",
-            "position": 6207,
+            "position": 6208,
             "id": null
           },
           {
             "level": 3,
             "text": "More in this section",
-            "position": 6352,
+            "position": 6345,
             "id": null
           },
           {
             "level": 2,
-            "text": "How to use this source register",
-            "position": 7852,
+            "text": "How to use this source register {#how-to-use-this-source-register}",
+            "position": 7803,
             "id": null
           },
           {
             "level": 2,
             "text": "AFU archive series cited",
-            "position": 17018,
+            "position": 16998,
             "id": null
           },
           {
             "level": 2,
-            "text": "Official records and archives",
-            "position": 28788,
+            "text": "Official records and archives {#official-records-and-archives}",
+            "position": 27720,
             "id": null
           },
           {
             "level": 2,
-            "text": "Books, reports and memoirs",
-            "position": 39425,
+            "text": "Books, reports and memoirs {#books-reports-and-memoirs}",
+            "position": 38382,
             "id": null
           },
           {
             "level": 2,
-            "text": "Rights, attribution and citation",
-            "position": 48366,
+            "text": "Rights, attribution and citation {#rights-attribution-and-citation}",
+            "position": 46408,
             "id": null
           },
           {
             "level": 2,
-            "text": "Known gaps in the record",
-            "position": 54911,
+            "text": "Known gaps in the record {#known-gaps-in-the-record}",
+            "position": 51934,
             "id": null
           },
           {
             "level": 2,
-            "text": "Endnotes",
-            "position": 62631,
+            "text": "Endnotes {#endnotes}",
+            "position": 59653,
             "id": null
           }
         ],
@@ -765,62 +771,62 @@
           },
           {
             "level": 2,
-            "text": "Introduction",
-            "position": 953,
+            "text": "Introduction {#introduction}",
+            "position": 942,
             "id": null
           },
           {
             "level": 2,
             "text": "Follow this branch",
-            "position": 5311,
+            "position": 5312,
             "id": null
           },
           {
             "level": 3,
             "text": "More in this section",
-            "position": 5456,
+            "position": 5449,
             "id": null
           },
           {
             "level": 2,
-            "text": "1947–1949: From the first wave to Project Grudge",
-            "position": 6962,
+            "text": "1947–1949: From the first wave to Project Grudge {#from-the-first-wave-to-project-grudge}",
+            "position": 6913,
             "id": null
           },
           {
             "level": 2,
-            "text": "1951–1953: Ruppelt, Blue Book and the Robertson Panel",
-            "position": 20352,
+            "text": "1951–1953: Ruppelt, Blue Book and the Robertson Panel {#ruppelt-blue-book-and-the-robertson-panel}",
+            "position": 20338,
             "id": null
           },
           {
             "level": 2,
             "text": "1956–1960: NICAP and the Levelland wave",
-            "position": 31244,
+            "position": 30263,
             "id": null
           },
           {
             "level": 2,
-            "text": "1964–1966: Socorro, Michigan and the hearings",
-            "position": 36852,
+            "text": "1964–1966: Socorro, Michigan and the hearings {#socorro-michigan-and-the-hearings}",
+            "position": 35858,
             "id": null
           },
           {
             "level": 2,
-            "text": "1968–1969: The Condon Report and closure",
-            "position": 44891,
+            "text": "1968–1969: The Condon Report and closure {#the-condon-report-and-closure}",
+            "position": 42992,
             "id": null
           },
           {
             "level": 2,
-            "text": "What the chronology does—and does not—establish",
-            "position": 53275,
+            "text": "What the chronology does—and does not—establish {#what-the-chronology-doesand-does-notestablish}",
+            "position": 51393,
             "id": null
           },
           {
             "level": 2,
-            "text": "Endnotes",
-            "position": 61342,
+            "text": "Endnotes {#endnotes}",
+            "position": 58455,
             "id": null
           }
         ],
@@ -852,56 +858,56 @@
           },
           {
             "level": 2,
-            "text": "Introduction",
-            "position": 993,
+            "text": "Introduction {#introduction}",
+            "position": 982,
             "id": null
           },
           {
             "level": 2,
             "text": "Follow this branch",
-            "position": 4370,
+            "position": 4372,
             "id": null
           },
           {
             "level": 3,
             "text": "More in this section",
-            "position": 4515,
+            "position": 4509,
             "id": null
           },
           {
             "level": 2,
-            "text": "The verdict: one problem, three different instruments",
-            "position": 10328,
+            "text": "The verdict: one problem, three different instruments {#the-verdict-one-problem-three-different-instruments}",
+            "position": 9263,
             "id": null
           },
           {
             "level": 2,
-            "text": "Mandate and leadership compared",
-            "position": 19104,
+            "text": "Mandate and leadership compared {#mandate-and-leadership-compared}",
+            "position": 18949,
             "id": null
           },
           {
             "level": 2,
-            "text": "Evidentiary posture: from estimate to dismissal to case files",
-            "position": 30573,
+            "text": "Evidentiary posture: from estimate to dismissal to case files {#evidentiary-posture-from-estimate-to-dismissal-to-case-files}",
+            "position": 29442,
             "id": null
           },
           {
             "level": 2,
-            "text": "Case handling and public communication",
-            "position": 41466,
+            "text": "Case handling and public communication {#case-handling-and-public-communication}",
+            "position": 40425,
             "id": null
           },
           {
             "level": 2,
-            "text": "Outcomes and what changed—and what did not",
-            "position": 56591,
+            "text": "Outcomes and what changed—and what did not {#outcomes-and-what-changedand-what-did-not}",
+            "position": 56310,
             "id": null
           },
           {
             "level": 2,
-            "text": "Endnotes",
-            "position": 70025,
+            "text": "Endnotes {#endnotes}",
+            "position": 70746,
             "id": null
           }
         ],
@@ -934,55 +940,55 @@
           {
             "level": 2,
             "text": "Follow this branch",
-            "position": 1234,
+            "position": 1221,
             "id": null
           },
           {
             "level": 3,
             "text": "More in this section",
-            "position": 1379,
+            "position": 1358,
             "id": null
           },
           {
             "level": 2,
-            "text": "Introduction",
-            "position": 2777,
+            "text": "Introduction {#introduction}",
+            "position": 2714,
             "id": null
           },
           {
             "level": 2,
-            "text": "The officers behind the files",
-            "position": 9083,
+            "text": "The officers behind the files {#the-officers-behind-the-files}",
+            "position": 8017,
             "id": null
           },
           {
             "level": 2,
-            "text": "Edward J. Ruppelt: reformer and insider chronicler",
-            "position": 20745,
+            "text": "Edward J. Ruppelt: reformer and insider chronicler {#edward-j-ruppelt-reformer-and-insider-chronicler}",
+            "position": 19706,
             "id": null
           },
           {
             "level": 2,
-            "text": "J. Allen Hynek: from sceptical adviser to critic",
-            "position": 33920,
+            "text": "J. Allen Hynek: from sceptical adviser to critic {#j-allen-hynek-from-sceptical-adviser-to-critic}",
+            "position": 31892,
             "id": null
           },
           {
             "level": 2,
-            "text": "The 1966 Michigan controversy",
-            "position": 46097,
+            "text": "The 1966 Michigan controversy {#the-1966-michigan-controversy}",
+            "position": 44112,
             "id": null
           },
           {
             "level": 2,
-            "text": "Successors and the view from inside",
-            "position": 57944,
+            "text": "Successors and the view from inside {#successors-and-the-view-from-inside}",
+            "position": 55048,
             "id": null
           },
           {
             "level": 2,
-            "text": "Endnotes",
-            "position": 71793,
+            "text": "Endnotes {#endnotes}",
+            "position": 68919,
             "id": null
           }
         ],
@@ -1014,74 +1020,80 @@
           },
           {
             "level": 2,
-            "text": "Introduction",
-            "position": 943,
+            "text": "Introduction {#introduction}",
+            "position": 489,
+            "id": null
+          },
+          {
+            "level": 2,
+            "text": "What a claim must clear before it becomes extraordinary {#what-a-claim-must-clear-before-it-becomes-extraordinary}",
+            "position": 6302,
             "id": null
           },
           {
             "level": 2,
             "text": "Follow this branch",
-            "position": 6348,
+            "position": 9861,
             "id": null
           },
           {
             "level": 3,
             "text": "More in this section",
-            "position": 6493,
+            "position": 9998,
             "id": null
           },
           {
             "level": 2,
-            "text": "What a claim must clear before it becomes extraordinary",
-            "position": 7999,
+            "text": "What witness testimony can and cannot establish {#what-witness-testimony-can-and-cannot-establish}",
+            "position": 18757,
             "id": null
           },
           {
             "level": 2,
-            "text": "What witness testimony can and cannot establish",
-            "position": 19534,
+            "text": "Radar, photographs and physical traces {#radar-photographs-and-physical-traces}",
+            "position": 33393,
             "id": null
           },
           {
             "level": 2,
-            "text": "Radar, photographs and physical traces",
-            "position": 31537,
+            "text": "Base rates, confounding causes and the problem of selection {#base-rates-confounding-causes-and-the-problem-of-selection}",
+            "position": 46665,
             "id": null
           },
           {
             "level": 2,
-            "text": "Base rates, confounding causes and the problem of selection",
-            "position": 44852,
+            "text": "Records, chain of custody and missing data {#records-chain-of-custody-and-missing-data}",
+            "position": 56225,
             "id": null
           },
           {
             "level": 2,
-            "text": "Records, chain of custody and missing data",
-            "position": 54320,
+            "text": "Where Project Blue Book met the standard and where it fell short {#where-project-blue-book-met-the-standard-and-where-it-fell-short}",
+            "position": 69051,
             "id": null
           },
           {
             "level": 2,
-            "text": "Where Project Blue Book met the standard and where it fell short",
-            "position": 66997,
+            "text": "“Unidentified” is not a conclusion of extraordinary origin {#unidentified-is-not-a-conclusion-of-extraordinary-origin}",
+            "position": 84079,
             "id": null
           },
           {
             "level": 2,
-            "text": "“Unidentified” is not a conclusion of extraordinary origin",
-            "position": 82151,
+            "text": "A practical checklist for evaluating a UFO claim {#a-practical-checklist-for-evaluating-a-ufo-claim}",
+            "position": 89023,
             "id": null
           },
           {
             "level": 2,
-            "text": "A practical checklist for evaluating a UFO claim",
-            "position": 87942,
+            "text": "Test your understanding {#test-your-understanding}",
+            "position": 97780,
             "id": null
           },
           {
             "level": 2,
-            "text": "Endnotes",
-            "position": 97238,
+            "text": "Endnotes {#endnotes}",
+            "position": 100368,
             "id": null
           }
         ],
@@ -1094,7 +1106,7 @@
           "no_subsection_after_h1": []
         },
         "summary": {
-          "total_headings": 13,
+          "total_headings": 14,
           "violation_count": 0,
           "h1_count": 1
         }
@@ -1113,8 +1125,8 @@
           },
           {
             "level": 2,
-            "text": "Introduction",
-            "position": 946,
+            "text": "Introduction {#introduction}",
+            "position": 935,
             "id": null
           },
           {
@@ -1126,49 +1138,49 @@
           {
             "level": 3,
             "text": "More in this section",
-            "position": 5682,
+            "position": 5674,
             "id": null
           },
           {
             "level": 2,
-            "text": "The short answer",
-            "position": 7403,
+            "text": "The short answer {#the-short-answer}",
+            "position": 7353,
             "id": null
           },
           {
             "level": 2,
-            "text": "From Project Sign and Project Grudge to Blue Book",
-            "position": 16175,
+            "text": "From Project Sign and Project Grudge to Blue Book {#from-project-sign-and-project-grudge-to-blue-book}",
+            "position": 16140,
             "id": null
           },
           {
             "level": 2,
-            "text": "How a sighting became a Blue Book case",
-            "position": 28223,
+            "text": "How a sighting became a Blue Book case {#how-a-sighting-became-a-blue-book-case}",
+            "position": 27229,
             "id": null
           },
           {
             "level": 2,
-            "text": "What the case totals do and do not mean",
-            "position": 39310,
+            "text": "What the case totals do and do not mean {#what-the-case-totals-do-and-do-not-mean}",
+            "position": 38327,
             "id": null
           },
           {
             "level": 2,
-            "text": "What Blue Book was not",
-            "position": 46700,
+            "text": "What Blue Book was not {#what-blue-book-was-not}",
+            "position": 44809,
             "id": null
           },
           {
             "level": 2,
-            "text": "Why Blue Book still matters",
-            "position": 54083,
+            "text": "Why Blue Book still matters {#why-blue-book-still-matters}",
+            "position": 52214,
             "id": null
           },
           {
             "level": 2,
-            "text": "Endnotes",
-            "position": 63730,
+            "text": "Endnotes {#endnotes}",
+            "position": 60836,
             "id": null
           }
         ],

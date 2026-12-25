@@ -4,79 +4,79 @@
    "id": "/project-blue-book-the-us-air-forces-ufo/",
    "label": "Project Blue Book: The U.S. Air Force's UFO Investigation, 1952–1969",
    "kind": "page",
-   "words": 1985
+   "words": 1949
   },
   {
    "id": "/condon-report-and-closure/",
    "label": "The Condon Report and the Closing of Project Blue Book",
    "kind": "page",
-   "words": 2036
+   "words": 1890
   },
   {
    "id": "/how-to-read-the-afu-archive/",
    "label": "How to Read the AFU Specialist Archive",
    "kind": "page",
-   "words": 2323
+   "words": 2239
   },
   {
    "id": "/key-cases-mantell-washington-1952/",
    "label": "Key Cases: Mantell, Washington 1952, Levelland, Socorro and Michigan",
    "kind": "page",
-   "words": 2508
+   "words": 2587
   },
   {
    "id": "/nicap-and-the-civilian-critique/",
    "label": "NICAP and the Civilian Critique of Project Blue Book",
    "kind": "page",
-   "words": 2318
+   "words": 2153
   },
   {
    "id": "/frequently-asked-questions-about-project/",
    "label": "Frequently Asked Questions About Project Blue Book",
    "kind": "page",
-   "words": 1853
+   "words": 1739
   },
   {
    "id": "/glossary-of-project-blue-book-terms/",
    "label": "Glossary of Project Blue Book Terms",
    "kind": "page",
-   "words": 1467
+   "words": 1313
   },
   {
    "id": "/sources-and-further-reading/",
    "label": "Sources and Further Reading",
    "kind": "page",
-   "words": 1899
+   "words": 1749
   },
   {
    "id": "/timeline-of-project-blue-book-19471969/",
    "label": "Timeline of Project Blue Book, 1947–1969",
    "kind": "page",
-   "words": 1880
+   "words": 1732
   },
   {
    "id": "/sign-grudge-and-blue-book/",
    "label": "Project Sign, Project Grudge and Project Blue Book Compared",
    "kind": "page",
-   "words": 2244
+   "words": 2253
   },
   {
    "id": "/ruppelt-hynek-and-the-officers/",
    "label": "Edward J. Ruppelt, J. Allen Hynek and the Blue Book Officers",
    "kind": "page",
-   "words": 2091
+   "words": 1960
   },
   {
    "id": "/evidence-standards-for-ufo-reports/",
    "label": "Evidence Standards for UFO Reports",
    "kind": "page",
-   "words": 2818
+   "words": 2738
   },
   {
    "id": "/what-was-project-blue-book/",
    "label": "What Was Project Blue Book?",
    "kind": "page",
-   "words": 2083
+   "words": 1952
   }
  ],
  "edges": [
@@ -141,6 +141,321 @@
    "kind": "links_to"
   },
   {
+   "source": "/project-blue-book-the-us-air-forces-ufo/",
+   "target": "https://www.afhistory.af.mil/FAQs/Fact-Sheets/Article/458957/unidentified-flying-objects-and-air-force-project-blue-book/",
+   "kind": "cites"
+  },
+  {
+   "source": "/project-blue-book-the-us-air-forces-ufo/",
+   "target": "https://www.archives.gov/research/military/air-force/ufos",
+   "kind": "cites"
+  },
+  {
+   "source": "/project-blue-book-the-us-air-forces-ufo/",
+   "target": "https://files.ncas.org/condon/text/summary.htm",
+   "kind": "cites"
+  },
+  {
+   "source": "/project-blue-book-the-us-air-forces-ufo/",
+   "target": "https://www.sacred-texts.com/ufo/ruppelt/index.htm",
+   "kind": "cites"
+  },
+  {
+   "source": "/project-blue-book-the-us-air-forces-ufo/",
+   "target": "https://www.archives.gov/research/military/air-force/ufos",
+   "kind": "cites"
+  },
+  {
+   "source": "/project-blue-book-the-us-air-forces-ufo/",
+   "target": "https://files.ncas.org/condon/text/summary.htm",
+   "kind": "cites"
+  },
+  {
+   "source": "/project-blue-book-the-us-air-forces-ufo/",
+   "target": "https://www.cia.gov/readingroom/document/cia-rdp81r00560r000100010001-0",
+   "kind": "cites"
+  },
+  {
+   "source": "/project-blue-book-the-us-air-forces-ufo/",
+   "target": "https://www.cia.gov/resources/csi/studies-in-intelligence/1997-issue-1/cia-s-role-in-the-study-of-ufos-1947-90/",
+   "kind": "cites"
+  },
+  {
+   "source": "/project-blue-book-the-us-air-forces-ufo/",
+   "target": "https://www.sacred-texts.com/ufo/ruppelt/index.htm",
+   "kind": "cites"
+  },
+  {
+   "source": "/project-blue-book-the-us-air-forces-ufo/",
+   "target": "https://www.britannica.com/topic/Project-Blue-Book",
+   "kind": "cites"
+  },
+  {
+   "source": "/project-blue-book-the-us-air-forces-ufo/",
+   "target": "https://www.history.com/topics/paranormal/project-blue-book",
+   "kind": "cites"
+  },
+  {
+   "source": "/project-blue-book-the-us-air-forces-ufo/",
+   "target": "https://www.cia.gov/readingroom/document/cia-rdp81r00560r000100010001-0",
+   "kind": "cites"
+  },
+  {
+   "source": "/project-blue-book-the-us-air-forces-ufo/",
+   "target": "https://files.afu.se/Downloads/Magazines/United%20States/Saucer%20News%20(James%20Moseley)/Saucer%20News%20-%20Whole%20Number%2040%20-%20Vol%2007%20No%2002%20-%201960.pdf",
+   "kind": "cites"
+  },
+  {
+   "source": "/project-blue-book-the-us-air-forces-ufo/",
+   "target": "https://www.nicap.org/history.htm",
+   "kind": "cites"
+  },
+  {
+   "source": "/project-blue-book-the-us-air-forces-ufo/",
+   "target": "https://www.history.com/topics/paranormal/project-blue-book",
+   "kind": "cites"
+  },
+  {
+   "source": "/project-blue-book-the-us-air-forces-ufo/",
+   "target": "https://www.history.com/topics/paranormal/project-blue-book",
+   "kind": "cites"
+  },
+  {
+   "source": "/project-blue-book-the-us-air-forces-ufo/",
+   "target": "https://www.britannica.com/topic/Project-Blue-Book",
+   "kind": "cites"
+  },
+  {
+   "source": "/project-blue-book-the-us-air-forces-ufo/",
+   "target": "https://files.ncas.org/condon/text/contents.htm",
+   "kind": "cites"
+  },
+  {
+   "source": "/project-blue-book-the-us-air-forces-ufo/",
+   "target": "https://www.archives.gov/research/military/air-force/ufos",
+   "kind": "cites"
+  },
+  {
+   "source": "/project-blue-book-the-us-air-forces-ufo/",
+   "target": "https://www.sacred-texts.com/ufo/ruppelt/index.htm",
+   "kind": "cites"
+  },
+  {
+   "source": "/project-blue-book-the-us-air-forces-ufo/",
+   "target": "https://www.sacred-texts.com/ufo/ruppelt/index.htm",
+   "kind": "cites"
+  },
+  {
+   "source": "/project-blue-book-the-us-air-forces-ufo/",
+   "target": "https://www.britannica.com/topic/Project-Blue-Book",
+   "kind": "cites"
+  },
+  {
+   "source": "/project-blue-book-the-us-air-forces-ufo/",
+   "target": "https://www.archives.gov/research/military/air-force/ufos",
+   "kind": "cites"
+  },
+  {
+   "source": "/project-blue-book-the-us-air-forces-ufo/",
+   "target": "https://www.afhistory.af.mil/FAQs/Fact-Sheets/Article/458957/unidentified-flying-objects-and-air-force-project-blue-book/",
+   "kind": "cites"
+  },
+  {
+   "source": "/project-blue-book-the-us-air-forces-ufo/",
+   "target": "https://www.archives.gov/research/military/air-force/ufos",
+   "kind": "cites"
+  },
+  {
+   "source": "/project-blue-book-the-us-air-forces-ufo/",
+   "target": "https://www.sacred-texts.com/ufo/ruppelt/index.htm",
+   "kind": "cites"
+  },
+  {
+   "source": "/project-blue-book-the-us-air-forces-ufo/",
+   "target": "https://files.afu.se/Downloads/Magazines/United%20States/Orbit%20(CRIFO%2C%20Leonard%20Stringfield)/Orbit%20-%20Vol%202%20-%201955-1956.pdf",
+   "kind": "cites"
+  },
+  {
+   "source": "/project-blue-book-the-us-air-forces-ufo/",
+   "target": "https://cufos.org/",
+   "kind": "cites"
+  },
+  {
+   "source": "/project-blue-book-the-us-air-forces-ufo/",
+   "target": "https://www.history.com/topics/paranormal/project-blue-book",
+   "kind": "cites"
+  },
+  {
+   "source": "/project-blue-book-the-us-air-forces-ufo/",
+   "target": "https://www.afhistory.af.mil/FAQs/Fact-Sheets/Article/458957/unidentified-flying-objects-and-air-force-project-blue-book/",
+   "kind": "cites"
+  },
+  {
+   "source": "/project-blue-book-the-us-air-forces-ufo/",
+   "target": "https://www.britannica.com/topic/Project-Blue-Book",
+   "kind": "cites"
+  },
+  {
+   "source": "/project-blue-book-the-us-air-forces-ufo/",
+   "target": "https://www.nicap.org/history.htm",
+   "kind": "cites"
+  },
+  {
+   "source": "/project-blue-book-the-us-air-forces-ufo/",
+   "target": "https://www.nicap.org/ufoe/contents.htm",
+   "kind": "cites"
+  },
+  {
+   "source": "/project-blue-book-the-us-air-forces-ufo/",
+   "target": "https://www.nicap.org/ufoe/contents.htm",
+   "kind": "cites"
+  },
+  {
+   "source": "/project-blue-book-the-us-air-forces-ufo/",
+   "target": "https://www.nicap.org/mcdonald/mcdonald.htm",
+   "kind": "cites"
+  },
+  {
+   "source": "/project-blue-book-the-us-air-forces-ufo/",
+   "target": "https://files.afu.se/Downloads/Magazines/United%20States/Data%20Net/Data%20Net%20-%20No%2038%20-%201970.pdf",
+   "kind": "cites"
+  },
+  {
+   "source": "/project-blue-book-the-us-air-forces-ufo/",
+   "target": "https://www.history.com/topics/paranormal/project-blue-book",
+   "kind": "cites"
+  },
+  {
+   "source": "/project-blue-book-the-us-air-forces-ufo/",
+   "target": "https://www.britannica.com/topic/Project-Blue-Book",
+   "kind": "cites"
+  },
+  {
+   "source": "/project-blue-book-the-us-air-forces-ufo/",
+   "target": "https://www.nicap.org/mantell.htm",
+   "kind": "cites"
+  },
+  {
+   "source": "/project-blue-book-the-us-air-forces-ufo/",
+   "target": "https://www.history.com/topics/paranormal/project-blue-book",
+   "kind": "cites"
+  },
+  {
+   "source": "/project-blue-book-the-us-air-forces-ufo/",
+   "target": "https://www.history.com/topics/paranormal/project-blue-book",
+   "kind": "cites"
+  },
+  {
+   "source": "/project-blue-book-the-us-air-forces-ufo/",
+   "target": "https://www.history.com/topics/paranormal/project-blue-book",
+   "kind": "cites"
+  },
+  {
+   "source": "/project-blue-book-the-us-air-forces-ufo/",
+   "target": "https://files.ncas.org/condon/text/contents.htm",
+   "kind": "cites"
+  },
+  {
+   "source": "/project-blue-book-the-us-air-forces-ufo/",
+   "target": "https://www.history.com/topics/paranormal/project-blue-book",
+   "kind": "cites"
+  },
+  {
+   "source": "/project-blue-book-the-us-air-forces-ufo/",
+   "target": "https://www.britannica.com/topic/Project-Blue-Book",
+   "kind": "cites"
+  },
+  {
+   "source": "/project-blue-book-the-us-air-forces-ufo/",
+   "target": "https://www.archives.gov/research/military/air-force/ufos",
+   "kind": "cites"
+  },
+  {
+   "source": "/project-blue-book-the-us-air-forces-ufo/",
+   "target": "https://files.ncas.org/condon/text/summary.htm",
+   "kind": "cites"
+  },
+  {
+   "source": "/project-blue-book-the-us-air-forces-ufo/",
+   "target": "https://files.ncas.org/condon/text/contents.htm",
+   "kind": "cites"
+  },
+  {
+   "source": "/project-blue-book-the-us-air-forces-ufo/",
+   "target": "https://files.ncas.org/condon/text/summary.htm",
+   "kind": "cites"
+  },
+  {
+   "source": "/project-blue-book-the-us-air-forces-ufo/",
+   "target": "https://files.ncas.org/condon/text/s3chap01.htm",
+   "kind": "cites"
+  },
+  {
+   "source": "/project-blue-book-the-us-air-forces-ufo/",
+   "target": "https://files.ncas.org/condon/text/s4chap02.htm",
+   "kind": "cites"
+  },
+  {
+   "source": "/project-blue-book-the-us-air-forces-ufo/",
+   "target": "https://www.nicap.org/mcdonald/mcdonald.htm",
+   "kind": "cites"
+  },
+  {
+   "source": "/project-blue-book-the-us-air-forces-ufo/",
+   "target": "https://www.archives.gov/research/military/air-force/ufos",
+   "kind": "cites"
+  },
+  {
+   "source": "/project-blue-book-the-us-air-forces-ufo/",
+   "target": "https://www.afhistory.af.mil/FAQs/Fact-Sheets/Article/458957/unidentified-flying-objects-and-air-force-project-blue-book/",
+   "kind": "cites"
+  },
+  {
+   "source": "/project-blue-book-the-us-air-forces-ufo/",
+   "target": "https://www.archives.gov/research/military/air-force/ufos",
+   "kind": "cites"
+  },
+  {
+   "source": "/project-blue-book-the-us-air-forces-ufo/",
+   "target": "https://catalog.archives.gov/id/28929539",
+   "kind": "cites"
+  },
+  {
+   "source": "/project-blue-book-the-us-air-forces-ufo/",
+   "target": "https://catalog.archives.gov/id/29000171",
+   "kind": "cites"
+  },
+  {
+   "source": "/project-blue-book-the-us-air-forces-ufo/",
+   "target": "https://www.bluebookarchive.org/",
+   "kind": "cites"
+  },
+  {
+   "source": "/project-blue-book-the-us-air-forces-ufo/",
+   "target": "https://www.afu.se/",
+   "kind": "cites"
+  },
+  {
+   "source": "/project-blue-book-the-us-air-forces-ufo/",
+   "target": "https://files.afu.se/Downloads/Magazines/United%20States/Orbit%20(CRIFO%2C%20Leonard%20Stringfield)/Orbit%20-%20Vol%202%20-%201955-1956.pdf",
+   "kind": "cites"
+  },
+  {
+   "source": "/project-blue-book-the-us-air-forces-ufo/",
+   "target": "https://files.afu.se/Downloads/Magazines/United%20States/Saucer%20News%20(James%20Moseley)/Saucer%20News%20-%20Whole%20Number%2040%20-%20Vol%2007%20No%2002%20-%201960.pdf",
+   "kind": "cites"
+  },
+  {
+   "source": "/project-blue-book-the-us-air-forces-ufo/",
+   "target": "https://files.afu.se/Downloads/Magazines/France/LDLN/LDLN%20-%20No%20202.pdf",
+   "kind": "cites"
+  },
+  {
+   "source": "/project-blue-book-the-us-air-forces-ufo/",
+   "target": "https://files.afu.se/Downloads/Magazines/United%20States/Data%20Net/Data%20Net%20-%20No%2038%20-%201970.pdf",
+   "kind": "cites"
+  },
+  {
    "source": "/condon-report-and-closure/",
    "target": "/frequently-asked-questions-about-project/",
    "kind": "links_to"
@@ -179,6 +494,286 @@
    "source": "/condon-report-and-closure/",
    "target": "/timeline-of-project-blue-book-19471969/",
    "kind": "links_to"
+  },
+  {
+   "source": "/condon-report-and-closure/",
+   "target": "https://www.archives.gov/research/military/air-force/ufos",
+   "kind": "cites"
+  },
+  {
+   "source": "/condon-report-and-closure/",
+   "target": "https://www.afhistory.af.mil/FAQs/Fact-Sheets/Article/458957/unidentified-flying-objects-and-air-force-project-blue-book/",
+   "kind": "cites"
+  },
+  {
+   "source": "/condon-report-and-closure/",
+   "target": "https://files.ncas.org/condon/text/summary.htm",
+   "kind": "cites"
+  },
+  {
+   "source": "/condon-report-and-closure/",
+   "target": "https://www.archives.gov/research/military/air-force/ufos",
+   "kind": "cites"
+  },
+  {
+   "source": "/condon-report-and-closure/",
+   "target": "https://www.afhistory.af.mil/FAQs/Fact-Sheets/Article/458957/unidentified-flying-objects-and-air-force-project-blue-book/",
+   "kind": "cites"
+  },
+  {
+   "source": "/condon-report-and-closure/",
+   "target": "https://www.archives.gov/research/military/air-force/ufos",
+   "kind": "cites"
+  },
+  {
+   "source": "/condon-report-and-closure/",
+   "target": "https://www.afhistory.af.mil/FAQs/Fact-Sheets/Article/458957/unidentified-flying-objects-and-air-force-project-blue-book/",
+   "kind": "cites"
+  },
+  {
+   "source": "/condon-report-and-closure/",
+   "target": "https://www.history.com/topics/paranormal/project-blue-book",
+   "kind": "cites"
+  },
+  {
+   "source": "/condon-report-and-closure/",
+   "target": "https://www.britannica.com/biography/J-Allen-Hynek",
+   "kind": "cites"
+  },
+  {
+   "source": "/condon-report-and-closure/",
+   "target": "https://www.history.com/topics/paranormal/project-blue-book",
+   "kind": "cites"
+  },
+  {
+   "source": "/condon-report-and-closure/",
+   "target": "https://www.britannica.com/topic/Project-Blue-Book",
+   "kind": "cites"
+  },
+  {
+   "source": "/condon-report-and-closure/",
+   "target": "https://www.history.com/topics/paranormal/project-blue-book",
+   "kind": "cites"
+  },
+  {
+   "source": "/condon-report-and-closure/",
+   "target": "https://www.afhistory.af.mil/FAQs/Fact-Sheets/Article/458957/unidentified-flying-objects-and-air-force-project-blue-book/",
+   "kind": "cites"
+  },
+  {
+   "source": "/condon-report-and-closure/",
+   "target": "https://www.history.com/topics/paranormal/project-blue-book",
+   "kind": "cites"
+  },
+  {
+   "source": "/condon-report-and-closure/",
+   "target": "https://www.cia.gov/readingroom/document/cia-rdp81r00560r000100010001-0",
+   "kind": "cites"
+  },
+  {
+   "source": "/condon-report-and-closure/",
+   "target": "https://www.cia.gov/resources/csi/studies-in-intelligence/1997-issue-1/cia-s-role-in-the-study-of-ufos-1947-90/",
+   "kind": "cites"
+  },
+  {
+   "source": "/condon-report-and-closure/",
+   "target": "https://files.afu.se/Downloads/Magazines/France/LDLN/LDLN%20-%20No%20202.pdf",
+   "kind": "cites"
+  },
+  {
+   "source": "/condon-report-and-closure/",
+   "target": "https://www.cia.gov/readingroom/document/cia-rdp81r00560r000100010001-0",
+   "kind": "cites"
+  },
+  {
+   "source": "/condon-report-and-closure/",
+   "target": "https://files.ncas.org/condon/text/summary.htm",
+   "kind": "cites"
+  },
+  {
+   "source": "/condon-report-and-closure/",
+   "target": "https://files.ncas.org/condon/text/contents.htm",
+   "kind": "cites"
+  },
+  {
+   "source": "/condon-report-and-closure/",
+   "target": "https://www.nicap.org/mcdonald/mcdonald.htm",
+   "kind": "cites"
+  },
+  {
+   "source": "/condon-report-and-closure/",
+   "target": "https://files.ncas.org/condon/text/summary.htm",
+   "kind": "cites"
+  },
+  {
+   "source": "/condon-report-and-closure/",
+   "target": "https://www.archives.gov/research/military/air-force/ufos",
+   "kind": "cites"
+  },
+  {
+   "source": "/condon-report-and-closure/",
+   "target": "https://www.nicap.org/history.htm",
+   "kind": "cites"
+  },
+  {
+   "source": "/condon-report-and-closure/",
+   "target": "https://www.nicap.org/ufoe/contents.htm",
+   "kind": "cites"
+  },
+  {
+   "source": "/condon-report-and-closure/",
+   "target": "https://www.nicap.org/ufoe/contents.htm",
+   "kind": "cites"
+  },
+  {
+   "source": "/condon-report-and-closure/",
+   "target": "https://www.nicap.org/history.htm",
+   "kind": "cites"
+  },
+  {
+   "source": "/condon-report-and-closure/",
+   "target": "https://www.nicap.org/mcdonald/mcdonald.htm",
+   "kind": "cites"
+  },
+  {
+   "source": "/condon-report-and-closure/",
+   "target": "https://files.ncas.org/condon/text/summary.htm",
+   "kind": "cites"
+  },
+  {
+   "source": "/condon-report-and-closure/",
+   "target": "https://files.ncas.org/condon/text/summary.htm",
+   "kind": "cites"
+  },
+  {
+   "source": "/condon-report-and-closure/",
+   "target": "https://www.archives.gov/research/military/air-force/ufos",
+   "kind": "cites"
+  },
+  {
+   "source": "/condon-report-and-closure/",
+   "target": "https://www.afhistory.af.mil/FAQs/Fact-Sheets/Article/458957/unidentified-flying-objects-and-air-force-project-blue-book/",
+   "kind": "cites"
+  },
+  {
+   "source": "/condon-report-and-closure/",
+   "target": "https://files.ncas.org/condon/text/summary.htm",
+   "kind": "cites"
+  },
+  {
+   "source": "/condon-report-and-closure/",
+   "target": "https://files.ncas.org/condon/text/summary.htm",
+   "kind": "cites"
+  },
+  {
+   "source": "/condon-report-and-closure/",
+   "target": "https://files.ncas.org/condon/text/contents.htm",
+   "kind": "cites"
+  },
+  {
+   "source": "/condon-report-and-closure/",
+   "target": "https://www.archives.gov/research/military/air-force/ufos",
+   "kind": "cites"
+  },
+  {
+   "source": "/condon-report-and-closure/",
+   "target": "https://www.archives.gov/research/military/air-force/ufos",
+   "kind": "cites"
+  },
+  {
+   "source": "/condon-report-and-closure/",
+   "target": "https://files.ncas.org/condon/text/summary.htm",
+   "kind": "cites"
+  },
+  {
+   "source": "/condon-report-and-closure/",
+   "target": "https://www.nicap.org/mcdonald/mcdonald.htm",
+   "kind": "cites"
+  },
+  {
+   "source": "/condon-report-and-closure/",
+   "target": "https://www.nicap.org/mcdonald/mcdonald.htm",
+   "kind": "cites"
+  },
+  {
+   "source": "/condon-report-and-closure/",
+   "target": "https://www.nicap.org/history.htm",
+   "kind": "cites"
+  },
+  {
+   "source": "/condon-report-and-closure/",
+   "target": "https://www.nicap.org/mcdonald/mcdonald.htm",
+   "kind": "cites"
+  },
+  {
+   "source": "/condon-report-and-closure/",
+   "target": "https://files.afu.se/Downloads/Magazines/United%20States/Data%20Net/Data%20Net%20-%20No%2038%20-%201970.pdf",
+   "kind": "cites"
+  },
+  {
+   "source": "/condon-report-and-closure/",
+   "target": "https://www.afhistory.af.mil/FAQs/Fact-Sheets/Article/458957/unidentified-flying-objects-and-air-force-project-blue-book/",
+   "kind": "cites"
+  },
+  {
+   "source": "/condon-report-and-closure/",
+   "target": "https://files.ncas.org/condon/text/summary.htm",
+   "kind": "cites"
+  },
+  {
+   "source": "/condon-report-and-closure/",
+   "target": "https://www.history.com/topics/paranormal/project-blue-book",
+   "kind": "cites"
+  },
+  {
+   "source": "/condon-report-and-closure/",
+   "target": "https://www.britannica.com/biography/J-Allen-Hynek",
+   "kind": "cites"
+  },
+  {
+   "source": "/condon-report-and-closure/",
+   "target": "https://www.archives.gov/research/military/air-force/ufos",
+   "kind": "cites"
+  },
+  {
+   "source": "/condon-report-and-closure/",
+   "target": "https://www.afhistory.af.mil/FAQs/Fact-Sheets/Article/458957/unidentified-flying-objects-and-air-force-project-blue-book/",
+   "kind": "cites"
+  },
+  {
+   "source": "/condon-report-and-closure/",
+   "target": "https://www.archives.gov/research/military/air-force/ufos",
+   "kind": "cites"
+  },
+  {
+   "source": "/condon-report-and-closure/",
+   "target": "https://www.bluebookarchive.org/",
+   "kind": "cites"
+  },
+  {
+   "source": "/condon-report-and-closure/",
+   "target": "https://www.afu.se/",
+   "kind": "cites"
+  },
+  {
+   "source": "/condon-report-and-closure/",
+   "target": "https://files.ncas.org/condon/text/summary.htm",
+   "kind": "cites"
+  },
+  {
+   "source": "/condon-report-and-closure/",
+   "target": "https://www.britannica.com/topic/Project-Blue-Book",
+   "kind": "cites"
+  },
+  {
+   "source": "/condon-report-and-closure/",
+   "target": "https://www.britannica.com/biography/J-Allen-Hynek",
+   "kind": "cites"
+  },
+  {
+   "source": "/condon-report-and-closure/",
+   "target": "https://cufos.org/",
+   "kind": "cites"
   },
   {
    "source": "/how-to-read-the-afu-archive/",
@@ -224,6 +819,226 @@
    "source": "/how-to-read-the-afu-archive/",
    "target": "/what-was-project-blue-book/",
    "kind": "links_to"
+  },
+  {
+   "source": "/how-to-read-the-afu-archive/",
+   "target": "https://www.afu.se/",
+   "kind": "cites"
+  },
+  {
+   "source": "/how-to-read-the-afu-archive/",
+   "target": "https://www.archives.gov/research/military/air-force/ufos",
+   "kind": "cites"
+  },
+  {
+   "source": "/how-to-read-the-afu-archive/",
+   "target": "https://www.afhistory.af.mil/FAQs/Fact-Sheets/Article/458957/unidentified-flying-objects-and-air-force-project-blue-book/",
+   "kind": "cites"
+  },
+  {
+   "source": "/how-to-read-the-afu-archive/",
+   "target": "https://files.ncas.org/condon/text/summary.htm",
+   "kind": "cites"
+  },
+  {
+   "source": "/how-to-read-the-afu-archive/",
+   "target": "https://www.afu.se/",
+   "kind": "cites"
+  },
+  {
+   "source": "/how-to-read-the-afu-archive/",
+   "target": "https://www.archives.gov/research/military/air-force/ufos",
+   "kind": "cites"
+  },
+  {
+   "source": "/how-to-read-the-afu-archive/",
+   "target": "https://www.bluebookarchive.org/",
+   "kind": "cites"
+  },
+  {
+   "source": "/how-to-read-the-afu-archive/",
+   "target": "https://www.afhistory.af.mil/FAQs/Fact-Sheets/Article/458957/unidentified-flying-objects-and-air-force-project-blue-book/",
+   "kind": "cites"
+  },
+  {
+   "source": "/how-to-read-the-afu-archive/",
+   "target": "https://files.afu.se/Downloads/Magazines/United%20States/Saucer%20News%20(James%20Moseley)/Saucer%20News%20-%20Whole%20Number%2040%20-%20Vol%2007%20No%2002%20-%201960.pdf",
+   "kind": "cites"
+  },
+  {
+   "source": "/how-to-read-the-afu-archive/",
+   "target": "https://files.afu.se/Downloads/Magazines/United%20States/Saucer%20News%20(James%20Moseley)/Saucer%20News%20-%20Whole%20Number%2040%20-%20Vol%2007%20No%2002%20-%201960.pdf",
+   "kind": "cites"
+  },
+  {
+   "source": "/how-to-read-the-afu-archive/",
+   "target": "https://files.afu.se/Downloads/Magazines/United%20States/Orbit%20(CRIFO%2C%20Leonard%20Stringfield)/Orbit%20-%20Vol%202%20-%201955-1956.pdf",
+   "kind": "cites"
+  },
+  {
+   "source": "/how-to-read-the-afu-archive/",
+   "target": "https://files.afu.se/Downloads/Magazines/United%20States/Data%20Net/Data%20Net%20-%20No%2038%20-%201970.pdf",
+   "kind": "cites"
+  },
+  {
+   "source": "/how-to-read-the-afu-archive/",
+   "target": "https://files.afu.se/Downloads/Magazines/France/LDLN/LDLN%20-%20No%20202.pdf",
+   "kind": "cites"
+  },
+  {
+   "source": "/how-to-read-the-afu-archive/",
+   "target": "https://files.afu.se/Downloads/Magazines/United%20States/UFO%20Newsclipping%20Service/UFO%20Newsclipping%20Service%20-%201994%2004%20-%20no%20297.pdf",
+   "kind": "cites"
+  },
+  {
+   "source": "/how-to-read-the-afu-archive/",
+   "target": "https://files.afu.se/Downloads/Magazines/United%20States/UFO%20Newsclipping%20Service/UFO%20Newsclipping%20Service%20-%201979%2003%20-%20no%20116.pdf",
+   "kind": "cites"
+  },
+  {
+   "source": "/how-to-read-the-afu-archive/",
+   "target": "https://files.afu.se/Downloads/Magazines/United%20States/Civilian%20Saucer%20Intelligence%20(CSI%20New%20York)/Civlilian%20Saucer%20Intellligence%20of%20New%20York%20-%20No%2018.pdf",
+   "kind": "cites"
+  },
+  {
+   "source": "/how-to-read-the-afu-archive/",
+   "target": "https://files.afu.se/Downloads/Databases/Larry%20Hatch/derivations/Larry%20Hatch%20-%20full%20text.pdf",
+   "kind": "cites"
+  },
+  {
+   "source": "/how-to-read-the-afu-archive/",
+   "target": "https://www.afu.se/",
+   "kind": "cites"
+  },
+  {
+   "source": "/how-to-read-the-afu-archive/",
+   "target": "https://files.afu.se/Downloads/Magazines/United%20States/Orbit%20(CRIFO%2C%20Leonard%20Stringfield)/Orbit%20-%20Vol%202%20-%201955-1956.pdf",
+   "kind": "cites"
+  },
+  {
+   "source": "/how-to-read-the-afu-archive/",
+   "target": "https://files.afu.se/Downloads/Magazines/United%20States/Data%20Net/Data%20Net%20-%20No%2038%20-%201970.pdf",
+   "kind": "cites"
+  },
+  {
+   "source": "/how-to-read-the-afu-archive/",
+   "target": "https://files.afu.se/Downloads/Magazines/United%20States/Saucer%20News%20(James%20Moseley)/Saucer%20News%20-%20Whole%20Number%2040%20-%20Vol%2007%20No%2002%20-%201960.pdf",
+   "kind": "cites"
+  },
+  {
+   "source": "/how-to-read-the-afu-archive/",
+   "target": "https://files.afu.se/Downloads/Magazines/United%20States/Orbit%20(CRIFO%2C%20Leonard%20Stringfield)/Orbit%20-%20Vol%202%20-%201955-1956.pdf",
+   "kind": "cites"
+  },
+  {
+   "source": "/how-to-read-the-afu-archive/",
+   "target": "https://www.afu.se/",
+   "kind": "cites"
+  },
+  {
+   "source": "/how-to-read-the-afu-archive/",
+   "target": "https://files.afu.se/Downloads/Magazines/United%20States/Saucer%20News%20(James%20Moseley)/Saucer%20News%20-%20Whole%20Number%2040%20-%20Vol%2007%20No%2002%20-%201960.pdf",
+   "kind": "cites"
+  },
+  {
+   "source": "/how-to-read-the-afu-archive/",
+   "target": "https://www.archives.gov/research/military/air-force/ufos",
+   "kind": "cites"
+  },
+  {
+   "source": "/how-to-read-the-afu-archive/",
+   "target": "https://www.afhistory.af.mil/FAQs/Fact-Sheets/Article/458957/unidentified-flying-objects-and-air-force-project-blue-book/",
+   "kind": "cites"
+  },
+  {
+   "source": "/how-to-read-the-afu-archive/",
+   "target": "https://files.ncas.org/condon/text/summary.htm",
+   "kind": "cites"
+  },
+  {
+   "source": "/how-to-read-the-afu-archive/",
+   "target": "https://files.afu.se/Downloads/Magazines/United%20States/Data%20Net/Data%20Net%20-%20No%2038%20-%201970.pdf",
+   "kind": "cites"
+  },
+  {
+   "source": "/how-to-read-the-afu-archive/",
+   "target": "https://files.afu.se/Downloads/Magazines/United%20States/Orbit%20(CRIFO%2C%20Leonard%20Stringfield)/Orbit%20-%20Vol%202%20-%201955-1956.pdf",
+   "kind": "cites"
+  },
+  {
+   "source": "/how-to-read-the-afu-archive/",
+   "target": "https://www.afu.se/",
+   "kind": "cites"
+  },
+  {
+   "source": "/how-to-read-the-afu-archive/",
+   "target": "https://files.ncas.org/condon/text/summary.htm",
+   "kind": "cites"
+  },
+  {
+   "source": "/how-to-read-the-afu-archive/",
+   "target": "https://files.afu.se/Downloads/Magazines/United%20States/Saucer%20News%20(James%20Moseley)/Saucer%20News%20-%20Whole%20Number%2040%20-%20Vol%2007%20No%2002%20-%201960.pdf",
+   "kind": "cites"
+  },
+  {
+   "source": "/how-to-read-the-afu-archive/",
+   "target": "https://files.afu.se/Downloads/Magazines/United%20States/Saucer%20News%20(James%20Moseley)/Saucer%20News%20-%20Whole%20Number%2040%20-%20Vol%2007%20No%2002%20-%201960.pdf",
+   "kind": "cites"
+  },
+  {
+   "source": "/how-to-read-the-afu-archive/",
+   "target": "https://files.afu.se/Downloads/Magazines/United%20States/Orbit%20(CRIFO%2C%20Leonard%20Stringfield)/Orbit%20-%20Vol%202%20-%201955-1956.pdf",
+   "kind": "cites"
+  },
+  {
+   "source": "/how-to-read-the-afu-archive/",
+   "target": "https://files.afu.se/Downloads/Magazines/France/LDLN/LDLN%20-%20No%20202.pdf",
+   "kind": "cites"
+  },
+  {
+   "source": "/how-to-read-the-afu-archive/",
+   "target": "https://www.archives.gov/research/military/air-force/ufos",
+   "kind": "cites"
+  },
+  {
+   "source": "/how-to-read-the-afu-archive/",
+   "target": "https://www.afhistory.af.mil/FAQs/Fact-Sheets/Article/458957/unidentified-flying-objects-and-air-force-project-blue-book/",
+   "kind": "cites"
+  },
+  {
+   "source": "/how-to-read-the-afu-archive/",
+   "target": "https://files.ncas.org/condon/text/summary.htm",
+   "kind": "cites"
+  },
+  {
+   "source": "/how-to-read-the-afu-archive/",
+   "target": "https://www.archives.gov/research/military/air-force/ufos",
+   "kind": "cites"
+  },
+  {
+   "source": "/how-to-read-the-afu-archive/",
+   "target": "https://www.afhistory.af.mil/FAQs/Fact-Sheets/Article/458957/unidentified-flying-objects-and-air-force-project-blue-book/",
+   "kind": "cites"
+  },
+  {
+   "source": "/how-to-read-the-afu-archive/",
+   "target": "https://www.archives.gov/research/military/air-force/ufos",
+   "kind": "cites"
+  },
+  {
+   "source": "/how-to-read-the-afu-archive/",
+   "target": "https://files.ncas.org/condon/text/summary.htm",
+   "kind": "cites"
+  },
+  {
+   "source": "/how-to-read-the-afu-archive/",
+   "target": "https://www.afu.se/",
+   "kind": "cites"
+  },
+  {
+   "source": "/how-to-read-the-afu-archive/",
+   "target": "https://www.archives.gov/research/military/air-force/ufos",
+   "kind": "cites"
   },
   {
    "source": "/key-cases-mantell-washington-1952/",
@@ -276,6 +1091,376 @@
    "kind": "links_to"
   },
   {
+   "source": "/key-cases-mantell-washington-1952/",
+   "target": "https://catalog.archives.gov/id/28929539",
+   "kind": "cites"
+  },
+  {
+   "source": "/key-cases-mantell-washington-1952/",
+   "target": "https://catalog.archives.gov/id/28938188",
+   "kind": "cites"
+  },
+  {
+   "source": "/key-cases-mantell-washington-1952/",
+   "target": "https://catalog.archives.gov/id/28970018",
+   "kind": "cites"
+  },
+  {
+   "source": "/key-cases-mantell-washington-1952/",
+   "target": "https://catalog.archives.gov/id/28999571",
+   "kind": "cites"
+  },
+  {
+   "source": "/key-cases-mantell-washington-1952/",
+   "target": "https://catalog.archives.gov/id/29000171",
+   "kind": "cites"
+  },
+  {
+   "source": "/key-cases-mantell-washington-1952/",
+   "target": "https://www.archives.gov/research/military/air-force/ufos",
+   "kind": "cites"
+  },
+  {
+   "source": "/key-cases-mantell-washington-1952/",
+   "target": "https://www.afhistory.af.mil/FAQs/Fact-Sheets/Article/458957/unidentified-flying-objects-and-air-force-project-blue-book/",
+   "kind": "cites"
+  },
+  {
+   "source": "/key-cases-mantell-washington-1952/",
+   "target": "https://www.archives.gov/research/military/air-force/ufos",
+   "kind": "cites"
+  },
+  {
+   "source": "/key-cases-mantell-washington-1952/",
+   "target": "https://files.ncas.org/condon/text/summary.htm",
+   "kind": "cites"
+  },
+  {
+   "source": "/key-cases-mantell-washington-1952/",
+   "target": "https://www.archives.gov/research/military/air-force/ufos",
+   "kind": "cites"
+  },
+  {
+   "source": "/key-cases-mantell-washington-1952/",
+   "target": "https://www.afhistory.af.mil/FAQs/Fact-Sheets/Article/458957/unidentified-flying-objects-and-air-force-project-blue-book/",
+   "kind": "cites"
+  },
+  {
+   "source": "/key-cases-mantell-washington-1952/",
+   "target": "https://files.ncas.org/condon/text/summary.htm",
+   "kind": "cites"
+  },
+  {
+   "source": "/key-cases-mantell-washington-1952/",
+   "target": "https://files.ncas.org/condon/text/contents.htm",
+   "kind": "cites"
+  },
+  {
+   "source": "/key-cases-mantell-washington-1952/",
+   "target": "https://www.sacred-texts.com/ufo/ruppelt/index.htm",
+   "kind": "cites"
+  },
+  {
+   "source": "/key-cases-mantell-washington-1952/",
+   "target": "https://www.nicap.org/ufoe/contents.htm",
+   "kind": "cites"
+  },
+  {
+   "source": "/key-cases-mantell-washington-1952/",
+   "target": "https://files.afu.se/Downloads/Magazines/United%20States/Saucer%20News%20(James%20Moseley)/Saucer%20News%20-%20Whole%20Number%2040%20-%20Vol%2007%20No%2002%20-%201960.pdf",
+   "kind": "cites"
+  },
+  {
+   "source": "/key-cases-mantell-washington-1952/",
+   "target": "https://files.afu.se/Downloads/Magazines/United%20States/Orbit%20(CRIFO%2C%20Leonard%20Stringfield)/Orbit%20-%20Vol%202%20-%201955-1956.pdf",
+   "kind": "cites"
+  },
+  {
+   "source": "/key-cases-mantell-washington-1952/",
+   "target": "https://www.sacred-texts.com/ufo/ruppelt/index.htm",
+   "kind": "cites"
+  },
+  {
+   "source": "/key-cases-mantell-washington-1952/",
+   "target": "https://www.history.com/topics/paranormal/project-blue-book",
+   "kind": "cites"
+  },
+  {
+   "source": "/key-cases-mantell-washington-1952/",
+   "target": "https://www.sacred-texts.com/ufo/ruppelt/index.htm",
+   "kind": "cites"
+  },
+  {
+   "source": "/key-cases-mantell-washington-1952/",
+   "target": "https://www.britannica.com/topic/Project-Blue-Book",
+   "kind": "cites"
+  },
+  {
+   "source": "/key-cases-mantell-washington-1952/",
+   "target": "https://www.nicap.org/mantell.htm",
+   "kind": "cites"
+  },
+  {
+   "source": "/key-cases-mantell-washington-1952/",
+   "target": "https://files.ncas.org/condon/text/s4chap01.htm",
+   "kind": "cites"
+  },
+  {
+   "source": "/key-cases-mantell-washington-1952/",
+   "target": "https://www.sacred-texts.com/ufo/ruppelt/index.htm",
+   "kind": "cites"
+  },
+  {
+   "source": "/key-cases-mantell-washington-1952/",
+   "target": "https://www.history.com/topics/paranormal/project-blue-book",
+   "kind": "cites"
+  },
+  {
+   "source": "/key-cases-mantell-washington-1952/",
+   "target": "https://www.sacred-texts.com/ufo/ruppelt/index.htm",
+   "kind": "cites"
+  },
+  {
+   "source": "/key-cases-mantell-washington-1952/",
+   "target": "https://www.sacred-texts.com/ufo/ruppelt/index.htm",
+   "kind": "cites"
+  },
+  {
+   "source": "/key-cases-mantell-washington-1952/",
+   "target": "https://www.history.com/topics/paranormal/project-blue-book",
+   "kind": "cites"
+  },
+  {
+   "source": "/key-cases-mantell-washington-1952/",
+   "target": "https://www.sacred-texts.com/ufo/ruppelt/index.htm",
+   "kind": "cites"
+  },
+  {
+   "source": "/key-cases-mantell-washington-1952/",
+   "target": "https://www.sacred-texts.com/ufo/ruppelt/index.htm",
+   "kind": "cites"
+  },
+  {
+   "source": "/key-cases-mantell-washington-1952/",
+   "target": "https://www.history.com/topics/paranormal/project-blue-book",
+   "kind": "cites"
+  },
+  {
+   "source": "/key-cases-mantell-washington-1952/",
+   "target": "https://www.sacred-texts.com/ufo/ruppelt/index.htm",
+   "kind": "cites"
+  },
+  {
+   "source": "/key-cases-mantell-washington-1952/",
+   "target": "https://www.history.com/topics/paranormal/project-blue-book",
+   "kind": "cites"
+  },
+  {
+   "source": "/key-cases-mantell-washington-1952/",
+   "target": "https://www.afhistory.af.mil/FAQs/Fact-Sheets/Article/458957/unidentified-flying-objects-and-air-force-project-blue-book/",
+   "kind": "cites"
+  },
+  {
+   "source": "/key-cases-mantell-washington-1952/",
+   "target": "https://www.britannica.com/topic/Project-Blue-Book",
+   "kind": "cites"
+  },
+  {
+   "source": "/key-cases-mantell-washington-1952/",
+   "target": "https://www.sacred-texts.com/ufo/ruppelt/index.htm",
+   "kind": "cites"
+  },
+  {
+   "source": "/key-cases-mantell-washington-1952/",
+   "target": "https://www.sacred-texts.com/ufo/ruppelt/index.htm",
+   "kind": "cites"
+  },
+  {
+   "source": "/key-cases-mantell-washington-1952/",
+   "target": "https://www.bluebookarchive.org/",
+   "kind": "cites"
+  },
+  {
+   "source": "/key-cases-mantell-washington-1952/",
+   "target": "https://files.ncas.org/condon/text/s4chap02.htm",
+   "kind": "cites"
+  },
+  {
+   "source": "/key-cases-mantell-washington-1952/",
+   "target": "https://www.cia.gov/readingroom/document/cia-rdp81r00560r000100010001-0",
+   "kind": "cites"
+  },
+  {
+   "source": "/key-cases-mantell-washington-1952/",
+   "target": "https://www.cia.gov/resources/csi/studies-in-intelligence/1997-issue-1/cia-s-role-in-the-study-of-ufos-1947-90/",
+   "kind": "cites"
+  },
+  {
+   "source": "/key-cases-mantell-washington-1952/",
+   "target": "https://files.afu.se/Downloads/Magazines/France/LDLN/LDLN%20-%20No%20202.pdf",
+   "kind": "cites"
+  },
+  {
+   "source": "/key-cases-mantell-washington-1952/",
+   "target": "https://www.nicap.org/ufoe/contents.htm",
+   "kind": "cites"
+  },
+  {
+   "source": "/key-cases-mantell-washington-1952/",
+   "target": "https://www.history.com/topics/paranormal/project-blue-book",
+   "kind": "cites"
+  },
+  {
+   "source": "/key-cases-mantell-washington-1952/",
+   "target": "https://www.nicap.org/ufoe/contents.htm",
+   "kind": "cites"
+  },
+  {
+   "source": "/key-cases-mantell-washington-1952/",
+   "target": "https://www.britannica.com/topic/Project-Blue-Book",
+   "kind": "cites"
+  },
+  {
+   "source": "/key-cases-mantell-washington-1952/",
+   "target": "https://www.history.com/topics/paranormal/project-blue-book",
+   "kind": "cites"
+  },
+  {
+   "source": "/key-cases-mantell-washington-1952/",
+   "target": "https://www.archives.gov/research/military/air-force/ufos",
+   "kind": "cites"
+  },
+  {
+   "source": "/key-cases-mantell-washington-1952/",
+   "target": "https://www.nicap.org/ufoe/contents.htm",
+   "kind": "cites"
+  },
+  {
+   "source": "/key-cases-mantell-washington-1952/",
+   "target": "https://www.nicap.org/mcdonald/mcdonald.htm",
+   "kind": "cites"
+  },
+  {
+   "source": "/key-cases-mantell-washington-1952/",
+   "target": "https://www.history.com/topics/paranormal/project-blue-book",
+   "kind": "cites"
+  },
+  {
+   "source": "/key-cases-mantell-washington-1952/",
+   "target": "https://www.nicap.org/ufoe/contents.htm",
+   "kind": "cites"
+  },
+  {
+   "source": "/key-cases-mantell-washington-1952/",
+   "target": "https://www.nicap.org/ufoe/contents.htm",
+   "kind": "cites"
+  },
+  {
+   "source": "/key-cases-mantell-washington-1952/",
+   "target": "https://www.history.com/topics/paranormal/project-blue-book",
+   "kind": "cites"
+  },
+  {
+   "source": "/key-cases-mantell-washington-1952/",
+   "target": "https://www.britannica.com/topic/Project-Blue-Book",
+   "kind": "cites"
+  },
+  {
+   "source": "/key-cases-mantell-washington-1952/",
+   "target": "https://www.history.com/topics/paranormal/project-blue-book",
+   "kind": "cites"
+  },
+  {
+   "source": "/key-cases-mantell-washington-1952/",
+   "target": "https://www.nicap.org/ufoe/contents.htm",
+   "kind": "cites"
+  },
+  {
+   "source": "/key-cases-mantell-washington-1952/",
+   "target": "https://www.history.com/topics/paranormal/project-blue-book",
+   "kind": "cites"
+  },
+  {
+   "source": "/key-cases-mantell-washington-1952/",
+   "target": "https://www.nicap.org/ufoe/contents.htm",
+   "kind": "cites"
+  },
+  {
+   "source": "/key-cases-mantell-washington-1952/",
+   "target": "https://www.nicap.org/mcdonald/mcdonald.htm",
+   "kind": "cites"
+  },
+  {
+   "source": "/key-cases-mantell-washington-1952/",
+   "target": "https://www.history.com/topics/paranormal/project-blue-book",
+   "kind": "cites"
+  },
+  {
+   "source": "/key-cases-mantell-washington-1952/",
+   "target": "https://www.britannica.com/topic/Project-Blue-Book",
+   "kind": "cites"
+  },
+  {
+   "source": "/key-cases-mantell-washington-1952/",
+   "target": "https://www.britannica.com/topic/Project-Blue-Book",
+   "kind": "cites"
+  },
+  {
+   "source": "/key-cases-mantell-washington-1952/",
+   "target": "https://www.britannica.com/biography/J-Allen-Hynek",
+   "kind": "cites"
+  },
+  {
+   "source": "/key-cases-mantell-washington-1952/",
+   "target": "https://www.history.com/topics/paranormal/project-blue-book",
+   "kind": "cites"
+  },
+  {
+   "source": "/key-cases-mantell-washington-1952/",
+   "target": "https://www.britannica.com/topic/Project-Blue-Book",
+   "kind": "cites"
+  },
+  {
+   "source": "/key-cases-mantell-washington-1952/",
+   "target": "https://www.history.com/topics/paranormal/project-blue-book",
+   "kind": "cites"
+  },
+  {
+   "source": "/key-cases-mantell-washington-1952/",
+   "target": "https://files.ncas.org/condon/text/summary.htm",
+   "kind": "cites"
+  },
+  {
+   "source": "/key-cases-mantell-washington-1952/",
+   "target": "https://www.archives.gov/research/military/air-force/ufos",
+   "kind": "cites"
+  },
+  {
+   "source": "/key-cases-mantell-washington-1952/",
+   "target": "https://www.afhistory.af.mil/FAQs/Fact-Sheets/Article/458957/unidentified-flying-objects-and-air-force-project-blue-book/",
+   "kind": "cites"
+  },
+  {
+   "source": "/key-cases-mantell-washington-1952/",
+   "target": "https://www.history.com/topics/paranormal/project-blue-book",
+   "kind": "cites"
+  },
+  {
+   "source": "/key-cases-mantell-washington-1952/",
+   "target": "https://www.nicap.org/mcdonald/mcdonald.htm",
+   "kind": "cites"
+  },
+  {
+   "source": "/key-cases-mantell-washington-1952/",
+   "target": "https://www.archives.gov/research/military/air-force/ufos",
+   "kind": "cites"
+  },
+  {
+   "source": "/key-cases-mantell-washington-1952/",
+   "target": "https://files.ncas.org/condon/text/summary.htm",
+   "kind": "cites"
+  },
+  {
    "source": "/nicap-and-the-civilian-critique/",
    "target": "/condon-report-and-closure/",
    "kind": "links_to"
@@ -321,6 +1506,376 @@
    "kind": "links_to"
   },
   {
+   "source": "/nicap-and-the-civilian-critique/",
+   "target": "https://www.nicap.org/history.htm",
+   "kind": "cites"
+  },
+  {
+   "source": "/nicap-and-the-civilian-critique/",
+   "target": "https://www.nicap.org/ufoe/contents.htm",
+   "kind": "cites"
+  },
+  {
+   "source": "/nicap-and-the-civilian-critique/",
+   "target": "https://www.britannica.com/topic/Project-Blue-Book",
+   "kind": "cites"
+  },
+  {
+   "source": "/nicap-and-the-civilian-critique/",
+   "target": "https://www.history.com/topics/paranormal/project-blue-book",
+   "kind": "cites"
+  },
+  {
+   "source": "/nicap-and-the-civilian-critique/",
+   "target": "https://www.archives.gov/research/military/air-force/ufos",
+   "kind": "cites"
+  },
+  {
+   "source": "/nicap-and-the-civilian-critique/",
+   "target": "https://files.ncas.org/condon/text/summary.htm",
+   "kind": "cites"
+  },
+  {
+   "source": "/nicap-and-the-civilian-critique/",
+   "target": "https://www.afhistory.af.mil/FAQs/Fact-Sheets/Article/458957/unidentified-flying-objects-and-air-force-project-blue-book/",
+   "kind": "cites"
+  },
+  {
+   "source": "/nicap-and-the-civilian-critique/",
+   "target": "https://www.archives.gov/research/military/air-force/ufos",
+   "kind": "cites"
+  },
+  {
+   "source": "/nicap-and-the-civilian-critique/",
+   "target": "https://www.afhistory.af.mil/FAQs/Fact-Sheets/Article/458957/unidentified-flying-objects-and-air-force-project-blue-book/",
+   "kind": "cites"
+  },
+  {
+   "source": "/nicap-and-the-civilian-critique/",
+   "target": "https://www.nicap.org/history.htm",
+   "kind": "cites"
+  },
+  {
+   "source": "/nicap-and-the-civilian-critique/",
+   "target": "https://www.nicap.org/ufoe/contents.htm",
+   "kind": "cites"
+  },
+  {
+   "source": "/nicap-and-the-civilian-critique/",
+   "target": "https://www.nicap.org/history.htm",
+   "kind": "cites"
+  },
+  {
+   "source": "/nicap-and-the-civilian-critique/",
+   "target": "https://files.afu.se/Downloads/Magazines/United%20States/Saucer%20News%20(James%20Moseley)/Saucer%20News%20-%20Whole%20Number%2040%20-%20Vol%2007%20No%2002%20-%201960.pdf",
+   "kind": "cites"
+  },
+  {
+   "source": "/nicap-and-the-civilian-critique/",
+   "target": "https://www.britannica.com/topic/Project-Blue-Book",
+   "kind": "cites"
+  },
+  {
+   "source": "/nicap-and-the-civilian-critique/",
+   "target": "https://www.britannica.com/biography/J-Allen-Hynek",
+   "kind": "cites"
+  },
+  {
+   "source": "/nicap-and-the-civilian-critique/",
+   "target": "https://www.nicap.org/ufoe/contents.htm",
+   "kind": "cites"
+  },
+  {
+   "source": "/nicap-and-the-civilian-critique/",
+   "target": "https://www.nicap.org/history.htm",
+   "kind": "cites"
+  },
+  {
+   "source": "/nicap-and-the-civilian-critique/",
+   "target": "https://www.archives.gov/research/military/air-force/ufos",
+   "kind": "cites"
+  },
+  {
+   "source": "/nicap-and-the-civilian-critique/",
+   "target": "https://files.ncas.org/condon/text/summary.htm",
+   "kind": "cites"
+  },
+  {
+   "source": "/nicap-and-the-civilian-critique/",
+   "target": "https://www.afhistory.af.mil/FAQs/Fact-Sheets/Article/458957/unidentified-flying-objects-and-air-force-project-blue-book/",
+   "kind": "cites"
+  },
+  {
+   "source": "/nicap-and-the-civilian-critique/",
+   "target": "https://cufos.org/",
+   "kind": "cites"
+  },
+  {
+   "source": "/nicap-and-the-civilian-critique/",
+   "target": "https://www.nicap.org/mcdonald/mcdonald.htm",
+   "kind": "cites"
+  },
+  {
+   "source": "/nicap-and-the-civilian-critique/",
+   "target": "https://www.nicap.org/history.htm",
+   "kind": "cites"
+  },
+  {
+   "source": "/nicap-and-the-civilian-critique/",
+   "target": "https://www.britannica.com/topic/Project-Blue-Book",
+   "kind": "cites"
+  },
+  {
+   "source": "/nicap-and-the-civilian-critique/",
+   "target": "https://www.britannica.com/biography/J-Allen-Hynek",
+   "kind": "cites"
+  },
+  {
+   "source": "/nicap-and-the-civilian-critique/",
+   "target": "https://www.nicap.org/ufoe/contents.htm",
+   "kind": "cites"
+  },
+  {
+   "source": "/nicap-and-the-civilian-critique/",
+   "target": "https://files.ncas.org/condon/text/summary.htm",
+   "kind": "cites"
+  },
+  {
+   "source": "/nicap-and-the-civilian-critique/",
+   "target": "https://www.nicap.org/ufoe/contents.htm",
+   "kind": "cites"
+  },
+  {
+   "source": "/nicap-and-the-civilian-critique/",
+   "target": "https://www.cia.gov/resources/csi/studies-in-intelligence/1997-issue-1/cia-s-role-in-the-study-of-ufos-1947-90/",
+   "kind": "cites"
+  },
+  {
+   "source": "/nicap-and-the-civilian-critique/",
+   "target": "https://www.britannica.com/topic/Project-Blue-Book",
+   "kind": "cites"
+  },
+  {
+   "source": "/nicap-and-the-civilian-critique/",
+   "target": "https://www.cia.gov/resources/csi/studies-in-intelligence/1997-issue-1/cia-s-role-in-the-study-of-ufos-1947-90/",
+   "kind": "cites"
+  },
+  {
+   "source": "/nicap-and-the-civilian-critique/",
+   "target": "https://www.britannica.com/topic/Project-Blue-Book",
+   "kind": "cites"
+  },
+  {
+   "source": "/nicap-and-the-civilian-critique/",
+   "target": "https://www.nicap.org/ufoe/contents.htm",
+   "kind": "cites"
+  },
+  {
+   "source": "/nicap-and-the-civilian-critique/",
+   "target": "https://www.nicap.org/mcdonald/mcdonald.htm",
+   "kind": "cites"
+  },
+  {
+   "source": "/nicap-and-the-civilian-critique/",
+   "target": "https://www.bluebookarchive.org/",
+   "kind": "cites"
+  },
+  {
+   "source": "/nicap-and-the-civilian-critique/",
+   "target": "https://www.archives.gov/research/military/air-force/ufos",
+   "kind": "cites"
+  },
+  {
+   "source": "/nicap-and-the-civilian-critique/",
+   "target": "https://files.ncas.org/condon/text/summary.htm",
+   "kind": "cites"
+  },
+  {
+   "source": "/nicap-and-the-civilian-critique/",
+   "target": "https://www.nicap.org/ufoe/contents.htm",
+   "kind": "cites"
+  },
+  {
+   "source": "/nicap-and-the-civilian-critique/",
+   "target": "https://www.bluebookarchive.org/",
+   "kind": "cites"
+  },
+  {
+   "source": "/nicap-and-the-civilian-critique/",
+   "target": "https://www.archives.gov/research/military/air-force/ufos",
+   "kind": "cites"
+  },
+  {
+   "source": "/nicap-and-the-civilian-critique/",
+   "target": "https://www.afhistory.af.mil/FAQs/Fact-Sheets/Article/458957/unidentified-flying-objects-and-air-force-project-blue-book/",
+   "kind": "cites"
+  },
+  {
+   "source": "/nicap-and-the-civilian-critique/",
+   "target": "https://www.archives.gov/research/military/air-force/ufos",
+   "kind": "cites"
+  },
+  {
+   "source": "/nicap-and-the-civilian-critique/",
+   "target": "https://www.archives.gov/research/military/air-force/ufos",
+   "kind": "cites"
+  },
+  {
+   "source": "/nicap-and-the-civilian-critique/",
+   "target": "https://www.afhistory.af.mil/FAQs/Fact-Sheets/Article/458957/unidentified-flying-objects-and-air-force-project-blue-book/",
+   "kind": "cites"
+  },
+  {
+   "source": "/nicap-and-the-civilian-critique/",
+   "target": "https://www.britannica.com/topic/Project-Blue-Book",
+   "kind": "cites"
+  },
+  {
+   "source": "/nicap-and-the-civilian-critique/",
+   "target": "https://www.britannica.com/biography/J-Allen-Hynek",
+   "kind": "cites"
+  },
+  {
+   "source": "/nicap-and-the-civilian-critique/",
+   "target": "https://files.afu.se/Downloads/Magazines/United%20States/Orbit%20(CRIFO%2C%20Leonard%20Stringfield)/Orbit%20-%20Vol%202%20-%201955-1956.pdf",
+   "kind": "cites"
+  },
+  {
+   "source": "/nicap-and-the-civilian-critique/",
+   "target": "https://www.britannica.com/topic/Project-Blue-Book",
+   "kind": "cites"
+  },
+  {
+   "source": "/nicap-and-the-civilian-critique/",
+   "target": "https://www.britannica.com/biography/J-Allen-Hynek",
+   "kind": "cites"
+  },
+  {
+   "source": "/nicap-and-the-civilian-critique/",
+   "target": "https://www.britannica.com/topic/Project-Blue-Book",
+   "kind": "cites"
+  },
+  {
+   "source": "/nicap-and-the-civilian-critique/",
+   "target": "https://www.history.com/topics/paranormal/project-blue-book",
+   "kind": "cites"
+  },
+  {
+   "source": "/nicap-and-the-civilian-critique/",
+   "target": "https://files.ncas.org/condon/text/summary.htm",
+   "kind": "cites"
+  },
+  {
+   "source": "/nicap-and-the-civilian-critique/",
+   "target": "https://www.history.com/topics/paranormal/project-blue-book",
+   "kind": "cites"
+  },
+  {
+   "source": "/nicap-and-the-civilian-critique/",
+   "target": "https://www.archives.gov/research/military/air-force/ufos",
+   "kind": "cites"
+  },
+  {
+   "source": "/nicap-and-the-civilian-critique/",
+   "target": "https://www.afhistory.af.mil/FAQs/Fact-Sheets/Article/458957/unidentified-flying-objects-and-air-force-project-blue-book/",
+   "kind": "cites"
+  },
+  {
+   "source": "/nicap-and-the-civilian-critique/",
+   "target": "https://www.nicap.org/mcdonald/mcdonald.htm",
+   "kind": "cites"
+  },
+  {
+   "source": "/nicap-and-the-civilian-critique/",
+   "target": "https://files.afu.se/Downloads/Magazines/United%20States/Data%20Net/Data%20Net%20-%20No%2038%20-%201970.pdf",
+   "kind": "cites"
+  },
+  {
+   "source": "/nicap-and-the-civilian-critique/",
+   "target": "https://files.afu.se/Downloads/Magazines/France/LDLN/LDLN%20-%20No%20202.pdf",
+   "kind": "cites"
+  },
+  {
+   "source": "/nicap-and-the-civilian-critique/",
+   "target": "https://www.cia.gov/readingroom/document/cia-rdp81r00560r000100010001-0",
+   "kind": "cites"
+  },
+  {
+   "source": "/nicap-and-the-civilian-critique/",
+   "target": "https://www.archives.gov/research/military/air-force/ufos",
+   "kind": "cites"
+  },
+  {
+   "source": "/nicap-and-the-civilian-critique/",
+   "target": "https://www.afhistory.af.mil/FAQs/Fact-Sheets/Article/458957/unidentified-flying-objects-and-air-force-project-blue-book/",
+   "kind": "cites"
+  },
+  {
+   "source": "/nicap-and-the-civilian-critique/",
+   "target": "https://cufos.org/",
+   "kind": "cites"
+  },
+  {
+   "source": "/nicap-and-the-civilian-critique/",
+   "target": "https://www.britannica.com/topic/Project-Blue-Book",
+   "kind": "cites"
+  },
+  {
+   "source": "/nicap-and-the-civilian-critique/",
+   "target": "https://www.history.com/topics/paranormal/project-blue-book",
+   "kind": "cites"
+  },
+  {
+   "source": "/nicap-and-the-civilian-critique/",
+   "target": "https://www.nicap.org/ufoe/contents.htm",
+   "kind": "cites"
+  },
+  {
+   "source": "/nicap-and-the-civilian-critique/",
+   "target": "https://www.nicap.org/mcdonald/mcdonald.htm",
+   "kind": "cites"
+  },
+  {
+   "source": "/nicap-and-the-civilian-critique/",
+   "target": "https://www.archives.gov/research/military/air-force/ufos",
+   "kind": "cites"
+  },
+  {
+   "source": "/nicap-and-the-civilian-critique/",
+   "target": "https://www.afhistory.af.mil/FAQs/Fact-Sheets/Article/458957/unidentified-flying-objects-and-air-force-project-blue-book/",
+   "kind": "cites"
+  },
+  {
+   "source": "/nicap-and-the-civilian-critique/",
+   "target": "https://files.ncas.org/condon/text/summary.htm",
+   "kind": "cites"
+  },
+  {
+   "source": "/nicap-and-the-civilian-critique/",
+   "target": "https://www.archives.gov/research/military/air-force/ufos",
+   "kind": "cites"
+  },
+  {
+   "source": "/nicap-and-the-civilian-critique/",
+   "target": "https://www.nicap.org/ufoe/contents.htm",
+   "kind": "cites"
+  },
+  {
+   "source": "/nicap-and-the-civilian-critique/",
+   "target": "https://files.afu.se/Downloads/Magazines/United%20States/Saucer%20News%20(James%20Moseley)/Saucer%20News%20-%20Whole%20Number%2040%20-%20Vol%2007%20No%2002%20-%201960.pdf",
+   "kind": "cites"
+  },
+  {
+   "source": "/nicap-and-the-civilian-critique/",
+   "target": "https://files.afu.se/Downloads/Magazines/United%20States/Orbit%20(CRIFO%2C%20Leonard%20Stringfield)/Orbit%20-%20Vol%202%20-%201955-1956.pdf",
+   "kind": "cites"
+  },
+  {
+   "source": "/nicap-and-the-civilian-critique/",
+   "target": "https://files.afu.se/Downloads/Magazines/United%20States/Data%20Net/Data%20Net%20-%20No%2038%20-%201970.pdf",
+   "kind": "cites"
+  },
+  {
    "source": "/frequently-asked-questions-about-project/",
    "target": "/condon-report-and-closure/",
    "kind": "links_to"
@@ -366,6 +1921,311 @@
    "kind": "links_to"
   },
   {
+   "source": "/frequently-asked-questions-about-project/",
+   "target": "https://www.archives.gov/research/military/air-force/ufos",
+   "kind": "cites"
+  },
+  {
+   "source": "/frequently-asked-questions-about-project/",
+   "target": "https://www.afhistory.af.mil/FAQs/Fact-Sheets/Article/458957/unidentified-flying-objects-and-air-force-project-blue-book/",
+   "kind": "cites"
+  },
+  {
+   "source": "/frequently-asked-questions-about-project/",
+   "target": "https://www.archives.gov/research/military/air-force/ufos",
+   "kind": "cites"
+  },
+  {
+   "source": "/frequently-asked-questions-about-project/",
+   "target": "https://www.archives.gov/research/military/air-force/ufos",
+   "kind": "cites"
+  },
+  {
+   "source": "/frequently-asked-questions-about-project/",
+   "target": "https://files.ncas.org/condon/text/summary.htm",
+   "kind": "cites"
+  },
+  {
+   "source": "/frequently-asked-questions-about-project/",
+   "target": "https://www.archives.gov/research/military/air-force/ufos",
+   "kind": "cites"
+  },
+  {
+   "source": "/frequently-asked-questions-about-project/",
+   "target": "https://www.afhistory.af.mil/FAQs/Fact-Sheets/Article/458957/unidentified-flying-objects-and-air-force-project-blue-book/",
+   "kind": "cites"
+  },
+  {
+   "source": "/frequently-asked-questions-about-project/",
+   "target": "https://files.ncas.org/condon/text/summary.htm",
+   "kind": "cites"
+  },
+  {
+   "source": "/frequently-asked-questions-about-project/",
+   "target": "https://www.nicap.org/history.htm",
+   "kind": "cites"
+  },
+  {
+   "source": "/frequently-asked-questions-about-project/",
+   "target": "https://www.nicap.org/ufoe/contents.htm",
+   "kind": "cites"
+  },
+  {
+   "source": "/frequently-asked-questions-about-project/",
+   "target": "https://www.nicap.org/mcdonald/mcdonald.htm",
+   "kind": "cites"
+  },
+  {
+   "source": "/frequently-asked-questions-about-project/",
+   "target": "https://files.afu.se/Downloads/Magazines/United%20States/Data%20Net/Data%20Net%20-%20No%2038%20-%201970.pdf",
+   "kind": "cites"
+  },
+  {
+   "source": "/frequently-asked-questions-about-project/",
+   "target": "https://files.afu.se/Downloads/Magazines/United%20States/Data%20Net/Data%20Net%20-%20No%2038%20-%201970.pdf",
+   "kind": "cites"
+  },
+  {
+   "source": "/frequently-asked-questions-about-project/",
+   "target": "https://www.archives.gov/research/military/air-force/ufos",
+   "kind": "cites"
+  },
+  {
+   "source": "/frequently-asked-questions-about-project/",
+   "target": "https://www.afhistory.af.mil/FAQs/Fact-Sheets/Article/458957/unidentified-flying-objects-and-air-force-project-blue-book/",
+   "kind": "cites"
+  },
+  {
+   "source": "/frequently-asked-questions-about-project/",
+   "target": "https://www.archives.gov/research/military/air-force/ufos",
+   "kind": "cites"
+  },
+  {
+   "source": "/frequently-asked-questions-about-project/",
+   "target": "https://www.afhistory.af.mil/FAQs/Fact-Sheets/Article/458957/unidentified-flying-objects-and-air-force-project-blue-book/",
+   "kind": "cites"
+  },
+  {
+   "source": "/frequently-asked-questions-about-project/",
+   "target": "https://www.history.com/topics/paranormal/project-blue-book",
+   "kind": "cites"
+  },
+  {
+   "source": "/frequently-asked-questions-about-project/",
+   "target": "https://www.britannica.com/biography/J-Allen-Hynek",
+   "kind": "cites"
+  },
+  {
+   "source": "/frequently-asked-questions-about-project/",
+   "target": "https://www.archives.gov/research/military/air-force/ufos",
+   "kind": "cites"
+  },
+  {
+   "source": "/frequently-asked-questions-about-project/",
+   "target": "https://www.archives.gov/research/military/air-force/ufos",
+   "kind": "cites"
+  },
+  {
+   "source": "/frequently-asked-questions-about-project/",
+   "target": "https://files.ncas.org/condon/text/summary.htm",
+   "kind": "cites"
+  },
+  {
+   "source": "/frequently-asked-questions-about-project/",
+   "target": "https://www.bluebookarchive.org/",
+   "kind": "cites"
+  },
+  {
+   "source": "/frequently-asked-questions-about-project/",
+   "target": "https://files.ncas.org/condon/text/summary.htm",
+   "kind": "cites"
+  },
+  {
+   "source": "/frequently-asked-questions-about-project/",
+   "target": "https://www.archives.gov/research/military/air-force/ufos",
+   "kind": "cites"
+  },
+  {
+   "source": "/frequently-asked-questions-about-project/",
+   "target": "https://www.afhistory.af.mil/FAQs/Fact-Sheets/Article/458957/unidentified-flying-objects-and-air-force-project-blue-book/",
+   "kind": "cites"
+  },
+  {
+   "source": "/frequently-asked-questions-about-project/",
+   "target": "https://www.archives.gov/research/military/air-force/ufos",
+   "kind": "cites"
+  },
+  {
+   "source": "/frequently-asked-questions-about-project/",
+   "target": "https://www.afhistory.af.mil/FAQs/Fact-Sheets/Article/458957/unidentified-flying-objects-and-air-force-project-blue-book/",
+   "kind": "cites"
+  },
+  {
+   "source": "/frequently-asked-questions-about-project/",
+   "target": "https://www.archives.gov/research/military/air-force/ufos",
+   "kind": "cites"
+  },
+  {
+   "source": "/frequently-asked-questions-about-project/",
+   "target": "https://www.archives.gov/research/military/air-force/ufos",
+   "kind": "cites"
+  },
+  {
+   "source": "/frequently-asked-questions-about-project/",
+   "target": "https://www.afhistory.af.mil/FAQs/Fact-Sheets/Article/458957/unidentified-flying-objects-and-air-force-project-blue-book/",
+   "kind": "cites"
+  },
+  {
+   "source": "/frequently-asked-questions-about-project/",
+   "target": "https://www.sacred-texts.com/ufo/ruppelt/index.htm",
+   "kind": "cites"
+  },
+  {
+   "source": "/frequently-asked-questions-about-project/",
+   "target": "https://www.archives.gov/research/military/air-force/ufos",
+   "kind": "cites"
+  },
+  {
+   "source": "/frequently-asked-questions-about-project/",
+   "target": "https://www.afhistory.af.mil/FAQs/Fact-Sheets/Article/458957/unidentified-flying-objects-and-air-force-project-blue-book/",
+   "kind": "cites"
+  },
+  {
+   "source": "/frequently-asked-questions-about-project/",
+   "target": "https://www.sacred-texts.com/ufo/ruppelt/index.htm",
+   "kind": "cites"
+  },
+  {
+   "source": "/frequently-asked-questions-about-project/",
+   "target": "https://www.archives.gov/research/military/air-force/ufos",
+   "kind": "cites"
+  },
+  {
+   "source": "/frequently-asked-questions-about-project/",
+   "target": "https://www.afhistory.af.mil/FAQs/Fact-Sheets/Article/458957/unidentified-flying-objects-and-air-force-project-blue-book/",
+   "kind": "cites"
+  },
+  {
+   "source": "/frequently-asked-questions-about-project/",
+   "target": "https://www.archives.gov/research/military/air-force/ufos",
+   "kind": "cites"
+  },
+  {
+   "source": "/frequently-asked-questions-about-project/",
+   "target": "https://www.history.com/topics/paranormal/project-blue-book",
+   "kind": "cites"
+  },
+  {
+   "source": "/frequently-asked-questions-about-project/",
+   "target": "https://www.britannica.com/biography/J-Allen-Hynek",
+   "kind": "cites"
+  },
+  {
+   "source": "/frequently-asked-questions-about-project/",
+   "target": "https://www.afhistory.af.mil/FAQs/Fact-Sheets/Article/458957/unidentified-flying-objects-and-air-force-project-blue-book/",
+   "kind": "cites"
+  },
+  {
+   "source": "/frequently-asked-questions-about-project/",
+   "target": "https://files.ncas.org/condon/text/summary.htm",
+   "kind": "cites"
+  },
+  {
+   "source": "/frequently-asked-questions-about-project/",
+   "target": "https://files.ncas.org/condon/text/summary.htm",
+   "kind": "cites"
+  },
+  {
+   "source": "/frequently-asked-questions-about-project/",
+   "target": "https://www.archives.gov/research/military/air-force/ufos",
+   "kind": "cites"
+  },
+  {
+   "source": "/frequently-asked-questions-about-project/",
+   "target": "https://www.afhistory.af.mil/FAQs/Fact-Sheets/Article/458957/unidentified-flying-objects-and-air-force-project-blue-book/",
+   "kind": "cites"
+  },
+  {
+   "source": "/frequently-asked-questions-about-project/",
+   "target": "https://www.archives.gov/research/military/air-force/ufos",
+   "kind": "cites"
+  },
+  {
+   "source": "/frequently-asked-questions-about-project/",
+   "target": "https://www.nicap.org/mcdonald/mcdonald.htm",
+   "kind": "cites"
+  },
+  {
+   "source": "/frequently-asked-questions-about-project/",
+   "target": "https://www.afu.se/",
+   "kind": "cites"
+  },
+  {
+   "source": "/frequently-asked-questions-about-project/",
+   "target": "https://files.afu.se/Downloads/Magazines/United%20States/Saucer%20News%20(James%20Moseley)/Saucer%20News%20-%20Whole%20Number%2040%20-%20Vol%2007%20No%2002%20-%201960.pdf",
+   "kind": "cites"
+  },
+  {
+   "source": "/frequently-asked-questions-about-project/",
+   "target": "https://files.afu.se/Downloads/Magazines/United%20States/Orbit%20(CRIFO%2C%20Leonard%20Stringfield)/Orbit%20-%20Vol%202%20-%201955-1956.pdf",
+   "kind": "cites"
+  },
+  {
+   "source": "/frequently-asked-questions-about-project/",
+   "target": "https://files.afu.se/Downloads/Magazines/France/LDLN/LDLN%20-%20No%20202.pdf",
+   "kind": "cites"
+  },
+  {
+   "source": "/frequently-asked-questions-about-project/",
+   "target": "https://www.cia.gov/readingroom/document/cia-rdp81r00560r000100010001-0",
+   "kind": "cites"
+  },
+  {
+   "source": "/frequently-asked-questions-about-project/",
+   "target": "https://www.cia.gov/resources/csi/studies-in-intelligence/1997-issue-1/cia-s-role-in-the-study-of-ufos-1947-90/",
+   "kind": "cites"
+  },
+  {
+   "source": "/frequently-asked-questions-about-project/",
+   "target": "https://files.afu.se/Downloads/Magazines/United%20States/Saucer%20News%20(James%20Moseley)/Saucer%20News%20-%20Whole%20Number%2040%20-%20Vol%2007%20No%2002%20-%201960.pdf",
+   "kind": "cites"
+  },
+  {
+   "source": "/frequently-asked-questions-about-project/",
+   "target": "https://files.afu.se/Downloads/Magazines/United%20States/Orbit%20(CRIFO%2C%20Leonard%20Stringfield)/Orbit%20-%20Vol%202%20-%201955-1956.pdf",
+   "kind": "cites"
+  },
+  {
+   "source": "/frequently-asked-questions-about-project/",
+   "target": "https://files.afu.se/Downloads/Magazines/United%20States/Data%20Net/Data%20Net%20-%20No%2038%20-%201970.pdf",
+   "kind": "cites"
+  },
+  {
+   "source": "/frequently-asked-questions-about-project/",
+   "target": "https://files.afu.se/Downloads/Magazines/United%20States/UFO%20Newsclipping%20Service/UFO%20Newsclipping%20Service%20-%201994%2004%20-%20no%20297.pdf",
+   "kind": "cites"
+  },
+  {
+   "source": "/frequently-asked-questions-about-project/",
+   "target": "https://www.sacred-texts.com/ufo/ruppelt/index.htm",
+   "kind": "cites"
+  },
+  {
+   "source": "/frequently-asked-questions-about-project/",
+   "target": "https://files.afu.se/Downloads/Magazines/United%20States/Orbit%20(CRIFO%2C%20Leonard%20Stringfield)/Orbit%20-%20Vol%202%20-%201955-1956.pdf",
+   "kind": "cites"
+  },
+  {
+   "source": "/frequently-asked-questions-about-project/",
+   "target": "https://files.afu.se/Downloads/Magazines/United%20States/Data%20Net/Data%20Net%20-%20No%2038%20-%201970.pdf",
+   "kind": "cites"
+  },
+  {
+   "source": "/frequently-asked-questions-about-project/",
+   "target": "https://www.bluebookarchive.org/",
+   "kind": "cites"
+  },
+  {
    "source": "/glossary-of-project-blue-book-terms/",
    "target": "/condon-report-and-closure/",
    "kind": "links_to"
@@ -409,6 +2269,326 @@
    "source": "/glossary-of-project-blue-book-terms/",
    "target": "/what-was-project-blue-book/",
    "kind": "links_to"
+  },
+  {
+   "source": "/glossary-of-project-blue-book-terms/",
+   "target": "https://www.archives.gov/research/military/air-force/ufos",
+   "kind": "cites"
+  },
+  {
+   "source": "/glossary-of-project-blue-book-terms/",
+   "target": "https://files.ncas.org/condon/text/summary.htm",
+   "kind": "cites"
+  },
+  {
+   "source": "/glossary-of-project-blue-book-terms/",
+   "target": "https://www.archives.gov/research/military/air-force/ufos",
+   "kind": "cites"
+  },
+  {
+   "source": "/glossary-of-project-blue-book-terms/",
+   "target": "https://www.afu.se/",
+   "kind": "cites"
+  },
+  {
+   "source": "/glossary-of-project-blue-book-terms/",
+   "target": "https://www.archives.gov/research/military/air-force/ufos",
+   "kind": "cites"
+  },
+  {
+   "source": "/glossary-of-project-blue-book-terms/",
+   "target": "https://www.afhistory.af.mil/FAQs/Fact-Sheets/Article/458957/unidentified-flying-objects-and-air-force-project-blue-book/",
+   "kind": "cites"
+  },
+  {
+   "source": "/glossary-of-project-blue-book-terms/",
+   "target": "https://www.afhistory.af.mil/FAQs/Fact-Sheets/Article/458957/unidentified-flying-objects-and-air-force-project-blue-book/",
+   "kind": "cites"
+  },
+  {
+   "source": "/glossary-of-project-blue-book-terms/",
+   "target": "https://www.sacred-texts.com/ufo/ruppelt/index.htm",
+   "kind": "cites"
+  },
+  {
+   "source": "/glossary-of-project-blue-book-terms/",
+   "target": "https://www.archives.gov/research/military/air-force/ufos",
+   "kind": "cites"
+  },
+  {
+   "source": "/glossary-of-project-blue-book-terms/",
+   "target": "https://www.afhistory.af.mil/FAQs/Fact-Sheets/Article/458957/unidentified-flying-objects-and-air-force-project-blue-book/",
+   "kind": "cites"
+  },
+  {
+   "source": "/glossary-of-project-blue-book-terms/",
+   "target": "https://www.archives.gov/research/military/air-force/ufos",
+   "kind": "cites"
+  },
+  {
+   "source": "/glossary-of-project-blue-book-terms/",
+   "target": "https://www.afhistory.af.mil/FAQs/Fact-Sheets/Article/458957/unidentified-flying-objects-and-air-force-project-blue-book/",
+   "kind": "cites"
+  },
+  {
+   "source": "/glossary-of-project-blue-book-terms/",
+   "target": "https://www.afhistory.af.mil/FAQs/Fact-Sheets/Article/458957/unidentified-flying-objects-and-air-force-project-blue-book/",
+   "kind": "cites"
+  },
+  {
+   "source": "/glossary-of-project-blue-book-terms/",
+   "target": "https://www.afhistory.af.mil/FAQs/Fact-Sheets/Article/458957/unidentified-flying-objects-and-air-force-project-blue-book/",
+   "kind": "cites"
+  },
+  {
+   "source": "/glossary-of-project-blue-book-terms/",
+   "target": "https://www.afhistory.af.mil/FAQs/Fact-Sheets/Article/458957/unidentified-flying-objects-and-air-force-project-blue-book/",
+   "kind": "cites"
+  },
+  {
+   "source": "/glossary-of-project-blue-book-terms/",
+   "target": "https://www.nicap.org/history.htm",
+   "kind": "cites"
+  },
+  {
+   "source": "/glossary-of-project-blue-book-terms/",
+   "target": "https://www.nicap.org/history.htm",
+   "kind": "cites"
+  },
+  {
+   "source": "/glossary-of-project-blue-book-terms/",
+   "target": "https://www.nicap.org/ufoe/contents.htm",
+   "kind": "cites"
+  },
+  {
+   "source": "/glossary-of-project-blue-book-terms/",
+   "target": "https://www.britannica.com/biography/J-Allen-Hynek",
+   "kind": "cites"
+  },
+  {
+   "source": "/glossary-of-project-blue-book-terms/",
+   "target": "https://cufos.org/",
+   "kind": "cites"
+  },
+  {
+   "source": "/glossary-of-project-blue-book-terms/",
+   "target": "https://www.afu.se/",
+   "kind": "cites"
+  },
+  {
+   "source": "/glossary-of-project-blue-book-terms/",
+   "target": "https://www.sacred-texts.com/ufo/ruppelt/index.htm",
+   "kind": "cites"
+  },
+  {
+   "source": "/glossary-of-project-blue-book-terms/",
+   "target": "https://www.archives.gov/research/military/air-force/ufos",
+   "kind": "cites"
+  },
+  {
+   "source": "/glossary-of-project-blue-book-terms/",
+   "target": "https://www.afhistory.af.mil/FAQs/Fact-Sheets/Article/458957/unidentified-flying-objects-and-air-force-project-blue-book/",
+   "kind": "cites"
+  },
+  {
+   "source": "/glossary-of-project-blue-book-terms/",
+   "target": "https://www.archives.gov/research/military/air-force/ufos",
+   "kind": "cites"
+  },
+  {
+   "source": "/glossary-of-project-blue-book-terms/",
+   "target": "https://files.ncas.org/condon/text/summary.htm",
+   "kind": "cites"
+  },
+  {
+   "source": "/glossary-of-project-blue-book-terms/",
+   "target": "https://www.archives.gov/research/military/air-force/ufos",
+   "kind": "cites"
+  },
+  {
+   "source": "/glossary-of-project-blue-book-terms/",
+   "target": "https://files.ncas.org/condon/text/summary.htm",
+   "kind": "cites"
+  },
+  {
+   "source": "/glossary-of-project-blue-book-terms/",
+   "target": "https://www.sacred-texts.com/ufo/ruppelt/index.htm",
+   "kind": "cites"
+  },
+  {
+   "source": "/glossary-of-project-blue-book-terms/",
+   "target": "https://www.nicap.org/ufoe/contents.htm",
+   "kind": "cites"
+  },
+  {
+   "source": "/glossary-of-project-blue-book-terms/",
+   "target": "https://www.sacred-texts.com/ufo/ruppelt/index.htm",
+   "kind": "cites"
+  },
+  {
+   "source": "/glossary-of-project-blue-book-terms/",
+   "target": "https://www.britannica.com/topic/Project-Blue-Book",
+   "kind": "cites"
+  },
+  {
+   "source": "/glossary-of-project-blue-book-terms/",
+   "target": "https://www.britannica.com/topic/Project-Blue-Book",
+   "kind": "cites"
+  },
+  {
+   "source": "/glossary-of-project-blue-book-terms/",
+   "target": "https://www.history.com/topics/paranormal/project-blue-book",
+   "kind": "cites"
+  },
+  {
+   "source": "/glossary-of-project-blue-book-terms/",
+   "target": "https://www.bluebookarchive.org/",
+   "kind": "cites"
+  },
+  {
+   "source": "/glossary-of-project-blue-book-terms/",
+   "target": "https://files.ncas.org/condon/text/summary.htm",
+   "kind": "cites"
+  },
+  {
+   "source": "/glossary-of-project-blue-book-terms/",
+   "target": "https://files.afu.se/Downloads/Magazines/United%20States/Data%20Net/Data%20Net%20-%20No%2038%20-%201970.pdf",
+   "kind": "cites"
+  },
+  {
+   "source": "/glossary-of-project-blue-book-terms/",
+   "target": "https://files.ncas.org/condon/text/summary.htm",
+   "kind": "cites"
+  },
+  {
+   "source": "/glossary-of-project-blue-book-terms/",
+   "target": "https://www.nicap.org/ufoe/contents.htm",
+   "kind": "cites"
+  },
+  {
+   "source": "/glossary-of-project-blue-book-terms/",
+   "target": "https://www.afhistory.af.mil/FAQs/Fact-Sheets/Article/458957/unidentified-flying-objects-and-air-force-project-blue-book/",
+   "kind": "cites"
+  },
+  {
+   "source": "/glossary-of-project-blue-book-terms/",
+   "target": "https://www.sacred-texts.com/ufo/ruppelt/index.htm",
+   "kind": "cites"
+  },
+  {
+   "source": "/glossary-of-project-blue-book-terms/",
+   "target": "https://files.afu.se/Downloads/Magazines/United%20States/Orbit%20(CRIFO%2C%20Leonard%20Stringfield)/Orbit%20-%20Vol%202%20-%201955-1956.pdf",
+   "kind": "cites"
+  },
+  {
+   "source": "/glossary-of-project-blue-book-terms/",
+   "target": "https://www.britannica.com/topic/Project-Blue-Book",
+   "kind": "cites"
+  },
+  {
+   "source": "/glossary-of-project-blue-book-terms/",
+   "target": "https://www.britannica.com/biography/J-Allen-Hynek",
+   "kind": "cites"
+  },
+  {
+   "source": "/glossary-of-project-blue-book-terms/",
+   "target": "https://www.nicap.org/history.htm",
+   "kind": "cites"
+  },
+  {
+   "source": "/glossary-of-project-blue-book-terms/",
+   "target": "https://www.cia.gov/readingroom/document/cia-rdp81r00560r000100010001-0",
+   "kind": "cites"
+  },
+  {
+   "source": "/glossary-of-project-blue-book-terms/",
+   "target": "https://www.cia.gov/resources/csi/studies-in-intelligence/1997-issue-1/cia-s-role-in-the-study-of-ufos-1947-90/",
+   "kind": "cites"
+  },
+  {
+   "source": "/glossary-of-project-blue-book-terms/",
+   "target": "https://files.afu.se/Downloads/Magazines/France/LDLN/LDLN%20-%20No%20202.pdf",
+   "kind": "cites"
+  },
+  {
+   "source": "/glossary-of-project-blue-book-terms/",
+   "target": "https://files.ncas.org/condon/text/summary.htm",
+   "kind": "cites"
+  },
+  {
+   "source": "/glossary-of-project-blue-book-terms/",
+   "target": "https://files.ncas.org/condon/text/contents.htm",
+   "kind": "cites"
+  },
+  {
+   "source": "/glossary-of-project-blue-book-terms/",
+   "target": "https://www.sacred-texts.com/ufo/ruppelt/index.htm",
+   "kind": "cites"
+  },
+  {
+   "source": "/glossary-of-project-blue-book-terms/",
+   "target": "https://files.afu.se/Downloads/Magazines/United%20States/Saucer%20News%20(James%20Moseley)/Saucer%20News%20-%20Whole%20Number%2040%20-%20Vol%2007%20No%2002%20-%201960.pdf",
+   "kind": "cites"
+  },
+  {
+   "source": "/glossary-of-project-blue-book-terms/",
+   "target": "https://www.nicap.org/ufoe/contents.htm",
+   "kind": "cites"
+  },
+  {
+   "source": "/glossary-of-project-blue-book-terms/",
+   "target": "https://files.afu.se/Downloads/Magazines/United%20States/Data%20Net/Data%20Net%20-%20No%2038%20-%201970.pdf",
+   "kind": "cites"
+  },
+  {
+   "source": "/glossary-of-project-blue-book-terms/",
+   "target": "https://files.afu.se/Downloads/Magazines/United%20States/Orbit%20(CRIFO%2C%20Leonard%20Stringfield)/Orbit%20-%20Vol%202%20-%201955-1956.pdf",
+   "kind": "cites"
+  },
+  {
+   "source": "/glossary-of-project-blue-book-terms/",
+   "target": "https://www.afu.se/",
+   "kind": "cites"
+  },
+  {
+   "source": "/glossary-of-project-blue-book-terms/",
+   "target": "https://files.afu.se/Downloads/Magazines/United%20States/Saucer%20News%20(James%20Moseley)/Saucer%20News%20-%20Whole%20Number%2040%20-%20Vol%2007%20No%2002%20-%201960.pdf",
+   "kind": "cites"
+  },
+  {
+   "source": "/glossary-of-project-blue-book-terms/",
+   "target": "https://www.archives.gov/research/military/air-force/ufos",
+   "kind": "cites"
+  },
+  {
+   "source": "/glossary-of-project-blue-book-terms/",
+   "target": "https://www.afu.se/",
+   "kind": "cites"
+  },
+  {
+   "source": "/glossary-of-project-blue-book-terms/",
+   "target": "https://files.afu.se/Downloads/Magazines/United%20States/Saucer%20News%20(James%20Moseley)/Saucer%20News%20-%20Whole%20Number%2040%20-%20Vol%2007%20No%2002%20-%201960.pdf",
+   "kind": "cites"
+  },
+  {
+   "source": "/glossary-of-project-blue-book-terms/",
+   "target": "https://www.bluebookarchive.org/",
+   "kind": "cites"
+  },
+  {
+   "source": "/glossary-of-project-blue-book-terms/",
+   "target": "https://files.afu.se/Downloads/Magazines/United%20States/Orbit%20(CRIFO%2C%20Leonard%20Stringfield)/Orbit%20-%20Vol%202%20-%201955-1956.pdf",
+   "kind": "cites"
+  },
+  {
+   "source": "/glossary-of-project-blue-book-terms/",
+   "target": "https://files.afu.se/Downloads/Magazines/United%20States/Data%20Net/Data%20Net%20-%20No%2038%20-%201970.pdf",
+   "kind": "cites"
+  },
+  {
+   "source": "/glossary-of-project-blue-book-terms/",
+   "target": "https://files.afu.se/Downloads/Magazines/France/LDLN/LDLN%20-%20No%20202.pdf",
+   "kind": "cites"
   },
   {
    "source": "/sources-and-further-reading/",
@@ -466,6 +2646,236 @@
    "kind": "links_to"
   },
   {
+   "source": "/sources-and-further-reading/",
+   "target": "https://www.archives.gov/research/military/air-force/ufos",
+   "kind": "cites"
+  },
+  {
+   "source": "/sources-and-further-reading/",
+   "target": "https://www.afhistory.af.mil/FAQs/Fact-Sheets/Article/458957/unidentified-flying-objects-and-air-force-project-blue-book/",
+   "kind": "cites"
+  },
+  {
+   "source": "/sources-and-further-reading/",
+   "target": "https://www.sacred-texts.com/ufo/ruppelt/index.htm",
+   "kind": "cites"
+  },
+  {
+   "source": "/sources-and-further-reading/",
+   "target": "https://www.archives.gov/research/military/air-force/ufos",
+   "kind": "cites"
+  },
+  {
+   "source": "/sources-and-further-reading/",
+   "target": "https://files.ncas.org/condon/text/summary.htm",
+   "kind": "cites"
+  },
+  {
+   "source": "/sources-and-further-reading/",
+   "target": "https://www.archives.gov/research/military/air-force/ufos",
+   "kind": "cites"
+  },
+  {
+   "source": "/sources-and-further-reading/",
+   "target": "https://www.afhistory.af.mil/FAQs/Fact-Sheets/Article/458957/unidentified-flying-objects-and-air-force-project-blue-book/",
+   "kind": "cites"
+  },
+  {
+   "source": "/sources-and-further-reading/",
+   "target": "https://files.ncas.org/condon/text/summary.htm",
+   "kind": "cites"
+  },
+  {
+   "source": "/sources-and-further-reading/",
+   "target": "https://files.ncas.org/condon/text/contents.htm",
+   "kind": "cites"
+  },
+  {
+   "source": "/sources-and-further-reading/",
+   "target": "https://www.sacred-texts.com/ufo/ruppelt/index.htm",
+   "kind": "cites"
+  },
+  {
+   "source": "/sources-and-further-reading/",
+   "target": "https://www.nicap.org/history.htm",
+   "kind": "cites"
+  },
+  {
+   "source": "/sources-and-further-reading/",
+   "target": "https://www.afu.se/",
+   "kind": "cites"
+  },
+  {
+   "source": "/sources-and-further-reading/",
+   "target": "https://www.archives.gov/research/military/air-force/ufos",
+   "kind": "cites"
+  },
+  {
+   "source": "/sources-and-further-reading/",
+   "target": "https://www.bluebookarchive.org/",
+   "kind": "cites"
+  },
+  {
+   "source": "/sources-and-further-reading/",
+   "target": "https://www.afu.se/",
+   "kind": "cites"
+  },
+  {
+   "source": "/sources-and-further-reading/",
+   "target": "https://www.afu.se/",
+   "kind": "cites"
+  },
+  {
+   "source": "/sources-and-further-reading/",
+   "target": "https://files.afu.se/Downloads/Magazines/United%20States/Saucer%20News%20(James%20Moseley)/Saucer%20News%20-%20Whole%20Number%2040%20-%20Vol%2007%20No%2002%20-%201960.pdf",
+   "kind": "cites"
+  },
+  {
+   "source": "/sources-and-further-reading/",
+   "target": "https://files.afu.se/Downloads/Magazines/United%20States/Orbit%20(CRIFO%2C%20Leonard%20Stringfield)/Orbit%20-%20Vol%202%20-%201955-1956.pdf",
+   "kind": "cites"
+  },
+  {
+   "source": "/sources-and-further-reading/",
+   "target": "https://files.afu.se/Downloads/Magazines/United%20States/Data%20Net/Data%20Net%20-%20No%2038%20-%201970.pdf",
+   "kind": "cites"
+  },
+  {
+   "source": "/sources-and-further-reading/",
+   "target": "https://files.afu.se/Downloads/Magazines/France/LDLN/LDLN%20-%20No%20202.pdf",
+   "kind": "cites"
+  },
+  {
+   "source": "/sources-and-further-reading/",
+   "target": "https://files.afu.se/Downloads/Magazines/United%20States/UFO%20Newsclipping%20Service/UFO%20Newsclipping%20Service%20-%201994%2004%20-%20no%20297.pdf",
+   "kind": "cites"
+  },
+  {
+   "source": "/sources-and-further-reading/",
+   "target": "https://www.archives.gov/research/military/air-force/ufos",
+   "kind": "cites"
+  },
+  {
+   "source": "/sources-and-further-reading/",
+   "target": "https://www.afhistory.af.mil/FAQs/Fact-Sheets/Article/458957/unidentified-flying-objects-and-air-force-project-blue-book/",
+   "kind": "cites"
+  },
+  {
+   "source": "/sources-and-further-reading/",
+   "target": "https://www.bluebookarchive.org/",
+   "kind": "cites"
+  },
+  {
+   "source": "/sources-and-further-reading/",
+   "target": "https://www.archives.gov/research/military/air-force/ufos",
+   "kind": "cites"
+  },
+  {
+   "source": "/sources-and-further-reading/",
+   "target": "https://files.ncas.org/condon/text/summary.htm",
+   "kind": "cites"
+  },
+  {
+   "source": "/sources-and-further-reading/",
+   "target": "https://files.ncas.org/condon/text/contents.htm",
+   "kind": "cites"
+  },
+  {
+   "source": "/sources-and-further-reading/",
+   "target": "https://www.cia.gov/readingroom/document/cia-rdp81r00560r000100010001-0",
+   "kind": "cites"
+  },
+  {
+   "source": "/sources-and-further-reading/",
+   "target": "https://www.cia.gov/resources/csi/studies-in-intelligence/1997-issue-1/cia-s-role-in-the-study-of-ufos-1947-90/",
+   "kind": "cites"
+  },
+  {
+   "source": "/sources-and-further-reading/",
+   "target": "https://www.sacred-texts.com/ufo/ruppelt/index.htm",
+   "kind": "cites"
+  },
+  {
+   "source": "/sources-and-further-reading/",
+   "target": "https://www.nicap.org/ufoe/contents.htm",
+   "kind": "cites"
+  },
+  {
+   "source": "/sources-and-further-reading/",
+   "target": "https://www.nicap.org/history.htm",
+   "kind": "cites"
+  },
+  {
+   "source": "/sources-and-further-reading/",
+   "target": "https://www.nicap.org/mcdonald/mcdonald.htm",
+   "kind": "cites"
+  },
+  {
+   "source": "/sources-and-further-reading/",
+   "target": "https://cufos.org/",
+   "kind": "cites"
+  },
+  {
+   "source": "/sources-and-further-reading/",
+   "target": "https://www.britannica.com/biography/J-Allen-Hynek",
+   "kind": "cites"
+  },
+  {
+   "source": "/sources-and-further-reading/",
+   "target": "https://www.history.com/topics/paranormal/project-blue-book",
+   "kind": "cites"
+  },
+  {
+   "source": "/sources-and-further-reading/",
+   "target": "https://www.britannica.com/topic/Project-Blue-Book",
+   "kind": "cites"
+  },
+  {
+   "source": "/sources-and-further-reading/",
+   "target": "https://www.afu.se/",
+   "kind": "cites"
+  },
+  {
+   "source": "/sources-and-further-reading/",
+   "target": "https://files.afu.se/Downloads/Magazines/United%20States/Saucer%20News%20(James%20Moseley)/Saucer%20News%20-%20Whole%20Number%2040%20-%20Vol%2007%20No%2002%20-%201960.pdf",
+   "kind": "cites"
+  },
+  {
+   "source": "/sources-and-further-reading/",
+   "target": "https://files.afu.se/Downloads/Magazines/United%20States/Orbit%20(CRIFO%2C%20Leonard%20Stringfield)/Orbit%20-%20Vol%202%20-%201955-1956.pdf",
+   "kind": "cites"
+  },
+  {
+   "source": "/sources-and-further-reading/",
+   "target": "https://files.afu.se/Downloads/Magazines/United%20States/Data%20Net/Data%20Net%20-%20No%2038%20-%201970.pdf",
+   "kind": "cites"
+  },
+  {
+   "source": "/sources-and-further-reading/",
+   "target": "https://files.afu.se/Downloads/Magazines/United%20States/Orbit%20(CRIFO%2C%20Leonard%20Stringfield)/Orbit%20-%20Vol%202%20-%201955-1956.pdf",
+   "kind": "cites"
+  },
+  {
+   "source": "/sources-and-further-reading/",
+   "target": "https://files.afu.se/Downloads/Magazines/United%20States/Data%20Net/Data%20Net%20-%20No%2038%20-%201970.pdf",
+   "kind": "cites"
+  },
+  {
+   "source": "/sources-and-further-reading/",
+   "target": "https://www.sacred-texts.com/ufo/ruppelt/index.htm",
+   "kind": "cites"
+  },
+  {
+   "source": "/sources-and-further-reading/",
+   "target": "https://www.archives.gov/research/military/air-force/ufos",
+   "kind": "cites"
+  },
+  {
+   "source": "/sources-and-further-reading/",
+   "target": "https://www.bluebookarchive.org/",
+   "kind": "cites"
+  },
+  {
    "source": "/timeline-of-project-blue-book-19471969/",
    "target": "/condon-report-and-closure/",
    "kind": "links_to"
@@ -514,6 +2924,241 @@
    "source": "/timeline-of-project-blue-book-19471969/",
    "target": "/what-was-project-blue-book/",
    "kind": "links_to"
+  },
+  {
+   "source": "/timeline-of-project-blue-book-19471969/",
+   "target": "https://www.archives.gov/research/military/air-force/ufos",
+   "kind": "cites"
+  },
+  {
+   "source": "/timeline-of-project-blue-book-19471969/",
+   "target": "https://www.afhistory.af.mil/FAQs/Fact-Sheets/Article/458957/unidentified-flying-objects-and-air-force-project-blue-book/",
+   "kind": "cites"
+  },
+  {
+   "source": "/timeline-of-project-blue-book-19471969/",
+   "target": "https://www.britannica.com/topic/Project-Blue-Book",
+   "kind": "cites"
+  },
+  {
+   "source": "/timeline-of-project-blue-book-19471969/",
+   "target": "https://www.archives.gov/research/military/air-force/ufos",
+   "kind": "cites"
+  },
+  {
+   "source": "/timeline-of-project-blue-book-19471969/",
+   "target": "https://www.sacred-texts.com/ufo/ruppelt/index.htm",
+   "kind": "cites"
+  },
+  {
+   "source": "/timeline-of-project-blue-book-19471969/",
+   "target": "https://www.britannica.com/topic/Project-Blue-Book",
+   "kind": "cites"
+  },
+  {
+   "source": "/timeline-of-project-blue-book-19471969/",
+   "target": "https://www.archives.gov/research/military/air-force/ufos",
+   "kind": "cites"
+  },
+  {
+   "source": "/timeline-of-project-blue-book-19471969/",
+   "target": "https://www.afhistory.af.mil/FAQs/Fact-Sheets/Article/458957/unidentified-flying-objects-and-air-force-project-blue-book/",
+   "kind": "cites"
+  },
+  {
+   "source": "/timeline-of-project-blue-book-19471969/",
+   "target": "https://www.sacred-texts.com/ufo/ruppelt/index.htm",
+   "kind": "cites"
+  },
+  {
+   "source": "/timeline-of-project-blue-book-19471969/",
+   "target": "https://www.britannica.com/topic/Project-Blue-Book",
+   "kind": "cites"
+  },
+  {
+   "source": "/timeline-of-project-blue-book-19471969/",
+   "target": "https://www.archives.gov/research/military/air-force/ufos",
+   "kind": "cites"
+  },
+  {
+   "source": "/timeline-of-project-blue-book-19471969/",
+   "target": "https://www.afhistory.af.mil/FAQs/Fact-Sheets/Article/458957/unidentified-flying-objects-and-air-force-project-blue-book/",
+   "kind": "cites"
+  },
+  {
+   "source": "/timeline-of-project-blue-book-19471969/",
+   "target": "https://www.sacred-texts.com/ufo/ruppelt/index.htm",
+   "kind": "cites"
+  },
+  {
+   "source": "/timeline-of-project-blue-book-19471969/",
+   "target": "https://www.archives.gov/research/military/air-force/ufos",
+   "kind": "cites"
+  },
+  {
+   "source": "/timeline-of-project-blue-book-19471969/",
+   "target": "https://www.afhistory.af.mil/FAQs/Fact-Sheets/Article/458957/unidentified-flying-objects-and-air-force-project-blue-book/",
+   "kind": "cites"
+  },
+  {
+   "source": "/timeline-of-project-blue-book-19471969/",
+   "target": "https://www.sacred-texts.com/ufo/ruppelt/index.htm",
+   "kind": "cites"
+  },
+  {
+   "source": "/timeline-of-project-blue-book-19471969/",
+   "target": "https://www.sacred-texts.com/ufo/ruppelt/index.htm",
+   "kind": "cites"
+  },
+  {
+   "source": "/timeline-of-project-blue-book-19471969/",
+   "target": "https://www.afhistory.af.mil/FAQs/Fact-Sheets/Article/458957/unidentified-flying-objects-and-air-force-project-blue-book/",
+   "kind": "cites"
+  },
+  {
+   "source": "/timeline-of-project-blue-book-19471969/",
+   "target": "https://www.britannica.com/topic/Project-Blue-Book",
+   "kind": "cites"
+  },
+  {
+   "source": "/timeline-of-project-blue-book-19471969/",
+   "target": "https://www.britannica.com/topic/Project-Blue-Book",
+   "kind": "cites"
+  },
+  {
+   "source": "/timeline-of-project-blue-book-19471969/",
+   "target": "https://www.cia.gov/readingroom/document/cia-rdp81r00560r000100010001-0",
+   "kind": "cites"
+  },
+  {
+   "source": "/timeline-of-project-blue-book-19471969/",
+   "target": "https://www.cia.gov/resources/csi/studies-in-intelligence/1997-issue-1/cia-s-role-in-the-study-of-ufos-1947-90/",
+   "kind": "cites"
+  },
+  {
+   "source": "/timeline-of-project-blue-book-19471969/",
+   "target": "https://www.sacred-texts.com/ufo/ruppelt/index.htm",
+   "kind": "cites"
+  },
+  {
+   "source": "/timeline-of-project-blue-book-19471969/",
+   "target": "https://files.afu.se/Downloads/Magazines/France/LDLN/LDLN%20-%20No%20202.pdf",
+   "kind": "cites"
+  },
+  {
+   "source": "/timeline-of-project-blue-book-19471969/",
+   "target": "https://www.cia.gov/readingroom/document/cia-rdp81r00560r000100010001-0",
+   "kind": "cites"
+  },
+  {
+   "source": "/timeline-of-project-blue-book-19471969/",
+   "target": "https://www.nicap.org/history.htm",
+   "kind": "cites"
+  },
+  {
+   "source": "/timeline-of-project-blue-book-19471969/",
+   "target": "https://www.nicap.org/ufoe/contents.htm",
+   "kind": "cites"
+  },
+  {
+   "source": "/timeline-of-project-blue-book-19471969/",
+   "target": "https://www.bluebookarchive.org/",
+   "kind": "cites"
+  },
+  {
+   "source": "/timeline-of-project-blue-book-19471969/",
+   "target": "https://files.afu.se/Downloads/Magazines/United%20States/Saucer%20News%20(James%20Moseley)/Saucer%20News%20-%20Whole%20Number%2040%20-%20Vol%2007%20No%2002%20-%201960.pdf",
+   "kind": "cites"
+  },
+  {
+   "source": "/timeline-of-project-blue-book-19471969/",
+   "target": "https://www.nicap.org/ufoe/contents.htm",
+   "kind": "cites"
+  },
+  {
+   "source": "/timeline-of-project-blue-book-19471969/",
+   "target": "https://www.britannica.com/topic/Project-Blue-Book",
+   "kind": "cites"
+  },
+  {
+   "source": "/timeline-of-project-blue-book-19471969/",
+   "target": "https://www.bluebookarchive.org/",
+   "kind": "cites"
+  },
+  {
+   "source": "/timeline-of-project-blue-book-19471969/",
+   "target": "https://www.britannica.com/topic/Project-Blue-Book",
+   "kind": "cites"
+  },
+  {
+   "source": "/timeline-of-project-blue-book-19471969/",
+   "target": "https://www.britannica.com/topic/Project-Blue-Book",
+   "kind": "cites"
+  },
+  {
+   "source": "/timeline-of-project-blue-book-19471969/",
+   "target": "https://www.afhistory.af.mil/FAQs/Fact-Sheets/Article/458957/unidentified-flying-objects-and-air-force-project-blue-book/",
+   "kind": "cites"
+  },
+  {
+   "source": "/timeline-of-project-blue-book-19471969/",
+   "target": "https://files.ncas.org/condon/text/summary.htm",
+   "kind": "cites"
+  },
+  {
+   "source": "/timeline-of-project-blue-book-19471969/",
+   "target": "https://files.ncas.org/condon/text/summary.htm",
+   "kind": "cites"
+  },
+  {
+   "source": "/timeline-of-project-blue-book-19471969/",
+   "target": "https://files.ncas.org/condon/text/summary.htm",
+   "kind": "cites"
+  },
+  {
+   "source": "/timeline-of-project-blue-book-19471969/",
+   "target": "https://www.archives.gov/research/military/air-force/ufos",
+   "kind": "cites"
+  },
+  {
+   "source": "/timeline-of-project-blue-book-19471969/",
+   "target": "https://www.afhistory.af.mil/FAQs/Fact-Sheets/Article/458957/unidentified-flying-objects-and-air-force-project-blue-book/",
+   "kind": "cites"
+  },
+  {
+   "source": "/timeline-of-project-blue-book-19471969/",
+   "target": "https://www.archives.gov/research/military/air-force/ufos",
+   "kind": "cites"
+  },
+  {
+   "source": "/timeline-of-project-blue-book-19471969/",
+   "target": "https://files.afu.se/Downloads/Magazines/United%20States/Data%20Net/Data%20Net%20-%20No%2038%20-%201970.pdf",
+   "kind": "cites"
+  },
+  {
+   "source": "/timeline-of-project-blue-book-19471969/",
+   "target": "https://www.archives.gov/research/military/air-force/ufos",
+   "kind": "cites"
+  },
+  {
+   "source": "/timeline-of-project-blue-book-19471969/",
+   "target": "https://www.afhistory.af.mil/FAQs/Fact-Sheets/Article/458957/unidentified-flying-objects-and-air-force-project-blue-book/",
+   "kind": "cites"
+  },
+  {
+   "source": "/timeline-of-project-blue-book-19471969/",
+   "target": "https://files.afu.se/Downloads/Magazines/United%20States/Orbit%20(CRIFO%2C%20Leonard%20Stringfield)/Orbit%20-%20Vol%202%20-%201955-1956.pdf",
+   "kind": "cites"
+  },
+  {
+   "source": "/timeline-of-project-blue-book-19471969/",
+   "target": "https://files.afu.se/Downloads/Magazines/United%20States/Saucer%20News%20(James%20Moseley)/Saucer%20News%20-%20Whole%20Number%2040%20-%20Vol%2007%20No%2002%20-%201960.pdf",
+   "kind": "cites"
+  },
+  {
+   "source": "/timeline-of-project-blue-book-19471969/",
+   "target": "https://files.afu.se/Downloads/Magazines/United%20States/Data%20Net/Data%20Net%20-%20No%2038%20-%201970.pdf",
+   "kind": "cites"
   },
   {
    "source": "/sign-grudge-and-blue-book/",
@@ -561,6 +3206,291 @@
    "kind": "links_to"
   },
   {
+   "source": "/sign-grudge-and-blue-book/",
+   "target": "https://www.archives.gov/research/military/air-force/ufos",
+   "kind": "cites"
+  },
+  {
+   "source": "/sign-grudge-and-blue-book/",
+   "target": "https://www.afhistory.af.mil/FAQs/Fact-Sheets/Article/458957/unidentified-flying-objects-and-air-force-project-blue-book/",
+   "kind": "cites"
+  },
+  {
+   "source": "/sign-grudge-and-blue-book/",
+   "target": "https://www.sacred-texts.com/ufo/ruppelt/index.htm",
+   "kind": "cites"
+  },
+  {
+   "source": "/sign-grudge-and-blue-book/",
+   "target": "https://www.archives.gov/research/military/air-force/ufos",
+   "kind": "cites"
+  },
+  {
+   "source": "/sign-grudge-and-blue-book/",
+   "target": "https://www.afhistory.af.mil/FAQs/Fact-Sheets/Article/458957/unidentified-flying-objects-and-air-force-project-blue-book/",
+   "kind": "cites"
+  },
+  {
+   "source": "/sign-grudge-and-blue-book/",
+   "target": "https://www.sacred-texts.com/ufo/ruppelt/index.htm",
+   "kind": "cites"
+  },
+  {
+   "source": "/sign-grudge-and-blue-book/",
+   "target": "https://www.sacred-texts.com/ufo/ruppelt/index.htm",
+   "kind": "cites"
+  },
+  {
+   "source": "/sign-grudge-and-blue-book/",
+   "target": "https://www.sacred-texts.com/ufo/ruppelt/index.htm",
+   "kind": "cites"
+  },
+  {
+   "source": "/sign-grudge-and-blue-book/",
+   "target": "https://www.britannica.com/topic/Project-Blue-Book",
+   "kind": "cites"
+  },
+  {
+   "source": "/sign-grudge-and-blue-book/",
+   "target": "https://www.afhistory.af.mil/FAQs/Fact-Sheets/Article/458957/unidentified-flying-objects-and-air-force-project-blue-book/",
+   "kind": "cites"
+  },
+  {
+   "source": "/sign-grudge-and-blue-book/",
+   "target": "https://www.archives.gov/research/military/air-force/ufos",
+   "kind": "cites"
+  },
+  {
+   "source": "/sign-grudge-and-blue-book/",
+   "target": "https://www.afhistory.af.mil/FAQs/Fact-Sheets/Article/458957/unidentified-flying-objects-and-air-force-project-blue-book/",
+   "kind": "cites"
+  },
+  {
+   "source": "/sign-grudge-and-blue-book/",
+   "target": "https://files.ncas.org/condon/text/summary.htm",
+   "kind": "cites"
+  },
+  {
+   "source": "/sign-grudge-and-blue-book/",
+   "target": "https://www.afhistory.af.mil/FAQs/Fact-Sheets/Article/458957/unidentified-flying-objects-and-air-force-project-blue-book/",
+   "kind": "cites"
+  },
+  {
+   "source": "/sign-grudge-and-blue-book/",
+   "target": "https://www.sacred-texts.com/ufo/ruppelt/index.htm",
+   "kind": "cites"
+  },
+  {
+   "source": "/sign-grudge-and-blue-book/",
+   "target": "https://www.afhistory.af.mil/FAQs/Fact-Sheets/Article/458957/unidentified-flying-objects-and-air-force-project-blue-book/",
+   "kind": "cites"
+  },
+  {
+   "source": "/sign-grudge-and-blue-book/",
+   "target": "https://www.sacred-texts.com/ufo/ruppelt/index.htm",
+   "kind": "cites"
+  },
+  {
+   "source": "/sign-grudge-and-blue-book/",
+   "target": "https://www.sacred-texts.com/ufo/ruppelt/index.htm",
+   "kind": "cites"
+  },
+  {
+   "source": "/sign-grudge-and-blue-book/",
+   "target": "https://www.afhistory.af.mil/FAQs/Fact-Sheets/Article/458957/unidentified-flying-objects-and-air-force-project-blue-book/",
+   "kind": "cites"
+  },
+  {
+   "source": "/sign-grudge-and-blue-book/",
+   "target": "https://cufos.org/",
+   "kind": "cites"
+  },
+  {
+   "source": "/sign-grudge-and-blue-book/",
+   "target": "https://www.archives.gov/research/military/air-force/ufos",
+   "kind": "cites"
+  },
+  {
+   "source": "/sign-grudge-and-blue-book/",
+   "target": "https://www.afhistory.af.mil/FAQs/Fact-Sheets/Article/458957/unidentified-flying-objects-and-air-force-project-blue-book/",
+   "kind": "cites"
+  },
+  {
+   "source": "/sign-grudge-and-blue-book/",
+   "target": "https://www.sacred-texts.com/ufo/ruppelt/index.htm",
+   "kind": "cites"
+  },
+  {
+   "source": "/sign-grudge-and-blue-book/",
+   "target": "https://www.sacred-texts.com/ufo/ruppelt/index.htm",
+   "kind": "cites"
+  },
+  {
+   "source": "/sign-grudge-and-blue-book/",
+   "target": "https://www.britannica.com/topic/Project-Blue-Book",
+   "kind": "cites"
+  },
+  {
+   "source": "/sign-grudge-and-blue-book/",
+   "target": "https://www.archives.gov/research/military/air-force/ufos",
+   "kind": "cites"
+  },
+  {
+   "source": "/sign-grudge-and-blue-book/",
+   "target": "https://www.afhistory.af.mil/FAQs/Fact-Sheets/Article/458957/unidentified-flying-objects-and-air-force-project-blue-book/",
+   "kind": "cites"
+  },
+  {
+   "source": "/sign-grudge-and-blue-book/",
+   "target": "https://www.archives.gov/research/military/air-force/ufos",
+   "kind": "cites"
+  },
+  {
+   "source": "/sign-grudge-and-blue-book/",
+   "target": "https://files.ncas.org/condon/text/summary.htm",
+   "kind": "cites"
+  },
+  {
+   "source": "/sign-grudge-and-blue-book/",
+   "target": "https://www.sacred-texts.com/ufo/ruppelt/index.htm",
+   "kind": "cites"
+  },
+  {
+   "source": "/sign-grudge-and-blue-book/",
+   "target": "https://files.ncas.org/condon/text/summary.htm",
+   "kind": "cites"
+  },
+  {
+   "source": "/sign-grudge-and-blue-book/",
+   "target": "https://www.archives.gov/research/military/air-force/ufos",
+   "kind": "cites"
+  },
+  {
+   "source": "/sign-grudge-and-blue-book/",
+   "target": "https://www.afhistory.af.mil/FAQs/Fact-Sheets/Article/458957/unidentified-flying-objects-and-air-force-project-blue-book/",
+   "kind": "cites"
+  },
+  {
+   "source": "/sign-grudge-and-blue-book/",
+   "target": "https://www.bluebookarchive.org/",
+   "kind": "cites"
+  },
+  {
+   "source": "/sign-grudge-and-blue-book/",
+   "target": "https://catalog.archives.gov/id/28929539",
+   "kind": "cites"
+  },
+  {
+   "source": "/sign-grudge-and-blue-book/",
+   "target": "https://catalog.archives.gov/id/29000171",
+   "kind": "cites"
+  },
+  {
+   "source": "/sign-grudge-and-blue-book/",
+   "target": "https://www.sacred-texts.com/ufo/ruppelt/index.htm",
+   "kind": "cites"
+  },
+  {
+   "source": "/sign-grudge-and-blue-book/",
+   "target": "https://www.britannica.com/topic/Project-Blue-Book",
+   "kind": "cites"
+  },
+  {
+   "source": "/sign-grudge-and-blue-book/",
+   "target": "https://www.britannica.com/topic/Project-Blue-Book",
+   "kind": "cites"
+  },
+  {
+   "source": "/sign-grudge-and-blue-book/",
+   "target": "https://www.cia.gov/readingroom/document/cia-rdp81r00560r000100010001-0",
+   "kind": "cites"
+  },
+  {
+   "source": "/sign-grudge-and-blue-book/",
+   "target": "https://www.cia.gov/resources/csi/studies-in-intelligence/1997-issue-1/cia-s-role-in-the-study-of-ufos-1947-90/",
+   "kind": "cites"
+  },
+  {
+   "source": "/sign-grudge-and-blue-book/",
+   "target": "https://files.afu.se/Downloads/Magazines/France/LDLN/LDLN%20-%20No%20202.pdf",
+   "kind": "cites"
+  },
+  {
+   "source": "/sign-grudge-and-blue-book/",
+   "target": "https://files.afu.se/Downloads/Magazines/United%20States/Saucer%20News%20(James%20Moseley)/Saucer%20News%20-%20Whole%20Number%2040%20-%20Vol%2007%20No%2002%20-%201960.pdf",
+   "kind": "cites"
+  },
+  {
+   "source": "/sign-grudge-and-blue-book/",
+   "target": "https://files.afu.se/Downloads/Magazines/United%20States/Orbit%20(CRIFO%2C%20Leonard%20Stringfield)/Orbit%20-%20Vol%202%20-%201955-1956.pdf",
+   "kind": "cites"
+  },
+  {
+   "source": "/sign-grudge-and-blue-book/",
+   "target": "https://files.afu.se/Downloads/Magazines/United%20States/Data%20Net/Data%20Net%20-%20No%2038%20-%201970.pdf",
+   "kind": "cites"
+  },
+  {
+   "source": "/sign-grudge-and-blue-book/",
+   "target": "https://www.archives.gov/research/military/air-force/ufos",
+   "kind": "cites"
+  },
+  {
+   "source": "/sign-grudge-and-blue-book/",
+   "target": "https://files.ncas.org/condon/text/summary.htm",
+   "kind": "cites"
+  },
+  {
+   "source": "/sign-grudge-and-blue-book/",
+   "target": "https://www.sacred-texts.com/ufo/ruppelt/index.htm",
+   "kind": "cites"
+  },
+  {
+   "source": "/sign-grudge-and-blue-book/",
+   "target": "https://www.cia.gov/readingroom/document/cia-rdp81r00560r000100010001-0",
+   "kind": "cites"
+  },
+  {
+   "source": "/sign-grudge-and-blue-book/",
+   "target": "https://www.britannica.com/topic/Project-Blue-Book",
+   "kind": "cites"
+  },
+  {
+   "source": "/sign-grudge-and-blue-book/",
+   "target": "https://www.afhistory.af.mil/FAQs/Fact-Sheets/Article/458957/unidentified-flying-objects-and-air-force-project-blue-book/",
+   "kind": "cites"
+  },
+  {
+   "source": "/sign-grudge-and-blue-book/",
+   "target": "https://www.sacred-texts.com/ufo/ruppelt/index.htm",
+   "kind": "cites"
+  },
+  {
+   "source": "/sign-grudge-and-blue-book/",
+   "target": "https://www.archives.gov/research/military/air-force/ufos",
+   "kind": "cites"
+  },
+  {
+   "source": "/sign-grudge-and-blue-book/",
+   "target": "https://www.afhistory.af.mil/FAQs/Fact-Sheets/Article/458957/unidentified-flying-objects-and-air-force-project-blue-book/",
+   "kind": "cites"
+  },
+  {
+   "source": "/sign-grudge-and-blue-book/",
+   "target": "https://files.ncas.org/condon/text/s5chap02.htm",
+   "kind": "cites"
+  },
+  {
+   "source": "/sign-grudge-and-blue-book/",
+   "target": "https://www.archives.gov/research/military/air-force/ufos",
+   "kind": "cites"
+  },
+  {
+   "source": "/sign-grudge-and-blue-book/",
+   "target": "https://files.ncas.org/condon/text/summary.htm",
+   "kind": "cites"
+  },
+  {
    "source": "/ruppelt-hynek-and-the-officers/",
    "target": "/evidence-standards-for-ufo-reports/",
    "kind": "links_to"
@@ -599,6 +3529,316 @@
    "source": "/ruppelt-hynek-and-the-officers/",
    "target": "/what-was-project-blue-book/",
    "kind": "links_to"
+  },
+  {
+   "source": "/ruppelt-hynek-and-the-officers/",
+   "target": "https://www.afhistory.af.mil/FAQs/Fact-Sheets/Article/458957/unidentified-flying-objects-and-air-force-project-blue-book/",
+   "kind": "cites"
+  },
+  {
+   "source": "/ruppelt-hynek-and-the-officers/",
+   "target": "https://www.sacred-texts.com/ufo/ruppelt/index.htm",
+   "kind": "cites"
+  },
+  {
+   "source": "/ruppelt-hynek-and-the-officers/",
+   "target": "https://www.britannica.com/topic/Project-Blue-Book",
+   "kind": "cites"
+  },
+  {
+   "source": "/ruppelt-hynek-and-the-officers/",
+   "target": "https://cufos.org/",
+   "kind": "cites"
+  },
+  {
+   "source": "/ruppelt-hynek-and-the-officers/",
+   "target": "https://www.afhistory.af.mil/FAQs/Fact-Sheets/Article/458957/unidentified-flying-objects-and-air-force-project-blue-book/",
+   "kind": "cites"
+  },
+  {
+   "source": "/ruppelt-hynek-and-the-officers/",
+   "target": "https://www.afhistory.af.mil/FAQs/Fact-Sheets/Article/458957/unidentified-flying-objects-and-air-force-project-blue-book/",
+   "kind": "cites"
+  },
+  {
+   "source": "/ruppelt-hynek-and-the-officers/",
+   "target": "https://www.archives.gov/research/military/air-force/ufos",
+   "kind": "cites"
+  },
+  {
+   "source": "/ruppelt-hynek-and-the-officers/",
+   "target": "https://www.afhistory.af.mil/FAQs/Fact-Sheets/Article/458957/unidentified-flying-objects-and-air-force-project-blue-book/",
+   "kind": "cites"
+  },
+  {
+   "source": "/ruppelt-hynek-and-the-officers/",
+   "target": "https://www.afhistory.af.mil/FAQs/Fact-Sheets/Article/458957/unidentified-flying-objects-and-air-force-project-blue-book/",
+   "kind": "cites"
+  },
+  {
+   "source": "/ruppelt-hynek-and-the-officers/",
+   "target": "https://www.britannica.com/topic/Project-Blue-Book",
+   "kind": "cites"
+  },
+  {
+   "source": "/ruppelt-hynek-and-the-officers/",
+   "target": "https://www.cia.gov/readingroom/document/cia-rdp81r00560r000100010001-0",
+   "kind": "cites"
+  },
+  {
+   "source": "/ruppelt-hynek-and-the-officers/",
+   "target": "https://www.cia.gov/resources/csi/studies-in-intelligence/1997-issue-1/cia-s-role-in-the-study-of-ufos-1947-90/",
+   "kind": "cites"
+  },
+  {
+   "source": "/ruppelt-hynek-and-the-officers/",
+   "target": "https://files.afu.se/Downloads/Magazines/France/LDLN/LDLN%20-%20No%20202.pdf",
+   "kind": "cites"
+  },
+  {
+   "source": "/ruppelt-hynek-and-the-officers/",
+   "target": "https://www.cia.gov/readingroom/document/cia-rdp81r00560r000100010001-0",
+   "kind": "cites"
+  },
+  {
+   "source": "/ruppelt-hynek-and-the-officers/",
+   "target": "https://www.afhistory.af.mil/FAQs/Fact-Sheets/Article/458957/unidentified-flying-objects-and-air-force-project-blue-book/",
+   "kind": "cites"
+  },
+  {
+   "source": "/ruppelt-hynek-and-the-officers/",
+   "target": "https://www.sacred-texts.com/ufo/ruppelt/index.htm",
+   "kind": "cites"
+  },
+  {
+   "source": "/ruppelt-hynek-and-the-officers/",
+   "target": "https://www.britannica.com/topic/Project-Blue-Book",
+   "kind": "cites"
+  },
+  {
+   "source": "/ruppelt-hynek-and-the-officers/",
+   "target": "https://files.afu.se/Downloads/Magazines/United%20States/Orbit%20(CRIFO%2C%20Leonard%20Stringfield)/Orbit%20-%20Vol%202%20-%201955-1956.pdf",
+   "kind": "cites"
+  },
+  {
+   "source": "/ruppelt-hynek-and-the-officers/",
+   "target": "https://www.sacred-texts.com/ufo/ruppelt/index.htm",
+   "kind": "cites"
+  },
+  {
+   "source": "/ruppelt-hynek-and-the-officers/",
+   "target": "https://www.sacred-texts.com/ufo/ruppelt/index.htm",
+   "kind": "cites"
+  },
+  {
+   "source": "/ruppelt-hynek-and-the-officers/",
+   "target": "https://www.sacred-texts.com/ufo/ruppelt/index.htm",
+   "kind": "cites"
+  },
+  {
+   "source": "/ruppelt-hynek-and-the-officers/",
+   "target": "https://www.britannica.com/topic/Project-Blue-Book",
+   "kind": "cites"
+  },
+  {
+   "source": "/ruppelt-hynek-and-the-officers/",
+   "target": "https://files.afu.se/Downloads/Magazines/United%20States/Orbit%20(CRIFO%2C%20Leonard%20Stringfield)/Orbit%20-%20Vol%202%20-%201955-1956.pdf",
+   "kind": "cites"
+  },
+  {
+   "source": "/ruppelt-hynek-and-the-officers/",
+   "target": "https://www.archives.gov/research/military/air-force/ufos",
+   "kind": "cites"
+  },
+  {
+   "source": "/ruppelt-hynek-and-the-officers/",
+   "target": "https://www.afhistory.af.mil/FAQs/Fact-Sheets/Article/458957/unidentified-flying-objects-and-air-force-project-blue-book/",
+   "kind": "cites"
+  },
+  {
+   "source": "/ruppelt-hynek-and-the-officers/",
+   "target": "https://www.britannica.com/topic/Project-Blue-Book",
+   "kind": "cites"
+  },
+  {
+   "source": "/ruppelt-hynek-and-the-officers/",
+   "target": "https://www.britannica.com/biography/J-Allen-Hynek",
+   "kind": "cites"
+  },
+  {
+   "source": "/ruppelt-hynek-and-the-officers/",
+   "target": "https://www.britannica.com/topic/Project-Blue-Book",
+   "kind": "cites"
+  },
+  {
+   "source": "/ruppelt-hynek-and-the-officers/",
+   "target": "https://www.britannica.com/biography/J-Allen-Hynek",
+   "kind": "cites"
+  },
+  {
+   "source": "/ruppelt-hynek-and-the-officers/",
+   "target": "https://www.britannica.com/topic/Project-Blue-Book",
+   "kind": "cites"
+  },
+  {
+   "source": "/ruppelt-hynek-and-the-officers/",
+   "target": "https://www.britannica.com/biography/J-Allen-Hynek",
+   "kind": "cites"
+  },
+  {
+   "source": "/ruppelt-hynek-and-the-officers/",
+   "target": "https://cufos.org/",
+   "kind": "cites"
+  },
+  {
+   "source": "/ruppelt-hynek-and-the-officers/",
+   "target": "https://www.britannica.com/biography/J-Allen-Hynek",
+   "kind": "cites"
+  },
+  {
+   "source": "/ruppelt-hynek-and-the-officers/",
+   "target": "https://www.afhistory.af.mil/FAQs/Fact-Sheets/Article/458957/unidentified-flying-objects-and-air-force-project-blue-book/",
+   "kind": "cites"
+  },
+  {
+   "source": "/ruppelt-hynek-and-the-officers/",
+   "target": "https://www.britannica.com/topic/Project-Blue-Book",
+   "kind": "cites"
+  },
+  {
+   "source": "/ruppelt-hynek-and-the-officers/",
+   "target": "https://cufos.org/",
+   "kind": "cites"
+  },
+  {
+   "source": "/ruppelt-hynek-and-the-officers/",
+   "target": "https://www.britannica.com/topic/Project-Blue-Book",
+   "kind": "cites"
+  },
+  {
+   "source": "/ruppelt-hynek-and-the-officers/",
+   "target": "https://www.britannica.com/biography/J-Allen-Hynek",
+   "kind": "cites"
+  },
+  {
+   "source": "/ruppelt-hynek-and-the-officers/",
+   "target": "https://www.britannica.com/topic/Project-Blue-Book",
+   "kind": "cites"
+  },
+  {
+   "source": "/ruppelt-hynek-and-the-officers/",
+   "target": "https://www.history.com/topics/paranormal/project-blue-book",
+   "kind": "cites"
+  },
+  {
+   "source": "/ruppelt-hynek-and-the-officers/",
+   "target": "https://www.britannica.com/topic/Project-Blue-Book",
+   "kind": "cites"
+  },
+  {
+   "source": "/ruppelt-hynek-and-the-officers/",
+   "target": "https://www.history.com/topics/paranormal/project-blue-book",
+   "kind": "cites"
+  },
+  {
+   "source": "/ruppelt-hynek-and-the-officers/",
+   "target": "https://www.britannica.com/topic/Project-Blue-Book",
+   "kind": "cites"
+  },
+  {
+   "source": "/ruppelt-hynek-and-the-officers/",
+   "target": "https://www.afhistory.af.mil/FAQs/Fact-Sheets/Article/458957/unidentified-flying-objects-and-air-force-project-blue-book/",
+   "kind": "cites"
+  },
+  {
+   "source": "/ruppelt-hynek-and-the-officers/",
+   "target": "https://www.britannica.com/topic/Project-Blue-Book",
+   "kind": "cites"
+  },
+  {
+   "source": "/ruppelt-hynek-and-the-officers/",
+   "target": "https://www.britannica.com/topic/Project-Blue-Book",
+   "kind": "cites"
+  },
+  {
+   "source": "/ruppelt-hynek-and-the-officers/",
+   "target": "https://www.history.com/topics/paranormal/project-blue-book",
+   "kind": "cites"
+  },
+  {
+   "source": "/ruppelt-hynek-and-the-officers/",
+   "target": "https://www.britannica.com/topic/Project-Blue-Book",
+   "kind": "cites"
+  },
+  {
+   "source": "/ruppelt-hynek-and-the-officers/",
+   "target": "https://www.history.com/topics/paranormal/project-blue-book",
+   "kind": "cites"
+  },
+  {
+   "source": "/ruppelt-hynek-and-the-officers/",
+   "target": "https://cufos.org/",
+   "kind": "cites"
+  },
+  {
+   "source": "/ruppelt-hynek-and-the-officers/",
+   "target": "https://www.britannica.com/biography/J-Allen-Hynek",
+   "kind": "cites"
+  },
+  {
+   "source": "/ruppelt-hynek-and-the-officers/",
+   "target": "https://www.afhistory.af.mil/FAQs/Fact-Sheets/Article/458957/unidentified-flying-objects-and-air-force-project-blue-book/",
+   "kind": "cites"
+  },
+  {
+   "source": "/ruppelt-hynek-and-the-officers/",
+   "target": "https://www.britannica.com/topic/Project-Blue-Book",
+   "kind": "cites"
+  },
+  {
+   "source": "/ruppelt-hynek-and-the-officers/",
+   "target": "https://www.archives.gov/research/military/air-force/ufos",
+   "kind": "cites"
+  },
+  {
+   "source": "/ruppelt-hynek-and-the-officers/",
+   "target": "https://www.afhistory.af.mil/FAQs/Fact-Sheets/Article/458957/unidentified-flying-objects-and-air-force-project-blue-book/",
+   "kind": "cites"
+  },
+  {
+   "source": "/ruppelt-hynek-and-the-officers/",
+   "target": "https://www.archives.gov/research/military/air-force/ufos",
+   "kind": "cites"
+  },
+  {
+   "source": "/ruppelt-hynek-and-the-officers/",
+   "target": "https://www.afhistory.af.mil/FAQs/Fact-Sheets/Article/458957/unidentified-flying-objects-and-air-force-project-blue-book/",
+   "kind": "cites"
+  },
+  {
+   "source": "/ruppelt-hynek-and-the-officers/",
+   "target": "https://www.archives.gov/research/military/air-force/ufos",
+   "kind": "cites"
+  },
+  {
+   "source": "/ruppelt-hynek-and-the-officers/",
+   "target": "https://www.bluebookarchive.org/",
+   "kind": "cites"
+  },
+  {
+   "source": "/ruppelt-hynek-and-the-officers/",
+   "target": "https://www.sacred-texts.com/ufo/ruppelt/index.htm",
+   "kind": "cites"
+  },
+  {
+   "source": "/ruppelt-hynek-and-the-officers/",
+   "target": "https://www.britannica.com/topic/Project-Blue-Book",
+   "kind": "cites"
+  },
+  {
+   "source": "/ruppelt-hynek-and-the-officers/",
+   "target": "https://files.afu.se/Downloads/Magazines/United%20States/Data%20Net/Data%20Net%20-%20No%2038%20-%201970.pdf",
+   "kind": "cites"
   },
   {
    "source": "/evidence-standards-for-ufo-reports/",
@@ -651,6 +3891,436 @@
    "kind": "links_to"
   },
   {
+   "source": "/evidence-standards-for-ufo-reports/",
+   "target": "https://www.archives.gov/research/military/air-force/ufos",
+   "kind": "cites"
+  },
+  {
+   "source": "/evidence-standards-for-ufo-reports/",
+   "target": "https://www.afhistory.af.mil/FAQs/Fact-Sheets/Article/458957/unidentified-flying-objects-and-air-force-project-blue-book/",
+   "kind": "cites"
+  },
+  {
+   "source": "/evidence-standards-for-ufo-reports/",
+   "target": "https://www.archives.gov/research/military/air-force/ufos",
+   "kind": "cites"
+  },
+  {
+   "source": "/evidence-standards-for-ufo-reports/",
+   "target": "https://www.archives.gov/research/military/air-force/ufos",
+   "kind": "cites"
+  },
+  {
+   "source": "/evidence-standards-for-ufo-reports/",
+   "target": "https://files.ncas.org/condon/text/summary.htm",
+   "kind": "cites"
+  },
+  {
+   "source": "/evidence-standards-for-ufo-reports/",
+   "target": "https://www.afhistory.af.mil/FAQs/Fact-Sheets/Article/458957/unidentified-flying-objects-and-air-force-project-blue-book/",
+   "kind": "cites"
+  },
+  {
+   "source": "/evidence-standards-for-ufo-reports/",
+   "target": "https://www.archives.gov/research/military/air-force/ufos",
+   "kind": "cites"
+  },
+  {
+   "source": "/evidence-standards-for-ufo-reports/",
+   "target": "https://www.afhistory.af.mil/FAQs/Fact-Sheets/Article/458957/unidentified-flying-objects-and-air-force-project-blue-book/",
+   "kind": "cites"
+  },
+  {
+   "source": "/evidence-standards-for-ufo-reports/",
+   "target": "https://www.archives.gov/research/military/air-force/ufos",
+   "kind": "cites"
+  },
+  {
+   "source": "/evidence-standards-for-ufo-reports/",
+   "target": "https://www.afhistory.af.mil/FAQs/Fact-Sheets/Article/458957/unidentified-flying-objects-and-air-force-project-blue-book/",
+   "kind": "cites"
+  },
+  {
+   "source": "/evidence-standards-for-ufo-reports/",
+   "target": "https://files.ncas.org/condon/text/summary.htm",
+   "kind": "cites"
+  },
+  {
+   "source": "/evidence-standards-for-ufo-reports/",
+   "target": "https://www.cia.gov/readingroom/document/cia-rdp81r00560r000100010001-0",
+   "kind": "cites"
+  },
+  {
+   "source": "/evidence-standards-for-ufo-reports/",
+   "target": "https://www.cia.gov/resources/csi/studies-in-intelligence/1997-issue-1/cia-s-role-in-the-study-of-ufos-1947-90/",
+   "kind": "cites"
+  },
+  {
+   "source": "/evidence-standards-for-ufo-reports/",
+   "target": "https://www.sacred-texts.com/ufo/ruppelt/index.htm",
+   "kind": "cites"
+  },
+  {
+   "source": "/evidence-standards-for-ufo-reports/",
+   "target": "https://www.sacred-texts.com/ufo/ruppelt/index.htm",
+   "kind": "cites"
+  },
+  {
+   "source": "/evidence-standards-for-ufo-reports/",
+   "target": "https://www.history.com/topics/paranormal/project-blue-book",
+   "kind": "cites"
+  },
+  {
+   "source": "/evidence-standards-for-ufo-reports/",
+   "target": "https://www.britannica.com/topic/Project-Blue-Book",
+   "kind": "cites"
+  },
+  {
+   "source": "/evidence-standards-for-ufo-reports/",
+   "target": "https://www.nicap.org/mantell.htm",
+   "kind": "cites"
+  },
+  {
+   "source": "/evidence-standards-for-ufo-reports/",
+   "target": "https://www.history.com/topics/paranormal/project-blue-book",
+   "kind": "cites"
+  },
+  {
+   "source": "/evidence-standards-for-ufo-reports/",
+   "target": "https://www.britannica.com/topic/Project-Blue-Book",
+   "kind": "cites"
+  },
+  {
+   "source": "/evidence-standards-for-ufo-reports/",
+   "target": "https://www.nicap.org/ufoe/contents.htm",
+   "kind": "cites"
+  },
+  {
+   "source": "/evidence-standards-for-ufo-reports/",
+   "target": "https://www.history.com/topics/paranormal/project-blue-book",
+   "kind": "cites"
+  },
+  {
+   "source": "/evidence-standards-for-ufo-reports/",
+   "target": "https://www.history.com/topics/paranormal/project-blue-book",
+   "kind": "cites"
+  },
+  {
+   "source": "/evidence-standards-for-ufo-reports/",
+   "target": "https://www.britannica.com/biography/J-Allen-Hynek",
+   "kind": "cites"
+  },
+  {
+   "source": "/evidence-standards-for-ufo-reports/",
+   "target": "https://files.ncas.org/condon/text/summary.htm",
+   "kind": "cites"
+  },
+  {
+   "source": "/evidence-standards-for-ufo-reports/",
+   "target": "https://files.ncas.org/condon/text/contents.htm",
+   "kind": "cites"
+  },
+  {
+   "source": "/evidence-standards-for-ufo-reports/",
+   "target": "https://files.ncas.org/condon/text/s4chap02.htm",
+   "kind": "cites"
+  },
+  {
+   "source": "/evidence-standards-for-ufo-reports/",
+   "target": "https://www.afu.se/",
+   "kind": "cites"
+  },
+  {
+   "source": "/evidence-standards-for-ufo-reports/",
+   "target": "https://files.afu.se/Downloads/Magazines/United%20States/Saucer%20News%20(James%20Moseley)/Saucer%20News%20-%20Whole%20Number%2040%20-%20Vol%2007%20No%2002%20-%201960.pdf",
+   "kind": "cites"
+  },
+  {
+   "source": "/evidence-standards-for-ufo-reports/",
+   "target": "https://www.sacred-texts.com/ufo/ruppelt/index.htm",
+   "kind": "cites"
+  },
+  {
+   "source": "/evidence-standards-for-ufo-reports/",
+   "target": "https://www.history.com/topics/paranormal/project-blue-book",
+   "kind": "cites"
+  },
+  {
+   "source": "/evidence-standards-for-ufo-reports/",
+   "target": "https://files.ncas.org/condon/text/contents.htm",
+   "kind": "cites"
+  },
+  {
+   "source": "/evidence-standards-for-ufo-reports/",
+   "target": "https://files.ncas.org/condon/text/s3chap01.htm",
+   "kind": "cites"
+  },
+  {
+   "source": "/evidence-standards-for-ufo-reports/",
+   "target": "https://www.archives.gov/research/military/air-force/ufos",
+   "kind": "cites"
+  },
+  {
+   "source": "/evidence-standards-for-ufo-reports/",
+   "target": "https://www.bluebookarchive.org/",
+   "kind": "cites"
+  },
+  {
+   "source": "/evidence-standards-for-ufo-reports/",
+   "target": "https://www.history.com/topics/paranormal/project-blue-book",
+   "kind": "cites"
+  },
+  {
+   "source": "/evidence-standards-for-ufo-reports/",
+   "target": "https://www.britannica.com/topic/Project-Blue-Book",
+   "kind": "cites"
+  },
+  {
+   "source": "/evidence-standards-for-ufo-reports/",
+   "target": "https://www.nicap.org/ufoe/contents.htm",
+   "kind": "cites"
+  },
+  {
+   "source": "/evidence-standards-for-ufo-reports/",
+   "target": "https://www.archives.gov/research/military/air-force/ufos",
+   "kind": "cites"
+  },
+  {
+   "source": "/evidence-standards-for-ufo-reports/",
+   "target": "https://files.ncas.org/condon/text/summary.htm",
+   "kind": "cites"
+  },
+  {
+   "source": "/evidence-standards-for-ufo-reports/",
+   "target": "https://files.afu.se/Downloads/Magazines/United%20States/Orbit%20(CRIFO%2C%20Leonard%20Stringfield)/Orbit%20-%20Vol%202%20-%201955-1956.pdf",
+   "kind": "cites"
+  },
+  {
+   "source": "/evidence-standards-for-ufo-reports/",
+   "target": "https://files.afu.se/Downloads/Magazines/United%20States/Saucer%20News%20(James%20Moseley)/Saucer%20News%20-%20Whole%20Number%2040%20-%20Vol%2007%20No%2002%20-%201960.pdf",
+   "kind": "cites"
+  },
+  {
+   "source": "/evidence-standards-for-ufo-reports/",
+   "target": "https://files.ncas.org/condon/text/summary.htm",
+   "kind": "cites"
+  },
+  {
+   "source": "/evidence-standards-for-ufo-reports/",
+   "target": "https://files.afu.se/Downloads/Magazines/United%20States/Data%20Net/Data%20Net%20-%20No%2038%20-%201970.pdf",
+   "kind": "cites"
+  },
+  {
+   "source": "/evidence-standards-for-ufo-reports/",
+   "target": "https://www.archives.gov/research/military/air-force/ufos",
+   "kind": "cites"
+  },
+  {
+   "source": "/evidence-standards-for-ufo-reports/",
+   "target": "https://files.ncas.org/condon/text/summary.htm",
+   "kind": "cites"
+  },
+  {
+   "source": "/evidence-standards-for-ufo-reports/",
+   "target": "https://files.ncas.org/condon/text/summary.htm",
+   "kind": "cites"
+  },
+  {
+   "source": "/evidence-standards-for-ufo-reports/",
+   "target": "https://www.nicap.org/history.htm",
+   "kind": "cites"
+  },
+  {
+   "source": "/evidence-standards-for-ufo-reports/",
+   "target": "https://www.nicap.org/ufoe/contents.htm",
+   "kind": "cites"
+  },
+  {
+   "source": "/evidence-standards-for-ufo-reports/",
+   "target": "https://files.afu.se/Downloads/Magazines/United%20States/Saucer%20News%20(James%20Moseley)/Saucer%20News%20-%20Whole%20Number%2040%20-%20Vol%2007%20No%2002%20-%201960.pdf",
+   "kind": "cites"
+  },
+  {
+   "source": "/evidence-standards-for-ufo-reports/",
+   "target": "https://www.archives.gov/research/military/air-force/ufos",
+   "kind": "cites"
+  },
+  {
+   "source": "/evidence-standards-for-ufo-reports/",
+   "target": "https://www.bluebookarchive.org/",
+   "kind": "cites"
+  },
+  {
+   "source": "/evidence-standards-for-ufo-reports/",
+   "target": "https://catalog.archives.gov/id/28929539",
+   "kind": "cites"
+  },
+  {
+   "source": "/evidence-standards-for-ufo-reports/",
+   "target": "https://files.ncas.org/condon/text/summary.htm",
+   "kind": "cites"
+  },
+  {
+   "source": "/evidence-standards-for-ufo-reports/",
+   "target": "https://files.ncas.org/condon/text/contents.htm",
+   "kind": "cites"
+  },
+  {
+   "source": "/evidence-standards-for-ufo-reports/",
+   "target": "https://files.afu.se/Downloads/Magazines/United%20States/Saucer%20News%20(James%20Moseley)/Saucer%20News%20-%20Whole%20Number%2040%20-%20Vol%2007%20No%2002%20-%201960.pdf",
+   "kind": "cites"
+  },
+  {
+   "source": "/evidence-standards-for-ufo-reports/",
+   "target": "https://files.afu.se/Downloads/Magazines/United%20States/Data%20Net/Data%20Net%20-%20No%2038%20-%201970.pdf",
+   "kind": "cites"
+  },
+  {
+   "source": "/evidence-standards-for-ufo-reports/",
+   "target": "https://files.afu.se/Downloads/Magazines/France/LDLN/LDLN%20-%20No%20202.pdf",
+   "kind": "cites"
+  },
+  {
+   "source": "/evidence-standards-for-ufo-reports/",
+   "target": "https://files.afu.se/Downloads/Magazines/United%20States/Orbit%20(CRIFO%2C%20Leonard%20Stringfield)/Orbit%20-%20Vol%202%20-%201955-1956.pdf",
+   "kind": "cites"
+  },
+  {
+   "source": "/evidence-standards-for-ufo-reports/",
+   "target": "https://files.afu.se/Downloads/Magazines/United%20States/UFO%20Newsclipping%20Service/UFO%20Newsclipping%20Service%20-%201994%2004%20-%20no%20297.pdf",
+   "kind": "cites"
+  },
+  {
+   "source": "/evidence-standards-for-ufo-reports/",
+   "target": "https://www.archives.gov/research/military/air-force/ufos",
+   "kind": "cites"
+  },
+  {
+   "source": "/evidence-standards-for-ufo-reports/",
+   "target": "https://www.afhistory.af.mil/FAQs/Fact-Sheets/Article/458957/unidentified-flying-objects-and-air-force-project-blue-book/",
+   "kind": "cites"
+  },
+  {
+   "source": "/evidence-standards-for-ufo-reports/",
+   "target": "https://www.afhistory.af.mil/FAQs/Fact-Sheets/Article/458957/unidentified-flying-objects-and-air-force-project-blue-book/",
+   "kind": "cites"
+  },
+  {
+   "source": "/evidence-standards-for-ufo-reports/",
+   "target": "https://www.britannica.com/biography/J-Allen-Hynek",
+   "kind": "cites"
+  },
+  {
+   "source": "/evidence-standards-for-ufo-reports/",
+   "target": "https://www.afhistory.af.mil/FAQs/Fact-Sheets/Article/458957/unidentified-flying-objects-and-air-force-project-blue-book/",
+   "kind": "cites"
+  },
+  {
+   "source": "/evidence-standards-for-ufo-reports/",
+   "target": "https://files.ncas.org/condon/text/summary.htm",
+   "kind": "cites"
+  },
+  {
+   "source": "/evidence-standards-for-ufo-reports/",
+   "target": "https://www.archives.gov/research/military/air-force/ufos",
+   "kind": "cites"
+  },
+  {
+   "source": "/evidence-standards-for-ufo-reports/",
+   "target": "https://www.afhistory.af.mil/FAQs/Fact-Sheets/Article/458957/unidentified-flying-objects-and-air-force-project-blue-book/",
+   "kind": "cites"
+  },
+  {
+   "source": "/evidence-standards-for-ufo-reports/",
+   "target": "https://www.bluebookarchive.org/",
+   "kind": "cites"
+  },
+  {
+   "source": "/evidence-standards-for-ufo-reports/",
+   "target": "https://www.nicap.org/history.htm",
+   "kind": "cites"
+  },
+  {
+   "source": "/evidence-standards-for-ufo-reports/",
+   "target": "https://www.nicap.org/ufoe/contents.htm",
+   "kind": "cites"
+  },
+  {
+   "source": "/evidence-standards-for-ufo-reports/",
+   "target": "https://www.nicap.org/mcdonald/mcdonald.htm",
+   "kind": "cites"
+  },
+  {
+   "source": "/evidence-standards-for-ufo-reports/",
+   "target": "https://www.history.com/topics/paranormal/project-blue-book",
+   "kind": "cites"
+  },
+  {
+   "source": "/evidence-standards-for-ufo-reports/",
+   "target": "https://www.britannica.com/biography/J-Allen-Hynek",
+   "kind": "cites"
+  },
+  {
+   "source": "/evidence-standards-for-ufo-reports/",
+   "target": "https://www.archives.gov/research/military/air-force/ufos",
+   "kind": "cites"
+  },
+  {
+   "source": "/evidence-standards-for-ufo-reports/",
+   "target": "https://files.ncas.org/condon/text/summary.htm",
+   "kind": "cites"
+  },
+  {
+   "source": "/evidence-standards-for-ufo-reports/",
+   "target": "https://www.archives.gov/research/military/air-force/ufos",
+   "kind": "cites"
+  },
+  {
+   "source": "/evidence-standards-for-ufo-reports/",
+   "target": "https://files.ncas.org/condon/text/summary.htm",
+   "kind": "cites"
+  },
+  {
+   "source": "/evidence-standards-for-ufo-reports/",
+   "target": "https://www.archives.gov/research/military/air-force/ufos",
+   "kind": "cites"
+  },
+  {
+   "source": "/evidence-standards-for-ufo-reports/",
+   "target": "https://www.afu.se/",
+   "kind": "cites"
+  },
+  {
+   "source": "/evidence-standards-for-ufo-reports/",
+   "target": "https://files.ncas.org/condon/text/summary.htm",
+   "kind": "cites"
+  },
+  {
+   "source": "/evidence-standards-for-ufo-reports/",
+   "target": "https://files.afu.se/Downloads/Magazines/United%20States/Data%20Net/Data%20Net%20-%20No%2038%20-%201970.pdf",
+   "kind": "cites"
+  },
+  {
+   "source": "/evidence-standards-for-ufo-reports/",
+   "target": "https://files.ncas.org/condon/text/contents.htm",
+   "kind": "cites"
+  },
+  {
+   "source": "/evidence-standards-for-ufo-reports/",
+   "target": "https://www.bluebookarchive.org/",
+   "kind": "cites"
+  },
+  {
+   "source": "/evidence-standards-for-ufo-reports/",
+   "target": "https://www.archives.gov/research/military/air-force/ufos",
+   "kind": "cites"
+  },
+  {
+   "source": "/evidence-standards-for-ufo-reports/",
+   "target": "https://files.ncas.org/condon/text/summary.htm",
+   "kind": "cites"
+  },
+  {
    "source": "/what-was-project-blue-book/",
    "target": "/condon-report-and-closure/",
    "kind": "links_to"
@@ -694,6 +4364,236 @@
    "source": "/what-was-project-blue-book/",
    "target": "/timeline-of-project-blue-book-19471969/",
    "kind": "links_to"
+  },
+  {
+   "source": "/what-was-project-blue-book/",
+   "target": "https://www.afhistory.af.mil/FAQs/Fact-Sheets/Article/458957/unidentified-flying-objects-and-air-force-project-blue-book/",
+   "kind": "cites"
+  },
+  {
+   "source": "/what-was-project-blue-book/",
+   "target": "https://www.afhistory.af.mil/FAQs/Fact-Sheets/Article/458957/unidentified-flying-objects-and-air-force-project-blue-book/",
+   "kind": "cites"
+  },
+  {
+   "source": "/what-was-project-blue-book/",
+   "target": "https://files.ncas.org/condon/text/summary.htm",
+   "kind": "cites"
+  },
+  {
+   "source": "/what-was-project-blue-book/",
+   "target": "https://www.archives.gov/research/military/air-force/ufos",
+   "kind": "cites"
+  },
+  {
+   "source": "/what-was-project-blue-book/",
+   "target": "https://www.afhistory.af.mil/FAQs/Fact-Sheets/Article/458957/unidentified-flying-objects-and-air-force-project-blue-book/",
+   "kind": "cites"
+  },
+  {
+   "source": "/what-was-project-blue-book/",
+   "target": "https://www.archives.gov/research/military/air-force/ufos",
+   "kind": "cites"
+  },
+  {
+   "source": "/what-was-project-blue-book/",
+   "target": "https://www.afhistory.af.mil/FAQs/Fact-Sheets/Article/458957/unidentified-flying-objects-and-air-force-project-blue-book/",
+   "kind": "cites"
+  },
+  {
+   "source": "/what-was-project-blue-book/",
+   "target": "https://www.afhistory.af.mil/FAQs/Fact-Sheets/Article/458957/unidentified-flying-objects-and-air-force-project-blue-book/",
+   "kind": "cites"
+  },
+  {
+   "source": "/what-was-project-blue-book/",
+   "target": "https://www.sacred-texts.com/ufo/ruppelt/index.htm",
+   "kind": "cites"
+  },
+  {
+   "source": "/what-was-project-blue-book/",
+   "target": "https://www.archives.gov/research/military/air-force/ufos",
+   "kind": "cites"
+  },
+  {
+   "source": "/what-was-project-blue-book/",
+   "target": "https://files.ncas.org/condon/text/summary.htm",
+   "kind": "cites"
+  },
+  {
+   "source": "/what-was-project-blue-book/",
+   "target": "https://www.afhistory.af.mil/FAQs/Fact-Sheets/Article/458957/unidentified-flying-objects-and-air-force-project-blue-book/",
+   "kind": "cites"
+  },
+  {
+   "source": "/what-was-project-blue-book/",
+   "target": "https://www.sacred-texts.com/ufo/ruppelt/index.htm",
+   "kind": "cites"
+  },
+  {
+   "source": "/what-was-project-blue-book/",
+   "target": "https://www.afhistory.af.mil/FAQs/Fact-Sheets/Article/458957/unidentified-flying-objects-and-air-force-project-blue-book/",
+   "kind": "cites"
+  },
+  {
+   "source": "/what-was-project-blue-book/",
+   "target": "https://www.sacred-texts.com/ufo/ruppelt/index.htm",
+   "kind": "cites"
+  },
+  {
+   "source": "/what-was-project-blue-book/",
+   "target": "https://www.afhistory.af.mil/FAQs/Fact-Sheets/Article/458957/unidentified-flying-objects-and-air-force-project-blue-book/",
+   "kind": "cites"
+  },
+  {
+   "source": "/what-was-project-blue-book/",
+   "target": "https://www.cia.gov/readingroom/document/cia-rdp81r00560r000100010001-0",
+   "kind": "cites"
+  },
+  {
+   "source": "/what-was-project-blue-book/",
+   "target": "https://www.cia.gov/resources/csi/studies-in-intelligence/1997-issue-1/cia-s-role-in-the-study-of-ufos-1947-90/",
+   "kind": "cites"
+  },
+  {
+   "source": "/what-was-project-blue-book/",
+   "target": "https://files.afu.se/Downloads/Magazines/France/LDLN/LDLN%20-%20No%20202.pdf",
+   "kind": "cites"
+  },
+  {
+   "source": "/what-was-project-blue-book/",
+   "target": "https://www.afhistory.af.mil/FAQs/Fact-Sheets/Article/458957/unidentified-flying-objects-and-air-force-project-blue-book/",
+   "kind": "cites"
+  },
+  {
+   "source": "/what-was-project-blue-book/",
+   "target": "https://www.archives.gov/research/military/air-force/ufos",
+   "kind": "cites"
+  },
+  {
+   "source": "/what-was-project-blue-book/",
+   "target": "https://www.archives.gov/research/military/air-force/ufos",
+   "kind": "cites"
+  },
+  {
+   "source": "/what-was-project-blue-book/",
+   "target": "https://files.ncas.org/condon/text/summary.htm",
+   "kind": "cites"
+  },
+  {
+   "source": "/what-was-project-blue-book/",
+   "target": "https://www.afhistory.af.mil/FAQs/Fact-Sheets/Article/458957/unidentified-flying-objects-and-air-force-project-blue-book/",
+   "kind": "cites"
+  },
+  {
+   "source": "/what-was-project-blue-book/",
+   "target": "https://www.archives.gov/research/military/air-force/ufos",
+   "kind": "cites"
+  },
+  {
+   "source": "/what-was-project-blue-book/",
+   "target": "https://www.archives.gov/research/military/air-force/ufos",
+   "kind": "cites"
+  },
+  {
+   "source": "/what-was-project-blue-book/",
+   "target": "https://files.afu.se/Downloads/Magazines/United%20States/Saucer%20News%20(James%20Moseley)/Saucer%20News%20-%20Whole%20Number%2040%20-%20Vol%2007%20No%2002%20-%201960.pdf",
+   "kind": "cites"
+  },
+  {
+   "source": "/what-was-project-blue-book/",
+   "target": "https://files.afu.se/Downloads/Magazines/United%20States/Orbit%20(CRIFO%2C%20Leonard%20Stringfield)/Orbit%20-%20Vol%202%20-%201955-1956.pdf",
+   "kind": "cites"
+  },
+  {
+   "source": "/what-was-project-blue-book/",
+   "target": "https://www.archives.gov/research/military/air-force/ufos",
+   "kind": "cites"
+  },
+  {
+   "source": "/what-was-project-blue-book/",
+   "target": "https://www.afhistory.af.mil/FAQs/Fact-Sheets/Article/458957/unidentified-flying-objects-and-air-force-project-blue-book/",
+   "kind": "cites"
+  },
+  {
+   "source": "/what-was-project-blue-book/",
+   "target": "https://www.afhistory.af.mil/FAQs/Fact-Sheets/Article/458957/unidentified-flying-objects-and-air-force-project-blue-book/",
+   "kind": "cites"
+  },
+  {
+   "source": "/what-was-project-blue-book/",
+   "target": "https://files.ncas.org/condon/text/summary.htm",
+   "kind": "cites"
+  },
+  {
+   "source": "/what-was-project-blue-book/",
+   "target": "https://files.afu.se/Downloads/Magazines/United%20States/Data%20Net/Data%20Net%20-%20No%2038%20-%201970.pdf",
+   "kind": "cites"
+  },
+  {
+   "source": "/what-was-project-blue-book/",
+   "target": "https://www.afhistory.af.mil/FAQs/Fact-Sheets/Article/458957/unidentified-flying-objects-and-air-force-project-blue-book/",
+   "kind": "cites"
+  },
+  {
+   "source": "/what-was-project-blue-book/",
+   "target": "https://www.nicap.org/history.htm",
+   "kind": "cites"
+  },
+  {
+   "source": "/what-was-project-blue-book/",
+   "target": "https://www.archives.gov/research/military/air-force/ufos",
+   "kind": "cites"
+  },
+  {
+   "source": "/what-was-project-blue-book/",
+   "target": "https://www.nicap.org/history.htm",
+   "kind": "cites"
+  },
+  {
+   "source": "/what-was-project-blue-book/",
+   "target": "https://www.nicap.org/ufoe/contents.htm",
+   "kind": "cites"
+  },
+  {
+   "source": "/what-was-project-blue-book/",
+   "target": "https://www.bluebookarchive.org/",
+   "kind": "cites"
+  },
+  {
+   "source": "/what-was-project-blue-book/",
+   "target": "https://www.afu.se/",
+   "kind": "cites"
+  },
+  {
+   "source": "/what-was-project-blue-book/",
+   "target": "https://files.afu.se/Downloads/Magazines/United%20States/Saucer%20News%20(James%20Moseley)/Saucer%20News%20-%20Whole%20Number%2040%20-%20Vol%2007%20No%2002%20-%201960.pdf",
+   "kind": "cites"
+  },
+  {
+   "source": "/what-was-project-blue-book/",
+   "target": "https://files.afu.se/Downloads/Magazines/United%20States/Orbit%20(CRIFO%2C%20Leonard%20Stringfield)/Orbit%20-%20Vol%202%20-%201955-1956.pdf",
+   "kind": "cites"
+  },
+  {
+   "source": "/what-was-project-blue-book/",
+   "target": "https://files.afu.se/Downloads/Magazines/United%20States/Data%20Net/Data%20Net%20-%20No%2038%20-%201970.pdf",
+   "kind": "cites"
+  },
+  {
+   "source": "/what-was-project-blue-book/",
+   "target": "https://www.archives.gov/research/military/air-force/ufos",
+   "kind": "cites"
+  },
+  {
+   "source": "/what-was-project-blue-book/",
+   "target": "https://www.afhistory.af.mil/FAQs/Fact-Sheets/Article/458957/unidentified-flying-objects-and-air-force-project-blue-book/",
+   "kind": "cites"
+  },
+  {
+   "source": "/what-was-project-blue-book/",
+   "target": "https://files.ncas.org/condon/text/summary.htm",
+   "kind": "cites"
   }
  ]
 }

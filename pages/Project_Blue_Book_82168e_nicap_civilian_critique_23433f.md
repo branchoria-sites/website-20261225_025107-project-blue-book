@@ -612,7 +612,6 @@ These were serious procedural criticisms. NICAP could point to a genuine mismatc
 
 
 
-<div class="youtube-embed-container youtube-embed-fallback"><div class="youtube-embed-card"><div class="youtube-embed-frame"><iframe src="https://www.youtube-nocookie.com/embed/U4EmfM9isHo" title="New UFO Drama Series &quot;Project Blue Book&quot;: First Look Trailer I HISTORY" loading="lazy" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen></iframe></div><div class="youtube-embed-footer"><p class="youtube-embed-title"><a href="https://www.youtube.com/watch?v=U4EmfM9isHo" target="_blank" rel="noopener noreferrer">New UFO Drama Series &quot;Project Blue Book&quot;: First Look Trailer I HISTORY</a></p><p class="youtube-embed-meta">Channel: HISTORY</p><p class="youtube-embed-actions"><a class="youtube-embed-watch-link" href="https://www.youtube.com/watch?v=U4EmfM9isHo" target="_blank" rel="noopener noreferrer" title="https://www.youtube.com/watch?v=U4EmfM9isHo">Open on YouTube</a></p></div></div></div>
 
 ## Pilot, radar and photographic evidence {#pilot-radar-and-photographic-evidence}
 
@@ -640,7 +639,6 @@ Later critics offered a harsher retrospective. A 1972 *APRO Bulletin* article, p
 
 
 
-<div class="youtube-embed-container youtube-embed-fallback"><div class="youtube-embed-card"><div class="youtube-embed-frame"><iframe src="https://www.youtube-nocookie.com/embed/2d1V82KJwvQ" title="Why Project Blue Book Never Truly Ended | UAP: Death of the UFO | Full Documentary" loading="lazy" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen></iframe></div><div class="youtube-embed-footer"><p class="youtube-embed-title"><a href="https://www.youtube.com/watch?v=2d1V82KJwvQ" target="_blank" rel="noopener noreferrer">Why Project Blue Book Never Truly Ended | UAP: Death of the UFO | Full Documentary</a></p><p class="youtube-embed-meta">Channel: Sci-Fi Central</p><p class="youtube-embed-actions"><a class="youtube-embed-watch-link" href="https://www.youtube.com/watch?v=2d1V82KJwvQ" target="_blank" rel="noopener noreferrer" title="https://www.youtube.com/watch?v=2d1V82KJwvQ">Open on YouTube</a></p></div></div></div>
 
 ## The 1966 hearings and the road to Condon {#the-1966-hearings-and-the-road-to-condon}
 
@@ -654,7 +652,6 @@ A later French periodical, *Lumieres dans la Nuit*, cited a Robertson Panel reco
 
 
 
-<div class="youtube-embed-container youtube-embed-fallback"><div class="youtube-embed-card"><div class="youtube-embed-frame"><iframe src="https://www.youtube-nocookie.com/embed/QXXeVdMNzmY" title="Project Blue Book, the UFO Propaganda Wing" loading="lazy" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen></iframe></div><div class="youtube-embed-footer"><p class="youtube-embed-title"><a href="https://www.youtube.com/watch?v=QXXeVdMNzmY" target="_blank" rel="noopener noreferrer">Project Blue Book, the UFO Propaganda Wing</a></p><p class="youtube-embed-meta">Channel: Red Panda Koala</p><p class="youtube-embed-actions"><a class="youtube-embed-watch-link" href="https://www.youtube.com/watch?v=QXXeVdMNzmY" target="_blank" rel="noopener noreferrer" title="https://www.youtube.com/watch?v=QXXeVdMNzmY">Open on YouTube</a></p></div></div></div>
 
 ## Documented criticism versus later myth {#documented-criticism-versus-later-myth}
 

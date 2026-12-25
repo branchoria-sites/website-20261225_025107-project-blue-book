@@ -1,462 +1,352 @@
 {
   "version": 1,
   "page_count": 13,
-  "total_page_seconds": 169.4544,
-  "average_page_seconds": 13.035,
+  "total_page_seconds": 27.1051,
+  "average_page_seconds": 2.085,
   "phase_totals_seconds": {
-    "media_svg": 154.4323,
-    "content_assembly": 6.6344,
-    "quality_write": 3.1152,
-    "internal_links": 2.8722,
-    "content_cleanup_final": 0.813,
-    "preparation": 0.6345,
-    "monetization": 0.5586,
-    "youtube": 0.3873,
-    "content_cleanup_initial": 0.0074
+    "media_svg": 23.5245,
+    "content_assembly": 1.3433,
+    "internal_links": 0.891,
+    "preparation": 0.6073,
+    "quality_write": 0.3555,
+    "content_cleanup_final": 0.1913,
+    "monetization": 0.1343,
+    "youtube": 0.0507,
+    "content_cleanup_initial": 0.0072
   },
   "slowest_pages": [
     {
-      "base_name": "Project_Blue_Book_82168e_project_blue_book_glossary_476f0e",
-      "level": 2,
+      "base_name": "Project_Blue_Book_82168e",
+      "level": 1,
       "outcome": "rebuilt",
-      "total_seconds": 15.1905,
+      "total_seconds": 13.2114,
       "phases": {
-        "preparation": 0.0762,
+        "preparation": 0.0467,
         "content_cleanup_initial": 0.0006,
-        "internal_links": 0.4045,
-        "content_cleanup_final": 0.0532,
-        "media_svg": 13.8129,
-        "youtube": 0.0237,
-        "content_assembly": 0.5757,
-        "monetization": 0.0495,
-        "quality_write": 0.1942
-      }
-    },
-    {
-      "base_name": "Project_Blue_Book_82168e_project_blue_book_sources_6a8a7a",
-      "level": 2,
-      "outcome": "rebuilt",
-      "total_seconds": 14.4472,
-      "phases": {
-        "preparation": 0.0523,
-        "content_cleanup_initial": 0.0004,
-        "internal_links": 0.2907,
-        "content_cleanup_final": 0.0591,
-        "media_svg": 13.2174,
-        "youtube": 0.0247,
-        "content_assembly": 0.5515,
-        "monetization": 0.0355,
-        "quality_write": 0.2156
-      }
-    },
-    {
-      "base_name": "Project_Blue_Book_82168e_nicap_civilian_critique_23433f",
-      "level": 2,
-      "outcome": "rebuilt",
-      "total_seconds": 14.3243,
-      "phases": {
-        "preparation": 0.0474,
-        "content_cleanup_initial": 0.0011,
-        "internal_links": 0.2031,
-        "content_cleanup_final": 0.0698,
-        "media_svg": 12.9463,
-        "youtube": 0.0526,
-        "content_assembly": 0.6543,
-        "monetization": 0.0456,
-        "quality_write": 0.3041
-      }
-    },
-    {
-      "base_name": "Project_Blue_Book_82168e_ufo_evidence_standards_de6b21",
-      "level": 2,
-      "outcome": "rebuilt",
-      "total_seconds": 13.6069,
-      "phases": {
-        "preparation": 0.0498,
-        "content_cleanup_initial": 0.0007,
-        "internal_links": 0.197,
-        "content_cleanup_final": 0.0752,
-        "media_svg": 12.2824,
-        "youtube": 0.0377,
-        "content_assembly": 0.6884,
-        "monetization": 0.0511,
-        "quality_write": 0.2246
-      }
-    },
-    {
-      "base_name": "Project_Blue_Book_82168e_how_to_read_afu_archive_c47af5",
-      "level": 2,
-      "outcome": "rebuilt",
-      "total_seconds": 13.3155,
-      "phases": {
-        "preparation": 0.0508,
-        "content_cleanup_initial": 0.0004,
-        "internal_links": 0.2079,
-        "content_cleanup_final": 0.0589,
-        "media_svg": 12.1451,
-        "youtube": 0.0247,
-        "content_assembly": 0.4297,
-        "monetization": 0.0735,
-        "quality_write": 0.3246
-      }
-    },
-    {
-      "base_name": "Project_Blue_Book_82168e_project_blue_book_timeline_52b114",
-      "level": 2,
-      "outcome": "rebuilt",
-      "total_seconds": 13.0532,
-      "phases": {
-        "preparation": 0.0632,
-        "content_cleanup_initial": 0.0005,
-        "internal_links": 0.2763,
-        "content_cleanup_final": 0.0776,
-        "media_svg": 12.026,
-        "youtube": 0.0228,
-        "content_assembly": 0.4086,
-        "monetization": 0.0321,
-        "quality_write": 0.1462
+        "internal_links": 0.243,
+        "content_cleanup_final": 0.0648,
+        "media_svg": 11.8593,
+        "youtube": 0.0233,
+        "content_assembly": 0.7268,
+        "monetization": 0.0664,
+        "quality_write": 0.1804
       }
     },
     {
       "base_name": "Project_Blue_Book_82168e_project_blue_book_faq_2d2d70",
       "level": 2,
       "outcome": "rebuilt",
-      "total_seconds": 12.957,
+      "total_seconds": 12.8141,
       "phases": {
-        "preparation": 0.0385,
+        "preparation": 0.0392,
         "content_cleanup_initial": 0.0006,
-        "internal_links": 0.1796,
-        "content_cleanup_final": 0.0508,
-        "media_svg": 11.3912,
-        "youtube": 0.0484,
-        "content_assembly": 0.5733,
-        "monetization": 0.0645,
-        "quality_write": 0.6101
-      }
-    },
-    {
-      "base_name": "Project_Blue_Book_82168e_what_was_project_blue_book_6694ce",
-      "level": 2,
-      "outcome": "rebuilt",
-      "total_seconds": 12.4077,
-      "phases": {
-        "preparation": 0.049,
-        "content_cleanup_initial": 0.0005,
         "internal_links": 0.1726,
-        "content_cleanup_final": 0.0636,
-        "media_svg": 11.5073,
-        "youtube": 0.0229,
-        "content_assembly": 0.4088,
-        "monetization": 0.0279,
-        "quality_write": 0.1552
+        "content_cleanup_final": 0.0498,
+        "media_svg": 11.6652,
+        "youtube": 0.0274,
+        "content_assembly": 0.6165,
+        "monetization": 0.0679,
+        "quality_write": 0.1751
       }
     },
     {
-      "base_name": "Project_Blue_Book_82168e",
-      "level": 1,
-      "outcome": "rebuilt",
-      "total_seconds": 12.1861,
+      "base_name": "Project_Blue_Book_82168e_ufo_evidence_standards_de6b21",
+      "level": 2,
+      "outcome": "error",
+      "total_seconds": 0.2537,
       "phases": {
-        "preparation": 0.0428,
-        "content_cleanup_initial": 0.0007,
-        "internal_links": 0.2052,
-        "content_cleanup_final": 0.0632,
-        "media_svg": 11.1106,
-        "youtube": 0.0264,
-        "content_assembly": 0.5274,
-        "monetization": 0.0372,
-        "quality_write": 0.1727
+        "preparation": 0.0396,
+        "content_cleanup_initial": 0.0008,
+        "internal_links": 0.1845,
+        "content_cleanup_final": 0.0288
+      }
+    },
+    {
+      "base_name": "Project_Blue_Book_82168e_how_to_read_afu_archive_c47af5",
+      "level": 2,
+      "outcome": "error",
+      "total_seconds": 0.1123,
+      "phases": {
+        "preparation": 0.0577,
+        "content_cleanup_initial": 0.0003,
+        "internal_links": 0.0496,
+        "content_cleanup_final": 0.0047
       }
     },
     {
       "base_name": "Project_Blue_Book_82168e_key_project_blue_book_cases_a1e761",
       "level": 2,
-      "outcome": "rebuilt",
-      "total_seconds": 12.1306,
+      "outcome": "error",
+      "total_seconds": 0.105,
       "phases": {
-        "preparation": 0.0471,
-        "content_cleanup_initial": 0.0005,
-        "internal_links": 0.2212,
-        "content_cleanup_final": 0.0769,
-        "media_svg": 11.0602,
-        "youtube": 0.0257,
-        "content_assembly": 0.4868,
-        "monetization": 0.0349,
-        "quality_write": 0.1775
+        "preparation": 0.0587,
+        "content_cleanup_initial": 0.0025,
+        "internal_links": 0.0359,
+        "content_cleanup_final": 0.0079
       }
     },
     {
       "base_name": "Project_Blue_Book_82168e_condon_report_end_of_blue_book_b3dbb3",
       "level": 2,
-      "outcome": "rebuilt",
-      "total_seconds": 12.0981,
+      "outcome": "error",
+      "total_seconds": 0.0933,
       "phases": {
-        "preparation": 0.0396,
-        "content_cleanup_initial": 0.0004,
-        "internal_links": 0.1667,
-        "content_cleanup_final": 0.0485,
-        "media_svg": 11.0894,
-        "youtube": 0.0232,
-        "content_assembly": 0.448,
-        "monetization": 0.0307,
-        "quality_write": 0.2516
+        "preparation": 0.0648,
+        "content_cleanup_initial": 0.0002,
+        "internal_links": 0.0249,
+        "content_cleanup_final": 0.0033
       }
     },
     {
-      "base_name": "Project_Blue_Book_82168e_ruppelt_hynek_blue_book_officers_dfd9bd",
+      "base_name": "Project_Blue_Book_82168e_project_blue_book_glossary_476f0e",
       "level": 2,
-      "outcome": "rebuilt",
-      "total_seconds": 11.8742,
+      "outcome": "error",
+      "total_seconds": 0.0849,
       "phases": {
-        "preparation": 0.0398,
-        "content_cleanup_initial": 0.0005,
-        "internal_links": 0.1799,
-        "content_cleanup_final": 0.0603,
-        "media_svg": 10.9381,
-        "youtube": 0.0245,
-        "content_assembly": 0.4231,
-        "monetization": 0.041,
-        "quality_write": 0.1668
+        "preparation": 0.051,
+        "content_cleanup_initial": 0.0003,
+        "internal_links": 0.0284,
+        "content_cleanup_final": 0.0052
+      }
+    },
+    {
+      "base_name": "Project_Blue_Book_82168e_nicap_civilian_critique_23433f",
+      "level": 2,
+      "outcome": "error",
+      "total_seconds": 0.0782,
+      "phases": {
+        "preparation": 0.0496,
+        "content_cleanup_initial": 0.0003,
+        "internal_links": 0.0246,
+        "content_cleanup_final": 0.0037
+      }
+    },
+    {
+      "base_name": "Project_Blue_Book_82168e_project_blue_book_sources_6a8a7a",
+      "level": 2,
+      "outcome": "error",
+      "total_seconds": 0.0781,
+      "phases": {
+        "preparation": 0.0423,
+        "content_cleanup_initial": 0.0003,
+        "internal_links": 0.0284,
+        "content_cleanup_final": 0.0071
+      }
+    },
+    {
+      "base_name": "Project_Blue_Book_82168e_project_blue_book_timeline_52b114",
+      "level": 2,
+      "outcome": "error",
+      "total_seconds": 0.0714,
+      "phases": {
+        "preparation": 0.0453,
+        "content_cleanup_initial": 0.0003,
+        "internal_links": 0.0221,
+        "content_cleanup_final": 0.0037
       }
     },
     {
       "base_name": "Project_Blue_Book_82168e_project_sign_grudge_blue_book_comp_270067",
       "level": 2,
-      "outcome": "rebuilt",
-      "total_seconds": 11.8631,
+      "outcome": "error",
+      "total_seconds": 0.0691,
       "phases": {
-        "preparation": 0.038,
-        "content_cleanup_initial": 0.0005,
-        "internal_links": 0.1675,
-        "content_cleanup_final": 0.0559,
-        "media_svg": 10.9054,
-        "youtube": 0.03,
-        "content_assembly": 0.4588,
-        "monetization": 0.0351,
-        "quality_write": 0.172
+        "preparation": 0.0396,
+        "content_cleanup_initial": 0.0004,
+        "internal_links": 0.0253,
+        "content_cleanup_final": 0.0038
+      }
+    },
+    {
+      "base_name": "Project_Blue_Book_82168e_what_was_project_blue_book_6694ce",
+      "level": 2,
+      "outcome": "error",
+      "total_seconds": 0.069,
+      "phases": {
+        "preparation": 0.0362,
+        "content_cleanup_initial": 0.0003,
+        "internal_links": 0.0284,
+        "content_cleanup_final": 0.0041
+      }
+    },
+    {
+      "base_name": "Project_Blue_Book_82168e_ruppelt_hynek_blue_book_officers_dfd9bd",
+      "level": 2,
+      "outcome": "error",
+      "total_seconds": 0.0646,
+      "phases": {
+        "preparation": 0.0366,
+        "content_cleanup_initial": 0.0003,
+        "internal_links": 0.0233,
+        "content_cleanup_final": 0.0044
       }
     }
   ],
   "pages": [
     {
+      "base_name": "Project_Blue_Book_82168e_ufo_evidence_standards_de6b21",
+      "level": 2,
+      "outcome": "error",
+      "total_seconds": 0.2537,
+      "phases": {
+        "preparation": 0.0396,
+        "content_cleanup_initial": 0.0008,
+        "internal_links": 0.1845,
+        "content_cleanup_final": 0.0288
+      }
+    },
+    {
+      "base_name": "Project_Blue_Book_82168e_how_to_read_afu_archive_c47af5",
+      "level": 2,
+      "outcome": "error",
+      "total_seconds": 0.1123,
+      "phases": {
+        "preparation": 0.0577,
+        "content_cleanup_initial": 0.0003,
+        "internal_links": 0.0496,
+        "content_cleanup_final": 0.0047
+      }
+    },
+    {
+      "base_name": "Project_Blue_Book_82168e_nicap_civilian_critique_23433f",
+      "level": 2,
+      "outcome": "error",
+      "total_seconds": 0.0782,
+      "phases": {
+        "preparation": 0.0496,
+        "content_cleanup_initial": 0.0003,
+        "internal_links": 0.0246,
+        "content_cleanup_final": 0.0037
+      }
+    },
+    {
+      "base_name": "Project_Blue_Book_82168e_project_blue_book_sources_6a8a7a",
+      "level": 2,
+      "outcome": "error",
+      "total_seconds": 0.0781,
+      "phases": {
+        "preparation": 0.0423,
+        "content_cleanup_initial": 0.0003,
+        "internal_links": 0.0284,
+        "content_cleanup_final": 0.0071
+      }
+    },
+    {
+      "base_name": "Project_Blue_Book_82168e_project_blue_book_glossary_476f0e",
+      "level": 2,
+      "outcome": "error",
+      "total_seconds": 0.0849,
+      "phases": {
+        "preparation": 0.051,
+        "content_cleanup_initial": 0.0003,
+        "internal_links": 0.0284,
+        "content_cleanup_final": 0.0052
+      }
+    },
+    {
+      "base_name": "Project_Blue_Book_82168e_project_blue_book_timeline_52b114",
+      "level": 2,
+      "outcome": "error",
+      "total_seconds": 0.0714,
+      "phases": {
+        "preparation": 0.0453,
+        "content_cleanup_initial": 0.0003,
+        "internal_links": 0.0221,
+        "content_cleanup_final": 0.0037
+      }
+    },
+    {
+      "base_name": "Project_Blue_Book_82168e_what_was_project_blue_book_6694ce",
+      "level": 2,
+      "outcome": "error",
+      "total_seconds": 0.069,
+      "phases": {
+        "preparation": 0.0362,
+        "content_cleanup_initial": 0.0003,
+        "internal_links": 0.0284,
+        "content_cleanup_final": 0.0041
+      }
+    },
+    {
+      "base_name": "Project_Blue_Book_82168e_key_project_blue_book_cases_a1e761",
+      "level": 2,
+      "outcome": "error",
+      "total_seconds": 0.105,
+      "phases": {
+        "preparation": 0.0587,
+        "content_cleanup_initial": 0.0025,
+        "internal_links": 0.0359,
+        "content_cleanup_final": 0.0079
+      }
+    },
+    {
+      "base_name": "Project_Blue_Book_82168e_condon_report_end_of_blue_book_b3dbb3",
+      "level": 2,
+      "outcome": "error",
+      "total_seconds": 0.0933,
+      "phases": {
+        "preparation": 0.0648,
+        "content_cleanup_initial": 0.0002,
+        "internal_links": 0.0249,
+        "content_cleanup_final": 0.0033
+      }
+    },
+    {
+      "base_name": "Project_Blue_Book_82168e_ruppelt_hynek_blue_book_officers_dfd9bd",
+      "level": 2,
+      "outcome": "error",
+      "total_seconds": 0.0646,
+      "phases": {
+        "preparation": 0.0366,
+        "content_cleanup_initial": 0.0003,
+        "internal_links": 0.0233,
+        "content_cleanup_final": 0.0044
+      }
+    },
+    {
+      "base_name": "Project_Blue_Book_82168e_project_sign_grudge_blue_book_comp_270067",
+      "level": 2,
+      "outcome": "error",
+      "total_seconds": 0.0691,
+      "phases": {
+        "preparation": 0.0396,
+        "content_cleanup_initial": 0.0004,
+        "internal_links": 0.0253,
+        "content_cleanup_final": 0.0038
+      }
+    },
+    {
       "base_name": "Project_Blue_Book_82168e",
       "level": 1,
       "outcome": "rebuilt",
-      "total_seconds": 12.1861,
+      "total_seconds": 13.2114,
       "phases": {
-        "preparation": 0.0428,
-        "content_cleanup_initial": 0.0007,
-        "internal_links": 0.2052,
-        "content_cleanup_final": 0.0632,
-        "media_svg": 11.1106,
-        "youtube": 0.0264,
-        "content_assembly": 0.5274,
-        "monetization": 0.0372,
-        "quality_write": 0.1727
+        "preparation": 0.0467,
+        "content_cleanup_initial": 0.0006,
+        "internal_links": 0.243,
+        "content_cleanup_final": 0.0648,
+        "media_svg": 11.8593,
+        "youtube": 0.0233,
+        "content_assembly": 0.7268,
+        "monetization": 0.0664,
+        "quality_write": 0.1804
       }
     },
     {
       "base_name": "Project_Blue_Book_82168e_project_blue_book_faq_2d2d70",
       "level": 2,
       "outcome": "rebuilt",
-      "total_seconds": 12.957,
+      "total_seconds": 12.8141,
       "phases": {
-        "preparation": 0.0385,
+        "preparation": 0.0392,
         "content_cleanup_initial": 0.0006,
-        "internal_links": 0.1796,
-        "content_cleanup_final": 0.0508,
-        "media_svg": 11.3912,
-        "youtube": 0.0484,
-        "content_assembly": 0.5733,
-        "monetization": 0.0645,
-        "quality_write": 0.6101
-      }
-    },
-    {
-      "base_name": "Project_Blue_Book_82168e_ufo_evidence_standards_de6b21",
-      "level": 2,
-      "outcome": "rebuilt",
-      "total_seconds": 13.6069,
-      "phases": {
-        "preparation": 0.0498,
-        "content_cleanup_initial": 0.0007,
-        "internal_links": 0.197,
-        "content_cleanup_final": 0.0752,
-        "media_svg": 12.2824,
-        "youtube": 0.0377,
-        "content_assembly": 0.6884,
-        "monetization": 0.0511,
-        "quality_write": 0.2246
-      }
-    },
-    {
-      "base_name": "Project_Blue_Book_82168e_how_to_read_afu_archive_c47af5",
-      "level": 2,
-      "outcome": "rebuilt",
-      "total_seconds": 13.3155,
-      "phases": {
-        "preparation": 0.0508,
-        "content_cleanup_initial": 0.0004,
-        "internal_links": 0.2079,
-        "content_cleanup_final": 0.0589,
-        "media_svg": 12.1451,
-        "youtube": 0.0247,
-        "content_assembly": 0.4297,
-        "monetization": 0.0735,
-        "quality_write": 0.3246
-      }
-    },
-    {
-      "base_name": "Project_Blue_Book_82168e_nicap_civilian_critique_23433f",
-      "level": 2,
-      "outcome": "rebuilt",
-      "total_seconds": 14.3243,
-      "phases": {
-        "preparation": 0.0474,
-        "content_cleanup_initial": 0.0011,
-        "internal_links": 0.2031,
-        "content_cleanup_final": 0.0698,
-        "media_svg": 12.9463,
-        "youtube": 0.0526,
-        "content_assembly": 0.6543,
-        "monetization": 0.0456,
-        "quality_write": 0.3041
-      }
-    },
-    {
-      "base_name": "Project_Blue_Book_82168e_project_blue_book_sources_6a8a7a",
-      "level": 2,
-      "outcome": "rebuilt",
-      "total_seconds": 14.4472,
-      "phases": {
-        "preparation": 0.0523,
-        "content_cleanup_initial": 0.0004,
-        "internal_links": 0.2907,
-        "content_cleanup_final": 0.0591,
-        "media_svg": 13.2174,
-        "youtube": 0.0247,
-        "content_assembly": 0.5515,
-        "monetization": 0.0355,
-        "quality_write": 0.2156
-      }
-    },
-    {
-      "base_name": "Project_Blue_Book_82168e_project_blue_book_glossary_476f0e",
-      "level": 2,
-      "outcome": "rebuilt",
-      "total_seconds": 15.1905,
-      "phases": {
-        "preparation": 0.0762,
-        "content_cleanup_initial": 0.0006,
-        "internal_links": 0.4045,
-        "content_cleanup_final": 0.0532,
-        "media_svg": 13.8129,
-        "youtube": 0.0237,
-        "content_assembly": 0.5757,
-        "monetization": 0.0495,
-        "quality_write": 0.1942
-      }
-    },
-    {
-      "base_name": "Project_Blue_Book_82168e_project_blue_book_timeline_52b114",
-      "level": 2,
-      "outcome": "rebuilt",
-      "total_seconds": 13.0532,
-      "phases": {
-        "preparation": 0.0632,
-        "content_cleanup_initial": 0.0005,
-        "internal_links": 0.2763,
-        "content_cleanup_final": 0.0776,
-        "media_svg": 12.026,
-        "youtube": 0.0228,
-        "content_assembly": 0.4086,
-        "monetization": 0.0321,
-        "quality_write": 0.1462
-      }
-    },
-    {
-      "base_name": "Project_Blue_Book_82168e_what_was_project_blue_book_6694ce",
-      "level": 2,
-      "outcome": "rebuilt",
-      "total_seconds": 12.4077,
-      "phases": {
-        "preparation": 0.049,
-        "content_cleanup_initial": 0.0005,
         "internal_links": 0.1726,
-        "content_cleanup_final": 0.0636,
-        "media_svg": 11.5073,
-        "youtube": 0.0229,
-        "content_assembly": 0.4088,
-        "monetization": 0.0279,
-        "quality_write": 0.1552
-      }
-    },
-    {
-      "base_name": "Project_Blue_Book_82168e_key_project_blue_book_cases_a1e761",
-      "level": 2,
-      "outcome": "rebuilt",
-      "total_seconds": 12.1306,
-      "phases": {
-        "preparation": 0.0471,
-        "content_cleanup_initial": 0.0005,
-        "internal_links": 0.2212,
-        "content_cleanup_final": 0.0769,
-        "media_svg": 11.0602,
-        "youtube": 0.0257,
-        "content_assembly": 0.4868,
-        "monetization": 0.0349,
-        "quality_write": 0.1775
-      }
-    },
-    {
-      "base_name": "Project_Blue_Book_82168e_condon_report_end_of_blue_book_b3dbb3",
-      "level": 2,
-      "outcome": "rebuilt",
-      "total_seconds": 12.0981,
-      "phases": {
-        "preparation": 0.0396,
-        "content_cleanup_initial": 0.0004,
-        "internal_links": 0.1667,
-        "content_cleanup_final": 0.0485,
-        "media_svg": 11.0894,
-        "youtube": 0.0232,
-        "content_assembly": 0.448,
-        "monetization": 0.0307,
-        "quality_write": 0.2516
-      }
-    },
-    {
-      "base_name": "Project_Blue_Book_82168e_ruppelt_hynek_blue_book_officers_dfd9bd",
-      "level": 2,
-      "outcome": "rebuilt",
-      "total_seconds": 11.8742,
-      "phases": {
-        "preparation": 0.0398,
-        "content_cleanup_initial": 0.0005,
-        "internal_links": 0.1799,
-        "content_cleanup_final": 0.0603,
-        "media_svg": 10.9381,
-        "youtube": 0.0245,
-        "content_assembly": 0.4231,
-        "monetization": 0.041,
-        "quality_write": 0.1668
-      }
-    },
-    {
-      "base_name": "Project_Blue_Book_82168e_project_sign_grudge_blue_book_comp_270067",
-      "level": 2,
-      "outcome": "rebuilt",
-      "total_seconds": 11.8631,
-      "phases": {
-        "preparation": 0.038,
-        "content_cleanup_initial": 0.0005,
-        "internal_links": 0.1675,
-        "content_cleanup_final": 0.0559,
-        "media_svg": 10.9054,
-        "youtube": 0.03,
-        "content_assembly": 0.4588,
-        "monetization": 0.0351,
-        "quality_write": 0.172
+        "content_cleanup_final": 0.0498,
+        "media_svg": 11.6652,
+        "youtube": 0.0274,
+        "content_assembly": 0.6165,
+        "monetization": 0.0679,
+        "quality_write": 0.1751
       }
     }
   ],
@@ -471,202 +361,202 @@
     "progress_interval_seconds": 60.0,
     "queued_rebuild_pages": 13,
     "reused_pages": 0,
-    "rebuilt_pages": 13,
-    "error_pages": 0,
-    "page_work_wall_seconds": 70.1898,
-    "rebuilt_pages_per_minute": 11.1127,
-    "queued_rebuild_pages_per_minute": 11.1127,
-    "apparent_page_work_speedup": 2.4142,
+    "rebuilt_pages": 2,
+    "error_pages": 11,
+    "page_work_wall_seconds": 24.0533,
+    "rebuilt_pages_per_minute": 4.9889,
+    "queued_rebuild_pages_per_minute": 32.428,
+    "apparent_page_work_speedup": 1.1269,
     "worker_cpu_clock": "process",
-    "worker_cpu_seconds": 146.8748,
-    "worker_process_cpu_seconds": 146.8748,
-    "worker_thread_cpu_seconds": 146.8748,
-    "worker_cpu_to_wall_ratio": 2.0925,
-    "page_work_parallel_efficiency": 0.8047,
-    "worker_cpu_per_slot": 0.6975,
+    "worker_cpu_seconds": 23.8595,
+    "worker_process_cpu_seconds": 23.8595,
+    "worker_thread_cpu_seconds": 23.8595,
+    "worker_cpu_to_wall_ratio": 0.9919,
+    "page_work_parallel_efficiency": 0.3756,
+    "worker_cpu_per_slot": 0.3306,
     "youtube_cache_prepare": {
       "entries": 8,
-      "updated": true,
-      "elapsed_seconds": 0.01
+      "updated": false,
+      "elapsed_seconds": 0.0019
     },
     "process_worker_diagnostics": {
       "completed_pages": 13,
-      "successful_pages": 13,
-      "failed_pages": 0,
+      "successful_pages": 2,
+      "failed_pages": 11,
       "worker_summary": {
-        "40672": {
-          "pages": 5,
-          "successes": 5,
-          "failures": 0,
-          "total_worker_seconds": 64.7315,
-          "max_worker_seconds": 15.1995,
-          "total_worker_process_cpu_seconds": 56.4217,
-          "total_worker_thread_cpu_seconds": 56.4217,
-          "total_worker_cpu_seconds": 56.4217,
+        "30016": {
+          "pages": 11,
+          "successes": 0,
+          "failures": 11,
+          "total_worker_seconds": 1.0799,
+          "max_worker_seconds": 0.2537,
+          "total_worker_process_cpu_seconds": 0.8595,
+          "total_worker_thread_cpu_seconds": 0.8595,
+          "total_worker_cpu_seconds": 0.8595,
           "last_base_name": "Project_Blue_Book_82168e_project_sign_grudge_blue_book_comp_270067"
         },
-        "42448": {
-          "pages": 4,
-          "successes": 4,
+        "16820": {
+          "pages": 1,
+          "successes": 1,
           "failures": 0,
-          "total_worker_seconds": 52.4642,
-          "max_worker_seconds": 14.3346,
-          "total_worker_process_cpu_seconds": 45.2031,
-          "total_worker_thread_cpu_seconds": 45.2031,
-          "total_worker_cpu_seconds": 45.2031,
-          "last_base_name": "Project_Blue_Book_82168e_condon_report_end_of_blue_book_b3dbb3"
+          "total_worker_seconds": 13.2183,
+          "max_worker_seconds": 13.2183,
+          "total_worker_process_cpu_seconds": 11.6875,
+          "total_worker_thread_cpu_seconds": 11.6875,
+          "total_worker_cpu_seconds": 11.6875,
+          "last_base_name": "Project_Blue_Book_82168e"
         },
-        "46032": {
-          "pages": 4,
-          "successes": 4,
+        "53092": {
+          "pages": 1,
+          "successes": 1,
           "failures": 0,
-          "total_worker_seconds": 52.3671,
-          "max_worker_seconds": 14.4539,
-          "total_worker_process_cpu_seconds": 45.25,
-          "total_worker_thread_cpu_seconds": 45.25,
-          "total_worker_cpu_seconds": 45.25,
-          "last_base_name": "Project_Blue_Book_82168e_ruppelt_hynek_blue_book_officers_dfd9bd"
+          "total_worker_seconds": 12.8237,
+          "max_worker_seconds": 12.8237,
+          "total_worker_process_cpu_seconds": 11.3125,
+          "total_worker_thread_cpu_seconds": 11.3125,
+          "total_worker_cpu_seconds": 11.3125,
+          "last_base_name": "Project_Blue_Book_82168e_project_blue_book_faq_2d2d70"
         }
       },
       "slowest_worker_pages": [
         {
-          "base_name": "Project_Blue_Book_82168e_project_blue_book_glossary_476f0e",
-          "level": 2,
+          "base_name": "Project_Blue_Book_82168e",
+          "level": 1,
           "success": true,
-          "worker_pid": 40672,
-          "worker_duration_seconds": 15.1995,
-          "worker_process_cpu_seconds": 11.4062,
-          "worker_thread_cpu_seconds": 11.4062,
-          "total_seconds": 15.1905,
-          "worker_started_at_utc": "2026-12-25T03:13:08.348013Z",
-          "worker_finished_at_utc": "2026-12-25T03:13:23.538536Z",
-          "result_merge_seconds": 0.0
-        },
-        {
-          "base_name": "Project_Blue_Book_82168e_project_blue_book_sources_6a8a7a",
-          "level": 2,
-          "success": true,
-          "worker_pid": 46032,
-          "worker_duration_seconds": 14.4539,
-          "worker_process_cpu_seconds": 11.2031,
-          "worker_thread_cpu_seconds": 11.2031,
-          "total_seconds": 14.4472,
-          "worker_started_at_utc": "2026-12-25T03:13:06.743088Z",
-          "worker_finished_at_utc": "2026-12-25T03:13:21.190360Z",
-          "result_merge_seconds": 0.0
-        },
-        {
-          "base_name": "Project_Blue_Book_82168e_nicap_civilian_critique_23433f",
-          "level": 2,
-          "success": true,
-          "worker_pid": 42448,
-          "worker_duration_seconds": 14.3346,
-          "worker_process_cpu_seconds": 11.3125,
-          "worker_thread_cpu_seconds": 11.3125,
-          "total_seconds": 14.3243,
-          "worker_started_at_utc": "2026-12-25T03:13:01.082569Z",
-          "worker_finished_at_utc": "2026-12-25T03:13:15.406939Z",
-          "result_merge_seconds": 0.0
-        },
-        {
-          "base_name": "Project_Blue_Book_82168e_ufo_evidence_standards_de6b21",
-          "level": 2,
-          "success": true,
-          "worker_pid": 46032,
-          "worker_duration_seconds": 13.6158,
-          "worker_process_cpu_seconds": 11.4531,
-          "worker_thread_cpu_seconds": 11.4531,
-          "total_seconds": 13.6069,
-          "worker_started_at_utc": "2026-12-25T03:12:53.126816Z",
-          "worker_finished_at_utc": "2026-12-25T03:13:06.733719Z",
-          "result_merge_seconds": 0.0
-        },
-        {
-          "base_name": "Project_Blue_Book_82168e_how_to_read_afu_archive_c47af5",
-          "level": 2,
-          "success": true,
-          "worker_pid": 40672,
-          "worker_duration_seconds": 13.3307,
-          "worker_process_cpu_seconds": 11.2812,
-          "worker_thread_cpu_seconds": 11.2812,
-          "total_seconds": 13.3155,
-          "worker_started_at_utc": "2026-12-25T03:12:55.016851Z",
-          "worker_finished_at_utc": "2026-12-25T03:13:08.332440Z",
-          "result_merge_seconds": 0.0
-        },
-        {
-          "base_name": "Project_Blue_Book_82168e_project_blue_book_timeline_52b114",
-          "level": 2,
-          "success": true,
-          "worker_pid": 42448,
-          "worker_duration_seconds": 13.0598,
-          "worker_process_cpu_seconds": 11.4062,
-          "worker_thread_cpu_seconds": 11.4062,
-          "total_seconds": 13.0532,
-          "worker_started_at_utc": "2026-12-25T03:13:15.417862Z",
-          "worker_finished_at_utc": "2026-12-25T03:13:28.471142Z",
+          "worker_pid": 16820,
+          "worker_duration_seconds": 13.2183,
+          "worker_process_cpu_seconds": 11.6875,
+          "worker_thread_cpu_seconds": 11.6875,
+          "total_seconds": 13.2114,
+          "worker_started_at_utc": "2026-12-25T05:26:22.749884Z",
+          "worker_finished_at_utc": "2026-12-25T05:26:35.961303Z",
           "result_merge_seconds": 0.0
         },
         {
           "base_name": "Project_Blue_Book_82168e_project_blue_book_faq_2d2d70",
           "level": 2,
           "success": true,
-          "worker_pid": 42448,
-          "worker_duration_seconds": 12.9652,
-          "worker_process_cpu_seconds": 11.25,
-          "worker_thread_cpu_seconds": 11.25,
-          "total_seconds": 12.957,
-          "worker_started_at_utc": "2026-12-25T03:12:48.116804Z",
-          "worker_finished_at_utc": "2026-12-25T03:13:01.073890Z",
+          "worker_pid": 53092,
+          "worker_duration_seconds": 12.8237,
+          "worker_process_cpu_seconds": 11.3125,
+          "worker_thread_cpu_seconds": 11.3125,
+          "total_seconds": 12.8141,
+          "worker_started_at_utc": "2026-12-25T05:26:28.329016Z",
+          "worker_finished_at_utc": "2026-12-25T05:26:41.143127Z",
           "result_merge_seconds": 0.0
         },
         {
-          "base_name": "Project_Blue_Book_82168e_what_was_project_blue_book_6694ce",
+          "base_name": "Project_Blue_Book_82168e_ufo_evidence_standards_de6b21",
           "level": 2,
-          "success": true,
-          "worker_pid": 46032,
-          "worker_duration_seconds": 12.414,
-          "worker_process_cpu_seconds": 11.1094,
-          "worker_thread_cpu_seconds": 11.1094,
-          "total_seconds": 12.4077,
-          "worker_started_at_utc": "2026-12-25T03:13:21.197827Z",
-          "worker_finished_at_utc": "2026-12-25T03:13:33.605607Z",
+          "success": false,
+          "worker_pid": 30016,
+          "worker_duration_seconds": 0.2537,
+          "worker_process_cpu_seconds": 0.25,
+          "worker_thread_cpu_seconds": 0.25,
+          "total_seconds": 0.2537,
+          "worker_started_at_utc": "2026-12-25T05:26:33.597872Z",
+          "worker_finished_at_utc": "2026-12-25T05:26:33.851590Z",
           "result_merge_seconds": 0.0
         },
         {
-          "base_name": "Project_Blue_Book_82168e",
-          "level": 1,
-          "success": true,
-          "worker_pid": 40672,
-          "worker_duration_seconds": 12.1938,
-          "worker_process_cpu_seconds": 11.2656,
-          "worker_thread_cpu_seconds": 11.2656,
-          "total_seconds": 12.1861,
-          "worker_started_at_utc": "2026-12-25T03:12:42.822555Z",
-          "worker_finished_at_utc": "2026-12-25T03:12:55.008713Z",
+          "base_name": "Project_Blue_Book_82168e_how_to_read_afu_archive_c47af5",
+          "level": 2,
+          "success": false,
+          "worker_pid": 30016,
+          "worker_duration_seconds": 0.1123,
+          "worker_process_cpu_seconds": 0.0625,
+          "worker_thread_cpu_seconds": 0.0625,
+          "total_seconds": 0.1123,
+          "worker_started_at_utc": "2026-12-25T05:26:33.852062Z",
+          "worker_finished_at_utc": "2026-12-25T05:26:33.964378Z",
           "result_merge_seconds": 0.0
         },
         {
           "base_name": "Project_Blue_Book_82168e_key_project_blue_book_cases_a1e761",
           "level": 2,
-          "success": true,
-          "worker_pid": 40672,
-          "worker_duration_seconds": 12.138,
-          "worker_process_cpu_seconds": 11.1562,
-          "worker_thread_cpu_seconds": 11.1562,
-          "total_seconds": 12.1306,
-          "worker_started_at_utc": "2026-12-25T03:13:23.547997Z",
-          "worker_finished_at_utc": "2026-12-25T03:13:35.678687Z",
+          "success": false,
+          "worker_pid": 30016,
+          "worker_duration_seconds": 0.105,
+          "worker_process_cpu_seconds": 0.0469,
+          "worker_thread_cpu_seconds": 0.0469,
+          "total_seconds": 0.105,
+          "worker_started_at_utc": "2026-12-25T05:26:34.351751Z",
+          "worker_finished_at_utc": "2026-12-25T05:26:34.456751Z",
+          "result_merge_seconds": 0.0
+        },
+        {
+          "base_name": "Project_Blue_Book_82168e_condon_report_end_of_blue_book_b3dbb3",
+          "level": 2,
+          "success": false,
+          "worker_pid": 30016,
+          "worker_duration_seconds": 0.0933,
+          "worker_process_cpu_seconds": 0.0938,
+          "worker_thread_cpu_seconds": 0.0938,
+          "total_seconds": 0.0933,
+          "worker_started_at_utc": "2026-12-25T05:26:34.458526Z",
+          "worker_finished_at_utc": "2026-12-25T05:26:34.551852Z",
+          "result_merge_seconds": 0.0
+        },
+        {
+          "base_name": "Project_Blue_Book_82168e_project_blue_book_glossary_476f0e",
+          "level": 2,
+          "success": false,
+          "worker_pid": 30016,
+          "worker_duration_seconds": 0.085,
+          "worker_process_cpu_seconds": 0.0469,
+          "worker_thread_cpu_seconds": 0.0469,
+          "total_seconds": 0.0849,
+          "worker_started_at_utc": "2026-12-25T05:26:34.123075Z",
+          "worker_finished_at_utc": "2026-12-25T05:26:34.208000Z",
+          "result_merge_seconds": 0.0
+        },
+        {
+          "base_name": "Project_Blue_Book_82168e_nicap_civilian_critique_23433f",
+          "level": 2,
+          "success": false,
+          "worker_pid": 30016,
+          "worker_duration_seconds": 0.0782,
+          "worker_process_cpu_seconds": 0.0781,
+          "worker_thread_cpu_seconds": 0.0781,
+          "total_seconds": 0.0782,
+          "worker_started_at_utc": "2026-12-25T05:26:33.965623Z",
+          "worker_finished_at_utc": "2026-12-25T05:26:34.043821Z",
+          "result_merge_seconds": 0.0
+        },
+        {
+          "base_name": "Project_Blue_Book_82168e_project_blue_book_sources_6a8a7a",
+          "level": 2,
+          "success": false,
+          "worker_pid": 30016,
+          "worker_duration_seconds": 0.0782,
+          "worker_process_cpu_seconds": 0.0625,
+          "worker_thread_cpu_seconds": 0.0625,
+          "total_seconds": 0.0781,
+          "worker_started_at_utc": "2026-12-25T05:26:34.044194Z",
+          "worker_finished_at_utc": "2026-12-25T05:26:34.122362Z",
+          "result_merge_seconds": 0.0
+        },
+        {
+          "base_name": "Project_Blue_Book_82168e_project_blue_book_timeline_52b114",
+          "level": 2,
+          "success": false,
+          "worker_pid": 30016,
+          "worker_duration_seconds": 0.0714,
+          "worker_process_cpu_seconds": 0.0469,
+          "worker_thread_cpu_seconds": 0.0469,
+          "total_seconds": 0.0714,
+          "worker_started_at_utc": "2026-12-25T05:26:34.208716Z",
+          "worker_finished_at_utc": "2026-12-25T05:26:34.280123Z",
           "result_merge_seconds": 0.0
         }
       ],
       "cpu_clock": "process",
-      "worker_cpu_seconds": 146.8748,
-      "total_worker_cpu_seconds": 146.8748,
-      "worker_process_cpu_seconds": 146.8748,
-      "worker_thread_cpu_seconds": 146.8748,
-      "total_worker_process_cpu_seconds": 146.8748,
-      "total_worker_thread_cpu_seconds": 146.8748
+      "worker_cpu_seconds": 23.8595,
+      "total_worker_cpu_seconds": 23.8595,
+      "worker_process_cpu_seconds": 23.8595,
+      "worker_thread_cpu_seconds": 23.8595,
+      "total_worker_process_cpu_seconds": 23.8595,
+      "total_worker_thread_cpu_seconds": 23.8595
     }
   }
 }

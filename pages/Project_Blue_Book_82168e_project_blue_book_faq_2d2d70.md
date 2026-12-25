@@ -547,7 +547,7 @@ role_data:
     excerpt: For the wider picture, see the Project Blue Book Archive Guide, What Was Project Blue Book?, Project Sign, Project Grudge and Project Blue Book Compared, How to Read the AFU Specialist Archive, the Glossary of Project Blue Book Terms and Sources and Further Reading.
     shows: For the wider picture, see the Project Blue Book Archive Guide, What Was Project Blue Book?, Project Sign, Project Grudge and Project Blue Book Compared, How to Read the AFU Specialist Archive, the Glossary of Project Blue Book Terms and Sources and Further Reading.
   count: 1
-  heading: Project Blue Book project blue book FAQ
+  heading: Frequently Asked Questions About Project Blue Book
 source_count: 20
 ---
 <p class="article-attribution" data-article-attribution="1"><span class="attribution-updated" data-attribution-updated="1">Updated</span></p>
@@ -611,7 +611,6 @@ It is also wrong to treat the 701 as a representative sample. Reports reached th
 
 
 
-<div class="youtube-embed-container youtube-embed-fallback"><div class="youtube-embed-card"><div class="youtube-embed-frame"><iframe src="https://www.youtube-nocookie.com/embed/2d1V82KJwvQ" title="Why Project Blue Book Never Truly Ended | UAP: Death of the UFO | Full Documentary" loading="lazy" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen></iframe></div><div class="youtube-embed-footer"><p class="youtube-embed-title"><a href="https://www.youtube.com/watch?v=2d1V82KJwvQ" target="_blank" rel="noopener noreferrer">Why Project Blue Book Never Truly Ended | UAP: Death of the UFO | Full Documentary</a></p><p class="youtube-embed-meta">Channel: Sci-Fi Central</p><p class="youtube-embed-actions"><a class="youtube-embed-watch-link" href="https://www.youtube.com/watch?v=2d1V82KJwvQ" target="_blank" rel="noopener noreferrer" title="https://www.youtube.com/watch?v=2d1V82KJwvQ">Open on YouTube</a></p></div></div></div>
 
 ## Did Blue Book investigate Roswell? {#did-blue-book-investigate-roswell}
 

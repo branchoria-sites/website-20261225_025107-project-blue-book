@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "links_scanned": 211,
+  "links_scanned": 234,
   "unreadable_destination_total": 197,
   "links": [
     {
@@ -117,6 +117,13 @@
     },
     {
       "page": "Project_Blue_Book_82168e.md",
+      "anchor": "https://catalog.archives.gov/id/28929539",
+      "target": "https://catalog.archives.gov/id/28929539",
+      "generic": false,
+      "probable_mismatch": false
+    },
+    {
+      "page": "Project_Blue_Book_82168e.md",
       "anchor": "https://www.bluebookarchive.org/",
       "target": "https://www.bluebookarchive.org/",
       "generic": false,
@@ -137,6 +144,34 @@
       "probable_mismatch": false
     },
     {
+      "page": "Project_Blue_Book_82168e.md",
+      "anchor": "https://www.nicap.org/mantell.htm",
+      "target": "https://www.nicap.org/mantell.htm",
+      "generic": false,
+      "probable_mismatch": false
+    },
+    {
+      "page": "Project_Blue_Book_82168e.md",
+      "anchor": "https://files.ncas.org/condon/text/s3chap01.htm",
+      "target": "https://files.ncas.org/condon/text/s3chap01.htm",
+      "generic": false,
+      "probable_mismatch": false
+    },
+    {
+      "page": "Project_Blue_Book_82168e.md",
+      "anchor": "https://files.ncas.org/condon/text/s4chap02.htm",
+      "target": "https://files.ncas.org/condon/text/s4chap02.htm",
+      "generic": false,
+      "probable_mismatch": false
+    },
+    {
+      "page": "Project_Blue_Book_82168e.md",
+      "anchor": "https://catalog.archives.gov/id/29000171",
+      "target": "https://catalog.archives.gov/id/29000171",
+      "generic": false,
+      "probable_mismatch": false
+    },
+    {
       "page": "Project_Blue_Book_82168e_condon_report_end_of_blue_book_b3dbb3.md",
       "anchor": "https://www.archives.gov/research/military/air-force/ufos",
       "target": "https://www.archives.gov/research/military/air-force/ufos",
@@ -326,6 +361,27 @@
       "probable_mismatch": false
     },
     {
+      "page": "Project_Blue_Book_82168e_how_to_read_afu_archive_c47af5.md",
+      "anchor": "https://files.afu.se/Downloads/Magazines/United%20States/Civilian%20Saucer%20Intelligence%20(CSI%20New%20York)/Civlilian%20Saucer%20Intellligence%20of%20New%20York%20-%20No%2018.pdf",
+      "target": "https://files.afu.se/Downloads/Magazines/United%20States/Civilian%20Saucer%20Intelligence%20(CSI%20New%20York)/Civlilian%20Saucer%20Intellligence%20of%20New%20York%20-%20No%2018.pdf",
+      "generic": false,
+      "probable_mismatch": false
+    },
+    {
+      "page": "Project_Blue_Book_82168e_how_to_read_afu_archive_c47af5.md",
+      "anchor": "https://files.afu.se/Downloads/Magazines/United%20States/UFO%20Newsclipping%20Service/UFO%20Newsclipping%20Service%20-%201979%2003%20-%20no%20116.pdf",
+      "target": "https://files.afu.se/Downloads/Magazines/United%20States/UFO%20Newsclipping%20Service/UFO%20Newsclipping%20Service%20-%201979%2003%20-%20no%20116.pdf",
+      "generic": false,
+      "probable_mismatch": false
+    },
+    {
+      "page": "Project_Blue_Book_82168e_how_to_read_afu_archive_c47af5.md",
+      "anchor": "https://files.afu.se/Downloads/Databases/Larry%20Hatch/derivations/Larry%20Hatch%20-%20full%20text.pdf",
+      "target": "https://files.afu.se/Downloads/Databases/Larry%20Hatch/derivations/Larry%20Hatch%20-%20full%20text.pdf",
+      "generic": false,
+      "probable_mismatch": false
+    },
+    {
       "page": "Project_Blue_Book_82168e_key_project_blue_book_cases_a1e761.md",
       "anchor": "https://www.archives.gov/research/military/air-force/ufos",
       "target": "https://www.archives.gov/research/military/air-force/ufos",
@@ -434,6 +490,62 @@
       "page": "Project_Blue_Book_82168e_key_project_blue_book_cases_a1e761.md",
       "anchor": "https://files.afu.se/Downloads/Magazines/United%20States/Orbit%20(CRIFO%2C%20Leonard%20Stringfield)/Orbit%20-%20Vol%202%20-%201955-1956.pdf",
       "target": "https://files.afu.se/Downloads/Magazines/United%20States/Orbit%20(CRIFO%2C%20Leonard%20Stringfield)/Orbit%20-%20Vol%202%20-%201955-1956.pdf",
+      "generic": false,
+      "probable_mismatch": false
+    },
+    {
+      "page": "Project_Blue_Book_82168e_key_project_blue_book_cases_a1e761.md",
+      "anchor": "https://catalog.archives.gov/id/28929539",
+      "target": "https://catalog.archives.gov/id/28929539",
+      "generic": false,
+      "probable_mismatch": false
+    },
+    {
+      "page": "Project_Blue_Book_82168e_key_project_blue_book_cases_a1e761.md",
+      "anchor": "https://catalog.archives.gov/id/28938188",
+      "target": "https://catalog.archives.gov/id/28938188",
+      "generic": false,
+      "probable_mismatch": false
+    },
+    {
+      "page": "Project_Blue_Book_82168e_key_project_blue_book_cases_a1e761.md",
+      "anchor": "https://catalog.archives.gov/id/28970018",
+      "target": "https://catalog.archives.gov/id/28970018",
+      "generic": false,
+      "probable_mismatch": false
+    },
+    {
+      "page": "Project_Blue_Book_82168e_key_project_blue_book_cases_a1e761.md",
+      "anchor": "https://catalog.archives.gov/id/28999571",
+      "target": "https://catalog.archives.gov/id/28999571",
+      "generic": false,
+      "probable_mismatch": false
+    },
+    {
+      "page": "Project_Blue_Book_82168e_key_project_blue_book_cases_a1e761.md",
+      "anchor": "https://catalog.archives.gov/id/29000171",
+      "target": "https://catalog.archives.gov/id/29000171",
+      "generic": false,
+      "probable_mismatch": false
+    },
+    {
+      "page": "Project_Blue_Book_82168e_key_project_blue_book_cases_a1e761.md",
+      "anchor": "https://www.nicap.org/mantell.htm",
+      "target": "https://www.nicap.org/mantell.htm",
+      "generic": false,
+      "probable_mismatch": false
+    },
+    {
+      "page": "Project_Blue_Book_82168e_key_project_blue_book_cases_a1e761.md",
+      "anchor": "https://files.ncas.org/condon/text/s4chap01.htm",
+      "target": "https://files.ncas.org/condon/text/s4chap01.htm",
+      "generic": false,
+      "probable_mismatch": false
+    },
+    {
+      "page": "Project_Blue_Book_82168e_key_project_blue_book_cases_a1e761.md",
+      "anchor": "https://files.ncas.org/condon/text/s4chap02.htm",
+      "target": "https://files.ncas.org/condon/text/s4chap02.htm",
       "generic": false,
       "probable_mismatch": false
     },
@@ -1152,6 +1264,27 @@
       "probable_mismatch": false
     },
     {
+      "page": "Project_Blue_Book_82168e_project_sign_grudge_blue_book_comp_270067.md",
+      "anchor": "https://catalog.archives.gov/id/28929539",
+      "target": "https://catalog.archives.gov/id/28929539",
+      "generic": false,
+      "probable_mismatch": false
+    },
+    {
+      "page": "Project_Blue_Book_82168e_project_sign_grudge_blue_book_comp_270067.md",
+      "anchor": "https://catalog.archives.gov/id/29000171",
+      "target": "https://catalog.archives.gov/id/29000171",
+      "generic": false,
+      "probable_mismatch": false
+    },
+    {
+      "page": "Project_Blue_Book_82168e_project_sign_grudge_blue_book_comp_270067.md",
+      "anchor": "https://files.ncas.org/condon/text/s5chap02.htm",
+      "target": "https://files.ncas.org/condon/text/s5chap02.htm",
+      "generic": false,
+      "probable_mismatch": false
+    },
+    {
       "page": "Project_Blue_Book_82168e_ruppelt_hynek_blue_book_officers_dfd9bd.md",
       "anchor": "https://www.archives.gov/research/military/air-force/ufos",
       "target": "https://www.archives.gov/research/military/air-force/ufos",
@@ -1379,6 +1512,34 @@
       "page": "Project_Blue_Book_82168e_ufo_evidence_standards_de6b21.md",
       "anchor": "https://files.afu.se/Downloads/Magazines/United%20States/UFO%20Newsclipping%20Service/UFO%20Newsclipping%20Service%20-%201994%2004%20-%20no%20297.pdf",
       "target": "https://files.afu.se/Downloads/Magazines/United%20States/UFO%20Newsclipping%20Service/UFO%20Newsclipping%20Service%20-%201994%2004%20-%20no%20297.pdf",
+      "generic": false,
+      "probable_mismatch": false
+    },
+    {
+      "page": "Project_Blue_Book_82168e_ufo_evidence_standards_de6b21.md",
+      "anchor": "https://files.ncas.org/condon/text/s3chap01.htm",
+      "target": "https://files.ncas.org/condon/text/s3chap01.htm",
+      "generic": false,
+      "probable_mismatch": false
+    },
+    {
+      "page": "Project_Blue_Book_82168e_ufo_evidence_standards_de6b21.md",
+      "anchor": "https://files.ncas.org/condon/text/s4chap02.htm",
+      "target": "https://files.ncas.org/condon/text/s4chap02.htm",
+      "generic": false,
+      "probable_mismatch": false
+    },
+    {
+      "page": "Project_Blue_Book_82168e_ufo_evidence_standards_de6b21.md",
+      "anchor": "https://catalog.archives.gov/id/28929539",
+      "target": "https://catalog.archives.gov/id/28929539",
+      "generic": false,
+      "probable_mismatch": false
+    },
+    {
+      "page": "Project_Blue_Book_82168e_ufo_evidence_standards_de6b21.md",
+      "anchor": "https://www.nicap.org/mantell.htm",
+      "target": "https://www.nicap.org/mantell.htm",
       "generic": false,
       "probable_mismatch": false
     },
@@ -1500,7 +1661,7 @@
     "max_distinct_destinations_per_anchor": 1
   },
   "grants_authority": false,
-  "site_id": "captain-20261225-bluebook",
+  "site_id": "project-blue-book-archive-guide",
   "pages_read": 14,
   "status": "measured"
 }
