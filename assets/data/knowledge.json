@@ -1,0 +1,5535 @@
+{
+ "schema": "phoenix-knowledge/1",
+ "page_count": 13,
+ "source_count": 0,
+ "pages": [
+  {
+   "url": "/project-blue-book-the-us-air-forces-ufo/",
+   "title": "Project Blue Book: The U.S. Air Force's UFO Investigation,",
+   "description": "Project Blue Book was the United States Air Force’s central office for receiving, checking and filing reports of unidentified flying objects between 1952...",
+   "word_count": 1993,
+   "section_count": 12,
+   "sections": [
+    {
+     "level": 2,
+     "text": "Introduction"
+    },
+    {
+     "level": 2,
+     "text": "The short answer: an Air Force filter, not a verdict"
+    },
+    {
+     "level": 2,
+     "text": "Turning points from 1947 to 1969"
+    },
+    {
+     "level": 2,
+     "text": "[Sign, Grudge and Blue Book]({{ 'sign-grudge-and-blue-book/' | relative_url }}): different names, different postures"
+    },
+    {
+     "level": 2,
+     "text": "Who ran the files"
+    },
+    {
+     "level": 2,
+     "text": "[NICAP and the civilian critique]({{ 'nicap-and-the-civilian-critique/' | relative_url }})"
+    },
+    {
+     "level": 2,
+     "text": "Cases that defined the public argument"
+    },
+    {
+     "level": 2,
+     "text": "The Condon Report and the end of Blue Book"
+    },
+    {
+     "level": 2,
+     "text": "What the archive can—and cannot—settle"
+    },
+    {
+     "level": 2,
+     "text": "What this guide covers—and leaves out"
+    },
+    {
+     "level": 2,
+     "text": "How to use this guide"
+    },
+    {
+     "level": 2,
+     "text": "Endnotes"
+    }
+   ],
+   "citation_count": 0,
+   "unique_sources": 0,
+   "modality_counts": {
+    "statement": 85,
+    "reported_fact": 9,
+    "inference": 5,
+    "speculation": 1,
+    "disputed": 2
+   }
+  },
+  {
+   "url": "/condon-report-and-closure/",
+   "title": "The Condon Report and the Closing of Project Blue Book",
+   "description": "Explain the University of Colorado UFO Project (1966–1968), led by physicist Edward U.",
+   "word_count": 2025,
+   "section_count": 7,
+   "sections": [
+    {
+     "level": 2,
+     "text": "Introduction"
+    },
+    {
+     "level": 2,
+     "text": "Michigan, Congress and the decision to buy an outside review"
+    },
+    {
+     "level": 2,
+     "text": "How the Colorado project worked—and what it did not examine"
+    },
+    {
+     "level": 2,
+     "text": "What the Condon Report concluded"
+    },
+    {
+     "level": 2,
+     "text": "The fight over method and selection"
+    },
+    {
+     "level": 2,
+     "text": "December 1969: what closure settled and what it left open"
+    },
+    {
+     "level": 2,
+     "text": "Endnotes"
+    }
+   ],
+   "citation_count": 0,
+   "unique_sources": 0,
+   "modality_counts": {
+    "statement": 69,
+    "inference": 14,
+    "reported_fact": 8,
+    "speculation": 1,
+    "disputed": 1
+   }
+  },
+  {
+   "url": "/how-to-read-the-afu-archive/",
+   "title": "How to Read the AFU Specialist Archive",
+   "description": "Read the Archives for the Unexplained (AFU) specialist collection as contemporary periodical evidence, not as a substitute for the official Blue Book record.",
+   "word_count": 2319,
+   "section_count": 8,
+   "sections": [
+    {
+     "level": 2,
+     "text": "Introduction"
+    },
+    {
+     "level": 2,
+     "text": "What the AFU archive is"
+    },
+    {
+     "level": 2,
+     "text": "The series that document Blue Book"
+    },
+    {
+     "level": 2,
+     "text": "Reading OCR and scanned periodicals"
+    },
+    {
+     "level": 2,
+     "text": "Rights, attribution and citation practice"
+    },
+    {
+     "level": 2,
+     "text": "Verifying a quote against the scan"
+    },
+    {
+     "level": 2,
+     "text": "What the archive can and cannot prove"
+    },
+    {
+     "level": 2,
+     "text": "Endnotes"
+    }
+   ],
+   "citation_count": 0,
+   "unique_sources": 0,
+   "modality_counts": {
+    "statement": 99,
+    "inference": 9,
+    "reported_fact": 10,
+    "speculation": 3,
+    "disputed": 1
+   }
+  },
+  {
+   "url": "/key-cases-mantell-washington-1952/",
+   "title": "Key Cases: Mantell, Washington 1952, Levelland, Socorro and Michigan",
+   "description": "Examine the cases that defined Project Blue Book and its predecessors: the 1948 Mantell incident (Captain Thomas F. Mantell Jr.), the 1952 Washington, D.C.",
+   "word_count": 2513,
+   "section_count": 9,
+   "sections": [
+    {
+     "level": 2,
+     "text": "Introduction"
+    },
+    {
+     "level": 2,
+     "text": "[How to read]({{ 'how-to-read-the-afu-archive/' | relative_url }}) a Blue Book case"
+    },
+    {
+     "level": 2,
+     "text": "Mantell, 1948: a fatal chase"
+    },
+    {
+     "level": 2,
+     "text": "Washington, D.C., 1952: radar and visual reports"
+    },
+    {
+     "level": 2,
+     "text": "Levelland, 1957: vehicles and a wave"
+    },
+    {
+     "level": 2,
+     "text": "Socorro, 1964: a landed object?"
+    },
+    {
+     "level": 2,
+     "text": "Michigan, 1966: swamp gas and its aftermath"
+    },
+    {
+     "level": 2,
+     "text": "What the five cases add up to"
+    },
+    {
+     "level": 2,
+     "text": "Endnotes"
+    }
+   ],
+   "citation_count": 0,
+   "unique_sources": 0,
+   "modality_counts": {
+    "statement": 84,
+    "inference": 11,
+    "reported_fact": 12,
+    "speculation": 1
+   }
+  },
+  {
+   "url": "/nicap-and-the-civilian-critique/",
+   "title": "NICAP and the Civilian Critique of Project Blue Book",
+   "description": "Explain how civilian research groups, especially the National Investigations Committee on Aerial Phenomena (NICAP) and its director Donald Keyhoe, criticised...",
+   "word_count": 2318,
+   "section_count": 8,
+   "sections": [
+    {
+     "level": 2,
+     "text": "Introduction"
+    },
+    {
+     "level": 2,
+     "text": "The rise of civilian UFO research"
+    },
+    {
+     "level": 2,
+     "text": "NICAP's case against Blue Book"
+    },
+    {
+     "level": 2,
+     "text": "Pilot, radar and photographic evidence"
+    },
+    {
+     "level": 2,
+     "text": "The Air Force response"
+    },
+    {
+     "level": 2,
+     "text": "The 1966 hearings and the road to Condon"
+    },
+    {
+     "level": 2,
+     "text": "Documented criticism versus later myth"
+    },
+    {
+     "level": 2,
+     "text": "Endnotes"
+    }
+   ],
+   "citation_count": 0,
+   "unique_sources": 0,
+   "modality_counts": {
+    "statement": 97,
+    "reported_fact": 10,
+    "inference": 8,
+    "disputed": 4
+   }
+  },
+  {
+   "url": "/frequently-asked-questions-about-project/",
+   "title": "Frequently Asked Questions About Project Blue Book",
+   "description": "Answer the questions readers ask most about Project Blue Book: Was it a cover-up? What did the 701 unidentified cases mean? Did Blue Book investigate Roswell?",
+   "word_count": 1852,
+   "section_count": 9,
+   "sections": [
+    {
+     "level": 2,
+     "text": "Introduction"
+    },
+    {
+     "level": 2,
+     "text": "[Was Project Blue Book]({{ 'what-was-project-blue-book/' | relative_url }}) a cover-up?"
+    },
+    {
+     "level": 2,
+     "text": "What did the 701 unidentified cases mean?"
+    },
+    {
+     "level": 2,
+     "text": "Did Blue Book investigate Roswell?"
+    },
+    {
+     "level": 2,
+     "text": "How did [Sign, Grudge and Blue Book]({{ 'sign-grudge-and-blue-book/' | relative_url }}) differ?"
+    },
+    {
+     "level": 2,
+     "text": "Why did Blue Book close?"
+    },
+    {
+     "level": 2,
+     "text": "What can the [AFU archive]({{ 'how-to-read-the-afu-archive/' | relative_url }}) prove?"
+    },
+    {
+     "level": 2,
+     "text": "Where the record is thin"
+    },
+    {
+     "level": 2,
+     "text": "Endnotes"
+    }
+   ],
+   "citation_count": 0,
+   "unique_sources": 0,
+   "modality_counts": {
+    "statement": 65,
+    "inference": 8,
+    "reported_fact": 11,
+    "disputed": 2
+   }
+  },
+  {
+   "url": "/glossary-of-project-blue-book-terms/",
+   "title": "Glossary of Project Blue Book Terms",
+   "description": "Define at least 15 key terms and acronyms a reader needs for Project Blue Book: Project Sign, Project Grudge, Project Blue Book, ATIC, Wright-Patterson AFB,...",
+   "word_count": 1470,
+   "section_count": 6,
+   "sections": [
+    {
+     "level": 2,
+     "text": "Introduction"
+    },
+    {
+     "level": 2,
+     "text": "Projects and organisations"
+    },
+    {
+     "level": 2,
+     "text": "Case categories and evidence terms"
+    },
+    {
+     "level": 2,
+     "text": "People, panels and reports"
+    },
+    {
+     "level": 2,
+     "text": "Archive and rights terms"
+    },
+    {
+     "level": 2,
+     "text": "Endnotes"
+    }
+   ],
+   "citation_count": 0,
+   "unique_sources": 0,
+   "modality_counts": {
+    "statement": 66,
+    "reported_fact": 8,
+    "inference": 4,
+    "speculation": 1,
+    "disputed": 1
+   }
+  },
+  {
+   "url": "/sources-and-further-reading/",
+   "title": "Sources and Further Reading",
+   "description": "A source register for the site: the AFU archive series used (Saucer News, UFO Newsclipping Service, APRO Bulletin, CRIFO Orbit, CSI New York, Data Net),...",
+   "word_count": 1902,
+   "section_count": 8,
+   "sections": [
+    {
+     "level": 2,
+     "text": "Introduction"
+    },
+    {
+     "level": 2,
+     "text": "How to use this source register"
+    },
+    {
+     "level": 2,
+     "text": "[AFU archive]({{ 'how-to-read-the-afu-archive/' | relative_url }}) series cited"
+    },
+    {
+     "level": 2,
+     "text": "Official records and archives"
+    },
+    {
+     "level": 2,
+     "text": "Books, reports and memoirs"
+    },
+    {
+     "level": 2,
+     "text": "Rights, attribution and citation"
+    },
+    {
+     "level": 2,
+     "text": "Known gaps in the record"
+    },
+    {
+     "level": 2,
+     "text": "Endnotes"
+    }
+   ],
+   "citation_count": 0,
+   "unique_sources": 0,
+   "modality_counts": {
+    "statement": 79,
+    "disputed": 2,
+    "inference": 4,
+    "reported_fact": 10,
+    "speculation": 1
+   }
+  },
+  {
+   "url": "/timeline-of-project-blue-book-19471969/",
+   "title": "Timeline of Project Blue Book,",
+   "description": "A dated chronology of the key events in the U.S.",
+   "word_count": 1880,
+   "section_count": 8,
+   "sections": [
+    {
+     "level": 2,
+     "text": "Introduction"
+    },
+    {
+     "level": 2,
+     "text": "1947–1949: From the first wave to Project Grudge"
+    },
+    {
+     "level": 2,
+     "text": "1951–1953: Ruppelt, Blue Book and the Robertson Panel"
+    },
+    {
+     "level": 2,
+     "text": "1956–1960: [NICAP and the]({{ 'nicap-and-the-civilian-critique/' | relative_url }}) Levelland wave"
+    },
+    {
+     "level": 2,
+     "text": "1964–1966: Socorro, Michigan and the hearings"
+    },
+    {
+     "level": 2,
+     "text": "1968–1969: The Condon Report and closure"
+    },
+    {
+     "level": 2,
+     "text": "What the chronology does—and does not—establish"
+    },
+    {
+     "level": 2,
+     "text": "Endnotes"
+    }
+   ],
+   "citation_count": 0,
+   "unique_sources": 0,
+   "modality_counts": {
+    "statement": 87,
+    "inference": 4,
+    "disputed": 5,
+    "speculation": 1,
+    "reported_fact": 7
+   }
+  },
+  {
+   "url": "/sign-grudge-and-blue-book/",
+   "title": "Project Sign, Project Grudge and Project Blue Book Compared",
+   "description": "Compare the Air Force's three successive UFO projects — Project Sign (1948), Project Grudge (1949) and Project Blue Book (1952–1969) — on mandate,...",
+   "word_count": 2242,
+   "section_count": 7,
+   "sections": [
+    {
+     "level": 2,
+     "text": "Introduction"
+    },
+    {
+     "level": 2,
+     "text": "The verdict: one problem, three different instruments"
+    },
+    {
+     "level": 2,
+     "text": "Mandate and leadership compared"
+    },
+    {
+     "level": 2,
+     "text": "Evidentiary posture: from estimate to dismissal to case files"
+    },
+    {
+     "level": 2,
+     "text": "Case handling and public communication"
+    },
+    {
+     "level": 2,
+     "text": "Outcomes and what changed—and what did not"
+    },
+    {
+     "level": 2,
+     "text": "Endnotes"
+    }
+   ],
+   "citation_count": 0,
+   "unique_sources": 0,
+   "modality_counts": {
+    "statement": 88,
+    "inference": 6,
+    "disputed": 4,
+    "reported_fact": 8,
+    "speculation": 2
+   }
+  },
+  {
+   "url": "/ruppelt-hynek-and-the-officers/",
+   "title": "Edward J. Ruppelt, J. Allen Hynek and the Blue Book Officers",
+   "description": "Profile the people who ran and advised Project Blue Book: Edward J.",
+   "word_count": 2094,
+   "section_count": 7,
+   "sections": [
+    {
+     "level": 2,
+     "text": "Introduction"
+    },
+    {
+     "level": 2,
+     "text": "The officers behind the files"
+    },
+    {
+     "level": 2,
+     "text": "Edward J. Ruppelt: reformer and insider chronicler"
+    },
+    {
+     "level": 2,
+     "text": "J. Allen Hynek: from sceptical adviser to critic"
+    },
+    {
+     "level": 2,
+     "text": "The 1966 Michigan controversy"
+    },
+    {
+     "level": 2,
+     "text": "Successors and the view from inside"
+    },
+    {
+     "level": 2,
+     "text": "Endnotes"
+    }
+   ],
+   "citation_count": 0,
+   "unique_sources": 0,
+   "modality_counts": {
+    "inference": 9,
+    "statement": 83,
+    "reported_fact": 4,
+    "speculation": 5
+   }
+  },
+  {
+   "url": "/evidence-standards-for-ufo-reports/",
+   "title": "Evidence Standards for UFO Reports",
+   "description": "Set out the evidential standards that should be applied to UFO reports and assess where Project Blue Book met or fell short of them: witness reliability...",
+   "word_count": 2818,
+   "section_count": 10,
+   "sections": [
+    {
+     "level": 2,
+     "text": "Introduction"
+    },
+    {
+     "level": 2,
+     "text": "What a claim must clear before it becomes extraordinary"
+    },
+    {
+     "level": 2,
+     "text": "What witness testimony can and cannot establish"
+    },
+    {
+     "level": 2,
+     "text": "Radar, photographs and physical traces"
+    },
+    {
+     "level": 2,
+     "text": "Base rates, confounding causes and the problem of selection"
+    },
+    {
+     "level": 2,
+     "text": "Records, chain of custody and missing data"
+    },
+    {
+     "level": 2,
+     "text": "Where Project Blue Book met the standard and where it fell short"
+    },
+    {
+     "level": 2,
+     "text": "“Unidentified” is not a conclusion of extraordinary origin"
+    },
+    {
+     "level": 2,
+     "text": "A practical checklist for evaluating a UFO claim"
+    },
+    {
+     "level": 2,
+     "text": "Endnotes"
+    }
+   ],
+   "citation_count": 0,
+   "unique_sources": 0,
+   "modality_counts": {
+    "statement": 113,
+    "reported_fact": 16,
+    "inference": 10,
+    "disputed": 2,
+    "speculation": 2
+   }
+  },
+  {
+   "url": "/what-was-project-blue-book/",
+   "title": "What Was Project Blue Book?",
+   "description": "Explain what Project Blue Book was: the U.S. Air Force's official UFO investigation from 1952 to 1969, its origins in Project Sign (1948) and Project Grudge...",
+   "word_count": 2089,
+   "section_count": 8,
+   "sections": [
+    {
+     "level": 2,
+     "text": "Introduction"
+    },
+    {
+     "level": 2,
+     "text": "The short answer"
+    },
+    {
+     "level": 2,
+     "text": "From Project Sign and Project Grudge to Blue Book"
+    },
+    {
+     "level": 2,
+     "text": "How a sighting became a Blue Book case"
+    },
+    {
+     "level": 2,
+     "text": "What the case totals do and do not mean"
+    },
+    {
+     "level": 2,
+     "text": "What Blue Book was not"
+    },
+    {
+     "level": 2,
+     "text": "Why Blue Book still matters"
+    },
+    {
+     "level": 2,
+     "text": "Endnotes"
+    }
+   ],
+   "citation_count": 0,
+   "unique_sources": 0,
+   "modality_counts": {
+    "statement": 73,
+    "inference": 8,
+    "reported_fact": 16,
+    "speculation": 3,
+    "disputed": 1
+   }
+  }
+ ],
+ "sources": [],
+ "claims": [
+  {
+   "page": "/project-blue-book-the-us-air-forces-ufo/",
+   "text": "Its office was at Wright-Patterson Air Force Base in Ohio, within the Air Technical Intelligence Center and later the Foreign Technology Division .",
+   "modality": "statement",
+   "markers": [
+    2
+   ],
+   "refs": []
+  },
+  {
+   "page": "/project-blue-book-the-us-air-forces-ufo/",
+   "text": "It relied on reports, photographs, radar logs, weather data and witnesses rather than a large standing field staff .",
+   "modality": "statement",
+   "markers": [
+    1
+   ],
+   "refs": []
+  },
+  {
+   "page": "/project-blue-book-the-us-air-forces-ufo/",
+   "text": "Most reports were identified; a minority remained unknown .",
+   "modality": "statement",
+   "markers": [
+    4
+   ],
+   "refs": []
+  },
+  {
+   "page": "/project-blue-book-the-us-air-forces-ufo/",
+   "text": "Ruppelt later wrote that “unidentified flying object” was adopted as a neutral replacement for the loaded label “flying saucer” .",
+   "modality": "statement",
+   "markers": [
+    5
+   ],
+   "refs": []
+  },
+  {
+   "page": "/project-blue-book-the-us-air-forces-ufo/",
+   "text": "The Air Force and the Condon Report treated unresolved cases as reports that lacked sufficient identification, not as evidence of extraterrestrial technology .",
+   "modality": "statement",
+   "markers": [
+    1,
+    4
+   ],
+   "refs": []
+  },
+  {
+   "page": "/project-blue-book-the-us-air-forces-ufo/",
+   "text": "The 1953 Robertson Panel, convened by the CIA, treated UFO reports chiefly as a possible intelligence and public-order problem and recommended monitoring and public-information measures rather than a large scientific programme .",
+   "modality": "statement",
+   "markers": [
+    7,
+    8
+   ],
+   "refs": []
+  },
+  {
+   "page": "/project-blue-book-the-us-air-forces-ufo/",
+   "text": "Project Sign began in 1948 and Project Grudge followed in 1949 .",
+   "modality": "statement",
+   "markers": [
+    5,
+    6
+   ],
+   "refs": []
+  },
+  {
+   "page": "/project-blue-book-the-us-air-forces-ufo/",
+   "text": "Radar and visual reports over Washington, D.C. in July 1952 drew national press attention and helped prompt the creation of Blue Book later that year .",
+   "modality": "statement",
+   "markers": [
+    16
+   ],
+   "refs": []
+  },
+  {
+   "page": "/project-blue-book-the-us-air-forces-ufo/",
+   "text": "The CIA-backed panel advised that UFO reports could be explained largely by known phenomena and warned of psychological-warfare and public-confidence risks .",
+   "modality": "speculation",
+   "markers": [
+    7
+   ],
+   "refs": []
+  },
+  {
+   "page": "/project-blue-book-the-us-air-forces-ufo/",
+   "text": "14 in 1955; civilian periodicals such as Saucer News tracked it .",
+   "modality": "statement",
+   "markers": [
+    13
+   ],
+   "refs": []
+  },
+  {
+   "page": "/project-blue-book-the-us-air-forces-ufo/",
+   "text": "NICAP was founded in 1956, and the Levelland, Texas reports followed in 1957 .",
+   "modality": "reported_fact",
+   "markers": [
+    9,
+    16
+   ],
+   "refs": []
+  },
+  {
+   "page": "/project-blue-book-the-us-air-forces-ufo/",
+   "text": "The Socorro, New Mexico landing report in 1964 and the Michigan “swamp gas” controversy in 1966 brought Blue Book back into public conflict .",
+   "modality": "statement",
+   "markers": [
+    6,
+    16
+   ],
+   "refs": []
+  },
+  {
+   "page": "/project-blue-book-the-us-air-forces-ufo/",
+   "text": "The University of Colorado report appeared in 1968; Blue Book was terminated in December 1969 .",
+   "modality": "statement",
+   "markers": [
+    1,
+    3
+   ],
+   "refs": []
+  },
+  {
+   "page": "/project-blue-book-the-us-air-forces-ufo/",
+   "text": "The document itself is not available in the public record, so that claim remains second-hand .",
+   "modality": "statement",
+   "markers": [
+    5
+   ],
+   "refs": []
+  },
+  {
+   "page": "/project-blue-book-the-us-air-forces-ufo/",
+   "text": "Project Grudge, beginning in 1949, moved towards explaining reports away and reducing investigation .",
+   "modality": "statement",
+   "markers": [
+    5,
+    6
+   ],
+   "refs": []
+  },
+  {
+   "page": "/project-blue-book-the-us-air-forces-ufo/",
+   "text": "It depended on military priorities, limited staff and the expectation that most reports would be explainable .",
+   "modality": "statement",
+   "markers": [
+    1,
+    2
+   ],
+   "refs": []
+  },
+  {
+   "page": "/project-blue-book-the-us-air-forces-ufo/",
+   "text": "Its statistical legacy is the 12,618 reports and 701 unidentified cases; Sign and Grudge left no comparable public case total .",
+   "modality": "statement",
+   "markers": [
+    1
+   ],
+   "refs": []
+  },
+  {
+   "page": "/project-blue-book-the-us-air-forces-ufo/",
+   "text": "Ruppelt directed Blue Book from 1952 to 1953 and later wrote a memoir that shaped much public understanding of the project .",
+   "modality": "statement",
+   "markers": [
+    5
+   ],
+   "refs": []
+  },
+  {
+   "page": "/project-blue-book-the-us-air-forces-ufo/",
+   "text": "A 1955–56 issue of CRIFO Orbit described him as the former head of Blue Book at the Air Technical Intelligence Center and reported his categorical denial that UFOs were an American or other earthly development .",
+   "modality": "reported_fact",
+   "markers": [
+    12
+   ],
+   "refs": []
+  },
+  {
+   "page": "/project-blue-book-the-us-air-forces-ufo/",
+   "text": "He began as a conventional sceptic, became increasingly critical of Blue Book’s explanations and later founded the Center for UFO Studies .",
+   "modality": "reported_fact",
+   "markers": [
+    18
+   ],
+   "refs": []
+  },
+  {
+   "page": "/project-blue-book-the-us-air-forces-ufo/",
+   "text": "His suggestion of “swamp gas” in the 1966 Michigan case became a public-relations disaster and a shorthand for official evasiveness .",
+   "modality": "statement",
+   "markers": [
+    16
+   ],
+   "refs": []
+  },
+  {
+   "page": "/project-blue-book-the-us-air-forces-ufo/",
+   "text": "Other officers, including Major Robert Friend and Lieutenant Colonel Hector Quintanilla, later directed the project, but Hynek and Ruppelt remain the figures through whom most readers encounter it .",
+   "modality": "statement",
+   "markers": [
+    2,
+    6
+   ],
+   "refs": []
+  },
+  {
+   "page": "/project-blue-book-the-us-air-forces-ufo/",
+   "text": "Under Donald Keyhoe and researchers such as Richard Hall, it collected testimony, pressed for congressional hearings and published The UFO Evidence in 1964 .",
+   "modality": "reported_fact",
+   "markers": [
+    9,
+    10
+   ],
+   "refs": []
+  },
+  {
+   "page": "/project-blue-book-the-us-air-forces-ufo/",
+   "text": "Its central complaint was that Blue Book was too quick to explain sightings, failed to follow up strong radar and pilot reports, withheld information and treated witnesses as a public-relations nuisance rather than as sources of evidence .",
+   "modality": "statement",
+   "markers": [
+    10,
+    15
+   ],
+   "refs": []
+  },
+  {
+   "page": "/project-blue-book-the-us-air-forces-ufo/",
+   "text": "A 1970 Data-Net article, in a badly OCR’d AFU scan, repeated the charge that material sent to the Colorado project had been “selected” and that Blue Book was discontinued on the report’s recommendation .",
+   "modality": "statement",
+   "markers": [
+    11
+   ],
+   "refs": []
+  },
+  {
+   "page": "/project-blue-book-the-us-air-forces-ufo/",
+   "text": "The case predates Blue Book and belongs to the Sign era; its file preserves radio exchanges and crash investigation, while later explanations have often proposed a high-altitude balloon .",
+   "modality": "statement",
+   "markers": [
+    6,
+    16
+   ],
+   "refs": []
+  },
+  {
+   "page": "/project-blue-book-the-us-air-forces-ufo/",
+   "text": "Not every report was resolved, and the affair made Blue Book a public institution .",
+   "modality": "statement",
+   "markers": [
+    16
+   ],
+   "refs": []
+  },
+  {
+   "page": "/project-blue-book-the-us-air-forces-ufo/",
+   "text": "The case rests heavily on witness testimony and claimed physical effects; it is striking, but not a controlled observation .",
+   "modality": "statement",
+   "markers": [
+    16
+   ],
+   "refs": []
+  },
+  {
+   "page": "/project-blue-book-the-us-air-forces-ufo/",
+   "text": "Blue Book’s file is among the best-known unresolved cases, yet the evidence remains a single witness’s account plus scene evidence whose interpretation is disputed .",
+   "modality": "disputed",
+   "markers": [
+    3,
+    16
+   ],
+   "refs": []
+  },
+  {
+   "page": "/project-blue-book-the-us-air-forces-ufo/",
+   "text": "The controversy helped produce the Condon study .",
+   "modality": "statement",
+   "markers": [
+    6,
+    16
+   ],
+   "refs": []
+  },
+  {
+   "page": "/project-blue-book-the-us-air-forces-ufo/",
+   "text": "The record may show a credible witness, an unexplained observation and an inadequate official check, while still lacking the repeatability, instrument data or physical evidence needed for a strong scientific claim .",
+   "modality": "statement",
+   "markers": [
+    1,
+    4
+   ],
+   "refs": []
+  },
+  {
+   "page": "/project-blue-book-the-us-air-forces-ufo/",
+   "text": "Its general conclusion was that nothing in the study had added to scientific knowledge and that further extensive study probably could not be justified .",
+   "modality": "inference",
+   "markers": [
+    3,
+    4
+   ],
+   "refs": []
+  },
+  {
+   "page": "/project-blue-book-the-us-air-forces-ufo/",
+   "text": "McDonald, argued that the report was uneven, that strong cases had been poorly investigated and that the project had begun from a sceptical premise .",
+   "modality": "statement",
+   "markers": [
+    15
+   ],
+   "refs": []
+  },
+  {
+   "page": "/project-blue-book-the-us-air-forces-ufo/",
+   "text": "The Air Force announced Blue Book’s termination in December 1969 and transferred its files to the National Archives .",
+   "modality": "statement",
+   "markers": [
+    1,
+    2
+   ],
+   "refs": []
+  },
+  {
+   "page": "/project-blue-book-the-us-air-forces-ufo/",
+   "text": "Closure did not resolve the 701 unidentified cases; it ended the reporting programme .",
+   "modality": "statement",
+   "markers": [
+    1
+   ],
+   "refs": []
+  },
+  {
+   "page": "/project-blue-book-the-us-air-forces-ufo/",
+   "text": "Digitised collections such as the Project Blue Book Archive make many files easier to read, but they are finding aids and copies, not a substitute for checking provenance .",
+   "modality": "statement",
+   "markers": [
+    17
+   ],
+   "refs": []
+  },
+  {
+   "page": "/project-blue-book-the-us-air-forces-ufo/",
+   "text": "The AFU specialist archive adds something different: periodicals and newsletters that show how claims were reported, contested and recycled in real time .",
+   "modality": "disputed",
+   "markers": [
+    19
+   ],
+   "refs": []
+  },
+  {
+   "page": "/project-blue-book-the-us-air-forces-ufo/",
+   "text": "CRIFO Orbit in 1955–56 preserved Ruppelt’s denial of secret-technology claims .",
+   "modality": "statement",
+   "markers": [
+    12
+   ],
+   "refs": []
+  },
+  {
+   "page": "/project-blue-book-the-us-air-forces-ufo/",
+   "text": "14 and his forthcoming book on flying saucers and the Cold War .",
+   "modality": "statement",
+   "markers": [
+    13
+   ],
+   "refs": []
+  },
+  {
+   "page": "/project-blue-book-the-us-air-forces-ufo/",
+   "text": "LDLN later cited the Robertson Panel’s recommendation that the phenomenon be studied discreetly while an official body carried out demystification .",
+   "modality": "statement",
+   "markers": [
+    14
+   ],
+   "refs": []
+  },
+  {
+   "page": "/project-blue-book-the-us-air-forces-ufo/",
+   "text": "The Data-Net issue used above is a clear example of poor OCR .",
+   "modality": "statement",
+   "markers": [
+    11
+   ],
+   "refs": []
+  },
+  {
+   "page": "/condon-report-and-closure/",
+   "text": "The report did not prove that every UFO was mundane, nor did it resolve Blue Book’s 701 unidentified cases; it supplied a scientific rationale for ending a reporting programme that the Air Force had already found politically costly .",
+   "modality": "reported_fact",
+   "markers": [
+    1,
+    2,
+    3
+   ],
+   "refs": []
+  },
+  {
+   "page": "/condon-report-and-closure/",
+   "text": "It received reports, compared them with aircraft, balloons, astronomical objects, weather phenomena and other known causes, maintained case files and answered public enquiries .",
+   "modality": "statement",
+   "markers": [
+    1,
+    2
+   ],
+   "refs": []
+  },
+  {
+   "page": "/condon-report-and-closure/",
+   "text": "It depended on reports supplied by witnesses, local military units and other agencies, and its staff had neither the resources nor the mandate to conduct a nationwide observational programme .",
+   "modality": "statement",
+   "markers": [
+    1,
+    2
+   ],
+   "refs": []
+  },
+  {
+   "page": "/condon-report-and-closure/",
+   "text": "The phrase was widely ridiculed and became shorthand for official evasiveness .",
+   "modality": "statement",
+   "markers": [
+    12,
+    13
+   ],
+   "refs": []
+  },
+  {
+   "page": "/condon-report-and-closure/",
+   "text": "In April 1966 the House Armed Services Committee held hearings on unidentified flying objects, with Hynek and Air Force officials testifying .",
+   "modality": "statement",
+   "markers": [
+    12
+   ],
+   "refs": []
+  },
+  {
+   "page": "/condon-report-and-closure/",
+   "text": "The hearings did not establish an extraordinary explanation; they exposed a mismatch between what the public expected from Blue Book and what a small, cautious intelligence office could deliver .",
+   "modality": "statement",
+   "markers": [
+    5,
+    12
+   ],
+   "refs": []
+  },
+  {
+   "page": "/condon-report-and-closure/",
+   "text": "Its purpose was to assess whether UFO reports deserved serious scientific investigation rather than to run another case-filtering office .",
+   "modality": "statement",
+   "markers": [
+    2,
+    12
+   ],
+   "refs": []
+  },
+  {
+   "page": "/condon-report-and-closure/",
+   "text": "The CIA-convened Robertson Panel of January 1953 had recommended monitoring and public-information measures rather than a large research programme .",
+   "modality": "statement",
+   "markers": [
+    6,
+    7
+   ],
+   "refs": []
+  },
+  {
+   "page": "/condon-report-and-closure/",
+   "text": "A later French bulletin, Lumieres dans la Nuit, recalled a Robertson Panel recommendation to study the phenomenon discreetly while an official body carried out “demystification” and described the panel as having been created to control Blue Book’s work .",
+   "modality": "statement",
+   "markers": [
+    16
+   ],
+   "refs": []
+  },
+  {
+   "page": "/condon-report-and-closure/",
+   "text": "That is a periodical interpretation of the panel’s role, not the panel’s own text; the official record remains the stronger source for what was formally recommended .",
+   "modality": "statement",
+   "markers": [
+    6
+   ],
+   "refs": []
+  },
+  {
+   "page": "/condon-report-and-closure/",
+   "text": "It was a university study that examined selected cases, reviewed the existing literature and commissioned specialist papers on subjects such as photographic analysis, radar and atmospheric phenomena .",
+   "modality": "statement",
+   "markers": [
+    3,
+    4
+   ],
+   "refs": []
+  },
+  {
+   "page": "/condon-report-and-closure/",
+   "text": "Critics saw a study that was too small, too dependent on Air Force case files and too inclined to treat a lack of decisive evidence as a reason to stop looking .",
+   "modality": "statement",
+   "markers": [
+    10
+   ],
+   "refs": []
+  },
+  {
+   "page": "/condon-report-and-closure/",
+   "text": "Its conclusion was not that every sighting had been solved; it was that the evidence available did not justify a large continuing scientific programme .",
+   "modality": "statement",
+   "markers": [
+    3
+   ],
+   "refs": []
+  },
+  {
+   "page": "/condon-report-and-closure/",
+   "text": "Blue Book’s case files vary greatly in depth: some contain correspondence, photographs and assessments, while others are brief reports or press clippings .",
+   "modality": "statement",
+   "markers": [
+    1
+   ],
+   "refs": []
+  },
+  {
+   "page": "/condon-report-and-closure/",
+   "text": "Civilian researchers had long argued that the strongest reports—those involving trained pilots, radar returns or multiple witnesses—had not been investigated adequately in the first place .",
+   "modality": "statement",
+   "markers": [
+    8,
+    9
+   ],
+   "refs": []
+  },
+  {
+   "page": "/condon-report-and-closure/",
+   "text": "The UFO Evidence, published by the National Investigations Committee on Aerial Phenomena (NICAP) in 1964, was intended to show that the Air Force had left a substantial body of testimony unexplored .",
+   "modality": "reported_fact",
+   "markers": [
+    9
+   ],
+   "refs": []
+  },
+  {
+   "page": "/condon-report-and-closure/",
+   "text": "The Condon project therefore stood between two records: the official case files it had to use, and the civilian case literature that challenged their adequacy .",
+   "modality": "inference",
+   "markers": [
+    8,
+    10
+   ],
+   "refs": []
+  },
+  {
+   "page": "/condon-report-and-closure/",
+   "text": "> “Our general conclusion is that nothing has come from the study of UFOs in the past 21 years that has added to scientific knowledge.”",
+   "modality": "statement",
+   "markers": [
+    3
+   ],
+   "refs": []
+  },
+  {
+   "page": "/condon-report-and-closure/",
+   "text": "> “Careful consideration of the record as it is available to us leads us to conclude that further extensive study of UFOs probably cannot be justified in the expectation that science will be advanced thereby.”",
+   "modality": "inference",
+   "markers": [
+    3
+   ],
+   "refs": []
+  },
+  {
+   "page": "/condon-report-and-closure/",
+   "text": "It found no scientific evidence that UFOs represented extraterrestrial visitation, no evidence of a threat to national security and no basis for continuing a large Air Force investigation .",
+   "modality": "reported_fact",
+   "markers": [
+    1,
+    2,
+    3
+   ],
+   "refs": []
+  },
+  {
+   "page": "/condon-report-and-closure/",
+   "text": "The unresolved residue did not, in its view, justify a large new scientific programme .",
+   "modality": "statement",
+   "markers": [
+    3,
+    4
+   ],
+   "refs": []
+  },
+  {
+   "page": "/condon-report-and-closure/",
+   "text": "The Air Force’s own summary states that 701 of the 12,618 reports remained unidentified when the programme closed . “Unidentified” meant that no satisfactory explanation had been recorded after checking; it did not mean that extraordinary technology had been demonstrated .",
+   "modality": "reported_fact",
+   "markers": [
+    1,
+    3
+   ],
+   "refs": []
+  },
+  {
+   "page": "/condon-report-and-closure/",
+   "text": "The distinction was often lost in public argument, where the report was treated both as a definitive debunking and, by critics, as a whitewash .",
+   "modality": "statement",
+   "markers": [
+    10
+   ],
+   "refs": []
+  },
+  {
+   "page": "/condon-report-and-closure/",
+   "text": "McDonald argued in 1969 that two decades of official UFO investigation had been scientifically inadequate and that the Condon study had not corrected the underlying failure .",
+   "modality": "statement",
+   "markers": [
+    10
+   ],
+   "refs": []
+  },
+  {
+   "page": "/condon-report-and-closure/",
+   "text": "NICAP and other civilian researchers argued that the project had been too dependent on Air Force files and had handled important cases superficially .",
+   "modality": "statement",
+   "markers": [
+    8,
+    10
+   ],
+   "refs": []
+  },
+  {
+   "page": "/condon-report-and-closure/",
+   "text": "It also repeated the charge that material from Blue Book, which made up the bulk of the Condon committee’s raw material, had been carefully “selected” from Air Force files .",
+   "modality": "statement",
+   "markers": [
+    14
+   ],
+   "refs": []
+  },
+  {
+   "page": "/condon-report-and-closure/",
+   "text": "It claimed that assumptions that UFOs were misperceptions, Pentagon discomfort with the subject and a “don’t rock the boat” attitude had shaped the project’s staff .",
+   "modality": "statement",
+   "markers": [
+    15
+   ],
+   "refs": []
+  },
+  {
+   "page": "/condon-report-and-closure/",
+   "text": "The Air Force and the report’s defenders replied that the study had been conducted by qualified scientists and had found no evidence warranting a large programme .",
+   "modality": "reported_fact",
+   "markers": [
+    2,
+    3
+   ],
+   "refs": []
+  },
+  {
+   "page": "/condon-report-and-closure/",
+   "text": "It was weaker on the public-relations question, because the Michigan “swamp gas” episode and the limited case work had made the official process look dismissive before the report appeared .",
+   "modality": "statement",
+   "markers": [
+    12,
+    13
+   ],
+   "refs": []
+  },
+  {
+   "page": "/condon-report-and-closure/",
+   "text": "The Air Force terminated Project Blue Book in December 1969 and transferred its files to the National Archives .",
+   "modality": "statement",
+   "markers": [
+    1,
+    2
+   ],
+   "refs": []
+  },
+  {
+   "page": "/condon-report-and-closure/",
+   "text": "The closure ended the Air Force’s reporting programme; it did not resolve the 701 unidentified cases, which remained in the files .",
+   "modality": "statement",
+   "markers": [
+    1
+   ],
+   "refs": []
+  },
+  {
+   "page": "/condon-report-and-closure/",
+   "text": "The National Archives now holds the case files, while digitised collections such as the Project Blue Book Archive make many of them easier to consult .",
+   "modality": "statement",
+   "markers": [
+    11
+   ],
+   "refs": []
+  },
+  {
+   "page": "/condon-report-and-closure/",
+   "text": "The AFU specialist archive adds a different kind of record: periodicals and newsletters showing how the report and the closure were argued about at the time and afterwards .",
+   "modality": "inference",
+   "markers": [
+    18
+   ],
+   "refs": []
+  },
+  {
+   "page": "/condon-report-and-closure/",
+   "text": "The Condon Report became the standard citation for the view that UFO reports had not produced scientific knowledge, and it shaped how later official bodies approached the subject .",
+   "modality": "statement",
+   "markers": [
+    3,
+    5
+   ],
+   "refs": []
+  },
+  {
+   "page": "/condon-report-and-closure/",
+   "text": "Allen Hynek later founded the Center for UFO Studies, giving the critical tradition an institutional home outside the Air Force .",
+   "modality": "reported_fact",
+   "markers": [
+    13,
+    17
+   ],
+   "refs": []
+  },
+  {
+   "page": "/how-to-read-the-afu-archive/",
+   "text": "The AFU holds scanned magazines, newsletters and clipping services whose value lies in showing how claims about Project Blue Book were reported, challenged and recycled at the time .",
+   "modality": "inference",
+   "markers": [
+    1
+   ],
+   "refs": []
+  },
+  {
+   "page": "/how-to-read-the-afu-archive/",
+   "text": "For Blue Book’s mandate, case totals and official conclusions, use the National Archives, Air Force historical records and the Condon Report .",
+   "modality": "statement",
+   "markers": [
+    2,
+    3,
+    4
+   ],
+   "refs": []
+  },
+  {
+   "page": "/how-to-read-the-afu-archive/",
+   "text": "The Archives for the Unexplained is a specialist archive that preserves collections of UFO-related periodicals, newsletters, correspondence and research files, with many items digitised as PDF scans .",
+   "modality": "statement",
+   "markers": [
+    1
+   ],
+   "refs": []
+  },
+  {
+   "page": "/how-to-read-the-afu-archive/",
+   "text": "The National Archives holds the Air Force’s case files and related records, and its catalogue is the place to check provenance and file references .",
+   "modality": "statement",
+   "markers": [
+    2
+   ],
+   "refs": []
+  },
+  {
+   "page": "/how-to-read-the-afu-archive/",
+   "text": "The Project Blue Book Archive provides digitised copies and finding aids, but it is an access collection rather than the originating authority .",
+   "modality": "statement",
+   "markers": [
+    5
+   ],
+   "refs": []
+  },
+  {
+   "page": "/how-to-read-the-afu-archive/",
+   "text": "The Air Force Historical Support Division summarises the programme’s mandate and its two stated goals: assessing whether UFOs posed a threat to national security, and analysing UFO-related data scientifically .",
+   "modality": "reported_fact",
+   "markers": [
+    3
+   ],
+   "refs": []
+  },
+  {
+   "page": "/how-to-read-the-afu-archive/",
+   "text": "14, had announced a book titled Flying Saucers: Weapons of the Cold War .",
+   "modality": "statement",
+   "markers": [
+    6
+   ],
+   "refs": []
+  },
+  {
+   "page": "/how-to-read-the-afu-archive/",
+   "text": "18, carries the Leon Davidson item noted above .",
+   "modality": "statement",
+   "markers": [
+    6
+   ],
+   "refs": []
+  },
+  {
+   "page": "/how-to-read-the-afu-archive/",
+   "text": "Ruppelt as the former head of Blue Book at the Air Technical Intelligence Center, Wright-Patterson, and reports his categorical denial that UFOs were an American or other earthly development .",
+   "modality": "statement",
+   "markers": [
+    7
+   ],
+   "refs": []
+  },
+  {
+   "page": "/how-to-read-the-afu-archive/",
+   "text": "5 and 12, commented on the closure of Blue Book after the Colorado report and repeated charges about the selection of material supplied to the Condon committee .",
+   "modality": "inference",
+   "markers": [
+    8
+   ],
+   "refs": []
+  },
+  {
+   "page": "/how-to-read-the-afu-archive/",
+   "text": "3 and 5, discussed the Robertson Panel’s recommendation for discreet study alongside official “demystification” and referred to Blue Book’s case count .",
+   "modality": "statement",
+   "markers": [
+    9
+   ],
+   "refs": []
+  },
+  {
+   "page": "/how-to-read-the-afu-archive/",
+   "text": "11, contains a Blue Book archive reference and a dated Washington item, but no public URL is available in this guide, so cite it by series, issue and page only .",
+   "modality": "statement",
+   "markers": [
+    11
+   ],
+   "refs": []
+  },
+  {
+   "page": "/how-to-read-the-afu-archive/",
+   "text": "7, offered a retrospective critique of Blue Book’s assumptions, Pentagon pressure and staff caution .",
+   "modality": "statement",
+   "markers": [
+    10
+   ],
+   "refs": []
+  },
+  {
+   "page": "/how-to-read-the-afu-archive/",
+   "text": "297, shows how UFO stories continued to be clipped and circulated long after Blue Book closed .",
+   "modality": "statement",
+   "markers": [
+    12
+   ],
+   "refs": []
+  },
+  {
+   "page": "/how-to-read-the-afu-archive/",
+   "text": "The key discipline is the same: identify the title, issue, date and page before using an item as evidence .",
+   "modality": "statement",
+   "markers": [
+    1
+   ],
+   "refs": []
+  },
+  {
+   "page": "/how-to-read-the-afu-archive/",
+   "text": "Personal names and acronyms are frequently misread: in CRIFO Orbit, the letters and spacing around “UFOs” are damaged, and in Data-Net ordinary words appear as broken strings with stray punctuation .",
+   "modality": "statement",
+   "markers": [
+    7,
+    8
+   ],
+   "refs": []
+  },
+  {
+   "page": "/how-to-read-the-afu-archive/",
+   "text": "The Saucer News item about Leon Davidson is a news note .",
+   "modality": "inference",
+   "markers": [
+    6
+   ],
+   "refs": []
+  },
+  {
+   "page": "/how-to-read-the-afu-archive/",
+   "text": "The CRIFO Orbit item about Ruppelt is a reported statement by a former director .",
+   "modality": "inference",
+   "markers": [
+    7
+   ],
+   "refs": []
+  },
+  {
+   "page": "/how-to-read-the-afu-archive/",
+   "text": "The APRO Bulletin passage is later commentary .",
+   "modality": "statement",
+   "markers": [
+    10
+   ],
+   "refs": []
+  },
+  {
+   "page": "/how-to-read-the-afu-archive/",
+   "text": "Narrative rights govern whether its contents may be quoted, paraphrased or used to build an account .",
+   "modality": "speculation",
+   "markers": [
+    1
+   ],
+   "refs": []
+  },
+  {
+   "page": "/how-to-read-the-afu-archive/",
+   "text": "330 are examples of items that should be cited without a fabricated link .",
+   "modality": "statement",
+   "markers": [
+    10,
+    11
+   ],
+   "refs": []
+  },
+  {
+   "page": "/how-to-read-the-afu-archive/",
+   "text": "A citation to Saucer News should therefore include “Saucer News via Isaac Koi archive, hosted by Archives for the Unexplained”, not just the magazine title .",
+   "modality": "inference",
+   "markers": [
+    6
+   ],
+   "refs": []
+  },
+  {
+   "page": "/how-to-read-the-afu-archive/",
+   "text": "For official records, use the same discipline but a different authority: cite the National Archives record group or catalogue entry, the Air Force fact sheet or the Condon Report page, and identify whether you are using an original record, a summary or a later history .",
+   "modality": "statement",
+   "markers": [
+    2,
+    3,
+    4
+   ],
+   "refs": []
+  },
+  {
+   "page": "/how-to-read-the-afu-archive/",
+   "text": "OCR can merge columns, drop lines and turn a caption into body text .",
+   "modality": "statement",
+   "markers": [
+    8
+   ],
+   "refs": []
+  },
+  {
+   "page": "/how-to-read-the-afu-archive/",
+   "text": "Ruppelt, Hynek and Blue Book appear in many periodicals, and OCR frequently damages proper names .",
+   "modality": "statement",
+   "markers": [
+    7
+   ],
+   "refs": []
+  },
+  {
+   "page": "/how-to-read-the-afu-archive/",
+   "text": "Note whether narrative rights are allowed and carry the archive’s attribution string into the citation .",
+   "modality": "statement",
+   "markers": [
+    1
+   ],
+   "refs": []
+  },
+  {
+   "page": "/how-to-read-the-afu-archive/",
+   "text": "A claim repeated only in one advocacy newsletter remains a claim from that newsletter .",
+   "modality": "statement",
+   "markers": [
+    4,
+    6
+   ],
+   "refs": []
+  },
+  {
+   "page": "/how-to-read-the-afu-archive/",
+   "text": "If the issue has no public URL, cite it by series, issue and page and note the absence of a link .",
+   "modality": "statement",
+   "markers": [
+    10,
+    11
+   ],
+   "refs": []
+  },
+  {
+   "page": "/how-to-read-the-afu-archive/",
+   "text": "The CRIFO Orbit item on Ruppelt’s denial of secret-technology claims, the Saucer News note on Leon Davidson and the APRO Bulletin retrospective are all useful in that sense .",
+   "modality": "statement",
+   "markers": [
+    6,
+    7,
+    10
+   ],
+   "refs": []
+  },
+  {
+   "page": "/how-to-read-the-afu-archive/",
+   "text": "Specialists can also trace how a claim moved from one newsletter to another, or compare a European report with an American one .",
+   "modality": "statement",
+   "markers": [
+    9
+   ],
+   "refs": []
+  },
+  {
+   "page": "/how-to-read-the-afu-archive/",
+   "text": "Where the question is what Blue Book was officially required to do, what its case totals were or what the Condon Report concluded, the authoritative sources are the Air Force, the National Archives and the University of Colorado study .",
+   "modality": "reported_fact",
+   "markers": [
+    2,
+    3,
+    4
+   ],
+   "refs": []
+  },
+  {
+   "page": "/how-to-read-the-afu-archive/",
+   "text": "The Air Force record covers 12,618 reports for 1947–69, with 701 unidentified, and states that no investigated report demonstrated a threat or technology beyond contemporary scientific knowledge . “Unidentified” was a residual category for reports without a satisfactory recorded explanation, not a finding of extraordinary origin .",
+   "modality": "reported_fact",
+   "markers": [
+    2,
+    3,
+    4
+   ],
+   "refs": []
+  },
+  {
+   "page": "/how-to-read-the-afu-archive/",
+   "text": "If an issue has no public URL, that does not make it nonexistent or quotable from memory .",
+   "modality": "statement",
+   "markers": [
+    10
+   ],
+   "refs": []
+  },
+  {
+   "page": "/how-to-read-the-afu-archive/",
+   "text": "The official files show what the programme was and did; the periodicals show what contemporaries thought it was doing .",
+   "modality": "statement",
+   "markers": [
+    1,
+    2
+   ],
+   "refs": []
+  },
+  {
+   "page": "/key-cases-mantell-washington-1952/",
+   "text": "The Air Force project received reports, compared them with aircraft, balloons, astronomical objects, weather phenomena and other known causes, and recorded whether a satisfactory explanation was found .",
+   "modality": "reported_fact",
+   "markers": [
+    1,
+    2
+   ],
+   "refs": []
+  },
+  {
+   "page": "/key-cases-mantell-washington-1952/",
+   "text": "Most reports were identified; a minority remained “unidentified”, meaning no satisfactory conventional explanation had been established from the available evidence .",
+   "modality": "statement",
+   "markers": [
+    1,
+    3
+   ],
+   "refs": []
+  },
+  {
+   "page": "/key-cases-mantell-washington-1952/",
+   "text": "The Air Force’s own summary position was that no UFO report investigated by it had provided evidence of a threat to national security or of technology beyond present-day scientific knowledge .",
+   "modality": "statement",
+   "markers": [
+    1,
+    2
+   ],
+   "refs": []
+  },
+  {
+   "page": "/key-cases-mantell-washington-1952/",
+   "text": "The Condon Report later concluded that further extensive study was probably not justified .",
+   "modality": "inference",
+   "markers": [
+    3
+   ],
+   "refs": []
+  },
+  {
+   "page": "/key-cases-mantell-washington-1952/",
+   "text": "Those are institutional conclusions, and they can be criticised as too narrow, but they cannot be ignored in favour of treating “unidentified” as proof of anything .",
+   "modality": "statement",
+   "markers": [
+    4
+   ],
+   "refs": []
+  },
+  {
+   "page": "/key-cases-mantell-washington-1952/",
+   "text": "Ruppelt’s 1956 memoir shaped public understanding of the early cases and remains indispensable, but it is a participant account written after he left the project .",
+   "modality": "statement",
+   "markers": [
+    5
+   ],
+   "refs": []
+  },
+  {
+   "page": "/key-cases-mantell-washington-1952/",
+   "text": "Civilian compilations such as NICAP’s The UFO Evidence preserved important testimony but were compiled to persuade .",
+   "modality": "statement",
+   "markers": [
+    9
+   ],
+   "refs": []
+  },
+  {
+   "page": "/key-cases-mantell-washington-1952/",
+   "text": "14 and civilian publishing around it , while CRIFO Orbit in 1955–56 carried Edward J.",
+   "modality": "statement",
+   "markers": [
+    14
+   ],
+   "refs": []
+  },
+  {
+   "page": "/key-cases-mantell-washington-1952/",
+   "text": "Ruppelt’s categorical denial that UFOs were a US or “worldly” development .",
+   "modality": "statement",
+   "markers": [
+    17
+   ],
+   "refs": []
+  },
+  {
+   "page": "/key-cases-mantell-washington-1952/",
+   "text": "Mantell Jr. of the Kentucky Air National Guard was flying a P-51 Mustang as part of a flight of National Guard aircraft when he reported an object overhead and gave chase .",
+   "modality": "reported_fact",
+   "markers": [
+    5,
+    12
+   ],
+   "refs": []
+  },
+  {
+   "page": "/key-cases-mantell-washington-1952/",
+   "text": "He climbed above 25,000 feet, an altitude requiring oxygen, and died when his aircraft crashed near Franklin, Kentucky .",
+   "modality": "statement",
+   "markers": [
+    5
+   ],
+   "refs": []
+  },
+  {
+   "page": "/key-cases-mantell-washington-1952/",
+   "text": "The case predates Project Sign and Blue Book, but it became the first great UFO controversy and a permanent reference point for the Air Force’s handling of fatal incidents .",
+   "modality": "statement",
+   "markers": [
+    6
+   ],
+   "refs": []
+  },
+  {
+   "page": "/key-cases-mantell-washington-1952/",
+   "text": "The most widely accepted explanation is that the object was a high-altitude balloon: specifically, a Navy Skyhook balloon drifting in the upper atmosphere .",
+   "modality": "statement",
+   "markers": [
+    5,
+    12
+   ],
+   "refs": []
+  },
+  {
+   "page": "/key-cases-mantell-washington-1952/",
+   "text": "Ruppelt later wrote that balloon records were checked after the event and matched to the sighting .",
+   "modality": "statement",
+   "markers": [
+    5
+   ],
+   "refs": []
+  },
+  {
+   "page": "/key-cases-mantell-washington-1952/",
+   "text": "The crash itself is usually attributed to oxygen shortage causing loss of consciousness at altitude, with the pilot unable to recover .",
+   "modality": "statement",
+   "markers": [
+    5
+   ],
+   "refs": []
+  },
+  {
+   "page": "/key-cases-mantell-washington-1952/",
+   "text": "Critics have long noted that balloon launch details were reconstructed after the fact and that witness descriptions did not all match a balloon .",
+   "modality": "statement",
+   "markers": [
+    12
+   ],
+   "refs": []
+  },
+  {
+   "page": "/key-cases-mantell-washington-1952/",
+   "text": "Ruppelt’s own account is a memoir rather than a contemporaneous file, and it should be read alongside the surviving archive rather than as a final verdict .",
+   "modality": "statement",
+   "markers": [
+    5
+   ],
+   "refs": []
+  },
+  {
+   "page": "/key-cases-mantell-washington-1952/",
+   "text": "In July 1952 radar operators in the Washington area recorded returns that they could not readily identify, and pilots and controllers reported visual objects in the same period .",
+   "modality": "reported_fact",
+   "markers": [
+    5,
+    12
+   ],
+   "refs": []
+  },
+  {
+   "page": "/key-cases-mantell-washington-1952/",
+   "text": "On the second occasion F-94 interceptor jets were scrambled from New Castle Air Force Base in Delaware, and one pilot reported an object; press coverage was intense and the affair became a national story .",
+   "modality": "reported_fact",
+   "markers": [
+    5,
+    12
+   ],
+   "refs": []
+  },
+  {
+   "page": "/key-cases-mantell-washington-1952/",
+   "text": "The episode helped push the Air Force toward establishing a more formal public-facing project, and Blue Book was set up at Wright-Patterson Air Force Base later in 1952 .",
+   "modality": "statement",
+   "markers": [
+    2,
+    6
+   ],
+   "refs": []
+  },
+  {
+   "page": "/key-cases-mantell-washington-1952/",
+   "text": "The official explanation centred on temperature inversions: layers of warm air over cooler air can bend radar beams and produce returns that look like aircraft, and such conditions were present on the nights in question .",
+   "modality": "statement",
+   "markers": [
+    5
+   ],
+   "refs": []
+  },
+  {
+   "page": "/key-cases-mantell-washington-1952/",
+   "text": "Ruppelt, who was then running the project, later wrote that the inversion explanation accounted for the radar data but that some reports were not so easily dismissed .",
+   "modality": "reported_fact",
+   "markers": [
+    5
+   ],
+   "refs": []
+  },
+  {
+   "page": "/key-cases-mantell-washington-1952/",
+   "text": "Radar returns were recorded, but the original raw data and calibration details were not preserved in a form that allows modern reanalysis; the human operators’ interpretations cannot now be checked .",
+   "modality": "reported_fact",
+   "markers": [
+    10
+   ],
+   "refs": []
+  },
+  {
+   "page": "/key-cases-mantell-washington-1952/",
+   "text": "The CIA’s Robertson Panel, convened in January 1953 partly in response to this climate, recommended monitoring and public-information measures rather than a large research programme .",
+   "modality": "statement",
+   "markers": [
+    7,
+    8
+   ],
+   "refs": []
+  },
+  {
+   "page": "/key-cases-mantell-washington-1952/",
+   "text": "A later French bulletin, Lumieres dans la Nuit, described the panel as having been created to control Blue Book’s work and cited a recommendation to study the phenomenon discreetly while an official body carried out demystification .",
+   "modality": "statement",
+   "markers": [
+    16
+   ],
+   "refs": []
+  },
+  {
+   "page": "/key-cases-mantell-washington-1952/",
+   "text": "Fowler and other witnesses described a bright object that approached and receded, and in several accounts vehicle engines stalled and headlights failed as the object passed .",
+   "modality": "statement",
+   "markers": [
+    9,
+    12
+   ],
+   "refs": []
+  },
+  {
+   "page": "/key-cases-mantell-washington-1952/",
+   "text": "Because some witnesses were police officers and because the effects were described as physical rather than merely visual, the case became a standard exhibit in civilian literature; NICAP’s 1964 compilation included the vehicle-interference category as one of its strongest .",
+   "modality": "statement",
+   "markers": [
+    9
+   ],
+   "refs": []
+  },
+  {
+   "page": "/key-cases-mantell-washington-1952/",
+   "text": "The explanations most often proposed were atmospheric electrical phenomena such as ball lightning, together with more mundane possibilities: overheating engines, misperceptions of ordinary lights and coincidental mechanical trouble .",
+   "modality": "statement",
+   "markers": [
+    6,
+    12
+   ],
+   "refs": []
+  },
+  {
+   "page": "/key-cases-mantell-washington-1952/",
+   "text": "The case was investigated while Blue Book was operating under a low public profile, and the surviving record is a set of interviews and reports rather than recorded measurements .",
+   "modality": "reported_fact",
+   "markers": [
+    1
+   ],
+   "refs": []
+  },
+  {
+   "page": "/key-cases-mantell-washington-1952/",
+   "text": "That does not make the witnesses dishonest; it means their testimony cannot bear the weight later writers sometimes place on it .",
+   "modality": "statement",
+   "markers": [
+    9,
+    11
+   ],
+   "refs": []
+  },
+  {
+   "page": "/key-cases-mantell-washington-1952/",
+   "text": "On 24 April 1964 police officer Lonnie Zamora, on duty in Socorro, New Mexico, broke off a vehicle pursuit to investigate a bright flash and a flame in the desert .",
+   "modality": "statement",
+   "markers": [
+    9,
+    12
+   ],
+   "refs": []
+  },
+  {
+   "page": "/key-cases-mantell-washington-1952/",
+   "text": "He described landing gear or legs under the object, and later investigators found burned brush and shallow marks in the ground consistent with a landing .",
+   "modality": "inference",
+   "markers": [
+    9,
+    12
+   ],
+   "refs": []
+  },
+  {
+   "page": "/key-cases-mantell-washington-1952/",
+   "text": "The file did not reach a satisfactory conventional explanation and the case is commonly listed among Blue Book’s unidentified reports .",
+   "modality": "statement",
+   "markers": [
+    6,
+    12
+   ],
+   "refs": []
+  },
+  {
+   "page": "/key-cases-mantell-washington-1952/",
+   "text": "The traces were seen by other officers and investigators, but they were not instrumentally measured, and the ground was not sealed in modern forensic fashion .",
+   "modality": "reported_fact",
+   "markers": [
+    9
+   ],
+   "refs": []
+  },
+  {
+   "page": "/key-cases-mantell-washington-1952/",
+   "text": "One frequently repeated suggestion—that the object was a test vehicle associated with the nearby White Sands Missile Range—was never supported by documentation, and the Air Force’s own file did not adopt it .",
+   "modality": "statement",
+   "markers": [
+    12
+   ],
+   "refs": []
+  },
+  {
+   "page": "/key-cases-mantell-washington-1952/",
+   "text": "The marks could have been made by any number of objects, and the witness’s description, while vivid, cannot now be independently tested .",
+   "modality": "statement",
+   "markers": [
+    9,
+    11
+   ],
+   "refs": []
+  },
+  {
+   "page": "/key-cases-mantell-washington-1952/",
+   "text": "In March 1966 reports of strange lights came from southern Michigan, including sightings by sheriff’s deputies and other witnesses .",
+   "modality": "statement",
+   "markers": [
+    6,
+    12
+   ],
+   "refs": []
+  },
+  {
+   "page": "/key-cases-mantell-washington-1952/",
+   "text": "Hynek interviewed witnesses and suggested that “swamp gas”—marsh gas, methane produced by decaying vegetation and occasionally glowing—might explain some of the reports .",
+   "modality": "statement",
+   "markers": [
+    6,
+    13
+   ],
+   "refs": []
+  },
+  {
+   "page": "/key-cases-mantell-washington-1952/",
+   "text": "The phrase was seized on by the press and ridiculed, and it became shorthand for official evasiveness .",
+   "modality": "statement",
+   "markers": [
+    12
+   ],
+   "refs": []
+  },
+  {
+   "page": "/key-cases-mantell-washington-1952/",
+   "text": "The public reaction was severe and politically damaging .",
+   "modality": "statement",
+   "markers": [
+    6
+   ],
+   "refs": []
+  },
+  {
+   "page": "/key-cases-mantell-washington-1952/",
+   "text": "Representative Gerald Ford of Michigan publicly called for an inquiry, and in April 1966 the House Armed Services Committee held hearings on unidentified flying objects at which Hynek and Air Force officials testified .",
+   "modality": "statement",
+   "markers": [
+    12
+   ],
+   "refs": []
+  },
+  {
+   "page": "/key-cases-mantell-washington-1952/",
+   "text": "Condon, which reported in 1968 and concluded that nothing in the study had added to scientific knowledge and that further extensive study probably could not be justified .",
+   "modality": "inference",
+   "markers": [
+    3
+   ],
+   "refs": []
+  },
+  {
+   "page": "/key-cases-mantell-washington-1952/",
+   "text": "The evidentiary issue in Michigan is less about the lights than about explanation. “Swamp gas” was a hypothesis offered for some reports, not a proven cause for all of them; later critics argued that the Air Force had offered a convenient explanation without thorough investigation .",
+   "modality": "speculation",
+   "markers": [
+    11,
+    12
+   ],
+   "refs": []
+  },
+  {
+   "page": "/key-cases-mantell-washington-1952/",
+   "text": "A 1972 APRO Bulletin retrospective charged that assumptions that UFOs were misperceptions, Pentagon discomfort and a “don’t rock the boat” attitude pervaded Blue Book’s staff .",
+   "modality": "statement",
+   "markers": [
+    15
+   ],
+   "refs": []
+  },
+  {
+   "page": "/key-cases-mantell-washington-1952/",
+   "text": "That is a later advocacy claim rather than an internal finding, but it captures the reputational damage of cases like Michigan .",
+   "modality": "statement",
+   "markers": [
+    15
+   ],
+   "refs": []
+  },
+  {
+   "page": "/key-cases-mantell-washington-1952/",
+   "text": "But none of the five produced the kind of reproducible measurement or recovered material that would justify an extraordinary claim. “Unidentified” remains what the Air Force said it was: a residual class of reports not resolved after checking .",
+   "modality": "statement",
+   "markers": [
+    1,
+    3
+   ],
+   "refs": []
+  },
+  {
+   "page": "/nicap-and-the-civilian-critique/",
+   "text": "It was that the US Air Force ran a narrow, secretive and often dismissive investigation: credible pilot, radar and police reports were closed too quickly, evidence was not collected or released, and Congress should compel a more serious inquiry .",
+   "modality": "reported_fact",
+   "markers": [
+    7,
+    8
+   ],
+   "refs": []
+  },
+  {
+   "page": "/nicap-and-the-civilian-critique/",
+   "text": "The documented dispute is about investigative standards, access and public communication, not a demonstrated extraterrestrial secret .",
+   "modality": "inference",
+   "markers": [
+    1,
+    3
+   ],
+   "refs": []
+  },
+  {
+   "page": "/nicap-and-the-civilian-critique/",
+   "text": "The Air Force project was a small office at Wright-Patterson Air Force Base in Ohio, first within the Air Technical Intelligence Center and later the Foreign Technology Division .",
+   "modality": "statement",
+   "markers": [
+    2
+   ],
+   "refs": []
+  },
+  {
+   "page": "/nicap-and-the-civilian-critique/",
+   "text": "It received reports, compared them with aircraft, balloons, astronomical objects, weather phenomena and other known causes, maintained files and answered official and public enquiries .",
+   "modality": "statement",
+   "markers": [
+    1,
+    2
+   ],
+   "refs": []
+  },
+  {
+   "page": "/nicap-and-the-civilian-critique/",
+   "text": "NICAP collected testimony, published the UFO Investigator and, in 1964, issued The UFO Evidence, a large case compilation organised around categories such as radar-visual reports, pilot observations, photographs and claimed physical effects .",
+   "modality": "reported_fact",
+   "markers": [
+    7,
+    8
+   ],
+   "refs": []
+  },
+  {
+   "page": "/nicap-and-the-civilian-critique/",
+   "text": "Its leaders were not neutral academics: Keyhoe was a campaigning writer, and NICAP’s publications were designed to persuade as well as record .",
+   "modality": "statement",
+   "markers": [
+    7
+   ],
+   "refs": []
+  },
+  {
+   "page": "/nicap-and-the-civilian-critique/",
+   "text": "14, had announced a book titled Flying Saucers: Weapons of the Cold War .",
+   "modality": "statement",
+   "markers": [
+    17
+   ],
+   "refs": []
+  },
+  {
+   "page": "/nicap-and-the-civilian-critique/",
+   "text": "Allen Hynek suggested “swamp gas” for reports in Michigan and the phrase became a national symbol of official evasiveness .",
+   "modality": "statement",
+   "markers": [
+    6,
+    18
+   ],
+   "refs": []
+  },
+  {
+   "page": "/nicap-and-the-civilian-critique/",
+   "text": "NICAP maintained that cases involving trained observers, multiple witnesses, radar returns or photographs were too often left unresolved without sustained follow-up .",
+   "modality": "statement",
+   "markers": [
+    8
+   ],
+   "refs": []
+  },
+  {
+   "page": "/nicap-and-the-civilian-critique/",
+   "text": "Civilian researchers complained that classified files, restricted reports and limited access prevented independent checking .",
+   "modality": "statement",
+   "markers": [
+    7
+   ],
+   "refs": []
+  },
+  {
+   "page": "/nicap-and-the-civilian-critique/",
+   "text": "They show a security-minded bureaucracy that released summaries and case files unevenly .",
+   "modality": "reported_fact",
+   "markers": [
+    1,
+    3
+   ],
+   "refs": []
+  },
+  {
+   "page": "/nicap-and-the-civilian-critique/",
+   "text": "Blue Book had scientific advice, notably from Hynek, but no independent laboratory, no large field staff and no control over how local units responded .",
+   "modality": "statement",
+   "markers": [
+    2,
+    10
+   ],
+   "refs": []
+  },
+  {
+   "page": "/nicap-and-the-civilian-critique/",
+   "text": "McDonald later pressed the same point, arguing that more than two decades of UFO investigation had been scientifically inadequate .",
+   "modality": "statement",
+   "markers": [
+    9
+   ],
+   "refs": []
+  },
+  {
+   "page": "/nicap-and-the-civilian-critique/",
+   "text": "Civilian groups argued that Blue Book’s public posture discouraged witnesses and made reporting seem foolish .",
+   "modality": "statement",
+   "markers": [
+    7
+   ],
+   "refs": []
+  },
+  {
+   "page": "/nicap-and-the-civilian-critique/",
+   "text": "The 1966 Michigan controversy gave that complaint a vivid symbol: a scientific adviser’s brief explanation was widely ridiculed as a brush-off, whatever its technical merits .",
+   "modality": "statement",
+   "markers": [
+    6,
+    18
+   ],
+   "refs": []
+  },
+  {
+   "page": "/nicap-and-the-civilian-critique/",
+   "text": "They highlighted cases that seemed strongest and sometimes treated “unidentified” as a stronger evidential category than the official files justified .",
+   "modality": "statement",
+   "markers": [
+    3,
+    8
+   ],
+   "refs": []
+  },
+  {
+   "page": "/nicap-and-the-civilian-critique/",
+   "text": "NICAP’s case literature treated such reports as the strongest challenge to Blue Book’s explanations .",
+   "modality": "statement",
+   "markers": [
+    8
+   ],
+   "refs": []
+  },
+  {
+   "page": "/nicap-and-the-civilian-critique/",
+   "text": "Radar returns and visual reports over the capital produced national headlines and official concern .",
+   "modality": "statement",
+   "markers": [
+    4,
+    6
+   ],
+   "refs": []
+  },
+  {
+   "page": "/nicap-and-the-civilian-critique/",
+   "text": "Official explanations emphasised known causes such as temperature inversions and misidentifications, but the dispute over how much remained unexplained never fully disappeared .",
+   "modality": "statement",
+   "markers": [
+    4,
+    6
+   ],
+   "refs": []
+  },
+  {
+   "page": "/nicap-and-the-civilian-critique/",
+   "text": "Police officers described a glowing object and claimed electrical interference with vehicles .",
+   "modality": "statement",
+   "markers": [
+    8
+   ],
+   "refs": []
+  },
+  {
+   "page": "/nicap-and-the-civilian-critique/",
+   "text": "Blue Book investigated and the case remained unresolved .",
+   "modality": "statement",
+   "markers": [
+    9,
+    11
+   ],
+   "refs": []
+  },
+  {
+   "page": "/nicap-and-the-civilian-critique/",
+   "text": "Yet it still centres on one witness’s account plus scene evidence whose interpretation is disputed. “Unresolved” means no satisfactory explanation was established; it does not mean an exotic vehicle was demonstrated .",
+   "modality": "disputed",
+   "markers": [
+    1,
+    3
+   ],
+   "refs": []
+  },
+  {
+   "page": "/nicap-and-the-civilian-critique/",
+   "text": "NICAP argued that images deserved technical analysis and that Blue Book too often dismissed them .",
+   "modality": "statement",
+   "markers": [
+    8
+   ],
+   "refs": []
+  },
+  {
+   "page": "/nicap-and-the-civilian-critique/",
+   "text": "The official case files contain photographs, but the Project Blue Book Archive and the National Archives show how uneven the supporting documentation can be .",
+   "modality": "statement",
+   "markers": [
+    11
+   ],
+   "refs": []
+  },
+  {
+   "page": "/nicap-and-the-civilian-critique/",
+   "text": "The Air Force stated that its investigation found no evidence that UFOs were a threat to national security or represented technology beyond present-day scientific knowledge .",
+   "modality": "reported_fact",
+   "markers": [
+    1,
+    2
+   ],
+   "refs": []
+  },
+  {
+   "page": "/nicap-and-the-civilian-critique/",
+   "text": "The project’s record covers 12,618 reports for 1947–69, with 701 classified as unidentified; most reports were assigned conventional explanations .",
+   "modality": "statement",
+   "markers": [
+    1
+   ],
+   "refs": []
+  },
+  {
+   "page": "/nicap-and-the-civilian-critique/",
+   "text": "Blue Book officers replied to civilian criticism by stressing that the office received a very large volume of reports, that most were identifiable, and that a small intelligence project could not investigate every sighting as a full scientific experiment .",
+   "modality": "statement",
+   "markers": [
+    1,
+    2
+   ],
+   "refs": []
+  },
+  {
+   "page": "/nicap-and-the-civilian-critique/",
+   "text": "The Michigan “swamp gas” episode made the project look dismissive even where a conventional explanation was plausible .",
+   "modality": "statement",
+   "markers": [
+    6,
+    18
+   ],
+   "refs": []
+  },
+  {
+   "page": "/nicap-and-the-civilian-critique/",
+   "text": "Ruppelt as the former head of Blue Book at the Air Technical Intelligence Center and reported his categorical denial that UFOs were a US or “worldly” development .",
+   "modality": "reported_fact",
+   "markers": [
+    16
+   ],
+   "refs": []
+  },
+  {
+   "page": "/nicap-and-the-civilian-critique/",
+   "text": "A 1972 APRO Bulletin article, published after Blue Book had closed, asserted that assumptions that UFOs were misperceptions, Pentagon discomfort and a “don’t rock the boat” attitude had shaped the project .",
+   "modality": "reported_fact",
+   "markers": [
+    13
+   ],
+   "refs": []
+  },
+  {
+   "page": "/nicap-and-the-civilian-critique/",
+   "text": "Hynek’s swamp-gas suggestion was widely mocked, and the Air Force’s handling of the case became a political embarrassment .",
+   "modality": "statement",
+   "markers": [
+    6,
+    18
+   ],
+   "refs": []
+  },
+  {
+   "page": "/nicap-and-the-civilian-critique/",
+   "text": "In April 1966 the House Armed Services Committee held hearings on unidentified flying objects, with Hynek and Blue Book officials testifying .",
+   "modality": "statement",
+   "markers": [
+    6,
+    12
+   ],
+   "refs": []
+  },
+  {
+   "page": "/nicap-and-the-civilian-critique/",
+   "text": "Condon, and the 1968 Scientific Study of Unidentified Flying Objects concluded that nothing in the study had added to scientific knowledge and that further extensive UFO study probably could not be justified .",
+   "modality": "inference",
+   "markers": [
+    3,
+    12
+   ],
+   "refs": []
+  },
+  {
+   "page": "/nicap-and-the-civilian-critique/",
+   "text": "The Air Force terminated Blue Book in December 1969 and transferred its files to the National Archives .",
+   "modality": "statement",
+   "markers": [
+    1,
+    2
+   ],
+   "refs": []
+  },
+  {
+   "page": "/nicap-and-the-civilian-critique/",
+   "text": "McDonald argued that the official investigation record had been inadequate for decades .",
+   "modality": "statement",
+   "markers": [
+    9
+   ],
+   "refs": []
+  },
+  {
+   "page": "/nicap-and-the-civilian-critique/",
+   "text": "A 1970 Data-Net item, in a badly OCR’d scan, repeated the charge that Blue Book material made up the bulk of the Condon committee’s raw material and had been carefully “selected” from Air Force files .",
+   "modality": "statement",
+   "markers": [
+    14
+   ],
+   "refs": []
+  },
+  {
+   "page": "/nicap-and-the-civilian-critique/",
+   "text": "A later French periodical, Lumieres dans la Nuit, cited a Robertson Panel recommendation that the phenomenon be studied discreetly while an official body carried out demystification, and described the panel as having been created to control Blue Book’s work .",
+   "modality": "statement",
+   "markers": [
+    15
+   ],
+   "refs": []
+  },
+  {
+   "page": "/nicap-and-the-civilian-critique/",
+   "text": "The official Robertson record remains the stronger source for what was formally recommended .",
+   "modality": "statement",
+   "markers": [
+    5
+   ],
+   "refs": []
+  },
+  {
+   "page": "/nicap-and-the-civilian-critique/",
+   "text": "Blue Book was a small, military-run office with limited field capacity, dependent on external reports and sometimes poor at explaining its conclusions .",
+   "modality": "statement",
+   "markers": [
+    1,
+    2
+   ],
+   "refs": []
+  },
+  {
+   "page": "/nicap-and-the-civilian-critique/",
+   "text": "Its scientific adviser had influence but not control over investigations .",
+   "modality": "statement",
+   "markers": [
+    10
+   ],
+   "refs": []
+  },
+  {
+   "page": "/nicap-and-the-civilian-critique/",
+   "text": "The 1966 Michigan case damaged its public credibility, and the hearings and Condon study followed .",
+   "modality": "statement",
+   "markers": [
+    6,
+    12
+   ],
+   "refs": []
+  },
+  {
+   "page": "/nicap-and-the-civilian-critique/",
+   "text": "NICAP and McDonald were right to identify a gap between the public expectation of scientific inquiry and the reality of a filtering and records office .",
+   "modality": "statement",
+   "markers": [
+    8,
+    9
+   ],
+   "refs": []
+  },
+  {
+   "page": "/nicap-and-the-civilian-critique/",
+   "text": "The official record states that no investigated report demonstrated a threat or extraordinary technology , and the Condon Report found no scientific gain from further extensive study .",
+   "modality": "reported_fact",
+   "markers": [
+    1,
+    2,
+    3
+   ],
+   "refs": []
+  },
+  {
+   "page": "/nicap-and-the-civilian-critique/",
+   "text": "Those conclusions can be criticised as too narrow or too confident, but they cannot simply be ignored. “Unidentified” remained a residual category: a report without a satisfactory recorded explanation, not a demonstrated exotic object .",
+   "modality": "reported_fact",
+   "markers": [
+    1
+   ],
+   "refs": []
+  },
+  {
+   "page": "/nicap-and-the-civilian-critique/",
+   "text": "Its UFO Evidence and periodical network preserved testimony that official summaries compressed, which makes them valuable .",
+   "modality": "statement",
+   "markers": [
+    8
+   ],
+   "refs": []
+  },
+  {
+   "page": "/nicap-and-the-civilian-critique/",
+   "text": "The Archives for the Unexplained (AFU) holdings are useful in the same way: Saucer News shows Blue Book reports entering Cold War debate , CRIFO Orbit records Ruppelt’s denial of secret technology , and APRO Bulletin and Data-Net preserve later accusations .",
+   "modality": "statement",
+   "markers": [
+    13,
+    14,
+    16,
+    17
+   ],
+   "refs": []
+  },
+  {
+   "page": "/frequently-asked-questions-about-project/",
+   "text": "Project Blue Book was the US Air Force’s central office for receiving, comparing, filing and answering questions about unidentified flying objects between 1952 and 1969, at Wright-Patterson Air Force Base in Ohio .",
+   "modality": "inference",
+   "markers": [
+    1,
+    2
+   ],
+   "refs": []
+  },
+  {
+   "page": "/frequently-asked-questions-about-project/",
+   "text": "Its record covers 12,618 sightings reported between 1947 and 1969, of which 701 remained unidentified .",
+   "modality": "reported_fact",
+   "markers": [
+    1
+   ],
+   "refs": []
+  },
+  {
+   "page": "/frequently-asked-questions-about-project/",
+   "text": "Most confusion about the project comes from two moves: treating an unresolved file as a finding, and treating a periodical complaint as proof .",
+   "modality": "inference",
+   "markers": [
+    1,
+    3
+   ],
+   "refs": []
+  },
+  {
+   "page": "/frequently-asked-questions-about-project/",
+   "text": "The Air Force stated that no UFO report investigated by it had provided evidence of a threat to national security or of technology beyond contemporary scientific knowledge .",
+   "modality": "reported_fact",
+   "markers": [
+    1,
+    2
+   ],
+   "refs": []
+  },
+  {
+   "page": "/frequently-asked-questions-about-project/",
+   "text": "The University of Colorado’s 1968 Condon Report concluded that nothing in 21 years of UFO study had added to scientific knowledge and that further extensive study probably could not be justified .",
+   "modality": "inference",
+   "markers": [
+    3
+   ],
+   "refs": []
+  },
+  {
+   "page": "/frequently-asked-questions-about-project/",
+   "text": "The National Investigations Committee on Aerial Phenomena (NICAP), founded in 1956 and led for much of its life by Donald Keyhoe, argued that Blue Book explained reports too quickly, failed to follow up strong radar and pilot cases, withheld information and treated witnesses as a public-relations problem rather than as sources of evidence .",
+   "modality": "reported_fact",
+   "markers": [
+    8,
+    9
+   ],
+   "refs": []
+  },
+  {
+   "page": "/frequently-asked-questions-about-project/",
+   "text": "McDonald argued in 1969 that two decades of official investigation had been scientifically inadequate .",
+   "modality": "statement",
+   "markers": [
+    19
+   ],
+   "refs": []
+  },
+  {
+   "page": "/frequently-asked-questions-about-project/",
+   "text": "A 1972 APRO Bulletin retrospective, published after the programme closed, asserted that assumptions that UFOs were misperceptions, Pentagon discomfort and a “don’t rock the boat” attitude had shaped Blue Book’s staff .",
+   "modality": "reported_fact",
+   "markers": [
+    11
+   ],
+   "refs": []
+  },
+  {
+   "page": "/frequently-asked-questions-about-project/",
+   "text": "A 1970 Data-Net item repeated the charge that material supplied to the Colorado project had been carefully “selected” from Air Force files .",
+   "modality": "statement",
+   "markers": [
+    14
+   ],
+   "refs": []
+  },
+  {
+   "page": "/frequently-asked-questions-about-project/",
+   "text": "The APRO Bulletin item has no public URL and is cited here by series, issue and page .",
+   "modality": "statement",
+   "markers": [
+    11
+   ],
+   "refs": []
+  },
+  {
+   "page": "/frequently-asked-questions-about-project/",
+   "text": "The Data-Net scan is badly OCR’d, with broken words and stray characters, so the charge is paraphrased rather than quoted . “Selected” is an allegation about provenance, not a demonstration that documents were falsified.",
+   "modality": "disputed",
+   "markers": [
+    14
+   ],
+   "refs": []
+  },
+  {
+   "page": "/frequently-asked-questions-about-project/",
+   "text": "Some material was genuinely restricted: Blue Book sat inside Air Force intelligence, first in the Air Technical Intelligence Center and later in the Foreign Technology Division, and its files were not a public reading room .",
+   "modality": "statement",
+   "markers": [
+    1,
+    2
+   ],
+   "refs": []
+  },
+  {
+   "page": "/frequently-asked-questions-about-project/",
+   "text": "Blue Book was a small office that depended on reports generated by witnesses, local units and other agencies rather than a standing field network .",
+   "modality": "statement",
+   "markers": [
+    1,
+    2
+   ],
+   "refs": []
+  },
+  {
+   "page": "/frequently-asked-questions-about-project/",
+   "text": "Its safeguards against premature explanation were thin, and the 1966 Michigan “swamp gas” episode showed how quickly a brief explanation could look like a brush-off .",
+   "modality": "statement",
+   "markers": [
+    7,
+    20
+   ],
+   "refs": []
+  },
+  {
+   "page": "/frequently-asked-questions-about-project/",
+   "text": "The 701 are the residue of 12,618 reports for 1947–69, roughly 5.6 per cent . “Unidentified” meant that no satisfactory explanation had been recorded after the checks available at the time.",
+   "modality": "inference",
+   "markers": [
+    1
+   ],
+   "refs": []
+  },
+  {
+   "page": "/frequently-asked-questions-about-project/",
+   "text": "It did not mean that an extraordinary object had been demonstrated .",
+   "modality": "statement",
+   "markers": [
+    1,
+    3
+   ],
+   "refs": []
+  },
+  {
+   "page": "/frequently-asked-questions-about-project/",
+   "text": "Blue Book’s case files vary greatly in depth, from brief correspondence to files with photographs and assessments, so the categories are not uniform measurements .",
+   "modality": "statement",
+   "markers": [
+    10
+   ],
+   "refs": []
+  },
+  {
+   "page": "/frequently-asked-questions-about-project/",
+   "text": "The Condon Report’s negative conclusion was a judgement about the returns from further extensive study, not a case-by-case solution of the 701 .",
+   "modality": "inference",
+   "markers": [
+    3
+   ],
+   "refs": []
+  },
+  {
+   "page": "/frequently-asked-questions-about-project/",
+   "text": "Reports reached the Air Force unevenly, publicity waves changed what people reported, and the amount of follow-up depended on staff time and command interest .",
+   "modality": "reported_fact",
+   "markers": [
+    1,
+    2
+   ],
+   "refs": []
+  },
+  {
+   "page": "/frequently-asked-questions-about-project/",
+   "text": "The July 1947 events at Roswell, New Mexico, predate both Project Sign (1948) and Project Blue Book (1952) .",
+   "modality": "statement",
+   "markers": [
+    1,
+    2
+   ],
+   "refs": []
+  },
+  {
+   "page": "/frequently-asked-questions-about-project/",
+   "text": "A complication is that the Air Force’s consolidated UFO record covers reports from 1947 onwards, because earlier material was absorbed into the later system .",
+   "modality": "statement",
+   "markers": [
+    1
+   ],
+   "refs": []
+  },
+  {
+   "page": "/frequently-asked-questions-about-project/",
+   "text": "They were three phases of one small institutional capability at Wright-Patterson, not three independent organisations .",
+   "modality": "statement",
+   "markers": [
+    1,
+    2
+   ],
+   "refs": []
+  },
+  {
+   "page": "/frequently-asked-questions-about-project/",
+   "text": "Ruppelt later reported that Sign produced an “Estimate of the Situation” favouring an interplanetary explanation, which senior officers rejected; no public copy of that document is available, so the claim rests on his memoir .",
+   "modality": "reported_fact",
+   "markers": [
+    4
+   ],
+   "refs": []
+  },
+  {
+   "page": "/frequently-asked-questions-about-project/",
+   "text": "Project Grudge replaced Sign in 1949 with a more sceptical posture and a reduced investigative effort .",
+   "modality": "statement",
+   "markers": [
+    1,
+    2,
+    4
+   ],
+   "refs": []
+  },
+  {
+   "page": "/frequently-asked-questions-about-project/",
+   "text": "Blue Book, from 1952, restored a central reporting system and a public-facing file, but it still depended on limited staff, external reports and command priorities .",
+   "modality": "statement",
+   "markers": [
+    1,
+    2
+   ],
+   "refs": []
+  },
+  {
+   "page": "/frequently-asked-questions-about-project/",
+   "text": "Only Blue Book left the large public case series and the 12,618/701 totals; Sign and Grudge left no comparable public count .",
+   "modality": "statement",
+   "markers": [
+    1
+   ],
+   "refs": []
+  },
+  {
+   "page": "/frequently-asked-questions-about-project/",
+   "text": "Allen Hynek’s “swamp gas” suggestion became a public controversy, and in April 1966 the House Armed Services Committee held hearings on UFOs .",
+   "modality": "statement",
+   "markers": [
+    7,
+    20
+   ],
+   "refs": []
+  },
+  {
+   "page": "/frequently-asked-questions-about-project/",
+   "text": "The 1968 report concluded that nothing in the study had added to scientific knowledge and that further extensive study probably could not be justified .",
+   "modality": "inference",
+   "markers": [
+    3
+   ],
+   "refs": []
+  },
+  {
+   "page": "/frequently-asked-questions-about-project/",
+   "text": "The Air Force terminated Blue Book in December 1969 and transferred its files to the National Archives .",
+   "modality": "statement",
+   "markers": [
+    1,
+    2
+   ],
+   "refs": []
+  },
+  {
+   "page": "/frequently-asked-questions-about-project/",
+   "text": "Closure ended the reporting programme; it did not resolve the 701 unidentified cases, which remained in the files .",
+   "modality": "statement",
+   "markers": [
+    1
+   ],
+   "refs": []
+  },
+  {
+   "page": "/frequently-asked-questions-about-project/",
+   "text": "Critics did not accept the report as a fair settlement, and McDonald’s charge of inadequate investigation captures the dissent .",
+   "modality": "statement",
+   "markers": [
+    19
+   ],
+   "refs": []
+  },
+  {
+   "page": "/frequently-asked-questions-about-project/",
+   "text": "The Archives for the Unexplained (AFU) preserves scanned periodicals, newsletters and clipping services, and these are the primary grounding source for this guide’s account of contemporary debate .",
+   "modality": "statement",
+   "markers": [
+    18
+   ],
+   "refs": []
+  },
+  {
+   "page": "/frequently-asked-questions-about-project/",
+   "text": "14, had announced a forthcoming book, Flying Saucers: Weapons of the Cold War .",
+   "modality": "statement",
+   "markers": [
+    12
+   ],
+   "refs": []
+  },
+  {
+   "page": "/frequently-asked-questions-about-project/",
+   "text": "Ruppelt as the former head of Blue Book at the Air Technical Intelligence Center, Wright-Patterson, and reported his categorical denial that UFOs were a US or other worldly development .",
+   "modality": "reported_fact",
+   "markers": [
+    13
+   ],
+   "refs": []
+  },
+  {
+   "page": "/frequently-asked-questions-about-project/",
+   "text": "A 1950s French bulletin, Lumieres dans la Nuit, described the Robertson Panel as having been created to control Blue Book’s work and cited a recommendation to study the phenomenon discreetly while an official body carried out demystification .",
+   "modality": "statement",
+   "markers": [
+    16
+   ],
+   "refs": []
+  },
+  {
+   "page": "/frequently-asked-questions-about-project/",
+   "text": "That is a periodical interpretation: the panel’s own January 1953 report remains the authority for what it actually recommended .",
+   "modality": "statement",
+   "markers": [
+    5,
+    6
+   ],
+   "refs": []
+  },
+  {
+   "page": "/frequently-asked-questions-about-project/",
+   "text": "Another issue of the same bulletin carries only a fragmentary “Archives du project Blue Book” reference and a dated Washington item, with no public URL; it is too thin to support any narrative claim .",
+   "modality": "statement",
+   "markers": [
+    15
+   ],
+   "refs": []
+  },
+  {
+   "page": "/frequently-asked-questions-about-project/",
+   "text": "Give series, issue, date and page, and carry the attribution string — for example, “Saucer News via Isaac Koi archive, hosted by Archives for the Unexplained” .",
+   "modality": "statement",
+   "markers": [
+    12
+   ],
+   "refs": []
+  },
+  {
+   "page": "/frequently-asked-questions-about-project/",
+   "text": "Where an issue has no public URL, as with the 1972 APRO Bulletin and the Lumieres dans la Nuit item above, cite by series, issue and page and do not invent a link .",
+   "modality": "statement",
+   "markers": [
+    11,
+    15
+   ],
+   "refs": []
+  },
+  {
+   "page": "/frequently-asked-questions-about-project/",
+   "text": "Where OCR is poor, paraphrase and say the scan is noisy .",
+   "modality": "statement",
+   "markers": [
+    13,
+    14
+   ],
+   "refs": []
+  },
+  {
+   "page": "/frequently-asked-questions-about-project/",
+   "text": "Later clipping services such as the April 1994 UFO Newsclipping Service are useful for reception history rather than for technical findings .",
+   "modality": "statement",
+   "markers": [
+    17
+   ],
+   "refs": []
+  },
+  {
+   "page": "/frequently-asked-questions-about-project/",
+   "text": "The Project Sign “Estimate” survives only as memoir testimony .",
+   "modality": "statement",
+   "markers": [
+    4
+   ],
+   "refs": []
+  },
+  {
+   "page": "/frequently-asked-questions-about-project/",
+   "text": "Some AFU issues have no public URL, and several scans are badly OCR’d, notably the Data-Net and CRIFO Orbit items .",
+   "modality": "statement",
+   "markers": [
+    11,
+    13,
+    14
+   ],
+   "refs": []
+  },
+  {
+   "page": "/frequently-asked-questions-about-project/",
+   "text": "Blue Book case files vary widely in depth, and digitised collections are finding aids rather than proof of provenance .",
+   "modality": "statement",
+   "markers": [
+    10
+   ],
+   "refs": []
+  },
+  {
+   "page": "/glossary-of-project-blue-book-terms/",
+   "text": "The single most important distinction is between a case classified as “unidentified” and a conclusion that something extraordinary occurred: “unidentified” was a residual category for reports without a satisfactory recorded explanation, not proof of exotic technology .",
+   "modality": "reported_fact",
+   "markers": [
+    1,
+    3
+   ],
+   "refs": []
+  },
+  {
+   "page": "/glossary-of-project-blue-book-terms/",
+   "text": "The second is between official records and contemporary periodicals: the Air Force and National Archives record what the programme did, while AFU magazines show how claims were reported, challenged and recycled .",
+   "modality": "reported_fact",
+   "markers": [
+    1,
+    12
+   ],
+   "refs": []
+  },
+  {
+   "page": "/glossary-of-project-blue-book-terms/",
+   "text": "The US Air Force’s first formal UFO investigation, based at the Air Technical Intelligence Center at Wright-Patterson Air Force Base, Ohio .",
+   "modality": "statement",
+   "markers": [
+    1,
+    2
+   ],
+   "refs": []
+  },
+  {
+   "page": "/glossary-of-project-blue-book-terms/",
+   "text": "Ruppelt’s memoir associate it with reduced investigative effort and a more sceptical posture .",
+   "modality": "statement",
+   "markers": [
+    2,
+    5
+   ],
+   "refs": []
+  },
+  {
+   "page": "/glossary-of-project-blue-book-terms/",
+   "text": "The Air Force’s central reporting and case-file office, established at Wright-Patterson in 1952 and closed in December 1969 .",
+   "modality": "statement",
+   "markers": [
+    1,
+    2
+   ],
+   "refs": []
+  },
+  {
+   "page": "/glossary-of-project-blue-book-terms/",
+   "text": "Its records cover 12,618 reports for 1947–69, with 701 unidentified .",
+   "modality": "statement",
+   "markers": [
+    1
+   ],
+   "refs": []
+  },
+  {
+   "page": "/glossary-of-project-blue-book-terms/",
+   "text": "The Air Force intelligence organisation at Wright-Patterson within which Sign, Grudge and early Blue Book sat .",
+   "modality": "statement",
+   "markers": [
+    2
+   ],
+   "refs": []
+  },
+  {
+   "page": "/glossary-of-project-blue-book-terms/",
+   "text": "Later Blue Book sat within the Foreign Technology Division .",
+   "modality": "statement",
+   "markers": [
+    2
+   ],
+   "refs": []
+  },
+  {
+   "page": "/glossary-of-project-blue-book-terms/",
+   "text": "The Ohio base that housed the Air Force’s UFO projects and their files .",
+   "modality": "statement",
+   "markers": [
+    2
+   ],
+   "refs": []
+  },
+  {
+   "page": "/glossary-of-project-blue-book-terms/",
+   "text": "The later Air Force organisation under which Blue Book operated .",
+   "modality": "statement",
+   "markers": [
+    2
+   ],
+   "refs": []
+  },
+  {
+   "page": "/glossary-of-project-blue-book-terms/",
+   "text": "The best-known civilian UFO research and advocacy group, founded in 1956 and led for much of its life by Donald Keyhoe .",
+   "modality": "reported_fact",
+   "markers": [
+    9
+   ],
+   "refs": []
+  },
+  {
+   "page": "/glossary-of-project-blue-book-terms/",
+   "text": "It collected testimony, pressed for congressional hearings and argued that Blue Book was too dismissive .",
+   "modality": "statement",
+   "markers": [
+    9,
+    10
+   ],
+   "refs": []
+  },
+  {
+   "page": "/glossary-of-project-blue-book-terms/",
+   "text": "A civilian research group whose APRO Bulletin is an important specialist periodical in the AFU collection .",
+   "modality": "statement",
+   "markers": [
+    13
+   ],
+   "refs": []
+  },
+  {
+   "page": "/glossary-of-project-blue-book-terms/",
+   "text": "Allen Hynek after his years as the Air Force’s scientific adviser .",
+   "modality": "statement",
+   "markers": [
+    20,
+    21
+   ],
+   "refs": []
+  },
+  {
+   "page": "/glossary-of-project-blue-book-terms/",
+   "text": "The specialist archive whose digitised periodicals, newsletters and papers are a primary grounding source for this guide .",
+   "modality": "statement",
+   "markers": [
+    12
+   ],
+   "refs": []
+  },
+  {
+   "page": "/glossary-of-project-blue-book-terms/",
+   "text": "Ruppelt wrote that the term was adopted as a neutral substitute for the loaded label “flying saucer” .",
+   "modality": "statement",
+   "markers": [
+    5
+   ],
+   "refs": []
+  },
+  {
+   "page": "/glossary-of-project-blue-book-terms/",
+   "text": "A case assigned a satisfactory explanation—aircraft, balloon, astronomical object, weather phenomenon or other known cause . “Identified” means an explanation was recorded, not that every detail was instrumentally verified.",
+   "modality": "reported_fact",
+   "markers": [
+    1,
+    2
+   ],
+   "refs": []
+  },
+  {
+   "page": "/glossary-of-project-blue-book-terms/",
+   "text": "A residual category for a report that survived checking without a satisfactory recorded explanation .",
+   "modality": "reported_fact",
+   "markers": [
+    1,
+    3
+   ],
+   "refs": []
+  },
+  {
+   "page": "/glossary-of-project-blue-book-terms/",
+   "text": "The Condon Report’s negative conclusion did not prove every case mundane, but neither did the residual category establish extraordinary technology .",
+   "modality": "statement",
+   "markers": [
+    1,
+    3
+   ],
+   "refs": []
+  },
+  {
+   "page": "/glossary-of-project-blue-book-terms/",
+   "text": "Radar can supply range and bearing but does not identify the reflector; temperature inversions and anomalous propagation can produce misleading returns .",
+   "modality": "statement",
+   "markers": [
+    5,
+    10
+   ],
+   "refs": []
+  },
+  {
+   "page": "/glossary-of-project-blue-book-terms/",
+   "text": "It was central to official explanations of the July 1952 Washington, D.C. reports .",
+   "modality": "statement",
+   "markers": [
+    5,
+    8
+   ],
+   "refs": []
+  },
+  {
+   "page": "/glossary-of-project-blue-book-terms/",
+   "text": "It became public shorthand for official evasiveness and is often misreported as a general Air Force conclusion about all UFOs .",
+   "modality": "inference",
+   "markers": [
+    8,
+    19
+   ],
+   "refs": []
+  },
+  {
+   "page": "/glossary-of-project-blue-book-terms/",
+   "text": "Many historical UFO claims cannot meet a modern chain-of-custody standard .",
+   "modality": "statement",
+   "markers": [
+    11
+   ],
+   "refs": []
+  },
+  {
+   "page": "/glossary-of-project-blue-book-terms/",
+   "text": "The prior frequency of ordinary candidates—aircraft, balloons, planets, meteors, satellites and birds—against which an extraordinary claim must be assessed .",
+   "modality": "statement",
+   "markers": [
+    3,
+    15
+   ],
+   "refs": []
+  },
+  {
+   "page": "/glossary-of-project-blue-book-terms/",
+   "text": "An ordinary cause that can produce a UFO report without deception: misidentification, atmospheric effects, optical illusions, hoaxes or coincidental mechanical failure .",
+   "modality": "statement",
+   "markers": [
+    3,
+    10
+   ],
+   "refs": []
+  },
+  {
+   "page": "/glossary-of-project-blue-book-terms/",
+   "text": "Reorganised the Air Force UFO project in 1951, became Blue Book’s first director in 1952 and wrote The Report on Unidentified Flying Objects (1956) .",
+   "modality": "statement",
+   "markers": [
+    2,
+    5
+   ],
+   "refs": []
+  },
+  {
+   "page": "/glossary-of-project-blue-book-terms/",
+   "text": "A 1955–56 CRIFO Orbit item described him as the former head of Blue Book at ATIC .",
+   "modality": "statement",
+   "markers": [
+    17
+   ],
+   "refs": []
+  },
+  {
+   "page": "/glossary-of-project-blue-book-terms/",
+   "text": "Astronomer and Air Force scientific adviser from the Sign era to 1969, later founder of CUFOS .",
+   "modality": "reported_fact",
+   "markers": [
+    8,
+    20
+   ],
+   "refs": []
+  },
+  {
+   "page": "/glossary-of-project-blue-book-terms/",
+   "text": "NICAP’s best-known leader and a persistent critic of official secrecy and dismissal .",
+   "modality": "statement",
+   "markers": [
+    9
+   ],
+   "refs": []
+  },
+  {
+   "page": "/glossary-of-project-blue-book-terms/",
+   "text": "It recommended monitoring and public-information measures rather than a large research programme .",
+   "modality": "statement",
+   "markers": [
+    6,
+    7
+   ],
+   "refs": []
+  },
+  {
+   "page": "/glossary-of-project-blue-book-terms/",
+   "text": "A later French periodical described it as created to control Blue Book and recommended discreet study alongside official “demystification”; that is a periodical characterisation, not the panel’s own wording .",
+   "modality": "statement",
+   "markers": [
+    16
+   ],
+   "refs": []
+  },
+  {
+   "page": "/glossary-of-project-blue-book-terms/",
+   "text": "It concluded that nothing in the study had added to scientific knowledge and that further extensive study probably could not be justified .",
+   "modality": "inference",
+   "markers": [
+    3,
+    4
+   ],
+   "refs": []
+  },
+  {
+   "page": "/glossary-of-project-blue-book-terms/",
+   "text": "“Estimate of the Situation.” The disputed Project Sign document that Ruppelt said favoured an interplanetary explanation and was rejected by senior officers .",
+   "modality": "disputed",
+   "markers": [
+    5
+   ],
+   "refs": []
+  },
+  {
+   "page": "/glossary-of-project-blue-book-terms/",
+   "text": "A 1960 Saucer News item linked it to civilian writer Leon Davidson and the Cold War debate .",
+   "modality": "statement",
+   "markers": [
+    14
+   ],
+   "refs": []
+  },
+  {
+   "page": "/glossary-of-project-blue-book-terms/",
+   "text": "***The UFO Evidence* (1964).** NICAP’s large case compilation, organised around categories such as radar-visual reports, pilot observations and photographs .",
+   "modality": "statement",
+   "markers": [
+    10
+   ],
+   "refs": []
+  },
+  {
+   "page": "/glossary-of-project-blue-book-terms/",
+   "text": "It is an aid, not the authoritative text; damaged words and misread names are common .",
+   "modality": "statement",
+   "markers": [
+    15,
+    17
+   ],
+   "refs": []
+  },
+  {
+   "page": "/glossary-of-project-blue-book-terms/",
+   "text": "A rights status permitting quotation, paraphrase or narrative use of an item’s content, subject to attribution .",
+   "modality": "statement",
+   "markers": [
+    12
+   ],
+   "refs": []
+  },
+  {
+   "page": "/glossary-of-project-blue-book-terms/",
+   "text": "The credit line supplied by the archive—for example, “Saucer News via Isaac Koi archive, hosted by Archives for the Unexplained” .",
+   "modality": "statement",
+   "markers": [
+    14
+   ],
+   "refs": []
+  },
+  {
+   "page": "/glossary-of-project-blue-book-terms/",
+   "text": "The originating document: an Air Force case file, regulation or official report, rather than a later summary .",
+   "modality": "statement",
+   "markers": [
+    1
+   ],
+   "refs": []
+  },
+  {
+   "page": "/glossary-of-project-blue-book-terms/",
+   "text": "Contemporary magazines and newsletters read as evidence of how claims were reported and debated, not as independent measurements .",
+   "modality": "reported_fact",
+   "markers": [
+    12,
+    14
+   ],
+   "refs": []
+  },
+  {
+   "page": "/glossary-of-project-blue-book-terms/",
+   "text": "The periodical associated with Leonard Stringfield’s Civilian Research, Interplanetary Flying Objects group; a 1955–56 issue preserved Ruppelt’s statement denying secret-technology claims .",
+   "modality": "statement",
+   "markers": [
+    17
+   ],
+   "refs": []
+  },
+  {
+   "page": "/glossary-of-project-blue-book-terms/",
+   "text": "38 commented on Blue Book’s closure and the Condon study, though the available scan is badly OCR’d .",
+   "modality": "statement",
+   "markers": [
+    15
+   ],
+   "refs": []
+  },
+  {
+   "page": "/glossary-of-project-blue-book-terms/",
+   "text": "***Lumieres dans la Nuit*.** A French periodical in the AFU collection, useful for European coverage of American developments .",
+   "modality": "statement",
+   "markers": [
+    16,
+    18
+   ],
+   "refs": []
+  },
+  {
+   "page": "/sources-and-further-reading/",
+   "text": "Official records are strongest for what Project Blue Book was required to do and what it recorded; periodicals are strongest for how claims were reported and contested; memoirs are participant testimony, not neutral findings .",
+   "modality": "disputed",
+   "markers": [
+    1,
+    2,
+    5
+   ],
+   "refs": []
+  },
+  {
+   "page": "/sources-and-further-reading/",
+   "text": "The Air Force record covers 12,618 reports for 1947–69 and leaves 701 unidentified, while the Condon Report concluded that further extensive study probably could not be justified .",
+   "modality": "inference",
+   "markers": [
+    1,
+    3
+   ],
+   "refs": []
+  },
+  {
+   "page": "/sources-and-further-reading/",
+   "text": "Start with the official record when the question is institutional: the programme’s mandate, organisation, case totals, case files or closure .",
+   "modality": "statement",
+   "markers": [
+    1,
+    2
+   ],
+   "refs": []
+  },
+  {
+   "page": "/sources-and-further-reading/",
+   "text": "Turn to the Condon Report for the 1968 university assessment and its technical appendices .",
+   "modality": "statement",
+   "markers": [
+    3,
+    4
+   ],
+   "refs": []
+  },
+  {
+   "page": "/sources-and-further-reading/",
+   "text": "Use participant memoirs and civilian publications for what insiders and critics thought, and use periodicals for the circulation of claims, quotations and controversies .",
+   "modality": "statement",
+   "markers": [
+    5,
+    9,
+    12
+   ],
+   "refs": []
+  },
+  {
+   "page": "/sources-and-further-reading/",
+   "text": "The National Archives holds the official case files, but their depth varies from file to file .",
+   "modality": "statement",
+   "markers": [
+    1
+   ],
+   "refs": []
+  },
+  {
+   "page": "/sources-and-further-reading/",
+   "text": "Digitised collections make files easier to reach but are copies and finding aids rather than the originating authority .",
+   "modality": "statement",
+   "markers": [
+    11
+   ],
+   "refs": []
+  },
+  {
+   "page": "/sources-and-further-reading/",
+   "text": "AFU periodicals show what was published, when and by whom, but they are secondary or advocacy sources for the events described .",
+   "modality": "reported_fact",
+   "markers": [
+    12
+   ],
+   "refs": []
+  },
+  {
+   "page": "/sources-and-further-reading/",
+   "text": "The Archives for the Unexplained preserves specialist magazines, newsletters and clipping services, many digitised as PDF scans .",
+   "modality": "statement",
+   "markers": [
+    12
+   ],
+   "refs": []
+  },
+  {
+   "page": "/sources-and-further-reading/",
+   "text": "Where an item has no public URL, cite it by series, issue and page rather than inventing a link .",
+   "modality": "statement",
+   "markers": [
+    13,
+    18
+   ],
+   "refs": []
+  },
+  {
+   "page": "/sources-and-further-reading/",
+   "text": "14, had announced a forthcoming book, Flying Saucers: Weapons of the Cold War .",
+   "modality": "statement",
+   "markers": [
+    14
+   ],
+   "refs": []
+  },
+  {
+   "page": "/sources-and-further-reading/",
+   "text": "Ruppelt as the former head of Project Blue Book at the Air Technical Intelligence Center, Wright-Patterson, and reports his categorical denial that UFOs were an American or other earthly development .",
+   "modality": "statement",
+   "markers": [
+    15
+   ],
+   "refs": []
+  },
+  {
+   "page": "/sources-and-further-reading/",
+   "text": "7.** A later retrospective criticises Blue Book’s assumptions that UFOs were misperceptions, Pentagon discomfort with the subject and a cautious “don’t rock the boat” attitude among staff .",
+   "modality": "statement",
+   "markers": [
+    13
+   ],
+   "refs": []
+  },
+  {
+   "page": "/sources-and-further-reading/",
+   "text": "5 and 12.** The issue comments on Blue Book’s closure on the Colorado report’s recommendation, repeats the list of ordinary causes and alleges that material supplied to the Condon committee had been carefully selected from Air Force files .",
+   "modality": "statement",
+   "markers": [
+    16
+   ],
+   "refs": []
+  },
+  {
+   "page": "/sources-and-further-reading/",
+   "text": "3 and 5.** This French periodical discusses the Robertson Panel and its recommendation for discreet study alongside official demystification, and refers to Blue Book’s case total .",
+   "modality": "statement",
+   "markers": [
+    17
+   ],
+   "refs": []
+  },
+  {
+   "page": "/sources-and-further-reading/",
+   "text": "It is recorded as a trace of an archival reference, not as a narrative basis for a case .",
+   "modality": "reported_fact",
+   "markers": [
+    18
+   ],
+   "refs": []
+  },
+  {
+   "page": "/sources-and-further-reading/",
+   "text": "297.** A clipping-service issue showing how UFO stories continued to be collected and circulated long after Blue Book closed .",
+   "modality": "statement",
+   "markers": [
+    19
+   ],
+   "refs": []
+  },
+  {
+   "page": "/sources-and-further-reading/",
+   "text": "National Archives and Records Administration, “Project Blue Book.” The core official gateway for Blue Book records, including the programme’s case files, the 12,618 reported sightings for 1947–69, the 701 unidentified cases and the Air Force’s summary conclusion that no investigated report demonstrated a threat or technology beyond contemporary knowledge .",
+   "modality": "reported_fact",
+   "markers": [
+    1
+   ],
+   "refs": []
+  },
+  {
+   "page": "/sources-and-further-reading/",
+   "text": "It also states Blue Book’s two goals: assessing whether UFOs posed a national-security threat and analysing UFO-related data scientifically .",
+   "modality": "statement",
+   "markers": [
+    2
+   ],
+   "refs": []
+  },
+  {
+   "page": "/sources-and-further-reading/",
+   "text": "A digitised collection that makes many Blue Book files easier to read .",
+   "modality": "statement",
+   "markers": [
+    11
+   ],
+   "refs": []
+  },
+  {
+   "page": "/sources-and-further-reading/",
+   "text": "It is a valuable access aid, but copies and finding aids do not replace provenance checks against the National Archives or the originating records .",
+   "modality": "statement",
+   "markers": [
+    1
+   ],
+   "refs": []
+  },
+  {
+   "page": "/sources-and-further-reading/",
+   "text": "**University of Colorado, Scientific Study of Unidentified Flying Objects (Condon Report), summary and contents.** The summary states the report’s central conclusion that nothing in the study had added to scientific knowledge and that further extensive study probably could not be justified .",
+   "modality": "inference",
+   "markers": [
+    3
+   ],
+   "refs": []
+  },
+  {
+   "page": "/sources-and-further-reading/",
+   "text": "The contents page gives access to its case studies and technical papers .",
+   "modality": "reported_fact",
+   "markers": [
+    4
+   ],
+   "refs": []
+  },
+  {
+   "page": "/sources-and-further-reading/",
+   "text": "**CIA, Report of Meetings of Scientific Advisory Panel on Unidentified Flying Objects (Robertson Panel, January 1953).** The official record of the CIA-convened panel that treated UFO reports chiefly as an intelligence and public-confidence problem and recommended monitoring rather than a large research programme .",
+   "modality": "statement",
+   "markers": [
+    6
+   ],
+   "refs": []
+  },
+  {
+   "page": "/sources-and-further-reading/",
+   "text": "Haines, “CIA’s Role in the Study of UFOs, 1947–90,” Studies in Intelligence (1997).** A historical intelligence article providing context for the Robertson Panel and CIA interest .",
+   "modality": "statement",
+   "markers": [
+    7
+   ],
+   "refs": []
+  },
+  {
+   "page": "/sources-and-further-reading/",
+   "text": "It describes the adoption of “unidentified flying object” as a neutral term and the disputed Project Sign “Estimate of the Situation,” which he said favoured an interplanetary explanation and was rejected by senior officers .",
+   "modality": "disputed",
+   "markers": [
+    5
+   ],
+   "refs": []
+  },
+  {
+   "page": "/sources-and-further-reading/",
+   "text": "**NICAP, The UFO Evidence (1964).** The National Investigations Committee on Aerial Phenomena’s large case compilation, organised around categories such as radar-visual reports, pilot observations and photographs .",
+   "modality": "statement",
+   "markers": [
+    10
+   ],
+   "refs": []
+  },
+  {
+   "page": "/sources-and-further-reading/",
+   "text": "NICAP’s own history supplies the organisational context .",
+   "modality": "statement",
+   "markers": [
+    9
+   ],
+   "refs": []
+  },
+  {
+   "page": "/sources-and-further-reading/",
+   "text": "A physicist’s critique arguing that official UFO investigation had been scientifically inadequate .",
+   "modality": "statement",
+   "markers": [
+    20
+   ],
+   "refs": []
+  },
+  {
+   "page": "/sources-and-further-reading/",
+   "text": "CUFOS is the organisation Hynek founded after his years as the Air Force’s scientific adviser .",
+   "modality": "reported_fact",
+   "markers": [
+    21
+   ],
+   "refs": []
+  },
+  {
+   "page": "/sources-and-further-reading/",
+   "text": "Accessible secondary profiles provide orientation to Hynek’s career and changing views .",
+   "modality": "statement",
+   "markers": [
+    23
+   ],
+   "refs": []
+  },
+  {
+   "page": "/sources-and-further-reading/",
+   "text": "History.com and Encyclopaedia Britannica provide readable orientation to Blue Book’s dates, key cases and public controversies .",
+   "modality": "statement",
+   "markers": [
+    8,
+    22
+   ],
+   "refs": []
+  },
+  {
+   "page": "/sources-and-further-reading/",
+   "text": "Metadata rights allow a record to describe an item’s existence and location; linking rights govern whether a link may be published; narrative rights govern quotation, paraphrase and narrative use .",
+   "modality": "speculation",
+   "markers": [
+    12
+   ],
+   "refs": []
+  },
+  {
+   "page": "/sources-and-further-reading/",
+   "text": "18, Saucer News via Isaac Koi archive, hosted by Archives for the Unexplained .",
+   "modality": "statement",
+   "markers": [
+    14
+   ],
+   "refs": []
+  },
+  {
+   "page": "/sources-and-further-reading/",
+   "text": "For items with no public URL, state the series, issue and page and say no link is available .",
+   "modality": "statement",
+   "markers": [
+    13,
+    18
+   ],
+   "refs": []
+  },
+  {
+   "page": "/sources-and-further-reading/",
+   "text": "Where a passage is damaged by OCR, paraphrase it and say the scan is noisy rather than silently reconstructing words .",
+   "modality": "statement",
+   "markers": [
+    15,
+    16
+   ],
+   "refs": []
+  },
+  {
+   "page": "/sources-and-further-reading/",
+   "text": "Several scans are badly OCR’d, notably the Data-Net and CRIFO Orbit items .",
+   "modality": "statement",
+   "markers": [
+    15,
+    16
+   ],
+   "refs": []
+  },
+  {
+   "page": "/sources-and-further-reading/",
+   "text": "The Project Sign “Estimate” is known chiefly through Ruppelt’s memoir and is not publicly available as a document .",
+   "modality": "statement",
+   "markers": [
+    5
+   ],
+   "refs": []
+  },
+  {
+   "page": "/sources-and-further-reading/",
+   "text": "Blue Book case files vary greatly in depth, and digitised collections do not remove the need to check provenance .",
+   "modality": "statement",
+   "markers": [
+    1,
+    11
+   ],
+   "refs": []
+  },
+  {
+   "page": "/sources-and-further-reading/",
+   "text": "No specific CSI-NY issue is included in the grounding material for this page, and periodical accounts of Blue Book’s internal culture remain advocacy testimony rather than internal findings .",
+   "modality": "statement",
+   "markers": [
+    13
+   ],
+   "refs": []
+  },
+  {
+   "page": "/timeline-of-project-blue-book-19471969/",
+   "text": "This chronology follows the US Air Force’s UFO investigation from the first postwar reporting wave through Project Sign and Project Grudge, Blue Book’s creation, the Robertson Panel, the rise of NICAP, the Levelland and Socorro cases, the Michigan controversy, the Condon Report and the 1969 closure .",
+   "modality": "statement",
+   "markers": [
+    1,
+    2,
+    5
+   ],
+   "refs": []
+  },
+  {
+   "page": "/timeline-of-project-blue-book-19471969/",
+   "text": "Blue Book’s record of 12,618 sightings and 701 unidentified cases belongs to the 1947–69 period, not to a single office acting without interruption .",
+   "modality": "statement",
+   "markers": [
+    1
+   ],
+   "refs": []
+  },
+  {
+   "page": "/timeline-of-project-blue-book-19471969/",
+   "text": "Arnold’s account of unusual objects in the Pacific Northwest helped set off the “flying saucer” reporting wave and gave the subject a lasting public label .",
+   "modality": "statement",
+   "markers": [
+    4,
+    5
+   ],
+   "refs": []
+  },
+  {
+   "page": "/timeline-of-project-blue-book-19471969/",
+   "text": "Why it mattered: UFO reports became a recurring administrative problem rather than isolated local stories .",
+   "modality": "statement",
+   "markers": [
+    1,
+    2
+   ],
+   "refs": []
+  },
+  {
+   "page": "/timeline-of-project-blue-book-19471969/",
+   "text": "The case became one of the earliest and most durable UFO controversies, with later explanations involving a high-altitude balloon and disputes over the evidence .",
+   "modality": "statement",
+   "markers": [
+    4,
+    5
+   ],
+   "refs": []
+  },
+  {
+   "page": "/timeline-of-project-blue-book-19471969/",
+   "text": "It was the Air Force’s first formal UFO investigation and treated reports as an intelligence question .",
+   "modality": "statement",
+   "markers": [
+    1,
+    2
+   ],
+   "refs": []
+  },
+  {
+   "page": "/timeline-of-project-blue-book-19471969/",
+   "text": "The document is not available in the public record, so this remains a second-hand account rather than a verified official finding .",
+   "modality": "statement",
+   "markers": [
+    4
+   ],
+   "refs": []
+  },
+  {
+   "page": "/timeline-of-project-blue-book-19471969/",
+   "text": "Why it mattered: it began the pattern of explaining reports away and reducing investigative work, although the project was later revived .",
+   "modality": "statement",
+   "markers": [
+    1,
+    2,
+    4
+   ],
+   "refs": []
+  },
+  {
+   "page": "/timeline-of-project-blue-book-19471969/",
+   "text": "Ruppelt was assigned to the Air Force’s UFO project and helped reorganise it .",
+   "modality": "statement",
+   "markers": [
+    4
+   ],
+   "refs": []
+  },
+  {
+   "page": "/timeline-of-project-blue-book-19471969/",
+   "text": "Reports over Washington National Airport and Andrews Air Force Base produced national headlines and official concern .",
+   "modality": "statement",
+   "markers": [
+    5
+   ],
+   "refs": []
+  },
+  {
+   "page": "/timeline-of-project-blue-book-19471969/",
+   "text": "It concluded that most UFO reports could be explained by known phenomena and recommended monitoring and public-information measures rather than a large research programme .",
+   "modality": "speculation",
+   "markers": [
+    6,
+    7
+   ],
+   "refs": []
+  },
+  {
+   "page": "/timeline-of-project-blue-book-19471969/",
+   "text": "By 1953 Ruppelt had left Blue Book; his 1956 memoir later became a major source for the project’s early history .",
+   "modality": "statement",
+   "markers": [
+    4
+   ],
+   "refs": []
+  },
+  {
+   "page": "/timeline-of-project-blue-book-19471969/",
+   "text": "A later French periodical, Lumieres dans la Nuit, cited a Robertson Panel recommendation that the phenomenon be studied discreetly while an official body carried out demystification .",
+   "modality": "statement",
+   "markers": [
+    14
+   ],
+   "refs": []
+  },
+  {
+   "page": "/timeline-of-project-blue-book-19471969/",
+   "text": "That is periodical evidence of how the panel was remembered; the panel’s own report remains the stronger source for what it formally recommended .",
+   "modality": "statement",
+   "markers": [
+    6
+   ],
+   "refs": []
+  },
+  {
+   "page": "/timeline-of-project-blue-book-19471969/",
+   "text": "The National Investigations Committee on Aerial Phenomena became the best-known civilian UFO organisation in the United States, eventually led by Donald Keyhoe .",
+   "modality": "statement",
+   "markers": [
+    8
+   ],
+   "refs": []
+  },
+  {
+   "page": "/timeline-of-project-blue-book-19471969/",
+   "text": "The case became a staple of civilian case literature because it involved multiple witnesses and claimed physical effects .",
+   "modality": "statement",
+   "markers": [
+    9,
+    10
+   ],
+   "refs": []
+  },
+  {
+   "page": "/timeline-of-project-blue-book-19471969/",
+   "text": "14, had announced a forthcoming book titled Flying Saucers: Weapons of the Cold War .",
+   "modality": "statement",
+   "markers": [
+    12
+   ],
+   "refs": []
+  },
+  {
+   "page": "/timeline-of-project-blue-book-19471969/",
+   "text": "**1964 — NICAP publishes The UFO Evidence.** NICAP’s compilation of case testimony sharpened the civilian critique of official summaries .",
+   "modality": "statement",
+   "markers": [
+    9
+   ],
+   "refs": []
+  },
+  {
+   "page": "/timeline-of-project-blue-book-19471969/",
+   "text": "Blue Book investigated and the case remained unresolved .",
+   "modality": "statement",
+   "markers": [
+    5,
+    10
+   ],
+   "refs": []
+  },
+  {
+   "page": "/timeline-of-project-blue-book-19471969/",
+   "text": "The public backlash was severe and made the official response look evasive .",
+   "modality": "statement",
+   "markers": [
+    5
+   ],
+   "refs": []
+  },
+  {
+   "page": "/timeline-of-project-blue-book-19471969/",
+   "text": "The House Armed Services Committee examined the UFO question, with Hynek and Blue Book officials involved .",
+   "modality": "statement",
+   "markers": [
+    5
+   ],
+   "refs": []
+  },
+  {
+   "page": "/timeline-of-project-blue-book-19471969/",
+   "text": "The University of Colorado’s Scientific Study of Unidentified Flying Objects concluded that nothing in the study had added to scientific knowledge and that further extensive study probably could not be justified .",
+   "modality": "inference",
+   "markers": [
+    3
+   ],
+   "refs": []
+  },
+  {
+   "page": "/timeline-of-project-blue-book-19471969/",
+   "text": "The report’s conclusions were publicised and criticised by researchers who argued that strong cases had been poorly investigated .",
+   "modality": "statement",
+   "markers": [
+    3
+   ],
+   "refs": []
+  },
+  {
+   "page": "/timeline-of-project-blue-book-19471969/",
+   "text": "The Air Force announced the termination of Blue Book and transferred its files to the National Archives .",
+   "modality": "statement",
+   "markers": [
+    1,
+    2
+   ],
+   "refs": []
+  },
+  {
+   "page": "/timeline-of-project-blue-book-19471969/",
+   "text": "Why it mattered: it ended the reporting programme, but it did not resolve the 701 unidentified cases .",
+   "modality": "statement",
+   "markers": [
+    1
+   ],
+   "refs": []
+  },
+  {
+   "page": "/timeline-of-project-blue-book-19471969/",
+   "text": "A 1970 Data-Net item, in a noisy OCR scan, recorded that Blue Book had been discontinued the previous year on the Colorado report’s recommendation and repeated criticism that material supplied to the study had been selected from Air Force files .",
+   "modality": "reported_fact",
+   "markers": [
+    13
+   ],
+   "refs": []
+  },
+  {
+   "page": "/timeline-of-project-blue-book-19471969/",
+   "text": "A 1972 APRO Bulletin retrospective later alleged that assumptions that UFOs were misperceptions, Pentagon discomfort and a cautious staff attitude had shaped the project .",
+   "modality": "statement",
+   "markers": [
+    11
+   ],
+   "refs": []
+  },
+  {
+   "page": "/timeline-of-project-blue-book-19471969/",
+   "text": "Blue Book’s “unidentified” category was a residual class: a report remained unidentified when no satisfactory explanation was recorded, not when extraordinary technology had been demonstrated .",
+   "modality": "reported_fact",
+   "markers": [
+    1,
+    2
+   ],
+   "refs": []
+  },
+  {
+   "page": "/timeline-of-project-blue-book-19471969/",
+   "text": "CRIFO Orbit in 1955–56 identified Ruppelt as the former head of Blue Book at ATIC, Wright-Patterson, and reported his categorical denial that UFOs were an American or other earthly development .",
+   "modality": "reported_fact",
+   "markers": [
+    15
+   ],
+   "refs": []
+  },
+  {
+   "page": "/timeline-of-project-blue-book-19471969/",
+   "text": "Saucer News tracked Blue Book reports and civilian publishing .",
+   "modality": "statement",
+   "markers": [
+    12
+   ],
+   "refs": []
+  },
+  {
+   "page": "/timeline-of-project-blue-book-19471969/",
+   "text": "Data-Net and APRO Bulletin preserve later disputes, though the available Data-Net scan is particularly noisy and the APRO Bulletin issue has no public URL .",
+   "modality": "statement",
+   "markers": [
+    11,
+    13
+   ],
+   "refs": []
+  },
+  {
+   "page": "/sign-grudge-and-blue-book/",
+   "text": "Project Sign (1948) was a short-lived intelligence assessment; Project Grudge (1949) was a reduced and more sceptical successor; Project Blue Book (1952–1969) was a longer-running, public-facing reporting and case-file office .",
+   "modality": "statement",
+   "markers": [
+    1,
+    2,
+    4
+   ],
+   "refs": []
+  },
+  {
+   "page": "/sign-grudge-and-blue-book/",
+   "text": "The decisive comparison is this: Sign is remembered for a disputed “Estimate of the Situation” that allegedly favoured an interplanetary answer; Grudge is associated with explaining reports away; Blue Book left the large official record of 12,618 reports and 701 unidentified cases and was closed after the Condon Report .",
+   "modality": "disputed",
+   "markers": [
+    1,
+    2,
+    4
+   ],
+   "refs": []
+  },
+  {
+   "page": "/sign-grudge-and-blue-book/",
+   "text": "The historical accounts and Ruppelt’s memoir associate it with a reduced investigative effort and a strong inclination to account for reports through known phenomena and misidentification .",
+   "modality": "statement",
+   "markers": [
+    4,
+    7
+   ],
+   "refs": []
+  },
+  {
+   "page": "/sign-grudge-and-blue-book/",
+   "text": "It had two stated aims: to decide whether UFOs posed a threat to national security, and to analyse UFO-related data scientifically .",
+   "modality": "reported_fact",
+   "markers": [
+    2
+   ],
+   "refs": []
+  },
+  {
+   "page": "/sign-grudge-and-blue-book/",
+   "text": "It left 12,618 reports for 1947–1969 and 701 unresolved cases, but it was still a filtering and record-keeping office rather than an independent field laboratory .",
+   "modality": "statement",
+   "markers": [
+    1,
+    2,
+    3
+   ],
+   "refs": []
+  },
+  {
+   "page": "/sign-grudge-and-blue-book/",
+   "text": "Blue Book inherited that same institutional setting and later sat within the organisation that became the Foreign Technology Division .",
+   "modality": "statement",
+   "markers": [
+    2,
+    4
+   ],
+   "refs": []
+  },
+  {
+   "page": "/sign-grudge-and-blue-book/",
+   "text": "The Air Force says Blue Book had two goals: determine whether UFOs were a threat to national security, and use scientific and technical data to analyse UFO-related phenomena .",
+   "modality": "statement",
+   "markers": [
+    2
+   ],
+   "refs": []
+  },
+  {
+   "page": "/sign-grudge-and-blue-book/",
+   "text": "It was an intelligence assessment rather than a public information service, and its history is known largely through Ruppelt’s later account and scattered official references .",
+   "modality": "statement",
+   "markers": [
+    4
+   ],
+   "refs": []
+  },
+  {
+   "page": "/sign-grudge-and-blue-book/",
+   "text": "Ruppelt directed Blue Book from 1952 to 1953 and later wrote the memoir that shaped much public understanding of all three projects .",
+   "modality": "statement",
+   "markers": [
+    4
+   ],
+   "refs": []
+  },
+  {
+   "page": "/sign-grudge-and-blue-book/",
+   "text": "Allen Hynek served as the Air Force’s astronomical consultant from the Sign period through Blue Book, giving the sequence a continuing scientific adviser even as the projects changed name and emphasis .",
+   "modality": "statement",
+   "markers": [
+    2,
+    14
+   ],
+   "refs": []
+  },
+  {
+   "page": "/sign-grudge-and-blue-book/",
+   "text": "The common factor was reliance on reports generated outside the project, not a standing nationwide investigative staff .",
+   "modality": "statement",
+   "markers": [
+    1,
+    2
+   ],
+   "refs": []
+  },
+  {
+   "page": "/sign-grudge-and-blue-book/",
+   "text": "Ruppelt reported that Project Sign produced an “Estimate of the Situation” concluding that the phenomenon was interplanetary, and that senior officers rejected it .",
+   "modality": "reported_fact",
+   "markers": [
+    4
+   ],
+   "refs": []
+  },
+  {
+   "page": "/sign-grudge-and-blue-book/",
+   "text": "Its investigative effort was reduced, and its institutional tendency was toward explaining reports by conventional means .",
+   "modality": "statement",
+   "markers": [
+    4,
+    7
+   ],
+   "refs": []
+  },
+  {
+   "page": "/sign-grudge-and-blue-book/",
+   "text": "It developed a routine of checking reports against aircraft, balloons, astronomical objects, weather phenomena and other known causes, and most reports were resolved .",
+   "modality": "statement",
+   "markers": [
+    1,
+    2
+   ],
+   "refs": []
+  },
+  {
+   "page": "/sign-grudge-and-blue-book/",
+   "text": "The crucial point is that “unidentified” was a residual category: it meant that no satisfactory explanation had been established from the available evidence, not that extraordinary technology had been demonstrated .",
+   "modality": "statement",
+   "markers": [
+    1,
+    3
+   ],
+   "refs": []
+  },
+  {
+   "page": "/sign-grudge-and-blue-book/",
+   "text": "Ruppelt later wrote that “unidentified flying object” was adopted as a neutral substitute for the loaded term “flying saucer” .",
+   "modality": "statement",
+   "markers": [
+    4
+   ],
+   "refs": []
+  },
+  {
+   "page": "/sign-grudge-and-blue-book/",
+   "text": "The Condon Report’s conclusion was that nothing in the study had added to scientific knowledge and that further extensive study probably could not be justified .",
+   "modality": "inference",
+   "markers": [
+    3
+   ],
+   "refs": []
+  },
+  {
+   "page": "/sign-grudge-and-blue-book/",
+   "text": "Reports arrived from military units, witnesses, newspapers and official enquiries, and were logged with available details, photographs and correspondence .",
+   "modality": "statement",
+   "markers": [
+    1
+   ],
+   "refs": []
+  },
+  {
+   "page": "/sign-grudge-and-blue-book/",
+   "text": "The project compared them with known objects and phenomena, requested follow-up where it thought further information was warranted, and classified the result .",
+   "modality": "statement",
+   "markers": [
+    2
+   ],
+   "refs": []
+  },
+  {
+   "page": "/sign-grudge-and-blue-book/",
+   "text": "The National Archives now holds the case files, while digitised collections such as the Project Blue Book Archive make many of them easier to consult .",
+   "modality": "statement",
+   "markers": [
+    8
+   ],
+   "refs": []
+  },
+  {
+   "page": "/sign-grudge-and-blue-book/",
+   "text": "Captain Thomas Mantell died after his aircraft climbed toward an object, and the case became one of the earliest and most durable UFO controversies, with later explanations involving a high-altitude balloon and disputes over the evidence .",
+   "modality": "statement",
+   "markers": [
+    4,
+    7
+   ],
+   "refs": []
+  },
+  {
+   "page": "/sign-grudge-and-blue-book/",
+   "text": "The July 1952 Washington, D.C. radar and visual reports brought national press attention, and the project had to answer a public controversy as well as an intelligence question .",
+   "modality": "statement",
+   "markers": [
+    7
+   ],
+   "refs": []
+  },
+  {
+   "page": "/sign-grudge-and-blue-book/",
+   "text": "The CIA-convened Robertson Panel in January 1953 then recommended monitoring and public-information measures rather than a large research programme, reinforcing the view that UFO reports were chiefly an intelligence and public-confidence problem .",
+   "modality": "statement",
+   "markers": [
+    5,
+    6
+   ],
+   "refs": []
+  },
+  {
+   "page": "/sign-grudge-and-blue-book/",
+   "text": "A later French periodical, Lumieres dans la Nuit, cited a Robertson Panel recommendation that the phenomenon be studied discreetly while an official body carried out demystification; that is a periodical recollection of the panel’s stance, not the panel’s own text .",
+   "modality": "statement",
+   "markers": [
+    12
+   ],
+   "refs": []
+  },
+  {
+   "page": "/sign-grudge-and-blue-book/",
+   "text": "14 and noted his forthcoming book, Flying Saucers: Weapons of the Cold War .",
+   "modality": "statement",
+   "markers": [
+    10
+   ],
+   "refs": []
+  },
+  {
+   "page": "/sign-grudge-and-blue-book/",
+   "text": "A 1955–56 issue of CRIFO Orbit identified Ruppelt as the former head of Blue Book at the Air Technical Intelligence Center and reported his categorical denial that UFOs were an American or other earthly development .",
+   "modality": "reported_fact",
+   "markers": [
+    13
+   ],
+   "refs": []
+  },
+  {
+   "page": "/sign-grudge-and-blue-book/",
+   "text": "A 1972 APRO Bulletin retrospective asserted that Blue Book had been shaped by assumptions that UFOs were misperceptions, by Pentagon discomfort and by a cautious “don’t rock the boat” attitude among staff .",
+   "modality": "statement",
+   "markers": [
+    9
+   ],
+   "refs": []
+  },
+  {
+   "page": "/sign-grudge-and-blue-book/",
+   "text": "A 1970 Data-Net item, in a noisy OCR scan, repeated the charge that material supplied to the Colorado project had been selected from Air Force files .",
+   "modality": "statement",
+   "markers": [
+    11
+   ],
+   "refs": []
+  },
+  {
+   "page": "/sign-grudge-and-blue-book/",
+   "text": "Project Sign left a disputed intelligence estimate and a reputation for early seriousness; Project Grudge left a reputation for sceptical retrenchment; Project Blue Book left the official case corpus and the Condon-era closure .",
+   "modality": "disputed",
+   "markers": [
+    1,
+    3,
+    4
+   ],
+   "refs": []
+  },
+  {
+   "page": "/sign-grudge-and-blue-book/",
+   "text": "The Robertson Panel and the Washington reports made it a public-facing office in a way that Sign and Grudge never were .",
+   "modality": "statement",
+   "markers": [
+    5,
+    7
+   ],
+   "refs": []
+  },
+  {
+   "page": "/sign-grudge-and-blue-book/",
+   "text": "And all three were vulnerable to the charge that their scepticism or their security priorities shaped which evidence was pursued .",
+   "modality": "statement",
+   "markers": [
+    2,
+    4,
+    9
+   ],
+   "refs": []
+  },
+  {
+   "page": "/sign-grudge-and-blue-book/",
+   "text": "The project ended in December 1969 after the University of Colorado study, and its files went to the National Archives .",
+   "modality": "statement",
+   "markers": [
+    1,
+    2
+   ],
+   "refs": []
+  },
+  {
+   "page": "/sign-grudge-and-blue-book/",
+   "text": "That is the central institutional lesson of the three-project sequence: each phase changed how UFO reports were managed, but none could turn a collection of witness reports and official files into a controlled scientific experiment .",
+   "modality": "statement",
+   "markers": [
+    1,
+    3
+   ],
+   "refs": []
+  },
+  {
+   "page": "/ruppelt-hynek-and-the-officers/",
+   "text": "Ruppelt reorganised the Air Force’s UFO work in 1951, became the first director of Project Blue Book when it was established in 1952, and later wrote the memoir that still frames popular understanding of the programme .",
+   "modality": "statement",
+   "markers": [
+    2,
+    3
+   ],
+   "refs": []
+  },
+  {
+   "page": "/ruppelt-hynek-and-the-officers/",
+   "text": "Allen Hynek advised the Air Force on astronomical questions from 1948 until 1969 and became a public critic after the 1966 Michigan “swamp gas” controversy .",
+   "modality": "statement",
+   "markers": [
+    4,
+    13
+   ],
+   "refs": []
+  },
+  {
+   "page": "/ruppelt-hynek-and-the-officers/",
+   "text": "Later directors, including Major Robert Friend and Lieutenant Colonel Hector Quintanilla, carried the office through its final years .",
+   "modality": "statement",
+   "markers": [
+    2
+   ],
+   "refs": []
+  },
+  {
+   "page": "/ruppelt-hynek-and-the-officers/",
+   "text": "Blue Book operated from Wright-Patterson Air Force Base in Ohio, first within the Air Technical Intelligence Center and later within the organisation that became the Foreign Technology Division .",
+   "modality": "statement",
+   "markers": [
+    2
+   ],
+   "refs": []
+  },
+  {
+   "page": "/ruppelt-hynek-and-the-officers/",
+   "text": "It was a small Air Force office that received reports, compared them with known aircraft, balloons, astronomical objects, weather phenomena and other candidates, maintained case files and answered official and public enquiries .",
+   "modality": "statement",
+   "markers": [
+    1,
+    2
+   ],
+   "refs": []
+  },
+  {
+   "page": "/ruppelt-hynek-and-the-officers/",
+   "text": "Scientific consultants assessed specific technical questions, especially whether a sighting could be explained by an astronomical object or atmospheric phenomenon .",
+   "modality": "speculation",
+   "markers": [
+    2,
+    4
+   ],
+   "refs": []
+  },
+  {
+   "page": "/ruppelt-hynek-and-the-officers/",
+   "text": "The CIA-convened Robertson Panel of January 1953 concluded that most reports could be explained by known phenomena and recommended monitoring and public-information measures rather than a large research programme .",
+   "modality": "speculation",
+   "markers": [
+    5,
+    6
+   ],
+   "refs": []
+  },
+  {
+   "page": "/ruppelt-hynek-and-the-officers/",
+   "text": "A later French periodical, Lumieres dans la Nuit, described the panel as having been created to control Blue Book’s work and cited a recommendation to study the phenomenon discreetly while an official body carried out demystification .",
+   "modality": "statement",
+   "markers": [
+    11
+   ],
+   "refs": []
+  },
+  {
+   "page": "/ruppelt-hynek-and-the-officers/",
+   "text": "That is periodical testimony about how the panel was remembered, not the panel’s own text; the official record remains the stronger source for what it recommended .",
+   "modality": "inference",
+   "markers": [
+    5
+   ],
+   "refs": []
+  },
+  {
+   "page": "/ruppelt-hynek-and-the-officers/",
+   "text": "He helped reorganise the work and, when Project Blue Book was established in 1952, became its first director .",
+   "modality": "statement",
+   "markers": [
+    2,
+    3
+   ],
+   "refs": []
+  },
+  {
+   "page": "/ruppelt-hynek-and-the-officers/",
+   "text": "His tenure covered the July 1952 Washington, D.C. radar and visual reports, which brought national press attention and forced the project to answer a public controversy as well as an intelligence question .",
+   "modality": "statement",
+   "markers": [
+    4
+   ],
+   "refs": []
+  },
+  {
+   "page": "/ruppelt-hynek-and-the-officers/",
+   "text": "He left the project in 1953, and a 1955–56 issue of CRIFO Orbit later described him as the former head of Blue Book at the Air Technical Intelligence Center and as working at Northrop Aircraft .",
+   "modality": "statement",
+   "markers": [
+    12
+   ],
+   "refs": []
+  },
+  {
+   "page": "/ruppelt-hynek-and-the-officers/",
+   "text": "His 1956 book, The Report on Unidentified Flying Objects, described how “unidentified flying object” was adopted as a more neutral term than “flying saucer” .",
+   "modality": "statement",
+   "markers": [
+    3
+   ],
+   "refs": []
+  },
+  {
+   "page": "/ruppelt-hynek-and-the-officers/",
+   "text": "It supplies many of the best-known inside stories, including the claim that Project Sign had produced an “Estimate of the Situation” favouring an interplanetary explanation, which senior officers rejected .",
+   "modality": "statement",
+   "markers": [
+    3
+   ],
+   "refs": []
+  },
+  {
+   "page": "/ruppelt-hynek-and-the-officers/",
+   "text": "Those passages are valuable evidence of how officers understood their own work, but they are retrospective and personal; they should be checked against official records wherever possible .",
+   "modality": "statement",
+   "markers": [
+    3,
+    4
+   ],
+   "refs": []
+  },
+  {
+   "page": "/ruppelt-hynek-and-the-officers/",
+   "text": "A 1955–56 CRIFO Orbit item, in an OCR scan with damaged punctuation, recorded his categorical denial that UFOs were a US or “worldly” development .",
+   "modality": "reported_fact",
+   "markers": [
+    12
+   ],
+   "refs": []
+  },
+  {
+   "page": "/ruppelt-hynek-and-the-officers/",
+   "text": "What he could not change was the underlying evidentiary problem: Blue Book was filtering reports others had generated, not conducting controlled scientific observations .",
+   "modality": "statement",
+   "markers": [
+    1,
+    2
+   ],
+   "refs": []
+  },
+  {
+   "page": "/ruppelt-hynek-and-the-officers/",
+   "text": "Allen Hynek was an astronomer and professor who served as the Air Force’s scientific consultant on UFO reports from the Project Sign era through the closure of Blue Book .",
+   "modality": "statement",
+   "markers": [
+    4,
+    14
+   ],
+   "refs": []
+  },
+  {
+   "page": "/ruppelt-hynek-and-the-officers/",
+   "text": "He assessed whether a sighting could be explained by an astronomical object such as a planet or meteor, and he commented on technical questions referred to him by the project .",
+   "modality": "speculation",
+   "markers": [
+    4,
+    14
+   ],
+   "refs": []
+  },
+  {
+   "page": "/ruppelt-hynek-and-the-officers/",
+   "text": "Early in his advisory role he was associated with explanations that reduced reports to ordinary astronomical or atmospheric phenomena .",
+   "modality": "statement",
+   "markers": [
+    4,
+    14
+   ],
+   "refs": []
+  },
+  {
+   "page": "/ruppelt-hynek-and-the-officers/",
+   "text": "Over time, however, he became increasingly critical of the way the project handled reports, and he argued that the phenomenon deserved more systematic scientific attention than Blue Book was giving it .",
+   "modality": "statement",
+   "markers": [
+    13,
+    14
+   ],
+   "refs": []
+  },
+  {
+   "page": "/ruppelt-hynek-and-the-officers/",
+   "text": "Officers rotated, but Hynek remained as a recognised scientific adviser across Blue Book’s lifetime .",
+   "modality": "statement",
+   "markers": [
+    2,
+    4
+   ],
+   "refs": []
+  },
+  {
+   "page": "/ruppelt-hynek-and-the-officers/",
+   "text": "His later role in founding the Center for UFO Studies gave him an institutional base outside the military and helped turn him into a leading advocate of scientific UFO research .",
+   "modality": "reported_fact",
+   "markers": [
+    13
+   ],
+   "refs": []
+  },
+  {
+   "page": "/ruppelt-hynek-and-the-officers/",
+   "text": "When scientific explanations were offered without adequate follow-up or public explanation, they could damage the credibility of both the adviser and the project .",
+   "modality": "statement",
+   "markers": [
+    4,
+    14
+   ],
+   "refs": []
+  },
+  {
+   "page": "/ruppelt-hynek-and-the-officers/",
+   "text": "The Air Force referred the reports to its scientific adviser, and Hynek suggested “swamp gas” as a possible explanation for some of the sightings .",
+   "modality": "statement",
+   "markers": [
+    4,
+    7
+   ],
+   "refs": []
+  },
+  {
+   "page": "/ruppelt-hynek-and-the-officers/",
+   "text": "Public ridicule was intense, and the Air Force’s explanation looked dismissive rather than investigative .",
+   "modality": "statement",
+   "markers": [
+    4,
+    7
+   ],
+   "refs": []
+  },
+  {
+   "page": "/ruppelt-hynek-and-the-officers/",
+   "text": "First, it damaged Hynek’s public credibility despite his scientific standing .",
+   "modality": "statement",
+   "markers": [
+    4
+   ],
+   "refs": []
+  },
+  {
+   "page": "/ruppelt-hynek-and-the-officers/",
+   "text": "Second, it exposed Blue Book’s limited capacity to investigate a high-profile case with the depth the public expected .",
+   "modality": "statement",
+   "markers": [
+    2,
+    4
+   ],
+   "refs": []
+  },
+  {
+   "page": "/ruppelt-hynek-and-the-officers/",
+   "text": "For readers, the episode is a warning against treating a single phrase as the whole official position. “Swamp gas” was a proposed explanation for some Michigan reports, not a general theory of UFOs .",
+   "modality": "statement",
+   "markers": [
+    4,
+    7
+   ],
+   "refs": []
+  },
+  {
+   "page": "/ruppelt-hynek-and-the-officers/",
+   "text": "Hynek’s later criticism of Blue Book grew partly out of that experience: he had seen how quickly a scientific adviser could be used to close a public controversy without resolving the underlying reports .",
+   "modality": "speculation",
+   "markers": [
+    13,
+    14
+   ],
+   "refs": []
+  },
+  {
+   "page": "/ruppelt-hynek-and-the-officers/",
+   "text": "Blue Book’s later uniformed directors included Major Robert Friend and Lieutenant Colonel Hector Quintanilla .",
+   "modality": "statement",
+   "markers": [
+    2,
+    4
+   ],
+   "refs": []
+  },
+  {
+   "page": "/ruppelt-hynek-and-the-officers/",
+   "text": "They inherited a project with a fixed routine: reports arrived, were logged, checked against known causes, summarised and filed .",
+   "modality": "statement",
+   "markers": [
+    1,
+    2
+   ],
+   "refs": []
+  },
+  {
+   "page": "/ruppelt-hynek-and-the-officers/",
+   "text": "The office was never large enough to conduct independent field campaigns, and its directors remained dependent on information supplied by local units, witnesses and other agencies .",
+   "modality": "statement",
+   "markers": [
+    1,
+    2
+   ],
+   "refs": []
+  },
+  {
+   "page": "/ruppelt-hynek-and-the-officers/",
+   "text": "That does not mean the project ceased to leave evidence: the case files, correspondence and statistical summaries survive in the National Archives and in digitised collections .",
+   "modality": "statement",
+   "markers": [
+    1,
+    8
+   ],
+   "refs": []
+  },
+  {
+   "page": "/ruppelt-hynek-and-the-officers/",
+   "text": "His experience was concentrated in the project’s formative years, when the office was being reorganised and the Washington reports had made UFOs a national issue .",
+   "modality": "statement",
+   "markers": [
+    3,
+    4
+   ],
+   "refs": []
+  },
+  {
+   "page": "/ruppelt-hynek-and-the-officers/",
+   "text": "A 1972 APRO Bulletin retrospective asserted that Blue Book had been shaped by assumptions that UFOs were misperceptions, by Pentagon discomfort with the subject and by a “don’t rock the boat” attitude among staff .",
+   "modality": "statement",
+   "markers": [
+    9
+   ],
+   "refs": []
+  },
+  {
+   "page": "/ruppelt-hynek-and-the-officers/",
+   "text": "A 1970 Data-Net item, in a noisy OCR scan, repeated the charge that material supplied to the Colorado study had been selected from Air Force files .",
+   "modality": "statement",
+   "markers": [
+    10
+   ],
+   "refs": []
+  },
+  {
+   "page": "/evidence-standards-for-ufo-reports/",
+   "text": "The correct standard for judging a UFO report is not “could this be extraordinary?” but “what does the evidence actually establish, and how was it checked?” Project Blue Book was a filtering and records office: it received reports, compared them with known causes, filed assessments and answered official and public enquiries .",
+   "modality": "statement",
+   "markers": [
+    1,
+    2
+   ],
+   "refs": []
+  },
+  {
+   "page": "/evidence-standards-for-ufo-reports/",
+   "text": "Its records cover 12,618 reports for 1947–69, of which 701 remained unidentified . “Unidentified” meant that no satisfactory explanation had been recorded after checking; it did not mean that extraordinary technology had been demonstrated .",
+   "modality": "reported_fact",
+   "markers": [
+    1,
+    3
+   ],
+   "refs": []
+  },
+  {
+   "page": "/evidence-standards-for-ufo-reports/",
+   "text": "The Air Force gave Project Blue Book two stated goals: determine whether UFOs posed a threat to national security, and analyse UFO-related data scientifically .",
+   "modality": "reported_fact",
+   "markers": [
+    2
+   ],
+   "refs": []
+  },
+  {
+   "page": "/evidence-standards-for-ufo-reports/",
+   "text": "A report entered the system as a claim about something seen, tracked or found; the task was to test it against ordinary causes and, where possible, to seek more data .",
+   "modality": "inference",
+   "markers": [
+    1,
+    2
+   ],
+   "refs": []
+  },
+  {
+   "page": "/evidence-standards-for-ufo-reports/",
+   "text": "The Air Force’s summary position was that no investigated report demonstrated a threat to national security or technology beyond contemporary scientific knowledge .",
+   "modality": "statement",
+   "markers": [
+    1,
+    2
+   ],
+   "refs": []
+  },
+  {
+   "page": "/evidence-standards-for-ufo-reports/",
+   "text": "The University of Colorado’s Condon Report concluded that nothing from the study of UFOs in the previous 21 years had added to scientific knowledge and that further extensive study probably could not be justified .",
+   "modality": "inference",
+   "markers": [
+    3
+   ],
+   "refs": []
+  },
+  {
+   "page": "/evidence-standards-for-ufo-reports/",
+   "text": "The 1953 Robertson Panel similarly treated reports chiefly as an intelligence and public-confidence problem and recommended monitoring rather than a large research programme .",
+   "modality": "statement",
+   "markers": [
+    6,
+    7
+   ],
+   "refs": []
+  },
+  {
+   "page": "/evidence-standards-for-ufo-reports/",
+   "text": "Ruppelt later wrote that “unidentified flying object” was adopted as a neutral substitute for the loaded term “flying saucer” .",
+   "modality": "statement",
+   "markers": [
+    5
+   ],
+   "refs": []
+  },
+  {
+   "page": "/evidence-standards-for-ufo-reports/",
+   "text": "Captain Thomas Mantell was a trained pilot, but his 1948 death followed a climb towards an object and left a record without an instrumented track of it; later accounts often proposed a high-altitude balloon, but that reconstruction came after the event .",
+   "modality": "statement",
+   "markers": [
+    5,
+    13,
+    14
+   ],
+   "refs": []
+  },
+  {
+   "page": "/evidence-standards-for-ufo-reports/",
+   "text": "Lonnie Zamora was a police officer whose 1964 Socorro account was detailed and vivid, and physical traces were reported at the scene, yet the case still rests on a single witness plus marks whose interpretation is disputed .",
+   "modality": "disputed",
+   "markers": [
+    13,
+    14
+   ],
+   "refs": []
+  },
+  {
+   "page": "/evidence-standards-for-ufo-reports/",
+   "text": "The 1957 Levelland reports involved police witnesses and claimed vehicle effects, but the effects were not recorded instrumentally at the time .",
+   "modality": "reported_fact",
+   "markers": [
+    9,
+    13
+   ],
+   "refs": []
+  },
+  {
+   "page": "/evidence-standards-for-ufo-reports/",
+   "text": "Allen Hynek’s “swamp gas” suggestion, which became a public controversy about official explanation rather than a settled finding .",
+   "modality": "inference",
+   "markers": [
+    13,
+    15
+   ],
+   "refs": []
+  },
+  {
+   "page": "/evidence-standards-for-ufo-reports/",
+   "text": "The Condon Report examined witness and case material at length, and the methodological lesson is straightforward: testimony establishes perception, not identity .",
+   "modality": "statement",
+   "markers": [
+    3,
+    4
+   ],
+   "refs": []
+  },
+  {
+   "page": "/evidence-standards-for-ufo-reports/",
+   "text": "The specialist periodicals in the Archives for the Unexplained (AFU) are valuable here because they show how quickly claims were circulated and amplified; that is evidence of reception, not of the object’s nature .",
+   "modality": "statement",
+   "markers": [
+    12,
+    16
+   ],
+   "refs": []
+  },
+  {
+   "page": "/evidence-standards-for-ufo-reports/",
+   "text": "During the July 1952 Washington, D.C. reporting wave, radar and visual reports produced national attention; official explanations emphasised temperature inversions and other known causes .",
+   "modality": "statement",
+   "markers": [
+    5,
+    13
+   ],
+   "refs": []
+  },
+  {
+   "page": "/evidence-standards-for-ufo-reports/",
+   "text": "The Condon Report included technical analyses of radar, photographic and atmospheric questions, which is why is the place to check its specific findings rather than relying on summaries.",
+   "modality": "statement",
+   "markers": [
+    4
+   ],
+   "refs": []
+  },
+  {
+   "page": "/evidence-standards-for-ufo-reports/",
+   "text": "Project Blue Book’s files include photographs and related material, but the National Archives and the Project Blue Book Archive show that documentation varies greatly from case to case .",
+   "modality": "statement",
+   "markers": [
+    1,
+    11
+   ],
+   "refs": []
+  },
+  {
+   "page": "/evidence-standards-for-ufo-reports/",
+   "text": "Socorro is often cited because the reported traces were seen by investigators, but the scene was not sealed in modern forensic fashion and no object was recovered .",
+   "modality": "reported_fact",
+   "markers": [
+    13,
+    14
+   ],
+   "refs": []
+  },
+  {
+   "page": "/evidence-standards-for-ufo-reports/",
+   "text": "Levelland’s vehicle-stall claims were not accompanied by electrical measurements .",
+   "modality": "statement",
+   "markers": [
+    9
+   ],
+   "refs": []
+  },
+  {
+   "page": "/evidence-standards-for-ufo-reports/",
+   "text": "In the official record as summarised by the Air Force and the Condon Report, no recovered material established technology beyond contemporary science .",
+   "modality": "statement",
+   "markers": [
+    1,
+    3
+   ],
+   "refs": []
+  },
+  {
+   "page": "/evidence-standards-for-ufo-reports/",
+   "text": "A 1955–56 issue of CRIFO Orbit, in a noisy OCR scan, identified Ruppelt as the former head of Blue Book at the Air Technical Intelligence Center and reported his categorical denial that UFOs were an American or other earthly development .",
+   "modality": "reported_fact",
+   "markers": [
+    20
+   ],
+   "refs": []
+  },
+  {
+   "page": "/evidence-standards-for-ufo-reports/",
+   "text": "14 shows how reports entered Cold War argument .",
+   "modality": "statement",
+   "markers": [
+    16
+   ],
+   "refs": []
+  },
+  {
+   "page": "/evidence-standards-for-ufo-reports/",
+   "text": "The Condon Report found that most sightings could be attributed to ordinary objects and phenomena .",
+   "modality": "speculation",
+   "markers": [
+    3
+   ],
+   "refs": []
+  },
+  {
+   "page": "/evidence-standards-for-ufo-reports/",
+   "text": "A 1970 Data-Net item, in a badly OCR’d scan, repeated the Colorado report’s list of ordinary causes—airplanes, satellites, weather balloons, clouds, planets and birds .",
+   "modality": "statement",
+   "markers": [
+    18
+   ],
+   "refs": []
+  },
+  {
+   "page": "/evidence-standards-for-ufo-reports/",
+   "text": "The error is to move from “many reports are misidentifications” to “this report must be one” or from “this report is unidentified” to “therefore it is extraordinary.” Blue Book’s own figures illustrate the scale: 701 unidentified reports out of 12,618, just under 6 per cent of the recorded total .",
+   "modality": "inference",
+   "markers": [
+    1
+   ],
+   "refs": []
+  },
+  {
+   "page": "/evidence-standards-for-ufo-reports/",
+   "text": "The reports were not a random sample; reporting was affected by publicity waves, witness willingness and official interest, and “unidentified” depended on how much documentation and follow-up a case received .",
+   "modality": "statement",
+   "markers": [
+    3
+   ],
+   "refs": []
+  },
+  {
+   "page": "/evidence-standards-for-ufo-reports/",
+   "text": "Civilian compilations such as NICAP’s The UFO Evidence highlighted cases calculated to show that strong reports were being dismissed .",
+   "modality": "reported_fact",
+   "markers": [
+    8,
+    9
+   ],
+   "refs": []
+  },
+  {
+   "page": "/evidence-standards-for-ufo-reports/",
+   "text": "Periodicals also amplified particular cases: Saucer News tracked Blue Book reports and civilian publishing , while later APRO Bulletin commentary argued that assumptions that UFOs were misperceptions, Pentagon discomfort and a cautious staff attitude shaped Blue Book’s work .",
+   "modality": "statement",
+   "markers": [
+    16,
+    17
+   ],
+   "refs": []
+  },
+  {
+   "page": "/evidence-standards-for-ufo-reports/",
+   "text": "The National Archives holds the official case files and related records; the Project Blue Book Archive provides digitised copies and finding aids, but it is an access collection rather than the originating authority .",
+   "modality": "statement",
+   "markers": [
+    1,
+    11
+   ],
+   "refs": []
+  },
+  {
+   "page": "/evidence-standards-for-ufo-reports/",
+   "text": "The Condon Report worked from the files available to it, and its conclusions inherit their gaps .",
+   "modality": "statement",
+   "markers": [
+    3,
+    4
+   ],
+   "refs": []
+  },
+  {
+   "page": "/evidence-standards-for-ufo-reports/",
+   "text": "CRIFO Orbit, Saucer News, Data-Net, Lumieres dans la Nuit and the APRO Bulletin all preserve claims, quotations and disputes that may not appear in official summaries .",
+   "modality": "statement",
+   "markers": [
+    16,
+    17,
+    18,
+    19,
+    20
+   ],
+   "refs": []
+  },
+  {
+   "page": "/evidence-standards-for-ufo-reports/",
+   "text": "The scans are OCR text and contain noise, broken words and misread names; some issues have no public URL and must be cited by series, issue and page .",
+   "modality": "statement",
+   "markers": [
+    17,
+    22
+   ],
+   "refs": []
+  },
+  {
+   "page": "/evidence-standards-for-ufo-reports/",
+   "text": "11, carries only a fragmentary Blue Book archive reference and a date .",
+   "modality": "statement",
+   "markers": [
+    22
+   ],
+   "refs": []
+  },
+  {
+   "page": "/evidence-standards-for-ufo-reports/",
+   "text": "Later clipping services, such as the April 1994 UFO Newsclipping Service, are useful for reception history rather than technical findings .",
+   "modality": "statement",
+   "markers": [
+    21
+   ],
+   "refs": []
+  },
+  {
+   "page": "/evidence-standards-for-ufo-reports/",
+   "text": "It created a central record, logged reports, compared them with known causes, maintained statistics and produced assessments .",
+   "modality": "statement",
+   "markers": [
+    1,
+    2
+   ],
+   "refs": []
+  },
+  {
+   "page": "/evidence-standards-for-ufo-reports/",
+   "text": "Allen Hynek, and it left case files that can now be checked .",
+   "modality": "statement",
+   "markers": [
+    2,
+    15
+   ],
+   "refs": []
+  },
+  {
+   "page": "/evidence-standards-for-ufo-reports/",
+   "text": "The Air Force also commissioned an external university study, the Condon project, rather than relying only on its own staff .",
+   "modality": "statement",
+   "markers": [
+    2,
+    3
+   ],
+   "refs": []
+  },
+  {
+   "page": "/evidence-standards-for-ufo-reports/",
+   "text": "It was a small military office, not an independent laboratory with a field network, calibrated instruments and a research budget .",
+   "modality": "statement",
+   "markers": [
+    1,
+    2
+   ],
+   "refs": []
+  },
+  {
+   "page": "/evidence-standards-for-ufo-reports/",
+   "text": "Its files are uneven: some contain photographs, correspondence and technical assessments, while others are brief reports or press items .",
+   "modality": "statement",
+   "markers": [
+    11
+   ],
+   "refs": []
+  },
+  {
+   "page": "/evidence-standards-for-ufo-reports/",
+   "text": "Civilian researchers argued that strong reports were too quickly explained and that relevant information was not released or tested .",
+   "modality": "reported_fact",
+   "markers": [
+    8,
+    9,
+    10
+   ],
+   "refs": []
+  },
+  {
+   "page": "/evidence-standards-for-ufo-reports/",
+   "text": "The 1966 Michigan “swamp gas” controversy showed how a brief explanation could damage public confidence even where a conventional cause was plausible .",
+   "modality": "statement",
+   "markers": [
+    13,
+    15
+   ],
+   "refs": []
+  },
+  {
+   "page": "/evidence-standards-for-ufo-reports/",
+   "text": "The later APRO Bulletin retrospective went further, arguing that Blue Book’s assumptions, Pentagon discomfort and a cautious staff culture biased the project .",
+   "modality": "statement",
+   "markers": [
+    17
+   ],
+   "refs": []
+  },
+  {
+   "page": "/evidence-standards-for-ufo-reports/",
+   "text": "It means that after the checks thought appropriate at the time, no satisfactory conventional explanation was recorded .",
+   "modality": "reported_fact",
+   "markers": [
+    1,
+    3
+   ],
+   "refs": []
+  },
+  {
+   "page": "/evidence-standards-for-ufo-reports/",
+   "text": "The Condon Report’s negative conclusion did not prove that every case was mundane; equally, Blue Book’s 701 unresolved cases did not establish extraordinary technology .",
+   "modality": "statement",
+   "markers": [
+    1,
+    3
+   ],
+   "refs": []
+  },
+  {
+   "page": "/evidence-standards-for-ufo-reports/",
+   "text": "Prefer the original report or official file over a summary, and distinguish the official record from a periodical or later book .",
+   "modality": "statement",
+   "markers": [
+    1,
+    12
+   ],
+   "refs": []
+  },
+  {
+   "page": "/evidence-standards-for-ufo-reports/",
+   "text": "Aircraft, balloons, astronomical objects, meteors, satellites, clouds, birds, reflections and hoaxes should be tested against local records and timing .",
+   "modality": "statement",
+   "markers": [
+    3,
+    18
+   ],
+   "refs": []
+  },
+  {
+   "page": "/evidence-standards-for-ufo-reports/",
+   "text": "For radar or photographs, ask for calibration data, original media, logs and a chain of custody .",
+   "modality": "statement",
+   "markers": [
+    4,
+    11
+   ],
+   "refs": []
+  },
+  {
+   "page": "/evidence-standards-for-ufo-reports/",
+   "text": "The Air Force and the Condon Report made programme-level judgements; neither was a final answer to every case .",
+   "modality": "statement",
+   "markers": [
+    1,
+    3
+   ],
+   "refs": []
+  },
+  {
+   "page": "/what-was-project-blue-book/",
+   "text": "It operated at Wright-Patterson Air Force Base in Ohio, first within the Air Technical Intelligence Center (ATIC) and later the Foreign Technology Division .",
+   "modality": "statement",
+   "markers": [
+    2
+   ],
+   "refs": []
+  },
+  {
+   "page": "/what-was-project-blue-book/",
+   "text": "It inherited the files and personnel of Project Sign and Project Grudge, and it ended after the University of Colorado’s Condon Report concluded that further extensive study was unlikely to add to scientific knowledge .",
+   "modality": "inference",
+   "markers": [
+    2,
+    3
+   ],
+   "refs": []
+  },
+  {
+   "page": "/what-was-project-blue-book/",
+   "text": "Across the Air Force’s records for 1947–69, 12,618 sightings were reported and 701 remained unidentified .",
+   "modality": "reported_fact",
+   "markers": [
+    1
+   ],
+   "refs": []
+  },
+  {
+   "page": "/what-was-project-blue-book/",
+   "text": "The Air Force gave Blue Book two stated goals: decide whether UFOs posed a threat to national security, and analyse UFO-related data scientifically .",
+   "modality": "reported_fact",
+   "markers": [
+    2
+   ],
+   "refs": []
+  },
+  {
+   "page": "/what-was-project-blue-book/",
+   "text": "It collected reports, compared them with known aircraft, balloons, astronomical objects, weather phenomena and other candidates, referred some cases to local Air Force units for follow-up, and maintained case files, correspondence, photographs, clippings and statistical summaries .",
+   "modality": "statement",
+   "markers": [
+    1,
+    2
+   ],
+   "refs": []
+  },
+  {
+   "page": "/what-was-project-blue-book/",
+   "text": "Its staff worked inside the Air Force’s intelligence structure, relied on civilian scientific consultants and depended heavily on reports sent in by others .",
+   "modality": "statement",
+   "markers": [
+    2,
+    4
+   ],
+   "refs": []
+  },
+  {
+   "page": "/what-was-project-blue-book/",
+   "text": "The Condon Report’s conclusion was that nothing in the study had added to scientific knowledge and that further extensive UFO study probably could not be justified .",
+   "modality": "inference",
+   "markers": [
+    3
+   ],
+   "refs": []
+  },
+  {
+   "page": "/what-was-project-blue-book/",
+   "text": "The Air Force describes Blue Book as the successor to both projects .",
+   "modality": "statement",
+   "markers": [
+    2
+   ],
+   "refs": []
+  },
+  {
+   "page": "/what-was-project-blue-book/",
+   "text": "Ruppelt, who directed the project in its early years, later wrote that Project Sign had produced an “Estimate of the Situation” favouring an interplanetary interpretation, which senior officers rejected .",
+   "modality": "statement",
+   "markers": [
+    4
+   ],
+   "refs": []
+  },
+  {
+   "page": "/what-was-project-blue-book/",
+   "text": "The exact balance shifted with command priorities and personnel; the three projects should not be imagined as one unchanging office with three names .",
+   "modality": "speculation",
+   "markers": [
+    2,
+    4
+   ],
+   "refs": []
+  },
+  {
+   "page": "/what-was-project-blue-book/",
+   "text": "It was formally an ATIC project, not an independent civilian body .",
+   "modality": "statement",
+   "markers": [
+    2
+   ],
+   "refs": []
+  },
+  {
+   "page": "/what-was-project-blue-book/",
+   "text": "The panel recommended steps to reduce the aura of mystery around UFOs and to monitor reporting .",
+   "modality": "statement",
+   "markers": [
+    5,
+    6
+   ],
+   "refs": []
+  },
+  {
+   "page": "/what-was-project-blue-book/",
+   "text": "A later French bulletin, Lumieres dans la Nuit, described the panel as a way of controlling Blue Book’s work and recommended quiet study alongside official “demystification” .",
+   "modality": "statement",
+   "markers": [
+    14
+   ],
+   "refs": []
+  },
+  {
+   "page": "/what-was-project-blue-book/",
+   "text": "By the mid-1950s, Air Force regulations, notably AFR 80-17, had established reporting channels for sightings reported through military installations .",
+   "modality": "reported_fact",
+   "markers": [
+    2
+   ],
+   "refs": []
+  },
+  {
+   "page": "/what-was-project-blue-book/",
+   "text": "The surviving records include sighting reports, sketches, photographs, correspondence and newspaper clippings, which together show how an observation became a file rather than a single testable claim .",
+   "modality": "statement",
+   "markers": [
+    1
+   ],
+   "refs": []
+  },
+  {
+   "page": "/what-was-project-blue-book/",
+   "text": "The record created a case file rather than an automatically verified event .",
+   "modality": "statement",
+   "markers": [
+    1
+   ],
+   "refs": []
+  },
+  {
+   "page": "/what-was-project-blue-book/",
+   "text": "The Condon Report later emphasised that most sightings had such explanations .",
+   "modality": "statement",
+   "markers": [
+    3
+   ],
+   "refs": []
+  },
+  {
+   "page": "/what-was-project-blue-book/",
+   "text": "Because the project was a small office at Wright-Patterson rather than a nationwide field organisation, it relied on information gathered by other units and by correspondents .",
+   "modality": "statement",
+   "markers": [
+    1,
+    2
+   ],
+   "refs": []
+  },
+  {
+   "page": "/what-was-project-blue-book/",
+   "text": "It remained “unidentified” when no such explanation was established from the available evidence .",
+   "modality": "statement",
+   "markers": [
+    1
+   ],
+   "refs": []
+  },
+  {
+   "page": "/what-was-project-blue-book/",
+   "text": "14 and linked its name to civilian writer Leon Davidson, showing that specialist periodicals were already tracking the project’s reports .",
+   "modality": "statement",
+   "markers": [
+    12
+   ],
+   "refs": []
+  },
+  {
+   "page": "/what-was-project-blue-book/",
+   "text": "It identified Ruppelt as the former head of Blue Book at ATIC, Wright-Patterson, and reported his categorical denial that UFOs were an American or other earthly development .",
+   "modality": "reported_fact",
+   "markers": [
+    15
+   ],
+   "refs": []
+  },
+  {
+   "page": "/what-was-project-blue-book/",
+   "text": "The headline figures are clear: the Air Force records 12,618 reported sightings between 1947 and 1969, of which 701 remained unidentified .",
+   "modality": "reported_fact",
+   "markers": [
+    1,
+    2
+   ],
+   "refs": []
+  },
+  {
+   "page": "/what-was-project-blue-book/",
+   "text": "The period 1947–69 is the span of the Air Force’s overall UFO record .",
+   "modality": "statement",
+   "markers": [
+    2
+   ],
+   "refs": []
+  },
+  {
+   "page": "/what-was-project-blue-book/",
+   "text": "The Condon Report concluded that the evidence did not justify a major continuing scientific programme .",
+   "modality": "reported_fact",
+   "markers": [
+    3
+   ],
+   "refs": []
+  },
+  {
+   "page": "/what-was-project-blue-book/",
+   "text": "In 1970, Data-Net repeated the charge that material made available to the Colorado committee had been carefully selected from Air Force files; the available scan has poor OCR, so this should be paraphrased rather than quoted as clean text .",
+   "modality": "statement",
+   "markers": [
+    13
+   ],
+   "refs": []
+  },
+  {
+   "page": "/what-was-project-blue-book/",
+   "text": "It was a military intelligence project with scientific advice, and it operated under command priorities that its civilian critics often found restrictive .",
+   "modality": "reported_fact",
+   "markers": [
+    2,
+    7
+   ],
+   "refs": []
+  },
+  {
+   "page": "/what-was-project-blue-book/",
+   "text": "The Air Force’s own summary position was that no UFO reported, investigated and evaluated by the Air Force had offered evidence of a threat to national security or of technology beyond present-day scientific knowledge .",
+   "modality": "reported_fact",
+   "markers": [
+    1
+   ],
+   "refs": []
+  },
+  {
+   "page": "/what-was-project-blue-book/",
+   "text": "A 1972 APRO Bulletin retrospective, published after Blue Book had closed, asserted that the project’s environment included a tendency to regard UFO reports as misperceptions, Pentagon discomfort with the subject and a “don’t rock the boat” attitude among staff .",
+   "modality": "reported_fact",
+   "markers": [
+    11
+   ],
+   "refs": []
+  },
+  {
+   "page": "/what-was-project-blue-book/",
+   "text": "Civilian groups such as NICAP, founded in 1956, collected their own case material and argued that Blue Book too often closed files quickly or failed to pursue strong reports .",
+   "modality": "reported_fact",
+   "markers": [
+    7,
+    8
+   ],
+   "refs": []
+  },
+  {
+   "page": "/what-was-project-blue-book/",
+   "text": "The National Archives holds the case files, and digitisation projects make many of them easier to consult .",
+   "modality": "statement",
+   "markers": [
+    9
+   ],
+   "refs": []
+  },
+  {
+   "page": "/what-was-project-blue-book/",
+   "text": "The Archives for the Unexplained adds a different kind of record: specialist periodicals and newsletters that show how claims, reports and official statements were circulated and contested at the time .",
+   "modality": "disputed",
+   "markers": [
+    10
+   ],
+   "refs": []
+  },
+  {
+   "page": "/what-was-project-blue-book/",
+   "text": "Saucer News tracked Blue Book’s special reports and civilian publishing ; CRIFO Orbit preserved Ruppelt’s denial of secret-technology claims ; Data-Net recorded post-closure criticism, though in a noisy OCR scan .",
+   "modality": "reported_fact",
+   "markers": [
+    12,
+    13,
+    15
+   ],
+   "refs": []
+  },
+  {
+   "page": "/what-was-project-blue-book/",
+   "text": "The official files, the Condon Report and the Air Force’s own account remain the stronger sources for the programme’s structure and conclusions .",
+   "modality": "statement",
+   "markers": [
+    1,
+    2,
+    3
+   ],
+   "refs": []
+  }
+ ]
+}

@@ -1,0 +1,340 @@
+{
+  "generated_at_utc": "2026-12-25T02:44:25.419156Z",
+  "mode": "warn_only",
+  "summary": {
+    "pages_with_stage2_metadata": 13,
+    "pages_with_zero_infographics": 1,
+    "pages_review_recommended": 1,
+    "warning_reason_counts": {
+      "missing_infographic_metadata": 1
+    }
+  },
+  "pages": [
+    {
+      "basename": "Project_Blue_Book_82168e_index",
+      "title": "Project Blue Book: The U.S. Air Force's UFO Investigation, All Topics",
+      "infographic_count": 0,
+      "templates": [],
+      "roles": [],
+      "titles": [],
+      "role_diversity_count": 0,
+      "max_title_similarity": 0.0,
+      "review_recommended": true,
+      "warning_reasons": [
+        "missing_infographic_metadata"
+      ]
+    },
+    {
+      "basename": "Project_Blue_Book_82168e",
+      "title": "Project Blue Book: The U.S. Air Force's UFO Investigation,",
+      "infographic_count": 3,
+      "templates": [
+        "timeline_chain",
+        "cards_grid",
+        "list_vertical"
+      ],
+      "roles": [
+        "chronology",
+        "summary",
+        "summary"
+      ],
+      "titles": [
+        "Project Blue Book Milestones",
+        "Official vs Civilian UFO Perspectives",
+        "Key Cases in Blue Book Records"
+      ],
+      "role_diversity_count": 2,
+      "max_title_similarity": 0.286,
+      "review_recommended": false,
+      "warning_reasons": []
+    },
+    {
+      "basename": "Project_Blue_Book_82168e_condon_report_end_of_blue_book_b3dbb3",
+      "title": "The Condon Report and the Closing of Project Blue Book",
+      "infographic_count": 3,
+      "templates": [
+        "process_steps",
+        "venn",
+        "pyramid_levels"
+      ],
+      "roles": [
+        "process",
+        "comparison",
+        "taxonomy"
+      ],
+      "titles": [
+        "Time line to Project Blue Book Closure",
+        "Condon Study Interpretations",
+        "Colorado Study Research Components"
+      ],
+      "role_diversity_count": 3,
+      "max_title_similarity": 0.167,
+      "review_recommended": false,
+      "warning_reasons": []
+    },
+    {
+      "basename": "Project_Blue_Book_82168e_how_to_read_afu_archive_c47af5",
+      "title": "How to Read the AFU Specialist Archive",
+      "infographic_count": 3,
+      "templates": [
+        "comparison_columns",
+        "process_chevrons",
+        "structure_anatomy"
+      ],
+      "roles": [
+        "comparison",
+        "process",
+        "taxonomy"
+      ],
+      "titles": [
+        "AFU vs Official Blue Book Records",
+        "Verifying AFU Scanned Periodicals",
+        "Key AFU Research Series"
+      ],
+      "role_diversity_count": 3,
+      "max_title_similarity": 0.143,
+      "review_recommended": false,
+      "warning_reasons": []
+    },
+    {
+      "basename": "Project_Blue_Book_82168e_key_project_blue_book_cases_a1e761",
+      "title": "Key Cases: Mantell, Washington 1952, Levelland, Socorro and Michigan",
+      "infographic_count": 3,
+      "templates": [
+        "timeline_chain",
+        "quadrant",
+        "cards_grid"
+      ],
+      "roles": [
+        "chronology",
+        "comparison",
+        "summary"
+      ],
+      "titles": [
+        "Project Blue Book Case Chronology",
+        "Blue Book Evidence Gaps",
+        "Anatomy of a Blue Book File"
+      ],
+      "role_diversity_count": 3,
+      "max_title_similarity": 0.333,
+      "review_recommended": false,
+      "warning_reasons": []
+    },
+    {
+      "basename": "Project_Blue_Book_82168e_nicap_civilian_critique_23433f",
+      "title": "NICAP and the Civilian Critique of Project Blue Book",
+      "infographic_count": 3,
+      "templates": [
+        "timeline_staircase",
+        "quadrant",
+        "cards_grid"
+      ],
+      "roles": [
+        "chronology",
+        "comparison",
+        "summary"
+      ],
+      "titles": [
+        "Time line of Project Blue Book and NICAP",
+        "NICAP Critiques versus Air Force Stance",
+        "Evidence Types in Civilian UFO Research"
+      ],
+      "role_diversity_count": 3,
+      "max_title_similarity": 0.091,
+      "review_recommended": false,
+      "warning_reasons": []
+    },
+    {
+      "basename": "Project_Blue_Book_82168e_project_blue_book_faq_2d2d70",
+      "title": "Frequently Asked Questions About Project Blue Book",
+      "infographic_count": 3,
+      "templates": [
+        "process_steps",
+        "pyramid_levels",
+        "fact_box_sidebar"
+      ],
+      "roles": [
+        "process",
+        "taxonomy",
+        "summary"
+      ],
+      "titles": [
+        "Evolution of Air Force UFO Programs",
+        "Project Blue Book Data Totals",
+        "Blue Book Investigation Disputes"
+      ],
+      "role_diversity_count": 3,
+      "max_title_similarity": 0.286,
+      "review_recommended": false,
+      "warning_reasons": []
+    },
+    {
+      "basename": "Project_Blue_Book_82168e_project_blue_book_glossary_476f0e",
+      "title": "Glossary of Project Blue Book Terms",
+      "infographic_count": 3,
+      "templates": [
+        "timeline_horizon",
+        "structure_taxonomy",
+        "list_vertical"
+      ],
+      "roles": [
+        "chronology",
+        "taxonomy",
+        "summary"
+      ],
+      "titles": [
+        "Wright Patterson Air Force Base Projects",
+        "Project Blue Book Case Categories",
+        "Archives for the Unexplained Entities"
+      ],
+      "role_diversity_count": 3,
+      "max_title_similarity": 0.0,
+      "review_recommended": false,
+      "warning_reasons": []
+    },
+    {
+      "basename": "Project_Blue_Book_82168e_project_blue_book_sources_6a8a7a",
+      "title": "Sources and Further Reading",
+      "infographic_count": 3,
+      "templates": [
+        "timeline_chain",
+        "cards_grid",
+        "list_vertical"
+      ],
+      "roles": [
+        "chronology",
+        "summary",
+        "summary"
+      ],
+      "titles": [
+        "Project Blue Book Time line",
+        "Official Records vs. AFU Periodicals",
+        "Project Blue Book Data Metrics"
+      ],
+      "role_diversity_count": 2,
+      "max_title_similarity": 0.429,
+      "review_recommended": false,
+      "warning_reasons": []
+    },
+    {
+      "basename": "Project_Blue_Book_82168e_project_blue_book_timeline_52b114",
+      "title": "Timeline of Project Blue Book,",
+      "infographic_count": 3,
+      "templates": [
+        "timeline_snake",
+        "fact_box_sidebar",
+        "comparison_columns"
+      ],
+      "roles": [
+        "chronology",
+        "summary",
+        "comparison"
+      ],
+      "titles": [
+        "Project Blue Book Chronology",
+        "Blue Book Data Statistics",
+        "The Socorro and Michigan Disputes"
+      ],
+      "role_diversity_count": 3,
+      "max_title_similarity": 0.333,
+      "review_recommended": false,
+      "warning_reasons": []
+    },
+    {
+      "basename": "Project_Blue_Book_82168e_project_sign_grudge_blue_book_comp_270067",
+      "title": "Project Sign, Project Grudge and Project Blue Book Compared",
+      "infographic_count": 3,
+      "templates": [
+        "timeline_staircase",
+        "diverging_bars",
+        "timeline_snake"
+      ],
+      "roles": [
+        "chronology",
+        "data",
+        "chronology"
+      ],
+      "titles": [
+        "Air Force UFO Project Chronology",
+        "Wright Patterson Project Mandates",
+        "Project Blue Book Case Statistics"
+      ],
+      "role_diversity_count": 2,
+      "max_title_similarity": 0.125,
+      "review_recommended": false,
+      "warning_reasons": []
+    },
+    {
+      "basename": "Project_Blue_Book_82168e_ruppelt_hynek_blue_book_officers_dfd9bd",
+      "title": "Edward J. Ruppelt, J. Allen Hynek and the Blue Book Officers",
+      "infographic_count": 3,
+      "templates": [
+        "process_chevrons",
+        "tree_map",
+        "fact_box_sidebar"
+      ],
+      "roles": [
+        "process",
+        "taxonomy",
+        "summary"
+      ],
+      "titles": [
+        "Project Blue Book Workflow",
+        "Key Project Blue Book Figures",
+        "The 1966 Michigan Controversy"
+      ],
+      "role_diversity_count": 3,
+      "max_title_similarity": 0.5,
+      "review_recommended": false,
+      "warning_reasons": []
+    },
+    {
+      "basename": "Project_Blue_Book_82168e_ufo_evidence_standards_de6b21",
+      "title": "Evidence Standards for UFO Reports",
+      "infographic_count": 3,
+      "templates": [
+        "timeline_history",
+        "versus",
+        "tree_map"
+      ],
+      "roles": [
+        "chronology",
+        "comparison",
+        "taxonomy"
+      ],
+      "titles": [
+        "Project Blue Book Evidence Workflow",
+        "Witness Testimony vs Instrument Data",
+        "UFO Evidence Certainty Scale"
+      ],
+      "role_diversity_count": 3,
+      "max_title_similarity": 0.125,
+      "review_recommended": false,
+      "warning_reasons": []
+    },
+    {
+      "basename": "Project_Blue_Book_82168e_what_was_project_blue_book_6694ce",
+      "title": "What Was Project Blue Book?",
+      "infographic_count": 3,
+      "templates": [
+        "timeline_vertical",
+        "structure_anatomy",
+        "tug_of_war"
+      ],
+      "roles": [
+        "chronology",
+        "taxonomy",
+        "other"
+      ],
+      "titles": [
+        "Blue Book Case Processing Workflow",
+        "Air Force UFO Statistics",
+        "Project Sign vs Blue Book"
+      ],
+      "role_diversity_count": 2,
+      "max_title_similarity": 0.25,
+      "review_recommended": false,
+      "warning_reasons": []
+    }
+  ]
+}

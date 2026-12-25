@@ -1,0 +1,21 @@
+{
+ "brand_config_error": "",
+ "brand_name": "Project Blue Book Archive Guide",
+ "brand_tokens_searched": [
+  "project",
+  "blue",
+  "book",
+  "archive",
+  "guide"
+ ],
+ "full_phrase_match_count": 12,
+ "generated_at": "2026-12-25T02:44:25",
+ "message": "Configured brand appears verbatim in page sources. evidence=index.md: \"...-forces-ufo/' | relative_url }}\" title=\"project blue book archive guide\"> <div class=\"ct-node-thumb\">...\"; pages/Project_Blue_Book_82168e_condon_report_end_of_blue_book_b3dbb3.md: \"...wider institutional background, see the project blue book archive guide and the comparison of [project sign, pr...\"; pages/Project_Blue_Book_82168e_how_to_read_afu_archive_c47af5.md: \"...gramme\u2019s institutional history, see the project blue book archive guide, [what was project blue book?]({{ 'what...\"; pages/Project_Blue_Book_82168e_key_project_blue_book_cases_a1e761.md: \"...he wider institutional context, see the project blue book archive guide, the [timeline of project blue book, 19...\"; pages/Project_Blue_Book_82168e_nicap_civilian_critique_23433f.md: \"...verdict. for the wider setting, see the project blue book archive guide, the [timeline of project blue book, 19...\"; +7 more",
+ "page_sources_scanned": 15,
+ "page_sources_unread": 0,
+ "page_sources_unread_paths": [],
+ "schema_version": 2,
+ "token_match_count": 3,
+ "verdict": "coherent",
+ "warning": false
+}

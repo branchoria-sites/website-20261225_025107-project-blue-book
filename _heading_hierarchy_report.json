@@ -1,0 +1,1191 @@
+{
+  "site_id": "captain-20261225-bluebook",
+  "status": "measured",
+  "pages_read": 14,
+  "pages_with_violations": 0,
+  "total_violations": 0,
+  "pages": [
+    {
+      "path": "Project_Blue_Book_82168e.md",
+      "audit": {
+        "schema_version": 1,
+        "headings": [
+          {
+            "level": 1,
+            "text": "Project Blue Book: The U.S. Air Force's UFO Investigation,",
+            "position": 0,
+            "id": null
+          },
+          {
+            "level": 2,
+            "text": "Introduction",
+            "position": 688,
+            "id": null
+          },
+          {
+            "level": 2,
+            "text": "Follow this branch",
+            "position": 1351,
+            "id": null
+          },
+          {
+            "level": 3,
+            "text": "More in this section",
+            "position": 1496,
+            "id": null
+          },
+          {
+            "level": 2,
+            "text": "The short answer: an Air Force filter, not a verdict",
+            "position": 2982,
+            "id": null
+          },
+          {
+            "level": 2,
+            "text": "Turning points from 1947 to 1969",
+            "position": 12568,
+            "id": null
+          },
+          {
+            "level": 2,
+            "text": "Sign, Grudge and Blue Book : different names, different postures",
+            "position": 23451,
+            "id": null
+          },
+          {
+            "level": 2,
+            "text": "Who ran the files",
+            "position": 29597,
+            "id": null
+          },
+          {
+            "level": 2,
+            "text": "NICAP and the civilian critique",
+            "position": 36291,
+            "id": null
+          },
+          {
+            "level": 2,
+            "text": "Cases that defined the public argument",
+            "position": 41127,
+            "id": null
+          },
+          {
+            "level": 2,
+            "text": "The Condon Report and the end of Blue Book",
+            "position": 51474,
+            "id": null
+          },
+          {
+            "level": 2,
+            "text": "What the archive can—and cannot—settle",
+            "position": 57611,
+            "id": null
+          },
+          {
+            "level": 2,
+            "text": "What this guide covers—and leaves out",
+            "position": 64424,
+            "id": null
+          },
+          {
+            "level": 2,
+            "text": "How to use this guide",
+            "position": 65588,
+            "id": null
+          },
+          {
+            "level": 2,
+            "text": "Endnotes",
+            "position": 67656,
+            "id": null
+          }
+        ],
+        "measured_zero": false,
+        "skipped_levels": [],
+        "multiple_h1": [],
+        "no_initial_h1": false,
+        "empty_headings": [],
+        "advisories": {
+          "no_subsection_after_h1": []
+        },
+        "summary": {
+          "total_headings": 15,
+          "violation_count": 0,
+          "h1_count": 1
+        }
+      }
+    },
+    {
+      "path": "Project_Blue_Book_82168e_condon_report_end_of_blue_book_b3dbb3.md",
+      "audit": {
+        "schema_version": 1,
+        "headings": [
+          {
+            "level": 1,
+            "text": "The Condon Report and the Closing of Project Blue Book",
+            "position": 0,
+            "id": null
+          },
+          {
+            "level": 2,
+            "text": "Follow this branch",
+            "position": 1158,
+            "id": null
+          },
+          {
+            "level": 3,
+            "text": "More in this section",
+            "position": 1303,
+            "id": null
+          },
+          {
+            "level": 2,
+            "text": "Introduction",
+            "position": 2738,
+            "id": null
+          },
+          {
+            "level": 2,
+            "text": "Michigan, Congress and the decision to buy an outside review",
+            "position": 7414,
+            "id": null
+          },
+          {
+            "level": 2,
+            "text": "How the Colorado project worked—and what it did not examine",
+            "position": 24044,
+            "id": null
+          },
+          {
+            "level": 2,
+            "text": "What the Condon Report concluded",
+            "position": 34869,
+            "id": null
+          },
+          {
+            "level": 2,
+            "text": "The fight over method and selection",
+            "position": 46772,
+            "id": null
+          },
+          {
+            "level": 2,
+            "text": "December 1969: what closure settled and what it left open",
+            "position": 57053,
+            "id": null
+          },
+          {
+            "level": 2,
+            "text": "Endnotes",
+            "position": 66944,
+            "id": null
+          }
+        ],
+        "measured_zero": false,
+        "skipped_levels": [],
+        "multiple_h1": [],
+        "no_initial_h1": false,
+        "empty_headings": [],
+        "advisories": {
+          "no_subsection_after_h1": []
+        },
+        "summary": {
+          "total_headings": 10,
+          "violation_count": 0,
+          "h1_count": 1
+        }
+      }
+    },
+    {
+      "path": "Project_Blue_Book_82168e_how_to_read_afu_archive_c47af5.md",
+      "audit": {
+        "schema_version": 1,
+        "headings": [
+          {
+            "level": 1,
+            "text": "How to Read the AFU Specialist Archive",
+            "position": 0,
+            "id": null
+          },
+          {
+            "level": 2,
+            "text": "Introduction",
+            "position": 957,
+            "id": null
+          },
+          {
+            "level": 2,
+            "text": "Follow this branch",
+            "position": 5245,
+            "id": null
+          },
+          {
+            "level": 3,
+            "text": "More in this section",
+            "position": 5390,
+            "id": null
+          },
+          {
+            "level": 2,
+            "text": "What the AFU archive is",
+            "position": 6890,
+            "id": null
+          },
+          {
+            "level": 2,
+            "text": "The series that document Blue Book",
+            "position": 13495,
+            "id": null
+          },
+          {
+            "level": 2,
+            "text": "Reading OCR and scanned periodicals",
+            "position": 23446,
+            "id": null
+          },
+          {
+            "level": 2,
+            "text": "Rights, attribution and citation practice",
+            "position": 30211,
+            "id": null
+          },
+          {
+            "level": 2,
+            "text": "Verifying a quote against the scan",
+            "position": 38961,
+            "id": null
+          },
+          {
+            "level": 2,
+            "text": "What the archive can and cannot prove",
+            "position": 46700,
+            "id": null
+          },
+          {
+            "level": 2,
+            "text": "Endnotes",
+            "position": 62190,
+            "id": null
+          }
+        ],
+        "measured_zero": false,
+        "skipped_levels": [],
+        "multiple_h1": [],
+        "no_initial_h1": false,
+        "empty_headings": [],
+        "advisories": {
+          "no_subsection_after_h1": []
+        },
+        "summary": {
+          "total_headings": 11,
+          "violation_count": 0,
+          "h1_count": 1
+        }
+      }
+    },
+    {
+      "path": "Project_Blue_Book_82168e_index.md",
+      "audit": {
+        "schema_version": 1,
+        "headings": [
+          {
+            "level": 1,
+            "text": "Project Blue Book: The U.S. Air Force's UFO Investigation, All Topics",
+            "position": 0,
+            "id": null
+          },
+          {
+            "level": 2,
+            "text": "Explore Topics in Project Blue Book: The U.S. Air Force's UFO Investigation,",
+            "position": 84,
+            "id": null
+          }
+        ],
+        "measured_zero": false,
+        "skipped_levels": [],
+        "multiple_h1": [],
+        "no_initial_h1": false,
+        "empty_headings": [],
+        "advisories": {
+          "no_subsection_after_h1": []
+        },
+        "summary": {
+          "total_headings": 2,
+          "violation_count": 0,
+          "h1_count": 1
+        }
+      }
+    },
+    {
+      "path": "Project_Blue_Book_82168e_key_project_blue_book_cases_a1e761.md",
+      "audit": {
+        "schema_version": 1,
+        "headings": [
+          {
+            "level": 1,
+            "text": "Key Cases: Mantell, Washington 1952, Levelland, Socorro and Michigan",
+            "position": 0,
+            "id": null
+          },
+          {
+            "level": 2,
+            "text": "Follow this branch",
+            "position": 1140,
+            "id": null
+          },
+          {
+            "level": 3,
+            "text": "More in this section",
+            "position": 1285,
+            "id": null
+          },
+          {
+            "level": 2,
+            "text": "Introduction",
+            "position": 2775,
+            "id": null
+          },
+          {
+            "level": 2,
+            "text": "How to read a Blue Book case",
+            "position": 3697,
+            "id": null
+          },
+          {
+            "level": 2,
+            "text": "Mantell, 1948: a fatal chase",
+            "position": 17486,
+            "id": null
+          },
+          {
+            "level": 2,
+            "text": "Washington, D.C., 1952: radar and visual reports",
+            "position": 27968,
+            "id": null
+          },
+          {
+            "level": 2,
+            "text": "Levelland, 1957: vehicles and a wave",
+            "position": 40590,
+            "id": null
+          },
+          {
+            "level": 2,
+            "text": "Socorro, 1964: a landed object?",
+            "position": 49500,
+            "id": null
+          },
+          {
+            "level": 2,
+            "text": "Michigan, 1966: swamp gas and its aftermath",
+            "position": 59690,
+            "id": null
+          },
+          {
+            "level": 2,
+            "text": "What the five cases add up to",
+            "position": 73321,
+            "id": null
+          },
+          {
+            "level": 2,
+            "text": "Endnotes",
+            "position": 77010,
+            "id": null
+          }
+        ],
+        "measured_zero": false,
+        "skipped_levels": [],
+        "multiple_h1": [],
+        "no_initial_h1": false,
+        "empty_headings": [],
+        "advisories": {
+          "no_subsection_after_h1": []
+        },
+        "summary": {
+          "total_headings": 12,
+          "violation_count": 0,
+          "h1_count": 1
+        }
+      }
+    },
+    {
+      "path": "Project_Blue_Book_82168e_nicap_civilian_critique_23433f.md",
+      "audit": {
+        "schema_version": 1,
+        "headings": [
+          {
+            "level": 1,
+            "text": "NICAP and the Civilian Critique of Project Blue Book",
+            "position": 0,
+            "id": null
+          },
+          {
+            "level": 2,
+            "text": "Introduction",
+            "position": 1072,
+            "id": null
+          },
+          {
+            "level": 2,
+            "text": "Follow this branch",
+            "position": 6623,
+            "id": null
+          },
+          {
+            "level": 3,
+            "text": "More in this section",
+            "position": 6768,
+            "id": null
+          },
+          {
+            "level": 2,
+            "text": "The rise of civilian UFO research",
+            "position": 8264,
+            "id": null
+          },
+          {
+            "level": 2,
+            "text": "NICAP's case against Blue Book",
+            "position": 17238,
+            "id": null
+          },
+          {
+            "level": 2,
+            "text": "Pilot, radar and photographic evidence",
+            "position": 31534,
+            "id": null
+          },
+          {
+            "level": 2,
+            "text": "The Air Force response",
+            "position": 44203,
+            "id": null
+          },
+          {
+            "level": 2,
+            "text": "The 1966 hearings and the road to Condon",
+            "position": 54855,
+            "id": null
+          },
+          {
+            "level": 2,
+            "text": "Documented criticism versus later myth",
+            "position": 67418,
+            "id": null
+          },
+          {
+            "level": 2,
+            "text": "Endnotes",
+            "position": 83753,
+            "id": null
+          }
+        ],
+        "measured_zero": false,
+        "skipped_levels": [],
+        "multiple_h1": [],
+        "no_initial_h1": false,
+        "empty_headings": [],
+        "advisories": {
+          "no_subsection_after_h1": []
+        },
+        "summary": {
+          "total_headings": 11,
+          "violation_count": 0,
+          "h1_count": 1
+        }
+      }
+    },
+    {
+      "path": "Project_Blue_Book_82168e_project_blue_book_faq_2d2d70.md",
+      "audit": {
+        "schema_version": 1,
+        "headings": [
+          {
+            "level": 1,
+            "text": "Frequently Asked Questions About Project Blue Book",
+            "position": 0,
+            "id": null
+          },
+          {
+            "level": 2,
+            "text": "Follow this branch",
+            "position": 874,
+            "id": null
+          },
+          {
+            "level": 3,
+            "text": "More in this section",
+            "position": 1019,
+            "id": null
+          },
+          {
+            "level": 2,
+            "text": "Introduction",
+            "position": 2518,
+            "id": null
+          },
+          {
+            "level": 2,
+            "text": "Was Project Blue Book a cover-up?",
+            "position": 7606,
+            "id": null
+          },
+          {
+            "level": 2,
+            "text": "What did the 701 unidentified cases mean?",
+            "position": 24390,
+            "id": null
+          },
+          {
+            "level": 2,
+            "text": "Did Blue Book investigate Roswell?",
+            "position": 32418,
+            "id": null
+          },
+          {
+            "level": 2,
+            "text": "How did Sign, Grudge and Blue Book differ?",
+            "position": 37037,
+            "id": null
+          },
+          {
+            "level": 2,
+            "text": "Why did Blue Book close?",
+            "position": 47188,
+            "id": null
+          },
+          {
+            "level": 2,
+            "text": "What can the AFU archive prove?",
+            "position": 56632,
+            "id": null
+          },
+          {
+            "level": 2,
+            "text": "Where the record is thin",
+            "position": 70367,
+            "id": null
+          },
+          {
+            "level": 2,
+            "text": "Endnotes",
+            "position": 75049,
+            "id": null
+          }
+        ],
+        "measured_zero": false,
+        "skipped_levels": [],
+        "multiple_h1": [],
+        "no_initial_h1": false,
+        "empty_headings": [],
+        "advisories": {
+          "no_subsection_after_h1": []
+        },
+        "summary": {
+          "total_headings": 12,
+          "violation_count": 0,
+          "h1_count": 1
+        }
+      }
+    },
+    {
+      "path": "Project_Blue_Book_82168e_project_blue_book_glossary_476f0e.md",
+      "audit": {
+        "schema_version": 1,
+        "headings": [
+          {
+            "level": 1,
+            "text": "Glossary of Project Blue Book Terms",
+            "position": 0,
+            "id": null
+          },
+          {
+            "level": 2,
+            "text": "Introduction",
+            "position": 857,
+            "id": null
+          },
+          {
+            "level": 2,
+            "text": "Follow this branch",
+            "position": 5567,
+            "id": null
+          },
+          {
+            "level": 3,
+            "text": "More in this section",
+            "position": 5712,
+            "id": null
+          },
+          {
+            "level": 2,
+            "text": "Projects and organisations",
+            "position": 7183,
+            "id": null
+          },
+          {
+            "level": 2,
+            "text": "Case categories and evidence terms",
+            "position": 25892,
+            "id": null
+          },
+          {
+            "level": 2,
+            "text": "People, panels and reports",
+            "position": 43811,
+            "id": null
+          },
+          {
+            "level": 2,
+            "text": "Archive and rights terms",
+            "position": 59461,
+            "id": null
+          },
+          {
+            "level": 2,
+            "text": "Endnotes",
+            "position": 72041,
+            "id": null
+          }
+        ],
+        "measured_zero": false,
+        "skipped_levels": [],
+        "multiple_h1": [],
+        "no_initial_h1": false,
+        "empty_headings": [],
+        "advisories": {
+          "no_subsection_after_h1": []
+        },
+        "summary": {
+          "total_headings": 9,
+          "violation_count": 0,
+          "h1_count": 1
+        }
+      }
+    },
+    {
+      "path": "Project_Blue_Book_82168e_project_blue_book_sources_6a8a7a.md",
+      "audit": {
+        "schema_version": 1,
+        "headings": [
+          {
+            "level": 1,
+            "text": "Sources and Further Reading",
+            "position": 0,
+            "id": null
+          },
+          {
+            "level": 2,
+            "text": "Introduction",
+            "position": 928,
+            "id": null
+          },
+          {
+            "level": 2,
+            "text": "Follow this branch",
+            "position": 6207,
+            "id": null
+          },
+          {
+            "level": 3,
+            "text": "More in this section",
+            "position": 6352,
+            "id": null
+          },
+          {
+            "level": 2,
+            "text": "How to use this source register",
+            "position": 7820,
+            "id": null
+          },
+          {
+            "level": 2,
+            "text": "AFU archive series cited",
+            "position": 16986,
+            "id": null
+          },
+          {
+            "level": 2,
+            "text": "Official records and archives",
+            "position": 28756,
+            "id": null
+          },
+          {
+            "level": 2,
+            "text": "Books, reports and memoirs",
+            "position": 39393,
+            "id": null
+          },
+          {
+            "level": 2,
+            "text": "Rights, attribution and citation",
+            "position": 48334,
+            "id": null
+          },
+          {
+            "level": 2,
+            "text": "Known gaps in the record",
+            "position": 54879,
+            "id": null
+          },
+          {
+            "level": 2,
+            "text": "Endnotes",
+            "position": 62521,
+            "id": null
+          }
+        ],
+        "measured_zero": false,
+        "skipped_levels": [],
+        "multiple_h1": [],
+        "no_initial_h1": false,
+        "empty_headings": [],
+        "advisories": {
+          "no_subsection_after_h1": []
+        },
+        "summary": {
+          "total_headings": 11,
+          "violation_count": 0,
+          "h1_count": 1
+        }
+      }
+    },
+    {
+      "path": "Project_Blue_Book_82168e_project_blue_book_timeline_52b114.md",
+      "audit": {
+        "schema_version": 1,
+        "headings": [
+          {
+            "level": 1,
+            "text": "Timeline of Project Blue Book,",
+            "position": 0,
+            "id": null
+          },
+          {
+            "level": 2,
+            "text": "Introduction",
+            "position": 933,
+            "id": null
+          },
+          {
+            "level": 2,
+            "text": "Follow this branch",
+            "position": 5291,
+            "id": null
+          },
+          {
+            "level": 3,
+            "text": "More in this section",
+            "position": 5436,
+            "id": null
+          },
+          {
+            "level": 2,
+            "text": "1947–1949: From the first wave to Project Grudge",
+            "position": 6942,
+            "id": null
+          },
+          {
+            "level": 2,
+            "text": "1951–1953: Ruppelt, Blue Book and the Robertson Panel",
+            "position": 20332,
+            "id": null
+          },
+          {
+            "level": 2,
+            "text": "1956–1960: NICAP and the Levelland wave",
+            "position": 31224,
+            "id": null
+          },
+          {
+            "level": 2,
+            "text": "1964–1966: Socorro, Michigan and the hearings",
+            "position": 36832,
+            "id": null
+          },
+          {
+            "level": 2,
+            "text": "1968–1969: The Condon Report and closure",
+            "position": 44871,
+            "id": null
+          },
+          {
+            "level": 2,
+            "text": "What the chronology does—and does not—establish",
+            "position": 53255,
+            "id": null
+          },
+          {
+            "level": 2,
+            "text": "Endnotes",
+            "position": 61244,
+            "id": null
+          }
+        ],
+        "measured_zero": false,
+        "skipped_levels": [],
+        "multiple_h1": [],
+        "no_initial_h1": false,
+        "empty_headings": [],
+        "advisories": {
+          "no_subsection_after_h1": []
+        },
+        "summary": {
+          "total_headings": 11,
+          "violation_count": 0,
+          "h1_count": 1
+        }
+      }
+    },
+    {
+      "path": "Project_Blue_Book_82168e_project_sign_grudge_blue_book_comp_270067.md",
+      "audit": {
+        "schema_version": 1,
+        "headings": [
+          {
+            "level": 1,
+            "text": "Project Sign, Project Grudge and Project Blue Book Compared",
+            "position": 0,
+            "id": null
+          },
+          {
+            "level": 2,
+            "text": "Introduction",
+            "position": 993,
+            "id": null
+          },
+          {
+            "level": 2,
+            "text": "Follow this branch",
+            "position": 4370,
+            "id": null
+          },
+          {
+            "level": 3,
+            "text": "More in this section",
+            "position": 4515,
+            "id": null
+          },
+          {
+            "level": 2,
+            "text": "The verdict: one problem, three different instruments",
+            "position": 10356,
+            "id": null
+          },
+          {
+            "level": 2,
+            "text": "Mandate and leadership compared",
+            "position": 19132,
+            "id": null
+          },
+          {
+            "level": 2,
+            "text": "Evidentiary posture: from estimate to dismissal to case files",
+            "position": 30601,
+            "id": null
+          },
+          {
+            "level": 2,
+            "text": "Case handling and public communication",
+            "position": 41494,
+            "id": null
+          },
+          {
+            "level": 2,
+            "text": "Outcomes and what changed—and what did not",
+            "position": 56619,
+            "id": null
+          },
+          {
+            "level": 2,
+            "text": "Endnotes",
+            "position": 69975,
+            "id": null
+          }
+        ],
+        "measured_zero": false,
+        "skipped_levels": [],
+        "multiple_h1": [],
+        "no_initial_h1": false,
+        "empty_headings": [],
+        "advisories": {
+          "no_subsection_after_h1": []
+        },
+        "summary": {
+          "total_headings": 10,
+          "violation_count": 0,
+          "h1_count": 1
+        }
+      }
+    },
+    {
+      "path": "Project_Blue_Book_82168e_ruppelt_hynek_blue_book_officers_dfd9bd.md",
+      "audit": {
+        "schema_version": 1,
+        "headings": [
+          {
+            "level": 1,
+            "text": "Edward J. Ruppelt, J. Allen Hynek and the Blue Book Officers",
+            "position": 0,
+            "id": null
+          },
+          {
+            "level": 2,
+            "text": "Follow this branch",
+            "position": 1234,
+            "id": null
+          },
+          {
+            "level": 3,
+            "text": "More in this section",
+            "position": 1379,
+            "id": null
+          },
+          {
+            "level": 2,
+            "text": "Introduction",
+            "position": 2745,
+            "id": null
+          },
+          {
+            "level": 2,
+            "text": "The officers behind the files",
+            "position": 9051,
+            "id": null
+          },
+          {
+            "level": 2,
+            "text": "Edward J. Ruppelt: reformer and insider chronicler",
+            "position": 20713,
+            "id": null
+          },
+          {
+            "level": 2,
+            "text": "J. Allen Hynek: from sceptical adviser to critic",
+            "position": 33888,
+            "id": null
+          },
+          {
+            "level": 2,
+            "text": "The 1966 Michigan controversy",
+            "position": 46065,
+            "id": null
+          },
+          {
+            "level": 2,
+            "text": "Successors and the view from inside",
+            "position": 57912,
+            "id": null
+          },
+          {
+            "level": 2,
+            "text": "Endnotes",
+            "position": 71683,
+            "id": null
+          }
+        ],
+        "measured_zero": false,
+        "skipped_levels": [],
+        "multiple_h1": [],
+        "no_initial_h1": false,
+        "empty_headings": [],
+        "advisories": {
+          "no_subsection_after_h1": []
+        },
+        "summary": {
+          "total_headings": 10,
+          "violation_count": 0,
+          "h1_count": 1
+        }
+      }
+    },
+    {
+      "path": "Project_Blue_Book_82168e_ufo_evidence_standards_de6b21.md",
+      "audit": {
+        "schema_version": 1,
+        "headings": [
+          {
+            "level": 1,
+            "text": "Evidence Standards for UFO Reports",
+            "position": 0,
+            "id": null
+          },
+          {
+            "level": 2,
+            "text": "Introduction",
+            "position": 943,
+            "id": null
+          },
+          {
+            "level": 2,
+            "text": "Follow this branch",
+            "position": 6348,
+            "id": null
+          },
+          {
+            "level": 3,
+            "text": "More in this section",
+            "position": 6493,
+            "id": null
+          },
+          {
+            "level": 2,
+            "text": "What a claim must clear before it becomes extraordinary",
+            "position": 7999,
+            "id": null
+          },
+          {
+            "level": 2,
+            "text": "What witness testimony can and cannot establish",
+            "position": 19534,
+            "id": null
+          },
+          {
+            "level": 2,
+            "text": "Radar, photographs and physical traces",
+            "position": 31537,
+            "id": null
+          },
+          {
+            "level": 2,
+            "text": "Base rates, confounding causes and the problem of selection",
+            "position": 44852,
+            "id": null
+          },
+          {
+            "level": 2,
+            "text": "Records, chain of custody and missing data",
+            "position": 54320,
+            "id": null
+          },
+          {
+            "level": 2,
+            "text": "Where Project Blue Book met the standard and where it fell short",
+            "position": 66997,
+            "id": null
+          },
+          {
+            "level": 2,
+            "text": "“Unidentified” is not a conclusion of extraordinary origin",
+            "position": 82151,
+            "id": null
+          },
+          {
+            "level": 2,
+            "text": "A practical checklist for evaluating a UFO claim",
+            "position": 87942,
+            "id": null
+          },
+          {
+            "level": 2,
+            "text": "Endnotes",
+            "position": 97160,
+            "id": null
+          }
+        ],
+        "measured_zero": false,
+        "skipped_levels": [],
+        "multiple_h1": [],
+        "no_initial_h1": false,
+        "empty_headings": [],
+        "advisories": {
+          "no_subsection_after_h1": []
+        },
+        "summary": {
+          "total_headings": 13,
+          "violation_count": 0,
+          "h1_count": 1
+        }
+      }
+    },
+    {
+      "path": "Project_Blue_Book_82168e_what_was_project_blue_book_6694ce.md",
+      "audit": {
+        "schema_version": 1,
+        "headings": [
+          {
+            "level": 1,
+            "text": "What Was Project Blue Book?",
+            "position": 0,
+            "id": null
+          },
+          {
+            "level": 2,
+            "text": "Introduction",
+            "position": 946,
+            "id": null
+          },
+          {
+            "level": 2,
+            "text": "Follow this branch",
+            "position": 5537,
+            "id": null
+          },
+          {
+            "level": 3,
+            "text": "More in this section",
+            "position": 5682,
+            "id": null
+          },
+          {
+            "level": 2,
+            "text": "The short answer",
+            "position": 7421,
+            "id": null
+          },
+          {
+            "level": 2,
+            "text": "From Project Sign and Project Grudge to Blue Book",
+            "position": 16193,
+            "id": null
+          },
+          {
+            "level": 2,
+            "text": "How a sighting became a Blue Book case",
+            "position": 28241,
+            "id": null
+          },
+          {
+            "level": 2,
+            "text": "What the case totals do and do not mean",
+            "position": 39328,
+            "id": null
+          },
+          {
+            "level": 2,
+            "text": "What Blue Book was not",
+            "position": 46718,
+            "id": null
+          },
+          {
+            "level": 2,
+            "text": "Why Blue Book still matters",
+            "position": 54101,
+            "id": null
+          },
+          {
+            "level": 2,
+            "text": "Endnotes",
+            "position": 63670,
+            "id": null
+          }
+        ],
+        "measured_zero": false,
+        "skipped_levels": [],
+        "multiple_h1": [],
+        "no_initial_h1": false,
+        "empty_headings": [],
+        "advisories": {
+          "no_subsection_after_h1": []
+        },
+        "summary": {
+          "total_headings": 11,
+          "violation_count": 0,
+          "h1_count": 1
+        }
+      }
+    }
+  ]
+}

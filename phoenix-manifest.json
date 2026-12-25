@@ -1,0 +1,364 @@
+{
+  "schema_version": "1.2",
+  "site": {
+    "id": "captain-20261225-bluebook",
+    "identity_source": "legacy_job_id",
+    "network": "unassigned",
+    "title": "Project Blue Book Archive Guide",
+    "canonical_url": "",
+    "description": "Practical guides on Project Blue Book Archive Guide, organized for fast browsing and comparison.",
+    "primary_focus_id": "",
+    "focus_ids": [],
+    "primary_topic_ids": [],
+    "primary_subject_ids": []
+  },
+  "release_id": "release-f862c5f7c8a84dc55bcc",
+  "previous_release_id": "release-f862c5f7c8a84dc55bcc",
+  "generated_at": "2026-12-25T02:44:12Z",
+  "entity_entrypoints": [],
+  "pages": [
+    {
+      "id": "captain-20261225-bluebook:page:c3485aa5db552b7e8cd3ddfd",
+      "logical_id": "project-blue-book-82168e",
+      "identity_source": "article_manifest",
+      "canonical_url": "/project-blue-book-the-us-air-forces-ufo/",
+      "title": "Project Blue Book: The U.S. Air Force's UFO Investigation,",
+      "summary": "Project Blue Book was the United States Air Force’s central office for receiving, checking and filing reports of unidentified flying objects between 1952 and 1969. It succeeded Projects Sign and Grudge and was closed after the University of Colorado’s Condon Report concluded that further extensive study was unlikely to advance science.",
+      "hierarchy": {
+        "level": 1,
+        "parent_id": null
+      },
+      "tags": [
+        "project-blue-book"
+      ],
+      "entities": [],
+      "entity_ids": [],
+      "collection_ids": [],
+      "time_periods": [],
+      "topic_ids": [],
+      "geography_ids": [],
+      "content_fingerprint": "sha256:b1bc27cca1e0ea7a81e68fd0b50b721129d723105dda1c751afd391444688f80",
+      "reconciliation_fingerprint": "sha256:47540f9b0ab855ccf3ac07c3528c19f1a8f731c9e5da0bed944a6c579024d6f0",
+      "updated_at": "2026-12-25T02:25:00Z"
+    },
+    {
+      "id": "page:condon-report-end-of-blue-book",
+      "logical_id": "page:condon-report-end-of-blue-book",
+      "identity_source": "explicit_page_id",
+      "canonical_url": "/condon-report-and-closure/",
+      "title": "Condon Report and closure",
+      "summary": "Explain the University of Colorado UFO Project (1966–1968), led by physicist Edward U.",
+      "hierarchy": {
+        "level": 2,
+        "parent_id": "captain-20261225-bluebook:page:c3485aa5db552b7e8cd3ddfd"
+      },
+      "tags": [
+        "project-blue-book",
+        "condon-report-and-closure"
+      ],
+      "entities": [],
+      "entity_ids": [],
+      "collection_ids": [],
+      "time_periods": [],
+      "topic_ids": [],
+      "geography_ids": [],
+      "content_fingerprint": "sha256:cda0f96e338a81e9c89aacdefcae60ba69f668fa71e5ef1002c34c44509900fa",
+      "reconciliation_fingerprint": "sha256:8e071e5e8f2d17c863299762b869e871c896b49fa7d1fa224cdf088cf2189269",
+      "updated_at": "2026-12-25T02:25:34Z"
+    },
+    {
+      "id": "page:how-to-read-afu-archive",
+      "logical_id": "page:how-to-read-afu-archive",
+      "identity_source": "explicit_page_id",
+      "canonical_url": "/how-to-read-the-afu-archive/",
+      "title": "How to read the AFU archive",
+      "summary": "Read the Archives for the Unexplained (AFU) specialist collection as contemporary periodical evidence, not as a substitute for the official Blue Book record. The AFU holds scanned magazines, newsletters and clipping services whose value lies in showing how claims about Project Blue Book were reported, challenged and recycled at the time.",
+      "hierarchy": {
+        "level": 2,
+        "parent_id": "captain-20261225-bluebook:page:c3485aa5db552b7e8cd3ddfd"
+      },
+      "tags": [
+        "project-blue-book",
+        "how-to-read-the-afu-archive"
+      ],
+      "entities": [],
+      "entity_ids": [],
+      "collection_ids": [],
+      "time_periods": [],
+      "topic_ids": [],
+      "geography_ids": [],
+      "content_fingerprint": "sha256:05d853cfb5b7ededf39fb4afab84bce3c63b250db5a3ff615ba33f0b328dbaa7",
+      "reconciliation_fingerprint": "sha256:86876e93511c15aaf2492f29038aa7e122093373bdd00504897da12045e5fda8",
+      "updated_at": "2026-12-25T02:25:06Z"
+    },
+    {
+      "id": "captain-20261225-bluebook:page:068bc3b750ada6771278e390",
+      "logical_id": "project-blue-book-82168e:index",
+      "identity_source": "generated_parent_logical_id",
+      "canonical_url": "/project-blue-book-the-us-air-forces-ufo-investigation/contents/",
+      "title": "All Topics",
+      "summary": "Guide to sub-topic pages of Project Blue Book: The U.S. Air Force's UFO Investigation,, covering Condon Report and closure, How to read the AFU archive and Key cases and more.",
+      "hierarchy": {
+        "level": 2,
+        "parent_id": "captain-20261225-bluebook:page:c3485aa5db552b7e8cd3ddfd"
+      },
+      "tags": [],
+      "entities": [],
+      "entity_ids": [],
+      "collection_ids": [],
+      "time_periods": [],
+      "topic_ids": [],
+      "geography_ids": [],
+      "content_fingerprint": "sha256:ae790fe1f8b53e48a7f507e4aa489d77e7583297a2771b29bedfbcc869aba08c",
+      "reconciliation_fingerprint": "sha256:0765bee8c201d00b699240ab2c4bfbb12a9afecf7dbddb530274dc0803d8bfe7",
+      "updated_at": "2026-12-25T02:43:59Z"
+    },
+    {
+      "id": "page:key-project-blue-book-cases",
+      "logical_id": "page:key-project-blue-book-cases",
+      "identity_source": "explicit_page_id",
+      "canonical_url": "/key-cases-mantell-washington-1952/",
+      "title": "Key Cases: Mantell, Washington 1952, Levelland, Socorro and Michigan",
+      "summary": "Examine the cases that defined Project Blue Book and its predecessors: the 1948 Mantell incident (Captain Thomas F. Mantell Jr.), the 1952 Washington, D.C. radar and visual reports, the 1957 Levelland, Texas vehicle-stall reports, the 1964 Socorro, New Mexico case, and the 1966 Michigan sightings that produced the 'swamp gas' controversy.",
+      "hierarchy": {
+        "level": 2,
+        "parent_id": "captain-20261225-bluebook:page:c3485aa5db552b7e8cd3ddfd"
+      },
+      "tags": [
+        "project-blue-book",
+        "key-cases"
+      ],
+      "entities": [],
+      "entity_ids": [],
+      "collection_ids": [],
+      "time_periods": [],
+      "topic_ids": [],
+      "geography_ids": [],
+      "content_fingerprint": "sha256:2a9c6eb795d033e32eb9b169b1c287ace1b1b1b0e36196cb8ab0c069f4ef1db3",
+      "reconciliation_fingerprint": "sha256:e4e3b5e8514b4f257a5752c548ca6de655d209dc9fa3d104ceed6b999bd30069",
+      "updated_at": "2026-12-25T02:25:34Z"
+    },
+    {
+      "id": "page:nicap-civilian-critique",
+      "logical_id": "page:nicap-civilian-critique",
+      "identity_source": "explicit_page_id",
+      "canonical_url": "/nicap-and-the-civilian-critique/",
+      "title": "NICAP and the Civilian Critique of Project Blue Book",
+      "summary": "Explain how civilian research groups, especially the National Investigations Committee on Aerial Phenomena (NICAP) and its director Donald Keyhoe, criticised Project Blue Book.",
+      "hierarchy": {
+        "level": 2,
+        "parent_id": "captain-20261225-bluebook:page:c3485aa5db552b7e8cd3ddfd"
+      },
+      "tags": [
+        "project-blue-book",
+        "nicap-and-the-civilian-critique"
+      ],
+      "entities": [],
+      "entity_ids": [],
+      "collection_ids": [],
+      "time_periods": [],
+      "topic_ids": [],
+      "geography_ids": [],
+      "content_fingerprint": "sha256:cdb3138c3834ae3696fd9e1ea78f791a98a6c76c6fd530512210120b12251984",
+      "reconciliation_fingerprint": "sha256:3362797e61a323cb0e35866a43490fad44165eb6f14eb7319d73f381e3800ef0",
+      "updated_at": "2026-12-25T02:25:06Z"
+    },
+    {
+      "id": "page:project-blue-book-faq",
+      "logical_id": "page:project-blue-book-faq",
+      "identity_source": "explicit_page_id",
+      "canonical_url": "/frequently-asked-questions-about-project/",
+      "title": "Frequently Asked Questions About Project Blue Book",
+      "summary": "Answer the questions readers ask most about Project Blue Book: Was it a cover-up? What did the 701 unidentified cases mean? Did Blue Book investigate Roswell? How did Sign, Grudge and Blue Book differ? How many cases did it handle? Why did it close? What can the AFU archive prove?",
+      "hierarchy": {
+        "level": 2,
+        "parent_id": "captain-20261225-bluebook:page:c3485aa5db552b7e8cd3ddfd"
+      },
+      "tags": [
+        "project-blue-book",
+        "project-blue-book-faq"
+      ],
+      "entities": [],
+      "entity_ids": [],
+      "collection_ids": [],
+      "time_periods": [],
+      "topic_ids": [],
+      "geography_ids": [],
+      "content_fingerprint": "sha256:039b749e6b550c8d293d7db58937bd0e742f4b5da67a8d2eb3ada670dbadb492",
+      "reconciliation_fingerprint": "sha256:e3942a6337d66214862265ffd4eba7c1fff1c14d58cf65ed843c2c3e2073c973",
+      "updated_at": "2026-12-25T02:24:50Z"
+    },
+    {
+      "id": "page:project-blue-book-glossary",
+      "logical_id": "page:project-blue-book-glossary",
+      "identity_source": "explicit_page_id",
+      "canonical_url": "/glossary-of-project-blue-book-terms/",
+      "title": "Glossary of Project Blue Book Terms",
+      "summary": "Define at least 15 key terms and acronyms a reader needs for Project Blue Book: Project Sign, Project Grudge, Project Blue Book, ATIC, Wright-Patterson AFB, unidentified, insufficient data, identified, NICAP, Condon Report, Robertson Panel, swamp gas, radar-visual report, chain of custody, OCR, metadata-only, narrative-allowed, AFU, and related terms.",
+      "hierarchy": {
+        "level": 2,
+        "parent_id": "captain-20261225-bluebook:page:c3485aa5db552b7e8cd3ddfd"
+      },
+      "tags": [
+        "project-blue-book",
+        "glossary"
+      ],
+      "entities": [],
+      "entity_ids": [],
+      "collection_ids": [],
+      "time_periods": [],
+      "topic_ids": [],
+      "geography_ids": [],
+      "content_fingerprint": "sha256:cd7716164c715a483db38261c3b4ad40fdcd93bfbede7c6342cb78c4f7b4eaa6",
+      "reconciliation_fingerprint": "sha256:e708ecfa94ec329e105583a33a74c9477ee63628f295b18e081b3df55f214368",
+      "updated_at": "2026-12-25T02:25:20Z"
+    },
+    {
+      "id": "page:project-blue-book-sources",
+      "logical_id": "page:project-blue-book-sources",
+      "identity_source": "explicit_page_id",
+      "canonical_url": "/sources-and-further-reading/",
+      "title": "Sources and Further Reading",
+      "summary": "A source register for the site: the AFU archive series used (Saucer News, UFO Newsclipping Service, APRO Bulletin, CRIFO Orbit, CSI New York, Data Net), official U.S. Air Force and National Archives records, the Condon Report, Ruppelt's 1956 book, Hynek's writings, NICAP publications, and credible secondary histories.",
+      "hierarchy": {
+        "level": 2,
+        "parent_id": "captain-20261225-bluebook:page:c3485aa5db552b7e8cd3ddfd"
+      },
+      "tags": [
+        "project-blue-book",
+        "sources"
+      ],
+      "entities": [],
+      "entity_ids": [],
+      "collection_ids": [],
+      "time_periods": [],
+      "topic_ids": [],
+      "geography_ids": [],
+      "content_fingerprint": "sha256:2962218fb97979e428916a69e4d6a53cc5703498fa91388c5ebb12ec82c9fd1a",
+      "reconciliation_fingerprint": "sha256:2517a9d3dd608439ff2e3dbaa0e0b2624636416cc80e9dad01aeb6eb21b64c64",
+      "updated_at": "2026-12-25T02:25:15Z"
+    },
+    {
+      "id": "page:project-blue-book-timeline",
+      "logical_id": "page:project-blue-book-timeline",
+      "identity_source": "explicit_page_id",
+      "canonical_url": "/timeline-of-project-blue-book-19471969/",
+      "title": "Timeline of Project Blue Book,",
+      "summary": "A dated chronology of the key events in the U.S.",
+      "hierarchy": {
+        "level": 2,
+        "parent_id": "captain-20261225-bluebook:page:c3485aa5db552b7e8cd3ddfd"
+      },
+      "tags": [
+        "project-blue-book",
+        "timeline"
+      ],
+      "entities": [],
+      "entity_ids": [],
+      "collection_ids": [],
+      "time_periods": [],
+      "topic_ids": [],
+      "geography_ids": [],
+      "content_fingerprint": "sha256:c1d41659aa3561128678e064b004284964b6d3668e04781dd36af32085f30a21",
+      "reconciliation_fingerprint": "sha256:da7d1041662992f0a96fea8833c30f3903ae6385b3b98ea032a7bbd7178a5532",
+      "updated_at": "2026-12-25T02:25:20Z"
+    },
+    {
+      "id": "page:project-sign-grudge-blue-book-compared",
+      "logical_id": "page:project-sign-grudge-blue-book-compared",
+      "identity_source": "explicit_page_id",
+      "canonical_url": "/sign-grudge-and-blue-book/",
+      "title": "Sign, Grudge and Blue Book",
+      "summary": "Compare the Air Force's three successive UFO projects — Project Sign (1948), Project Grudge (1949) and Project Blue Book (1952–1969) — on mandate, leadership, evidentiary posture, case handling, public communication and outcomes.",
+      "hierarchy": {
+        "level": 2,
+        "parent_id": "captain-20261225-bluebook:page:c3485aa5db552b7e8cd3ddfd"
+      },
+      "tags": [
+        "project-blue-book"
+      ],
+      "entities": [],
+      "entity_ids": [],
+      "collection_ids": [],
+      "time_periods": [],
+      "topic_ids": [],
+      "geography_ids": [],
+      "content_fingerprint": "sha256:fe630b5b9a21336fe5062cbfaefea96de04eafaad21440d9a3264238b703859a",
+      "reconciliation_fingerprint": "sha256:9d922864326d7e56c32241366931dfd40b9edfb680dd7588bd64285ffbbeabbe",
+      "updated_at": "2026-12-25T02:25:49Z"
+    },
+    {
+      "id": "page:ruppelt-hynek-blue-book-officers",
+      "logical_id": "page:ruppelt-hynek-blue-book-officers",
+      "identity_source": "explicit_page_id",
+      "canonical_url": "/ruppelt-hynek-and-the-officers/",
+      "title": "Ruppelt, Hynek and the officers",
+      "summary": "Profile the people who ran and advised Project Blue Book: Edward J. Ruppelt, who led the programme from 1951 and renamed it Project Blue Book in 1952 and later wrote The Report on Unidentified Flying Objects (1956); J.",
+      "hierarchy": {
+        "level": 2,
+        "parent_id": "captain-20261225-bluebook:page:c3485aa5db552b7e8cd3ddfd"
+      },
+      "tags": [
+        "project-blue-book"
+      ],
+      "entities": [],
+      "entity_ids": [],
+      "collection_ids": [],
+      "time_periods": [],
+      "topic_ids": [],
+      "geography_ids": [],
+      "content_fingerprint": "sha256:0ecb65694707932be8f2ebc8baec6e45e7b80bb052bd4ad33fa74ef38cfc9bfa",
+      "reconciliation_fingerprint": "sha256:0a55f761f3ef147cc151f231a1263cc4df5405e2e9e5d0d55eb4f57b15f89db2",
+      "updated_at": "2026-12-25T02:25:44Z"
+    },
+    {
+      "id": "page:ufo-evidence-standards",
+      "logical_id": "page:ufo-evidence-standards",
+      "identity_source": "explicit_page_id",
+      "canonical_url": "/evidence-standards-for-ufo-reports/",
+      "title": "Evidence Standards for UFO Reports",
+      "summary": "Set out the evidential standards that should be applied to UFO reports and assess where Project Blue Book met or fell short of them: witness reliability and perception, radar and photographic evidence, base rates and confounding explanations (balloons, aircraft, stars, meteors, satellites, hoaxes), record-keeping and chain of custody, the difference...",
+      "hierarchy": {
+        "level": 2,
+        "parent_id": "captain-20261225-bluebook:page:c3485aa5db552b7e8cd3ddfd"
+      },
+      "tags": [
+        "project-blue-book",
+        "evidence-standards"
+      ],
+      "entities": [],
+      "entity_ids": [],
+      "collection_ids": [],
+      "time_periods": [],
+      "topic_ids": [],
+      "geography_ids": [],
+      "content_fingerprint": "sha256:a482650cc2821e3517b338096201da706d207ac83a4fb38d65b65f38d411ae1f",
+      "reconciliation_fingerprint": "sha256:8d83144a468e8c5f6c1737f6ca4d24b75bbe0b00e579735f3919be83595389c4",
+      "updated_at": "2026-12-25T02:24:49Z"
+    },
+    {
+      "id": "page:what-was-project-blue-book",
+      "logical_id": "page:what-was-project-blue-book",
+      "identity_source": "explicit_page_id",
+      "canonical_url": "/what-was-project-blue-book/",
+      "title": "What was Blue Book?",
+      "summary": "Explain what Project Blue Book was: the U.S. Air Force's official UFO investigation from 1952 to 1969, its origins in Project Sign (1948) and Project Grudge (1949), its base at Wright-Patterson Air Force Base and the Air Technical Intelligence Center, how reports reached it, how cases were classified, the headline totals (12,618 reports, 701...",
+      "hierarchy": {
+        "level": 2,
+        "parent_id": "captain-20261225-bluebook:page:c3485aa5db552b7e8cd3ddfd"
+      },
+      "tags": [
+        "project-blue-book"
+      ],
+      "entities": [],
+      "entity_ids": [],
+      "collection_ids": [],
+      "time_periods": [],
+      "topic_ids": [],
+      "geography_ids": [],
+      "content_fingerprint": "sha256:af3f8f7a5969ed86f0fea89fb3ab286b50947055496c52d1ccb2d9355c799ece",
+      "reconciliation_fingerprint": "sha256:cf1cc580b7024f1d0678b829c0c311c8191868bf43f607ec59a8a1ed9c68963d",
+      "updated_at": "2026-12-25T02:25:29Z"
+    }
+  ]
+}

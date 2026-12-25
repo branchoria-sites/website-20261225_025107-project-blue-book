@@ -1,0 +1,743 @@
+---
+level: 2
+basename: Project_Blue_Book_82168e_ufo_evidence_standards_de6b21
+parent_basename: Project_Blue_Book_82168e
+child_basenames: []
+sibling_basenames:
+- Project_Blue_Book_82168e_condon_report_end_of_blue_book_b3dbb3
+- Project_Blue_Book_82168e_how_to_read_afu_archive_c47af5
+- Project_Blue_Book_82168e_key_project_blue_book_cases_a1e761
+- Project_Blue_Book_82168e_nicap_civilian_critique_23433f
+- Project_Blue_Book_82168e_project_blue_book_faq_2d2d70
+- Project_Blue_Book_82168e_project_blue_book_glossary_476f0e
+- Project_Blue_Book_82168e_project_blue_book_sources_6a8a7a
+- Project_Blue_Book_82168e_project_blue_book_timeline_52b114
+- Project_Blue_Book_82168e_project_sign_grudge_blue_book_comp_270067
+- Project_Blue_Book_82168e_ruppelt_hynek_blue_book_officers_dfd9bd
+- Project_Blue_Book_82168e_what_was_project_blue_book_6694ce
+tags:
+- project-blue-book
+- evidence-standards
+keywords:
+- project-blue-book
+- evidence-standards
+affiliate_category: project-blue-book
+show_ads: true
+description: 'Set out the evidential standards that should be applied to UFO reports and assess where Project Blue Book met or fell short of them: witness reliability...'
+hero_summary: 'Set out the evidential standards that should be applied to UFO reports and assess where Project Blue Book met or fell short of them: witness reliability and perception, radar and photographic evidence, base rates and confounding explanations (balloons, aircraft, stars, meteors, satellites, hoaxes), record-keeping and chain of custody, the difference...'
+layout: default
+permalink: /evidence-standards-for-ufo-reports/
+sidebar_expanded_urls:
+- /project-blue-book-the-us-air-forces-ufo/
+nav_short_title: Evidence standards
+title: Evidence Standards for UFO Reports
+title_full: Evidence Standards for UFO Reports | Project Blue Book Archive Guide
+display_title_short: Evidence standards
+display_title: Evidence Standards for UFO Reports
+heading_title: Evidence Standards for UFO Reports
+page_heading_title: Evidence Standards for UFO Reports
+infographic_count: 3
+site_visual_identity: heritage-amber
+site_visual_identity_confidence: high
+planned_sections:
+- The burden of proof
+- Witness testimony and perception
+- Radar, photographs and physical traces
+focal_unit_type: mechanism
+topic_lens: mechanism
+topic_granularity: pillar
+search_intent: informational
+content_role: evidence_explainer
+page_shape: standard_research
+page_shape_version: adaptive_shape_v1
+output_language: English
+lang: en
+locale: en
+text_direction: ltr
+ui_strings:
+  home: Home
+  overview: Overview
+  overview_prefix: 'Overview:'
+  contents: Contents
+  contents_page_description: 'Browse the full structured index of {site}: every report, guide, and topic page in one place.'
+  all_rights_reserved: All rights reserved.
+  close: Close
+  open_contents: Open contents
+  close_contents: Close contents
+  citation_meta_published: 'Published: {text}'
+  citation_meta_accessed: 'Accessed: {text}'
+  citation_view_source: 'View source: {text}'
+  citation_snippet_endnote_fallback: Source details in endnotes.
+  citation_open_source_on: Open source on {text}.
+  show_appearance_settings: Show appearance settings
+  appearance_menu_moved_here: The appearance menu has moved here.
+  appearance: Appearance
+  text: Text
+  small: Small
+  standard: Standard
+  large: Large
+  width: Width
+  wide: Wide
+  theme: Theme
+  automatic: Automatic
+  light: Light
+  dark: Dark
+  quick_navigation: Quick navigation
+  parent: Parent
+  search: Search
+  outline: Outline
+  breadcrumb: Breadcrumb
+  within: Within
+  page_highlights: Page highlights
+  key_sections: Key sections
+  inside_this_report: On this page
+  open_report_preview_image: Open preview image
+  page_outline: Page outline
+  jump: Jump
+  jump_by_section: Jump by section
+  on_this_page: On this page
+  expand_all: Expand all
+  collapse_all: Collapse all
+  jump_to_endnotes: Jump to endnotes
+  endnotes_summary_noun_references: references
+  endnotes_summary_noun_endnotes: endnotes
+  endnotes_summary_all_template: Showing all {count} {noun}.
+  endnotes_summary_partial_template: Showing first {visible} of {total} {noun}.
+  endnotes_show_fewer: Show fewer references
+  endnotes_show_more_template: Show {count} more references
+  back_to_top: Back to top
+  search_page_noscript_notice: Search needs JavaScript in this browser, so no results appear here. Every page on this site is published regardless - use the index below to browse.
+  topic_tree: Topic Tree
+  follow_this_branch: Follow this branch
+  parent_topic: Parent topic
+  peer_reports: Related pages
+  child_reports: More on this topic
+  more_in_sidebar: more in sidebar
+  close_page_outline_panel: Close page outline panel
+  topic_tree_navigation: Topic tree navigation
+  search_this_branch: Search
+  search_reports_in_this_branch: Search title, summary, or page text...
+  clear: Clear
+  expand_section: Expand section
+  collapse_section: Collapse section
+  open_report: Read more
+  open_topic: Open topic
+  open_subtopic: Open subtopic
+  open_child_report: Open page
+  children_label: pages
+  branches_label: branches
+  child_reports_under_prefix: Pages under
+  subtopics_under_prefix: Subtopics under
+  primary_navigation: Primary
+  footer_navigation: Footer navigation
+  site_summary: Site summary
+  topic_guide: Topic guide
+  navigate: Navigate
+  browse_reports: Browse pages
+  main_topic: Main topic
+  quick_links: Quick links
+  footer_main_topic_intro: Start with the main overview, then explore the related pages.
+  footer_quick_links_intro: Jump straight into the overview pages that anchor this collection.
+  how_to_use_this_site: How to use this site
+  use_this_site: Use this site
+  footer_use_this_site_copy: Start on the homepage. Use Search pages to search the collection, and open Topics or Outline when you want extra navigation.
+  built_for_long_form_topic_maps_and_report_collections: Built for long-form topic maps and article collections.
+  affiliate_and_ai_disclosure: Affiliate & AI Disclosure
+  footer_ai_and_affiliate_disclosure: Pages are researched and written with AI assistance and may contain errors. Some outbound links may earn {brand} a commission.
+  learn_more: Learn more.
+  restore_page_outline: Restore page outline
+  restore_contents: Restore contents
+  page_outline_moved_here: The page outline has moved here.
+  contents_panel_moved_here: The contents panel has moved here.
+  switch_theme: Switch theme
+  follow_the_branches_from_overview_topics_to_focused_reports: Start with the overview, then follow the sections that match your goal
+  browse_the_overview_branch_reports_and_focused_explainers: Browse the overview, major sections, and focused guides.
+  research_map: Research Map
+  research_map_single_topic_description: A practical guide to {topic}, from the main overview to focused routes through the topic.
+  research_map_multi_topic_description: Browse the main routes through the research across major topics and focused guides.
+  research_map_default_description: Browse the main routes through the research from overview pages to focused guides.
+  research_map_site_identity_description: Browse the main routes through {site}, across major topics and focused guides.
+  research_structure: Research Structure
+  branch_explorer: Branch Explorer
+  visual_hierarchy: Visual hierarchy
+  cluster_focus_path: Cluster focus path
+  active_branch: Active branch
+  website_contents: All pages
+  vertical_mode: Vertical
+  topics: Topics
+  sources: sources
+  social_image_downloaded: Image download started
+  share_unavailable: Sharing unavailable; link copied
+  share_page: Share
+  share_opened: Share dialog opened
+  search_this_page_empty_hint: Type to search this page.
+  search_this_page: Search this page
+  search_site_placeholder: Search title, summary, or page text...
+  search_results_count_template: '{count} results'
+  search_panel_title: Search
+  search_kind_section_title: Section title
+  search_kind_relevant_snippet: Relevant snippet
+  search_kind_page_title: Page title
+  search_kind_page_summary: Summary of page
+  search_kind_page_location: Page location
+  search_empty_hint: Type to search every page on this site.
+  search_all_pages: Search all pages
+  report_details: Report details
+  report_actions: Report actions
+  published_date: Published
+  print_save: Print / save
+  open_search: Open search
+  no_search_this_page_results: No sections on this page match this search.
+  no_search_results: No pages match this search.
+  link_copied: Link copied
+  graphics: graphics
+  footer_capture_submit: Subscribe
+  footer_capture_heading: Get the briefing
+  footer_capture_email_label: Email address
+  footer_capture_copy: One short email when new research is published. No spam, unsubscribe anytime.
+  footer_capture_consent: By subscribing you agree to the privacy policy.
+  explore_another_branch: Explore another branch
+  embed_consent_play_label: 'Play video: {title}'
+  embed_consent_note: Play loads YouTube only after you consent.
+  download_social_image: Download image
+  copy_link: Copy link
+  copy_failed: Copy failed
+  consent_reject: Reject
+  consent_banner_message: This site uses cookies for audience measurement and ads. Choose Accept to allow them, or Reject to continue without them.
+  consent_accept: Accept
+  close_search: Close search
+  cite_page: Cite page
+  citation_copied: Citation copied
+  preview_branch: Preview branch
+  hover_preview: Hover preview
+  selected_branch: Selected branch
+  pinned_branch: Pinned branch
+  previewing_focus_selected_template: Previewing {focus} while {selected} stays selected.
+  vertical_selected_branch_hint: Tap another branch to switch the selection, or open a page from this branch.
+  horizontal_pinned_branch_hint: Click another branch to pin it, or hover to preview without leaving this branch.
+  vertical_branch_card_hint: Tap a branch card to open its subtopics here.
+  horizontal_branch_card_hint: Hover to preview a branch, then click to pin it in place.
+  pin_branch: Pin Branch
+  back_to_pinned: Back to Pinned
+  back_to_overview: Back to Overview
+  related_reports: Related pages
+  closest_reports: More in this section
+  further_reading: Further Reading
+  open_on_youtube: Open on YouTube
+  topic_tree_site_title_suffix: Topic Tree
+  research_topic_tree: Research Topic Tree
+  site_description_single_topic: Practical guides on {topic}, organized for fast browsing and comparison.
+  site_description_default: Practical guides organized for fast browsing and comparison.
+  test_views: Test views
+  compare_test_views_hint: Compare Auto, Cluster, and Catalog only when you want to inspect alternate homepage layouts.
+  current: Current
+  homepage_view_options: Homepage view options
+  auto_mode: Auto
+  cluster_mode: Tree view
+  catalog_mode: Catalog
+  topic_view: Topic view
+  cycle_homepage_test_view: Cycle homepage test view
+  home_mode_switcher_note: Use QA mode to compare alternate homepage layouts before publishing.
+  scope: Scope
+  search_reports: Search pages
+  search_topic_branch_or_keyword: Search topic, branch, or keyword...
+  no_report_pages_generated: No pages were generated in this run.
+  further_reading_kicker: Amazon book picks
+  further_reading_intro_with_topic: Books and field guides related to {topic}.
+  further_reading_intro_default: Books and field guides related to this page.
+  further_reading_intro_suffix: Use these as the next step if you want deeper reading beyond the article.
+  further_reading_author_prefix: By
+  further_reading_open_book: Open {title} on Amazon
+  further_reading_cover_placeholder: Book
+  further_reading_book_cta: See on Amazon
+  further_reading_browse_more: Browse more on Amazon
+  further_reading_disclosure: As an Amazon Associate I earn from qualifying purchases.
+  further_reading_fallback_intro: No matched book cards were available for {topic}, so this fallback keeps a direct Amazon reading path visible.
+  further_reading_search_primary: Topical books
+  further_reading_search_secondary: Related search
+  further_reading_search_desc: Browse books, explainers and reference titles related to this topic.
+  further_reading_search_cta: Search Amazon
+  youtube_duration_aria: Video length {text}
+  youtube_meta_around: around {text}
+  youtube_meta_channel: 'Channel: {text}'
+  youtube_meta_length: 'Length: {text}'
+  youtube_meta_uploaded: 'Uploaded: {text}'
+  youtube_meta_views: 'Views: {text}'
+  skip_to_content: Skip to content
+  video_media_heading: 'Watch: the video evidence'
+  video_media_intro: Each clip was checked against YouTube before publication. The player loads only when you press play.
+  youtube_unit_hour: hour
+  youtube_unit_hours: hours
+  youtube_unit_minute: minute
+  youtube_unit_minutes: minutes
+  youtube_unit_second: second
+  youtube_unit_seconds: seconds
+  about: About
+  affiliate_program_disclosure: Affiliate program disclosure
+  contact: Contact
+  consent_aria_label: Cookie consent
+  home_browse_or_search: Browse or search
+  home_recommended_starts: Recommended starts
+  home_start_here: Start here
+  home_starting_points_aria_label: Homepage starting points
+  map_focus_region_aria_label: Focus map on {region}
+  map_loading_status: Loading map…
+  map_open_file_cta: Open file
+  map_regions_aria_label: Map regions
+  map_source_label: Map source
+  no_searchable_characters: No results - your search had no searchable characters.
+  privacy_policy: Privacy Policy
+  terms: Terms
+  affiliate_disclosure_amazon: As an Amazon Associate I earn from qualifying purchases.
+  affiliate_disclosure_amazon_ebay: Amazon and eBay links on this page may earn a commission through their respective partner programmes.
+  affiliate_disclosure_ebay: Some eBay links on this page may earn a commission through the eBay Partner Network.
+  affiliate_disclosure_editorial: This curated list is editorial only; no affiliate channel is configured.
+  ebay_browse_cta: Browse more on {domain}
+  ebay_browse_cta_static: Browse more on eBay
+  ebay_cta_browse_similar: Browse similar on eBay
+  ebay_cta_browse_similar_domain: Browse similar on {domain}
+  ebay_cta_check_price: Check current price
+  ebay_cta_see_similar: See similar listings
+  ebay_cta_view_listing: View listing on eBay
+  ebay_disclosure: Example items shown for inspiration; availability and pricing can change. {brand} may earn a commission if you purchase through outbound eBay links.
+  ebay_kicker_current: Current eBay listing
+  ebay_kicker_example: Example eBay result
+  ebay_kicker_related: Related eBay result
+  ebay_market_aria_label: Choose eBay shop location
+  ebay_market_label: Shop location
+  ebay_market_using: Using
+  ebay_search_button: Browse eBay
+  ebay_section_intro: Marketplace listing ideas related to this topic.
+  ebay_section_intro_collector: Collector-focused marketplace searches for second-hand merch, bundles, and display-ready finds related to this topic.
+  ebay_section_intro_coverage: Topic-anchored marketplace searches for visual, collectible, or second-hand items related to this page.
+  ebay_section_intro_examples: Example marketplace items related to this page. Use the search link to explore similar finds on eBay.
+  ebay_section_intro_validated: Live-tested eBay searches with available results related to this page.
+  ebay_section_kicker: eBay marketplace picks
+  ebay_section_title: Marketplace Finds
+  ebay_section_title_collector: Collector Marketplace Finds
+  ebay_section_title_samples: Marketplace Samples
+  ebay_selected_from: Selected from
+  ebay_selected_on: 'on'
+  ebay_seller_prefix: 'Seller: {name}'
+  ebay_ships_from_prefix: 'Located in: {place}'
+  offer_freshness_kicker_stale: Earlier eBay listing
+  offer_freshness_kicker_unproven: eBay listing (price unverified)
+  offer_freshness_kicker_expired: Expired eBay listing
+  offer_freshness_action_check_price: Check current price on eBay
+  offer_freshness_action_see_similar: See similar listings on eBay
+  lead_form_heading: Get the research digest
+  lead_form_copy: One short email when new material is published. No spam, unsubscribe anytime.
+  lead_form_email_label: Email address
+  lead_form_intent_label: What best describes you?
+  lead_form_submit: Request updates
+  lead_form_consent: By subscribing you agree to the privacy policy.
+  network_home: Network home
+  topic_index_buckets: Topic index buckets
+  search_page_description: 'Search every page on this site: titles, summaries, and full text.'
+  atlas_interest_title: Atlas — notify me
+  atlas_interest_copy: The archive's subject index is being rebuilt as a browsable atlas. Leave an address if you want to be told when it opens.
+  not_found_title: Page not found
+  not_found_description: The page you were looking for does not exist or may have moved.
+  not_found_home: Go to the homepage
+  not_found_contents: Browse the full site index
+  home_stat_shape: Topics
+  home_stat_pages: Pages
+  home_stat_depth: Guides
+  home_stat_widest_layer: Sections
+  home_stat_main_branches: Main branches
+  home_stat_major_sections: Major sections
+  topics_label: topics
+  guides_label: guides
+  levels_label: levels
+  items_label: items
+  sections_label: sections
+  hierarchy_level_topic: Topic
+  hierarchy_level_section: Section
+  hierarchy_level_page: Page
+  topic_index_all_topics: All Topics
+  topic_index_description_fallback: Focused pages that expand on {topic}.
+  topic_index_description_guide: Guide to sub-topic pages of {topic}, covering {listing}.
+  topic_index_listing_and: and
+  topic_index_listing_and_more: and more
+  outline_hub_topic_hub: Topic Hub
+  outline_hub_intro: This page is a generated topic hub. Explore the related pages below.
+  outline_hub_subtopic_pages: Subtopic Pages
+  outline_hub_empty: No subtopic pages are currently available.
+  archival_panel_label_document: Original document
+  archival_panel_label_map: Archive map
+  archival_panel_label_person: Person
+  archival_panel_label_place: Place
+  archival_panel_label_default: Archive evidence
+  archival_panel_rights_fallback: Rights information
+  archival_panel_explanation_fallback: Authentic source material related to {title}.
+  archival_panel_view_original: View original record
+  archival_source_entry_label: 'Source for page image:'
+  archival_source_entry_title_fallback: Authentic page image
+  archival_source_entry_rights_fallback: Rights statement on source record
+  home_hierarchy_note_intro: Scan the main sections visually.
+  home_hierarchy_note_smaller: Smaller branches stay expanded so you can scan them without opening a secondary view.
+  home_hierarchy_note_overflow: '{count} items may fold into a focused view on smaller layouts.'
+  home_hierarchy_note_denser: Denser branches may fold into a focused view on smaller layouts.
+  page_description_fallback: Exploring {title} within the context of {topic}.
+  map_panel_title_phrase: Explore {phrase} {unit}
+  map_panel_title_collection: Explore the collection {unit}
+  map_panel_title_by_location: Explore the collection by location
+  map_panel_unit_worldwide: worldwide
+  map_panel_unit_by_state: by state
+  map_panel_unit_by_province: by province
+  map_panel_unit_by_county: by county
+  map_panel_unit_by_department: by department
+  map_panel_unit_by_region: by region
+  country_map_panel_copy: Use the map to explore a country file, or browse the full country list.
+  country_map_browse_label: Browse all countries
+  country_map_label: Interactive country map
+  country_map_fallback_summary: Open this country file from the map.
+  home_static_index_teaser_relation: Part of the {parent} index.
+  us_state_map_panel_copy: Use the map to explore a state file, or browse the full state list.
+  us_state_map_browse_label: Browse all states
+  us_state_map_label: Interactive USA states map
+  us_state_map_fallback_summary: Open this state file from the map.
+  canadian_province_map_panel_copy: Use the map to explore a province or territory file, or browse the full list.
+  canadian_province_map_browse_label: Browse all provinces and territories
+  canadian_province_map_label: Canadian provinces and territories map
+  canadian_province_map_fallback_summary: Open this province or territory file from the map.
+  italy_region_map_panel_copy: Use the map to explore an Italian region file, or browse the full region list.
+  italy_region_map_browse_label: Browse all regions
+  italy_region_map_label: Italian regions map
+  italy_region_map_fallback_summary: Open this Italian region file from the map.
+  germany_state_map_panel_copy: Use the map to explore a German state file, or browse the full state list.
+  germany_state_map_browse_label: Browse all states
+  germany_state_map_label: German states map
+  germany_state_map_fallback_summary: Open this German state file from the map.
+parent_title: Project Blue Book Archive Guide
+parent_permalink: /project-blue-book-the-us-air-forces-ufo/
+parent_nav_short_title: Project Blue Book Archive Guide
+parent_heading_title: 'Project Blue Book: The U.S. Air Force''s UFO Investigation,'
+ancestor_links:
+- basename: Project_Blue_Book_82168e
+  title: Project Blue Book Archive Guide
+  permalink: /project-blue-book-the-us-air-forces-ufo/
+  short_title: Project Blue Book Archive Guide
+  heading_title: 'Project Blue Book: The U.S. Air Force''s UFO Investigation,'
+breadcrumb_links:
+- basename: Project_Blue_Book_82168e
+  title: Project Blue Book Archive Guide
+  permalink: /project-blue-book-the-us-air-forces-ufo/
+  short_title: Project Blue Book Archive Guide
+  heading_title: 'Project Blue Book: The U.S. Air Force''s UFO Investigation,'
+sibling_links:
+- basename: Project_Blue_Book_82168e_condon_report_end_of_blue_book_b3dbb3
+  title: 'Condon Report and closure | Project Blue Book: The U.S. Air Force''s UFO Investigation,'
+  permalink: /condon-report-and-closure/
+  short_title: Condon Report and closure
+  heading_title: The Condon Report and the Closing of Project Blue Book
+- basename: Project_Blue_Book_82168e_project_blue_book_faq_2d2d70
+  title: 'Frequently Asked Questions About Project Blue Book | Project Blue Book: The U.S. Air Force''s UFO Investigation,'
+  permalink: /frequently-asked-questions-about-project/
+  short_title: Frequently Asked Questions About Project Blue Book
+  heading_title: Frequently Asked Questions About Project Blue Book
+- basename: Project_Blue_Book_82168e_project_blue_book_glossary_476f0e
+  title: 'Glossary | Project Blue Book: The U.S. Air Force''s UFO Investigation,'
+  permalink: /glossary-of-project-blue-book-terms/
+  short_title: Glossary
+  heading_title: Glossary of Project Blue Book Terms
+- basename: Project_Blue_Book_82168e_how_to_read_afu_archive_c47af5
+  title: 'How to read the AFU archive | Project Blue Book: The U.S. Air Force''s UFO Investigation,'
+  permalink: /how-to-read-the-afu-archive/
+  short_title: How to read the AFU archive
+  heading_title: How to Read the AFU Specialist Archive
+- basename: Project_Blue_Book_82168e_key_project_blue_book_cases_a1e761
+  title: 'Key cases | Project Blue Book: The U.S. Air Force''s UFO Investigation,'
+  permalink: /key-cases-mantell-washington-1952/
+  short_title: Key cases
+  heading_title: 'Key Cases: Mantell, Washington 1952, Levelland, Socorro and Michigan'
+- basename: Project_Blue_Book_82168e_nicap_civilian_critique_23433f
+  title: 'NICAP and the civilian critique | Project Blue Book: The U.S. Air Force''s UFO Investigation,'
+  permalink: /nicap-and-the-civilian-critique/
+  short_title: NICAP and the civilian critique
+  heading_title: NICAP and the Civilian Critique of Project Blue Book
+- basename: Project_Blue_Book_82168e_ruppelt_hynek_blue_book_officers_dfd9bd
+  title: 'Ruppelt, Hynek and the officers | Project Blue Book: The U.S. Air Force''s UFO Investigation,'
+  permalink: /ruppelt-hynek-and-the-officers/
+  short_title: Ruppelt, Hynek and the officers
+  heading_title: Edward J. Ruppelt, J. Allen Hynek and the Blue Book Officers
+- basename: Project_Blue_Book_82168e_project_sign_grudge_blue_book_comp_270067
+  title: 'Sign, Grudge and Blue Book | Project Blue Book: The U.S. Air Force''s UFO Investigation,'
+  permalink: /sign-grudge-and-blue-book/
+  short_title: Sign, Grudge and Blue Book
+  heading_title: Project Sign, Project Grudge and Project Blue Book Compared
+- basename: Project_Blue_Book_82168e_project_blue_book_sources_6a8a7a
+  title: 'Sources | Project Blue Book: The U.S. Air Force''s UFO Investigation,'
+  permalink: /sources-and-further-reading/
+  short_title: Sources
+  heading_title: Sources and Further Reading
+- basename: Project_Blue_Book_82168e_project_blue_book_timeline_52b114
+  title: 'Timeline | Project Blue Book: The U.S. Air Force''s UFO Investigation,'
+  permalink: /timeline-of-project-blue-book-19471969/
+  short_title: Timeline
+  heading_title: Timeline of Project Blue Book,
+- basename: Project_Blue_Book_82168e_what_was_project_blue_book_6694ce
+  title: 'What was Blue Book? | Project Blue Book: The U.S. Air Force''s UFO Investigation,'
+  permalink: /what-was-project-blue-book/
+  short_title: What was Blue Book?
+  heading_title: What Was Project Blue Book?
+branch_preview_limit: 8
+parent_contents_permalink: /project-blue-book-the-us-air-forces-ufo-investigation/contents/
+up_link:
+  basename: Project_Blue_Book_82168e
+  title: 'Project Blue Book: The U.S. Air Force''s UFO Investigation,'
+  permalink: /project-blue-book-the-us-air-forces-ufo/
+  short_title: 'Project Blue Book: The U.S. Air Force''s UFO Investigation,'
+  heading_title: 'Project Blue Book: The U.S. Air Force''s UFO Investigation,'
+toc_items:
+- level: 2
+  text: Introduction
+  id: introduction
+- level: 2
+  text: What a claim must clear before it becomes extraordinary
+  id: what-a-claim-must-clear-before-it-becomes-extraordinary
+- level: 2
+  text: What witness testimony can and cannot establish
+  id: what-witness-testimony-can-and-cannot-establish
+- level: 2
+  text: Radar, photographs and physical traces
+  id: radar-photographs-and-physical-traces
+- level: 2
+  text: Base rates, confounding causes and the problem of selection
+  id: base-rates-confounding-causes-and-the-problem-of-selection
+- level: 2
+  text: Records, chain of custody and missing data
+  id: records-chain-of-custody-and-missing-data
+- level: 2
+  text: Where Project Blue Book met the standard and where it fell short
+  id: where-project-blue-book-met-the-standard-and-where-it-fell-short
+- level: 2
+  text: “Unidentified” is not a conclusion of extraordinary origin
+  id: unidentified-is-not-a-conclusion-of-extraordinary-origin
+- level: 2
+  text: A practical checklist for evaluating a UFO claim
+  id: a-practical-checklist-for-evaluating-a-ufo-claim
+- level: 2
+  text: Endnotes
+  id: endnotes
+has_inline_related_reports_panel: true
+branch_nav_suppressed: false
+prev_link:
+  basename: Project_Blue_Book_82168e_condon_report_end_of_blue_book_b3dbb3
+  title: 'Condon Report and closure | Project Blue Book: The U.S. Air Force''s UFO Investigation,'
+  permalink: /condon-report-and-closure/
+  short_title: Condon Report and closure
+  heading_title: The Condon Report and the Closing of Project Blue Book
+next_link:
+  basename: Project_Blue_Book_82168e_project_blue_book_faq_2d2d70
+  title: 'Frequently Asked Questions About Project Blue Book | Project Blue Book: The U.S. Air Force''s UFO Investigation,'
+  permalink: /frequently-asked-questions-about-project/
+  short_title: Frequently Asked Questions About Project Blue Book
+  heading_title: Frequently Asked Questions About Project Blue Book
+date: '2026-12-25 02:24:49'
+last_modified_at: '2026-12-25 02:24:49'
+header:
+  og_image: /assets/images/Project_Blue_Book_82168e_ufo_evidence_standards_de6b21-overview-social-fdfde2a3a7.jpg
+  preview_image: /assets/images/Project_Blue_Book_82168e_ufo_evidence_standards_de6b21-overview.webp
+  preview_image_width: 1344
+  preview_image_height: 768
+  hero_media_suppressed: true
+image: /assets/images/Project_Blue_Book_82168e_ufo_evidence_standards_de6b21-overview-social-fdfde2a3a7.jpg
+share_hook: Witness testimony and perception
+social_card_layout: image
+social_image_alt: Preview card for "Evidence Standards for UFO Reports", with the selected article image beside the title.
+archetype: historical
+page_role: primary_sources
+role_data:
+  sources:
+  - title: How to Read the AFU Specialist Archive
+    kind: Newspaper
+    date: ''
+    author: ''
+    archive: ''
+    url: /how-to-read-the-afu-archive/
+    excerpt: The correct practice is to cite the official record for what Blue Book did and the periodical for what contemporaries said. The guide’s How to Read the AFU Specialist Archive sets out the citation and verification method in detail.
+    shows: The correct practice is to cite the official record for what Blue Book did and the periodical for what contemporaries said. The guide’s How to Read the AFU Specialist Archive sets out the citation and verification method in detail.
+  count: 1
+  heading: Project Blue Book UFO evidence standards
+source_count: 22
+---
+<p class="article-attribution" data-article-attribution="1"><span class="attribution-updated" data-attribution-updated="1">Updated</span></p>
+
+<!-- phoenix-provider: api model=deepseek-v4.1-flash mode=thinking requested_mode=thinking retrieval=enabled sources=11 grounding=retrieved citations=from-retrieved-sources -->
+
+Related pages in this guide: [Sign, Grudge and Blue Book]({{ 'sign-grudge-and-blue-book/' | relative_url }}), [Glossary]({{ 'glossary-of-project-blue-book-terms/' | relative_url }}) and [FAQ]({{ 'frequently-asked-questions-about-project/' | relative_url }}).
+
+
+
+<figure class="article-media-figure article-media-figure-overview"><img src="{{ "/assets/images/Project_Blue_Book_82168e_ufo_evidence_standards_de6b21-overview.webp" | relative_url }}" alt="Overview image for Evidence standards" width="1344" height="768" loading="lazy" decoding="async" fetchpriority="low"><figcaption class="article-media-caption"><span class="article-media-caption-label">Illustrative overview</span></figcaption></figure>
+
+## Introduction {#introduction}
+
+The correct standard for judging a UFO report is not “could this be extraordinary?” but “what does the evidence actually establish, and how was it checked?” [Project Blue Book]({{ 'project-blue-book-the-us-air-forces-ufo/' | relative_url }}) was a filtering and records office: it received reports, compared them with known causes, filed assessments and answered official and public enquiries<span class="citation-chip-wrap"><a class="citation-chip" href="https://www.archives.gov/research/military/air-force/ufos" target="_blank" rel="noopener noreferrer nofollow" aria-label="[1] View source: National Archives and Records Administration, “Project Blue Book,” Research in Military Records, https://www.archives.gov/research/military/air-force/ufos. Accessed December 25, 2026">[1]</a><span class="citation-popover" role="note"><span class="citation-popover-source">National Archives and Records Administration, “Project Blue Book,” Research in Military Records, https://www.archives.gov/research/military/air-force/ufos. Accessed December 25, 2026</span><span class="citation-popover-snippet">Source details in endnotes.</span></span></span><span class="citation-chip-wrap"><a class="citation-chip" href="https://www.afhistory.af.mil/FAQs/Fact-Sheets/Article/458957/unidentified-flying-objects-and-air-force-project-blue-book/" target="_blank" rel="noopener noreferrer nofollow" aria-label="[2] View source: Air Force Historical Support Division, “Unidentified Flying Objects and Air Force Project Blue Book,” https://www.afhistory.af.mil/FAQs/Fact-Sheets/Article/458957/unidentified-flying-objects-and-air-force-project-blue-book/. Accessed December 25, 2026">[2]</a><span class="citation-popover" role="note"><span class="citation-popover-source">Air Force Historical Support Division, “Unidentified Flying Objects and Air Force Project Blue Book,” https://www.afhistory.af.mil/FAQs/Fact-Sheets/Article/458957/unidentified-flying-objects-and-air-force-project-blue-book/. Accessed December 25, 2026</span><span class="citation-popover-snippet">Source details in endnotes.</span></span></span>. Its records cover 12,618 reports for 1947–69, of which 701 remained unidentified<span class="citation-chip-wrap"><a class="citation-chip" href="https://www.archives.gov/research/military/air-force/ufos" target="_blank" rel="noopener noreferrer nofollow" aria-label="[1] View source: National Archives and Records Administration, “Project Blue Book,” Research in Military Records, https://www.archives.gov/research/military/air-force/ufos. Accessed December 25, 2026">[1]</a><span class="citation-popover" role="note"><span class="citation-popover-source">National Archives and Records Administration, “Project Blue Book,” Research in Military Records, https://www.archives.gov/research/military/air-force/ufos. Accessed December 25, 2026</span><span class="citation-popover-snippet">Source details in endnotes.</span></span></span>. “Unidentified” meant that no satisfactory explanation had been recorded after checking; it did not mean that extraordinary technology had been demonstrated<span class="citation-chip-wrap"><a class="citation-chip" href="https://www.archives.gov/research/military/air-force/ufos" target="_blank" rel="noopener noreferrer nofollow" aria-label="[1] View source: National Archives and Records Administration, “Project Blue Book,” Research in Military Records, https://www.archives.gov/research/military/air-force/ufos. Accessed December 25, 2026">[1]</a><span class="citation-popover" role="note"><span class="citation-popover-source">National Archives and Records Administration, “Project Blue Book,” Research in Military Records, https://www.archives.gov/research/military/air-force/ufos. Accessed December 25, 2026</span><span class="citation-popover-snippet">Source details in endnotes.</span></span></span><span class="citation-chip-wrap"><a class="citation-chip" href="https://files.ncas.org/condon/text/summary.htm" target="_blank" rel="noopener noreferrer nofollow" aria-label="[3] View source: University of Colorado, *Scientific Study of Unidentified Flying Objects* (Condon Report), Summary, https://files.ncas.org/condon/text/summary.htm. Accessed December 25, 2026">[3]</a><span class="citation-popover" role="note"><span class="citation-popover-source">University of Colorado, *Scientific Study of Unidentified Flying Objects* (Condon Report), Summary, https://files.ncas.org/condon/text/summary.htm. Accessed December 25, 2026</span><span class="citation-popover-snippet">Source details in endnotes.</span></span></span>. This page sets out the evidential standards that should be applied to UFO claims, assesses where Blue Book met or missed them, and provides a checklist. The point is practical: to separate testimony, instrument records, physical traces, official conclusions and later retellings, and to label uncertainty honestly.
+
+
+
+<!-- HIERARCHY_NAV_START -->
+
+<aside class="related-reports" aria-label="Related pages">
+<h2>Follow this branch</h2>
+<div class="related-reports-grid">
+<section class="related-reports-section related-reports-section-closest">
+<h3>More in this section</h3>
+<ul>
+<li><a href="{{ '/sign-grudge-and-blue-book/' | relative_url }}" data-phoenix-title-provenance="slug"><span class="article-branch-link-short">Sign, Grudge and Blue Book</span><span class="article-branch-link-heading">Project Sign, Project Grudge and Project Blue Book Compared</span></a></li>
+<li><a href="{{ '/frequently-asked-questions-about-project/' | relative_url }}" data-phoenix-title-provenance="slug"><span class="article-branch-link-short">Frequently Asked Questions About Project Blue Book</span></a></li>
+<li><a href="{{ '/nicap-and-the-civilian-critique/' | relative_url }}" data-phoenix-title-provenance="slug"><span class="article-branch-link-short">NICAP and the civilian critique</span><span class="article-branch-link-heading">NICAP and the Civilian Critique of Project Blue Book</span></a></li>
+<li><a href="{{ '/ruppelt-hynek-and-the-officers/' | relative_url }}" data-phoenix-title-provenance="slug"><span class="article-branch-link-short">Ruppelt, Hynek and the officers</span><span class="article-branch-link-heading">Edward J. Ruppelt, J. Allen Hynek and the Blue Book Officers</span></a></li>
+<li><a href="{{ '/how-to-read-the-afu-archive/' | relative_url }}" data-phoenix-title-provenance="slug"><span class="article-branch-link-short">How to read the AFU archive</span><span class="article-branch-link-heading">How to Read the AFU Specialist Archive</span></a></li>
+</ul>
+</section>
+</div>
+</aside>
+<!-- HIERARCHY_NAV_END -->
+
+## What a claim must clear before it becomes extraordinary {#what-a-claim-must-clear-before-it-becomes-extraordinary}
+
+The Air Force gave Project Blue Book two stated goals: determine whether UFOs posed a threat to national security, and analyse UFO-related data scientifically<span class="citation-chip-wrap"><a class="citation-chip" href="https://www.afhistory.af.mil/FAQs/Fact-Sheets/Article/458957/unidentified-flying-objects-and-air-force-project-blue-book/" target="_blank" rel="noopener noreferrer nofollow" aria-label="[2] View source: Air Force Historical Support Division, “Unidentified Flying Objects and Air Force Project Blue Book,” https://www.afhistory.af.mil/FAQs/Fact-Sheets/Article/458957/unidentified-flying-objects-and-air-force-project-blue-book/. Accessed December 25, 2026">[2]</a><span class="citation-popover" role="note"><span class="citation-popover-source">Air Force Historical Support Division, “Unidentified Flying Objects and Air Force Project Blue Book,” https://www.afhistory.af.mil/FAQs/Fact-Sheets/Article/458957/unidentified-flying-objects-and-air-force-project-blue-book/. Accessed December 25, 2026</span><span class="citation-popover-snippet">Source details in endnotes.</span></span></span>. Those goals set the evidential frame. A report entered the system as a claim about something seen, tracked or found; the task was to test it against ordinary causes and, where possible, to seek more data<span class="citation-chip-wrap"><a class="citation-chip" href="https://www.archives.gov/research/military/air-force/ufos" target="_blank" rel="noopener noreferrer nofollow" aria-label="[1] View source: National Archives and Records Administration, “Project Blue Book,” Research in Military Records, https://www.archives.gov/research/military/air-force/ufos. Accessed December 25, 2026">[1]</a><span class="citation-popover" role="note"><span class="citation-popover-source">National Archives and Records Administration, “Project Blue Book,” Research in Military Records, https://www.archives.gov/research/military/air-force/ufos. Accessed December 25, 2026</span><span class="citation-popover-snippet">Source details in endnotes.</span></span></span><span class="citation-chip-wrap"><a class="citation-chip" href="https://www.afhistory.af.mil/FAQs/Fact-Sheets/Article/458957/unidentified-flying-objects-and-air-force-project-blue-book/" target="_blank" rel="noopener noreferrer nofollow" aria-label="[2] View source: Air Force Historical Support Division, “Unidentified Flying Objects and Air Force Project Blue Book,” https://www.afhistory.af.mil/FAQs/Fact-Sheets/Article/458957/unidentified-flying-objects-and-air-force-project-blue-book/. Accessed December 25, 2026">[2]</a><span class="citation-popover" role="note"><span class="citation-popover-source">Air Force Historical Support Division, “Unidentified Flying Objects and Air Force Project Blue Book,” https://www.afhistory.af.mil/FAQs/Fact-Sheets/Article/458957/unidentified-flying-objects-and-air-force-project-blue-book/. Accessed December 25, 2026</span><span class="citation-popover-snippet">Source details in endnotes.</span></span></span>.
+
+The standard has three levels. A report must first be documented: who observed what, when, where, under what conditions and with what support. It must then survive comparison with ordinary explanations and alternative hypotheses. Only after that can it be considered for an extraordinary conclusion. Extraordinary explanations require more than an unresolved file: they require positive evidence that ordinary causes fail, ideally from calibrated instruments, independent observers, physical evidence with a documented chain of custody, and replication.
+
+Official conclusions are also claims to be assessed. The Air Force’s summary position was that no investigated report demonstrated a threat to national security or technology beyond contemporary scientific knowledge<span class="citation-chip-wrap"><a class="citation-chip" href="https://www.archives.gov/research/military/air-force/ufos" target="_blank" rel="noopener noreferrer nofollow" aria-label="[1] View source: National Archives and Records Administration, “Project Blue Book,” Research in Military Records, https://www.archives.gov/research/military/air-force/ufos. Accessed December 25, 2026">[1]</a><span class="citation-popover" role="note"><span class="citation-popover-source">National Archives and Records Administration, “Project Blue Book,” Research in Military Records, https://www.archives.gov/research/military/air-force/ufos. Accessed December 25, 2026</span><span class="citation-popover-snippet">Source details in endnotes.</span></span></span><span class="citation-chip-wrap"><a class="citation-chip" href="https://www.afhistory.af.mil/FAQs/Fact-Sheets/Article/458957/unidentified-flying-objects-and-air-force-project-blue-book/" target="_blank" rel="noopener noreferrer nofollow" aria-label="[2] View source: Air Force Historical Support Division, “Unidentified Flying Objects and Air Force Project Blue Book,” https://www.afhistory.af.mil/FAQs/Fact-Sheets/Article/458957/unidentified-flying-objects-and-air-force-project-blue-book/. Accessed December 25, 2026">[2]</a><span class="citation-popover" role="note"><span class="citation-popover-source">Air Force Historical Support Division, “Unidentified Flying Objects and Air Force Project Blue Book,” https://www.afhistory.af.mil/FAQs/Fact-Sheets/Article/458957/unidentified-flying-objects-and-air-force-project-blue-book/. Accessed December 25, 2026</span><span class="citation-popover-snippet">Source details in endnotes.</span></span></span>. The University of Colorado’s Condon Report concluded that nothing from the study of UFOs in the previous 21 years had added to scientific knowledge and that further extensive study probably could not be justified<span class="citation-chip-wrap"><a class="citation-chip" href="https://files.ncas.org/condon/text/summary.htm" target="_blank" rel="noopener noreferrer nofollow" aria-label="[3] View source: University of Colorado, *Scientific Study of Unidentified Flying Objects* (Condon Report), Summary, https://files.ncas.org/condon/text/summary.htm. Accessed December 25, 2026">[3]</a><span class="citation-popover" role="note"><span class="citation-popover-source">University of Colorado, *Scientific Study of Unidentified Flying Objects* (Condon Report), Summary, https://files.ncas.org/condon/text/summary.htm. Accessed December 25, 2026</span><span class="citation-popover-snippet">Source details in endnotes.</span></span></span>. Those are judgements about the available evidence base, not proof that every sighting was mundane. The 1953 Robertson Panel similarly treated reports chiefly as an intelligence and public-confidence problem and recommended monitoring rather than a large research programme<span class="citation-chip-wrap"><a class="citation-chip" href="https://www.cia.gov/readingroom/document/cia-rdp81r00560r000100010001-0" target="_blank" rel="noopener noreferrer nofollow" aria-label="[6] View source: CIA, *Report of Meetings of Scientific Advisory Panel on Unidentified Flying Objects* (Robertson Panel), January 1953, https://www.cia.gov/readingroom/document/cia-rdp81r00560r000100010001-0. Accessed December 25, 2026">[6]</a><span class="citation-popover" role="note"><span class="citation-popover-source">CIA, *Report of Meetings of Scientific Advisory Panel on Unidentified Flying Objects* (Robertson Panel), January 1953, https://www.cia.gov/readingroom/document/cia-rdp81r00560r000100010001-0. Accessed December 25, 2026</span><span class="citation-popover-snippet">Source details in endnotes.</span></span></span><span class="citation-chip-wrap"><a class="citation-chip" href="https://www.cia.gov/resources/csi/studies-in-intelligence/1997-issue-1/cia-s-role-in-the-study-of-ufos-1947-90/" target="_blank" rel="noopener noreferrer nofollow" aria-label="[7] View source: Gerald K. Haines, “CIA’s Role in the Study of UFOs, 1947–90,” *Studies in Intelligence*, 1997, https://www.cia.gov/resources/csi/studies-in-intelligence/1997-issue-1/cia-s-role-in-the-study-of-ufos-1947-90/. Accessed December 25, 2026">[7]</a><span class="citation-popover" role="note"><span class="citation-popover-source">Gerald K. Haines, “CIA’s Role in the Study of UFOs, 1947–90,” *Studies in Intelligence*, 1997, https://www.cia.gov/resources/csi/studies-in-intelligence/1997-issue-1/cia-s-role-in-the-study-of-ufos-1947-90/. Accessed December 25, 2026</span><span class="citation-popover-snippet">Source details in endnotes.</span></span></span>.
+
+Terminology matters here. [Edward J. Ruppelt]({{ 'ruppelt-hynek-and-the-officers/' | relative_url }}) later wrote that “unidentified flying object” was adopted as a neutral substitute for the loaded term “flying saucer”<span class="citation-chip-wrap"><a class="citation-chip" href="https://www.sacred-texts.com/ufo/ruppelt/index.htm" target="_blank" rel="noopener noreferrer nofollow" aria-label="[5] View source: Edward J. Ruppelt, *The Report on Unidentified Flying Objects* (1956), https://www.sacred-texts.com/ufo/ruppelt/index.htm. Accessed December 25, 2026">[5]</a><span class="citation-popover" role="note"><span class="citation-popover-source">Edward J. Ruppelt, *The Report on Unidentified Flying Objects* (1956), https://www.sacred-texts.com/ufo/ruppelt/index.htm. Accessed December 25, 2026</span><span class="citation-popover-snippet">Source details in endnotes.</span></span></span>. Neutral language was appropriate for an official office, but it created a lasting reading trap: a residual category can look more dramatic than the evidence allows. A disciplined assessment keeps the burden of proof symmetrical. It asks whether the official explanation is documented as rigorously as the extraordinary one would need to be.
+
+
+
+<figure class="article-media-figure article-media-figure-illustration"><img src="{{ "/assets/images/Project_Blue_Book_82168e_ufo_evidence_standards_de6b21-Illustration-1-dark.svg" | relative_url }}" alt="Project Blue Book Evidence Workflow" data-theme-src-dark="{{ "/assets/images/Project_Blue_Book_82168e_ufo_evidence_standards_de6b21-Illustration-1-dark.svg" | relative_url }}" data-theme-src-light="{{ "/assets/images/Project_Blue_Book_82168e_ufo_evidence_standards_de6b21-Illustration-1-light.svg" | relative_url }}" width="1920" height="1080" loading="lazy" decoding="async" fetchpriority="low"><figcaption class="article-media-caption"><span class="article-media-caption-label">Illustration 1</span><span class="article-media-caption-text">Project Blue Book Evidence Workflow</span></figcaption></figure>
+
+## What witness testimony can and cannot establish {#what-witness-testimony-can-and-cannot-establish}
+
+Witness testimony is real evidence. It can establish that a person saw something, where they were, when they looked, what the object looked like and how it moved. It cannot, by itself, establish the object’s identity, distance, size or origin. Human observers estimate those properties under poor lighting, sudden movement and stress; memory also reorganises experience after other reports and media coverage enter the picture.
+
+Blue Book’s cases show the range. Captain Thomas Mantell was a trained pilot, but his 1948 death followed a climb towards an object and left a record without an instrumented track of it; later accounts often proposed a high-altitude balloon, but that reconstruction came after the event<span class="citation-chip-wrap"><a class="citation-chip" href="https://www.sacred-texts.com/ufo/ruppelt/index.htm" target="_blank" rel="noopener noreferrer nofollow" aria-label="[5] View source: Edward J. Ruppelt, *The Report on Unidentified Flying Objects* (1956), https://www.sacred-texts.com/ufo/ruppelt/index.htm. Accessed December 25, 2026">[5]</a><span class="citation-popover" role="note"><span class="citation-popover-source">Edward J. Ruppelt, *The Report on Unidentified Flying Objects* (1956), https://www.sacred-texts.com/ufo/ruppelt/index.htm. Accessed December 25, 2026</span><span class="citation-popover-snippet">Source details in endnotes.</span></span></span><span class="citation-chip-wrap"><a class="citation-chip" href="https://www.history.com/topics/paranormal/project-blue-book" target="_blank" rel="noopener noreferrer nofollow" aria-label="[13] View source: History.com, “Project Blue Book,” https://www.history.com/topics/paranormal/project-blue-book. Accessed December 25, 2026">[13]</a><span class="citation-popover" role="note"><span class="citation-popover-source">History.com, “Project Blue Book,” https://www.history.com/topics/paranormal/project-blue-book. Accessed December 25, 2026</span><span class="citation-popover-snippet">Source details in endnotes.</span></span></span><span class="citation-chip-wrap"><a class="citation-chip" href="https://www.britannica.com/topic/Project-Blue-Book" target="_blank" rel="noopener noreferrer nofollow" aria-label="[14] View source: Encyclopaedia Britannica, “Project Blue Book,” https://www.britannica.com/topic/Project-Blue-Book. Accessed December 25, 2026">[14]</a><span class="citation-popover" role="note"><span class="citation-popover-source">Encyclopaedia Britannica, “Project Blue Book,” https://www.britannica.com/topic/Project-Blue-Book. Accessed December 25, 2026</span><span class="citation-popover-snippet">Source details in endnotes.</span></span></span>. Lonnie Zamora was a police officer whose 1964 Socorro account was detailed and vivid, and physical traces were reported at the scene, yet the case still rests on a single witness plus marks whose interpretation is disputed<span class="citation-chip-wrap"><a class="citation-chip" href="https://www.history.com/topics/paranormal/project-blue-book" target="_blank" rel="noopener noreferrer nofollow" aria-label="[13] View source: History.com, “Project Blue Book,” https://www.history.com/topics/paranormal/project-blue-book. Accessed December 25, 2026">[13]</a><span class="citation-popover" role="note"><span class="citation-popover-source">History.com, “Project Blue Book,” https://www.history.com/topics/paranormal/project-blue-book. Accessed December 25, 2026</span><span class="citation-popover-snippet">Source details in endnotes.</span></span></span><span class="citation-chip-wrap"><a class="citation-chip" href="https://www.britannica.com/topic/Project-Blue-Book" target="_blank" rel="noopener noreferrer nofollow" aria-label="[14] View source: Encyclopaedia Britannica, “Project Blue Book,” https://www.britannica.com/topic/Project-Blue-Book. Accessed December 25, 2026">[14]</a><span class="citation-popover" role="note"><span class="citation-popover-source">Encyclopaedia Britannica, “Project Blue Book,” https://www.britannica.com/topic/Project-Blue-Book. Accessed December 25, 2026</span><span class="citation-popover-snippet">Source details in endnotes.</span></span></span>. The 1957 Levelland reports involved police witnesses and claimed vehicle effects, but the effects were not recorded instrumentally at the time<span class="citation-chip-wrap"><a class="citation-chip" href="https://www.nicap.org/ufoe/contents.htm" target="_blank" rel="noopener noreferrer nofollow" aria-label="[9] View source: National Investigations Committee on Aerial Phenomena, *The UFO Evidence* (1964), Contents, https://www.nicap.org/ufoe/contents.htm. Accessed December 25, 2026">[9]</a><span class="citation-popover" role="note"><span class="citation-popover-source">National Investigations Committee on Aerial Phenomena, *The UFO Evidence* (1964), Contents, https://www.nicap.org/ufoe/contents.htm. Accessed December 25, 2026</span><span class="citation-popover-snippet">Source details in endnotes.</span></span></span><span class="citation-chip-wrap"><a class="citation-chip" href="https://www.history.com/topics/paranormal/project-blue-book" target="_blank" rel="noopener noreferrer nofollow" aria-label="[13] View source: History.com, “Project Blue Book,” https://www.history.com/topics/paranormal/project-blue-book. Accessed December 25, 2026">[13]</a><span class="citation-popover" role="note"><span class="citation-popover-source">History.com, “Project Blue Book,” https://www.history.com/topics/paranormal/project-blue-book. Accessed December 25, 2026</span><span class="citation-popover-snippet">Source details in endnotes.</span></span></span>. In Michigan in 1966, multiple reports led to J. Allen Hynek’s “swamp gas” suggestion, which became a public controversy about official explanation rather than a settled finding<span class="citation-chip-wrap"><a class="citation-chip" href="https://www.history.com/topics/paranormal/project-blue-book" target="_blank" rel="noopener noreferrer nofollow" aria-label="[13] View source: History.com, “Project Blue Book,” https://www.history.com/topics/paranormal/project-blue-book. Accessed December 25, 2026">[13]</a><span class="citation-popover" role="note"><span class="citation-popover-source">History.com, “Project Blue Book,” https://www.history.com/topics/paranormal/project-blue-book. Accessed December 25, 2026</span><span class="citation-popover-snippet">Source details in endnotes.</span></span></span><span class="citation-chip-wrap"><a class="citation-chip" href="https://www.britannica.com/biography/J-Allen-Hynek" target="_blank" rel="noopener noreferrer nofollow" aria-label="[15] View source: Encyclopaedia Britannica, “J. Allen Hynek,” https://www.britannica.com/biography/J-Allen-Hynek. Accessed December 25, 2026">[15]</a><span class="citation-popover" role="note"><span class="citation-popover-source">Encyclopaedia Britannica, “J. Allen Hynek,” https://www.britannica.com/biography/J-Allen-Hynek. Accessed December 25, 2026</span><span class="citation-popover-snippet">Source details in endnotes.</span></span></span>.
+
+Training helps. Pilots and police officers often give more structured descriptions than casual witnesses. But training does not turn an eyeball into a calibrated instrument. The useful questions are: how long was the observation, at what angle, against what background, with what prior expectations, how many independent witnesses were there and were their accounts recorded before they compared notes? [The Condon Report]({{ 'condon-report-and-closure/' | relative_url }}) examined witness and case material at length, and the methodological lesson is straightforward: testimony establishes perception, not identity<span class="citation-chip-wrap"><a class="citation-chip" href="https://files.ncas.org/condon/text/summary.htm" target="_blank" rel="noopener noreferrer nofollow" aria-label="[3] View source: University of Colorado, *Scientific Study of Unidentified Flying Objects* (Condon Report), Summary, https://files.ncas.org/condon/text/summary.htm. Accessed December 25, 2026">[3]</a><span class="citation-popover" role="note"><span class="citation-popover-source">University of Colorado, *Scientific Study of Unidentified Flying Objects* (Condon Report), Summary, https://files.ncas.org/condon/text/summary.htm. Accessed December 25, 2026</span><span class="citation-popover-snippet">Source details in endnotes.</span></span></span><span class="citation-chip-wrap"><a class="citation-chip" href="https://files.ncas.org/condon/text/contents.htm" target="_blank" rel="noopener noreferrer nofollow" aria-label="[4] View source: University of Colorado, *Scientific Study of Unidentified Flying Objects* (Condon Report), Contents, https://files.ncas.org/condon/text/contents.htm. Accessed December 25, 2026">[4]</a><span class="citation-popover" role="note"><span class="citation-popover-source">University of Colorado, *Scientific Study of Unidentified Flying Objects* (Condon Report), Contents, https://files.ncas.org/condon/text/contents.htm. Accessed December 25, 2026</span><span class="citation-popover-snippet">Source details in endnotes.</span></span></span>.
+
+Group testimony needs special care. Several witnesses can corroborate that something appeared, but shared viewing conditions, suggestion and subsequent discussion can also produce convergence. A cluster of reports during a public wave is not the same as independent measurement. The specialist periodicals in the Archives for the Unexplained (AFU) are valuable here because they show how quickly claims were circulated and amplified; that is evidence of reception, not of the object’s nature<span class="citation-chip-wrap"><a class="citation-chip" href="https://www.afu.se/" target="_blank" rel="noopener noreferrer nofollow" aria-label="[12] View source: Archives for the Unexplained (AFU), https://www.afu.se/. Accessed December 25, 2026">[12]</a><span class="citation-popover" role="note"><span class="citation-popover-source">Archives for the Unexplained (AFU), https://www.afu.se/. Accessed December 25, 2026</span><span class="citation-popover-snippet">Source details in endnotes.</span></span></span><span class="citation-chip-wrap"><a class="citation-chip" href="https://files.afu.se/Downloads/Magazines/United%20States/Saucer%20News%20(James%20Moseley)/Saucer%20News%20-%20Whole%20Number%2040%20-%20Vol%2007%20No%2002%20-%201960.pdf" target="_blank" rel="noopener noreferrer nofollow" aria-label="[16] View source: Archives for the Unexplained / Isaac Koi archive. (1960). /Saucer%20News%20-%20Whole%20Number%2040%20-%20Vol%2007%20No%2002%20-%201960.pdf) Attribution: Saucer News via Isaac Koi archive, hosted by Archives for the Unexplained">[16]</a><span class="citation-popover" role="note"><span class="citation-popover-source">Archives for the Unexplained / Isaac Koi archive. (1960). /Saucer%20News%20-%20Whole%20Number%2040%20-%20Vol%2007%20No%2002%20-%201960.pdf) Attribution: Saucer News via Isaac Koi archive, hosted by Archives for the Unexplained</span><span class="citation-popover-title">Saucer News - Whole Number 40 - Vol 07 No</span></span></span>.
+
+## Radar, photographs and physical traces {#radar-photographs-and-physical-traces}
+
+Instrument evidence is often treated as decisive, but each type has limits. A radar return shows that something reflected radio energy at a particular time and place. It can provide range, bearing and sometimes altitude, but it does not identify the reflector. Temperature inversions, anomalous propagation, birds, insects, chaff, ground clutter and calibration faults can produce or distort returns. During the July 1952 Washington, D.C. reporting wave, radar and visual reports produced national attention; official explanations emphasised temperature inversions and other known causes<span class="citation-chip-wrap"><a class="citation-chip" href="https://www.sacred-texts.com/ufo/ruppelt/index.htm" target="_blank" rel="noopener noreferrer nofollow" aria-label="[5] View source: Edward J. Ruppelt, *The Report on Unidentified Flying Objects* (1956), https://www.sacred-texts.com/ufo/ruppelt/index.htm. Accessed December 25, 2026">[5]</a><span class="citation-popover" role="note"><span class="citation-popover-source">Edward J. Ruppelt, *The Report on Unidentified Flying Objects* (1956), https://www.sacred-texts.com/ufo/ruppelt/index.htm. Accessed December 25, 2026</span><span class="citation-popover-snippet">Source details in endnotes.</span></span></span><span class="citation-chip-wrap"><a class="citation-chip" href="https://www.history.com/topics/paranormal/project-blue-book" target="_blank" rel="noopener noreferrer nofollow" aria-label="[13] View source: History.com, “Project Blue Book,” https://www.history.com/topics/paranormal/project-blue-book. Accessed December 25, 2026">[13]</a><span class="citation-popover" role="note"><span class="citation-popover-source">History.com, “Project Blue Book,” https://www.history.com/topics/paranormal/project-blue-book. Accessed December 25, 2026</span><span class="citation-popover-snippet">Source details in endnotes.</span></span></span>. The Condon Report included technical analyses of radar, photographic and atmospheric questions, which is why<span class="citation-chip-wrap"><a class="citation-chip" href="https://files.ncas.org/condon/text/contents.htm" target="_blank" rel="noopener noreferrer nofollow" aria-label="[4] View source: University of Colorado, *Scientific Study of Unidentified Flying Objects* (Condon Report), Contents, https://files.ncas.org/condon/text/contents.htm. Accessed December 25, 2026">[4]</a><span class="citation-popover" role="note"><span class="citation-popover-source">University of Colorado, *Scientific Study of Unidentified Flying Objects* (Condon Report), Contents, https://files.ncas.org/condon/text/contents.htm. Accessed December 25, 2026</span><span class="citation-popover-snippet">Source details in endnotes.</span></span></span> is the place to check its specific findings rather than relying on summaries.
+
+Radar evidence becomes stronger when raw recordings, calibration data, operator logs and contemporaneous weather records survive. Without them, a modern reanalysis cannot duplicate the original conditions. The same applies to photographic evidence. A photograph can be authentic, altered, misidentified or ambiguous. Authentication requires the original negative or file, a documented chain of custody, lens and exposure data, and independent technical examination. Project Blue Book’s files include photographs and related material, but the National Archives and the Project Blue Book Archive show that documentation varies greatly from case to case<span class="citation-chip-wrap"><a class="citation-chip" href="https://www.archives.gov/research/military/air-force/ufos" target="_blank" rel="noopener noreferrer nofollow" aria-label="[1] View source: National Archives and Records Administration, “Project Blue Book,” Research in Military Records, https://www.archives.gov/research/military/air-force/ufos. Accessed December 25, 2026">[1]</a><span class="citation-popover" role="note"><span class="citation-popover-source">National Archives and Records Administration, “Project Blue Book,” Research in Military Records, https://www.archives.gov/research/military/air-force/ufos. Accessed December 25, 2026</span><span class="citation-popover-snippet">Source details in endnotes.</span></span></span><span class="citation-chip-wrap"><a class="citation-chip" href="https://www.bluebookarchive.org/" target="_blank" rel="noopener noreferrer nofollow" aria-label="[11] View source: Project Blue Book Archive, https://www.bluebookarchive.org/. Accessed December 25, 2026">[11]</a><span class="citation-popover" role="note"><span class="citation-popover-source">Project Blue Book Archive, https://www.bluebookarchive.org/. Accessed December 25, 2026</span><span class="citation-popover-snippet">Source details in endnotes.</span></span></span>. A photograph is evidence; it is not automatically decisive evidence.
+
+Physical traces raise the same issue. Marks in the ground, burned vegetation or claimed electrical interference can corroborate that something happened at a location. They rarely identify the cause. Investigators need photographs before disturbance, measured samples, control samples and documented collection. Socorro is often cited because the reported traces were seen by investigators, but the scene was not sealed in modern forensic fashion and no object was recovered<span class="citation-chip-wrap"><a class="citation-chip" href="https://www.history.com/topics/paranormal/project-blue-book" target="_blank" rel="noopener noreferrer nofollow" aria-label="[13] View source: History.com, “Project Blue Book,” https://www.history.com/topics/paranormal/project-blue-book. Accessed December 25, 2026">[13]</a><span class="citation-popover" role="note"><span class="citation-popover-source">History.com, “Project Blue Book,” https://www.history.com/topics/paranormal/project-blue-book. Accessed December 25, 2026</span><span class="citation-popover-snippet">Source details in endnotes.</span></span></span><span class="citation-chip-wrap"><a class="citation-chip" href="https://www.britannica.com/topic/Project-Blue-Book" target="_blank" rel="noopener noreferrer nofollow" aria-label="[14] View source: Encyclopaedia Britannica, “Project Blue Book,” https://www.britannica.com/topic/Project-Blue-Book. Accessed December 25, 2026">[14]</a><span class="citation-popover" role="note"><span class="citation-popover-source">Encyclopaedia Britannica, “Project Blue Book,” https://www.britannica.com/topic/Project-Blue-Book. Accessed December 25, 2026</span><span class="citation-popover-snippet">Source details in endnotes.</span></span></span>. Levelland’s vehicle-stall claims were not accompanied by electrical measurements<span class="citation-chip-wrap"><a class="citation-chip" href="https://www.nicap.org/ufoe/contents.htm" target="_blank" rel="noopener noreferrer nofollow" aria-label="[9] View source: National Investigations Committee on Aerial Phenomena, *The UFO Evidence* (1964), Contents, https://www.nicap.org/ufoe/contents.htm. Accessed December 25, 2026">[9]</a><span class="citation-popover" role="note"><span class="citation-popover-source">National Investigations Committee on Aerial Phenomena, *The UFO Evidence* (1964), Contents, https://www.nicap.org/ufoe/contents.htm. Accessed December 25, 2026</span><span class="citation-popover-snippet">Source details in endnotes.</span></span></span>. In the official record as summarised by the Air Force and the Condon Report, no recovered material established technology beyond contemporary science<span class="citation-chip-wrap"><a class="citation-chip" href="https://www.archives.gov/research/military/air-force/ufos" target="_blank" rel="noopener noreferrer nofollow" aria-label="[1] View source: National Archives and Records Administration, “Project Blue Book,” Research in Military Records, https://www.archives.gov/research/military/air-force/ufos. Accessed December 25, 2026">[1]</a><span class="citation-popover" role="note"><span class="citation-popover-source">National Archives and Records Administration, “Project Blue Book,” Research in Military Records, https://www.archives.gov/research/military/air-force/ufos. Accessed December 25, 2026</span><span class="citation-popover-snippet">Source details in endnotes.</span></span></span><span class="citation-chip-wrap"><a class="citation-chip" href="https://files.ncas.org/condon/text/summary.htm" target="_blank" rel="noopener noreferrer nofollow" aria-label="[3] View source: University of Colorado, *Scientific Study of Unidentified Flying Objects* (Condon Report), Summary, https://files.ncas.org/condon/text/summary.htm. Accessed December 25, 2026">[3]</a><span class="citation-popover" role="note"><span class="citation-popover-source">University of Colorado, *Scientific Study of Unidentified Flying Objects* (Condon Report), Summary, https://files.ncas.org/condon/text/summary.htm. Accessed December 25, 2026</span><span class="citation-popover-snippet">Source details in endnotes.</span></span></span>. That is a negative finding about the evidence, not a metaphysical verdict.
+
+The [AFU archive]({{ 'how-to-read-the-afu-archive/' | relative_url }}) contains periodical commentary on such claims, and it must be labelled as commentary. A 1955–56 issue of *CRIFO Orbit*, in a noisy OCR scan, identified Ruppelt as the former head of Blue Book at the Air Technical Intelligence Center and reported his categorical denial that UFOs were an American or other earthly development<span class="citation-chip-wrap"><a class="citation-chip" href="https://files.afu.se/Downloads/Magazines/United%20States/Orbit%20(CRIFO%2C%20Leonard%20Stringfield)/Orbit%20-%20Vol%202%20-%201955-1956.pdf" target="_blank" rel="noopener noreferrer nofollow" aria-label="[20] View source: Archives for the Unexplained / Isaac Koi archive. (1955). /Orbit%20-%20Vol%202%20-%201955-1956.pdf) Attribution: CRIFO Orbit via Isaac Koi archive, hosted by Archives for the Unexplained">[20]</a><span class="citation-popover" role="note"><span class="citation-popover-source">Archives for the Unexplained / Isaac Koi archive. (1955). /Orbit%20-%20Vol%202%20-%201955-1956.pdf) Attribution: CRIFO Orbit via Isaac Koi archive, hosted by Archives for the Unexplained</span><span class="citation-popover-title">Orbit - Vol</span></span></span>. That tells us what a former director was reported as saying; it is not an independent technical test. A 1960 *Saucer News* item linking Leon Davidson to Blue Book Special Report No. 14 shows how reports entered Cold War argument<span class="citation-chip-wrap"><a class="citation-chip" href="https://files.afu.se/Downloads/Magazines/United%20States/Saucer%20News%20(James%20Moseley)/Saucer%20News%20-%20Whole%20Number%2040%20-%20Vol%2007%20No%2002%20-%201960.pdf" target="_blank" rel="noopener noreferrer nofollow" aria-label="[16] View source: Archives for the Unexplained / Isaac Koi archive. (1960). /Saucer%20News%20-%20Whole%20Number%2040%20-%20Vol%2007%20No%2002%20-%201960.pdf) Attribution: Saucer News via Isaac Koi archive, hosted by Archives for the Unexplained">[16]</a><span class="citation-popover" role="note"><span class="citation-popover-source">Archives for the Unexplained / Isaac Koi archive. (1960). /Saucer%20News%20-%20Whole%20Number%2040%20-%20Vol%2007%20No%2002%20-%201960.pdf) Attribution: Saucer News via Isaac Koi archive, hosted by Archives for the Unexplained</span><span class="citation-popover-title">Saucer News - Whole Number 40 - Vol 07 No</span></span></span>. Neither item settles the nature of any sighting.
+
+
+
+<div class="youtube-embed-container youtube-embed-fallback"><div class="youtube-embed-card"><div class="youtube-embed-frame"><iframe src="https://www.youtube-nocookie.com/embed/U4EmfM9isHo" title="New UFO Drama Series &quot;Project Blue Book&quot;: First Look Trailer I HISTORY" loading="lazy" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen></iframe></div><div class="youtube-embed-footer"><p class="youtube-embed-title"><a href="https://www.youtube.com/watch?v=U4EmfM9isHo" target="_blank" rel="noopener noreferrer">New UFO Drama Series &quot;Project Blue Book&quot;: First Look Trailer I HISTORY</a></p><p class="youtube-embed-meta">Channel: HISTORY</p><p class="youtube-embed-actions"><a class="youtube-embed-watch-link" href="https://www.youtube.com/watch?v=U4EmfM9isHo" target="_blank" rel="noopener noreferrer" title="https://www.youtube.com/watch?v=U4EmfM9isHo">Open on YouTube</a></p></div></div></div>
+
+## Base rates, confounding causes and the problem of selection {#base-rates-confounding-causes-and-the-problem-of-selection}
+
+Every assessment starts with prior probabilities. Aircraft, balloons, astronomical objects, meteors, satellites, clouds, birds, searchlights, reflections and hoaxes are common; extraordinary craft are not established. The Condon Report found that most sightings could be attributed to ordinary objects and phenomena<span class="citation-chip-wrap"><a class="citation-chip" href="https://files.ncas.org/condon/text/summary.htm" target="_blank" rel="noopener noreferrer nofollow" aria-label="[3] View source: University of Colorado, *Scientific Study of Unidentified Flying Objects* (Condon Report), Summary, https://files.ncas.org/condon/text/summary.htm. Accessed December 25, 2026">[3]</a><span class="citation-popover" role="note"><span class="citation-popover-source">University of Colorado, *Scientific Study of Unidentified Flying Objects* (Condon Report), Summary, https://files.ncas.org/condon/text/summary.htm. Accessed December 25, 2026</span><span class="citation-popover-snippet">Source details in endnotes.</span></span></span>. A 1970 *Data-Net* item, in a badly OCR’d scan, repeated the Colorado report’s list of ordinary causes—airplanes, satellites, weather balloons, clouds, planets and birds<span class="citation-chip-wrap"><a class="citation-chip" href="https://files.afu.se/Downloads/Magazines/United%20States/Data%20Net/Data%20Net%20-%20No%2038%20-%201970.pdf" target="_blank" rel="noopener noreferrer nofollow" aria-label="[18] View source: Archives for the Unexplained / Isaac Koi archive. (1970). Attribution: Data-Net via Isaac Koi archive, hosted by Archives for the Unexplained">[18]</a><span class="citation-popover" role="note"><span class="citation-popover-source">Archives for the Unexplained / Isaac Koi archive. (1970). Attribution: Data-Net via Isaac Koi archive, hosted by Archives for the Unexplained</span><span class="citation-popover-title">Data Net - No</span></span></span>. The wording is noisy, so paraphrase is safer than quotation, but the point stands: ordinary causes must be checked first.
+
+Base rates do not decide individual cases. They set the prior. A particular report may survive all ordinary checks and remain unidentified. The error is to move from “many reports are misidentifications” to “this report must be one” or from “this report is unidentified” to “therefore it is extraordinary.” Blue Book’s own figures illustrate the scale: 701 unidentified reports out of 12,618, just under 6 per cent of the recorded total<span class="citation-chip-wrap"><a class="citation-chip" href="https://www.archives.gov/research/military/air-force/ufos" target="_blank" rel="noopener noreferrer nofollow" aria-label="[1] View source: National Archives and Records Administration, “Project Blue Book,” Research in Military Records, https://www.archives.gov/research/military/air-force/ufos. Accessed December 25, 2026">[1]</a><span class="citation-popover" role="note"><span class="citation-popover-source">National Archives and Records Administration, “Project Blue Book,” Research in Military Records, https://www.archives.gov/research/military/air-force/ufos. Accessed December 25, 2026</span><span class="citation-popover-snippet">Source details in endnotes.</span></span></span>. That ratio is not a scientific base rate. The reports were not a random sample; reporting was affected by publicity waves, witness willingness and official interest, and “unidentified” depended on how much documentation and follow-up a case received<span class="citation-chip-wrap"><a class="citation-chip" href="https://files.ncas.org/condon/text/summary.htm" target="_blank" rel="noopener noreferrer nofollow" aria-label="[3] View source: University of Colorado, *Scientific Study of Unidentified Flying Objects* (Condon Report), Summary, https://files.ncas.org/condon/text/summary.htm. Accessed December 25, 2026">[3]</a><span class="citation-popover" role="note"><span class="citation-popover-source">University of Colorado, *Scientific Study of Unidentified Flying Objects* (Condon Report), Summary, https://files.ncas.org/condon/text/summary.htm. Accessed December 25, 2026</span><span class="citation-popover-snippet">Source details in endnotes.</span></span></span><span class="citation-chip-wrap"><a class="citation-chip" href="https://files.ncas.org/condon/text/summary.htm" target="_blank" rel="noopener noreferrer nofollow" aria-label="[3] View source: University of Colorado, *Scientific Study of Unidentified Flying Objects* (Condon Report), Summary, https://files.ncas.org/condon/text/summary.htm. Accessed December 25, 2026">[3]</a><span class="citation-popover" role="note"><span class="citation-popover-source">University of Colorado, *Scientific Study of Unidentified Flying Objects* (Condon Report), Summary, https://files.ncas.org/condon/text/summary.htm. Accessed December 25, 2026</span><span class="citation-popover-snippet">Source details in endnotes.</span></span></span>.
+
+Selection bias operates in both directions. Official files may under-record weak reports or close them quickly. Civilian compilations such as NICAP’s *The UFO Evidence* highlighted cases calculated to show that strong reports were being dismissed<span class="citation-chip-wrap"><a class="citation-chip" href="https://www.nicap.org/history.htm" target="_blank" rel="noopener noreferrer nofollow" aria-label="[8] View source: National Investigations Committee on Aerial Phenomena, “A Brief History of NICAP,” https://www.nicap.org/history.htm. Accessed December 25, 2026">[8]</a><span class="citation-popover" role="note"><span class="citation-popover-source">National Investigations Committee on Aerial Phenomena, “A Brief History of NICAP,” https://www.nicap.org/history.htm. Accessed December 25, 2026</span><span class="citation-popover-snippet">Source details in endnotes.</span></span></span><span class="citation-chip-wrap"><a class="citation-chip" href="https://www.nicap.org/ufoe/contents.htm" target="_blank" rel="noopener noreferrer nofollow" aria-label="[9] View source: National Investigations Committee on Aerial Phenomena, *The UFO Evidence* (1964), Contents, https://www.nicap.org/ufoe/contents.htm. Accessed December 25, 2026">[9]</a><span class="citation-popover" role="note"><span class="citation-popover-source">National Investigations Committee on Aerial Phenomena, *The UFO Evidence* (1964), Contents, https://www.nicap.org/ufoe/contents.htm. Accessed December 25, 2026</span><span class="citation-popover-snippet">Source details in endnotes.</span></span></span>. That advocacy purpose does not make the cases worthless, but it means the collection is not a representative sample. Periodicals also amplified particular cases: *Saucer News* tracked Blue Book reports and civilian publishing<span class="citation-chip-wrap"><a class="citation-chip" href="https://files.afu.se/Downloads/Magazines/United%20States/Saucer%20News%20(James%20Moseley)/Saucer%20News%20-%20Whole%20Number%2040%20-%20Vol%2007%20No%2002%20-%201960.pdf" target="_blank" rel="noopener noreferrer nofollow" aria-label="[16] View source: Archives for the Unexplained / Isaac Koi archive. (1960). /Saucer%20News%20-%20Whole%20Number%2040%20-%20Vol%2007%20No%2002%20-%201960.pdf) Attribution: Saucer News via Isaac Koi archive, hosted by Archives for the Unexplained">[16]</a><span class="citation-popover" role="note"><span class="citation-popover-source">Archives for the Unexplained / Isaac Koi archive. (1960). /Saucer%20News%20-%20Whole%20Number%2040%20-%20Vol%2007%20No%2002%20-%201960.pdf) Attribution: Saucer News via Isaac Koi archive, hosted by Archives for the Unexplained</span><span class="citation-popover-title">Saucer News - Whole Number 40 - Vol 07 No</span></span></span>, while later *APRO Bulletin* commentary argued that assumptions that UFOs were misperceptions, Pentagon discomfort and a cautious staff attitude shaped Blue Book’s work<span class="citation-chip-wrap"><a class="citation-chip" href="#endnote-17" target="_blank" rel="noopener noreferrer nofollow" aria-label="[17] View source: Archives for the Unexplained / Isaac Koi archive. (1972). Attribution: APRO Bulletin via Isaac Koi archive, hosted by Archives for the Unexplained">[17]</a><span class="citation-popover" role="note"><span class="citation-popover-source">Archives for the Unexplained / Isaac Koi archive. (1972). Attribution: APRO Bulletin via Isaac Koi archive, hosted by Archives for the Unexplained</span><span class="citation-popover-title">APRO - 1972 05 - May to June</span></span></span>. Those are later critiques, not official findings.
+
+The practical rule is to compare like with like. Ask what ordinary causes were available at the time, what the local air traffic and balloon records show, what the weather was doing, how many independent reports exist and whether the case was selected because it was strong or because it was public. Confounders do not explain every case; they must be tested case by case.
+
+## Records, chain of custody and missing data {#records-chain-of-custody-and-missing-data}
+
+An evidential claim is only as good as its record. For a Blue Book case, that means the original report, correspondence, photographs, sketches, radar logs, weather data, investigator notes and the assessment that closed or left open the file. The National Archives holds the official case files and related records; the Project Blue Book Archive provides digitised copies and finding aids, but it is an access collection rather than the originating authority<span class="citation-chip-wrap"><a class="citation-chip" href="https://www.archives.gov/research/military/air-force/ufos" target="_blank" rel="noopener noreferrer nofollow" aria-label="[1] View source: National Archives and Records Administration, “Project Blue Book,” Research in Military Records, https://www.archives.gov/research/military/air-force/ufos. Accessed December 25, 2026">[1]</a><span class="citation-popover" role="note"><span class="citation-popover-source">National Archives and Records Administration, “Project Blue Book,” Research in Military Records, https://www.archives.gov/research/military/air-force/ufos. Accessed December 25, 2026</span><span class="citation-popover-snippet">Source details in endnotes.</span></span></span><span class="citation-chip-wrap"><a class="citation-chip" href="https://www.bluebookarchive.org/" target="_blank" rel="noopener noreferrer nofollow" aria-label="[11] View source: Project Blue Book Archive, https://www.bluebookarchive.org/. Accessed December 25, 2026">[11]</a><span class="citation-popover" role="note"><span class="citation-popover-source">Project Blue Book Archive, https://www.bluebookarchive.org/. Accessed December 25, 2026</span><span class="citation-popover-snippet">Source details in endnotes.</span></span></span>.
+
+Chain of custody matters for photographs, films, radar tapes and physical samples. It asks who had the item, when, how it was stored and whether it was altered. Many historical UFO cases cannot meet a modern chain-of-custody standard because the relevant material was never collected formally or has not survived. The Condon Report worked from the files available to it, and its conclusions inherit their gaps<span class="citation-chip-wrap"><a class="citation-chip" href="https://files.ncas.org/condon/text/summary.htm" target="_blank" rel="noopener noreferrer nofollow" aria-label="[3] View source: University of Colorado, *Scientific Study of Unidentified Flying Objects* (Condon Report), Summary, https://files.ncas.org/condon/text/summary.htm. Accessed December 25, 2026">[3]</a><span class="citation-popover" role="note"><span class="citation-popover-source">University of Colorado, *Scientific Study of Unidentified Flying Objects* (Condon Report), Summary, https://files.ncas.org/condon/text/summary.htm. Accessed December 25, 2026</span><span class="citation-popover-snippet">Source details in endnotes.</span></span></span><span class="citation-chip-wrap"><a class="citation-chip" href="https://files.ncas.org/condon/text/contents.htm" target="_blank" rel="noopener noreferrer nofollow" aria-label="[4] View source: University of Colorado, *Scientific Study of Unidentified Flying Objects* (Condon Report), Contents, https://files.ncas.org/condon/text/contents.htm. Accessed December 25, 2026">[4]</a><span class="citation-popover" role="note"><span class="citation-popover-source">University of Colorado, *Scientific Study of Unidentified Flying Objects* (Condon Report), Contents, https://files.ncas.org/condon/text/contents.htm. Accessed December 25, 2026</span><span class="citation-popover-snippet">Source details in endnotes.</span></span></span>. When a later writer treats an unresolved 1950s or 1960s case as a live scientific anomaly, the first question should be whether the underlying data still exist and can be checked.
+
+The AFU archive is a different kind of record. Its periodicals and newsletters show what was published, when and by whom. *CRIFO Orbit*, *Saucer News*, *Data-Net*, *Lumieres dans la Nuit* and the *APRO Bulletin* all preserve claims, quotations and disputes that may not appear in official summaries<span class="citation-chip-wrap"><a class="citation-chip" href="https://files.afu.se/Downloads/Magazines/United%20States/Saucer%20News%20(James%20Moseley)/Saucer%20News%20-%20Whole%20Number%2040%20-%20Vol%2007%20No%2002%20-%201960.pdf" target="_blank" rel="noopener noreferrer nofollow" aria-label="[16] View source: Archives for the Unexplained / Isaac Koi archive. (1960). /Saucer%20News%20-%20Whole%20Number%2040%20-%20Vol%2007%20No%2002%20-%201960.pdf) Attribution: Saucer News via Isaac Koi archive, hosted by Archives for the Unexplained">[16]</a><span class="citation-popover" role="note"><span class="citation-popover-source">Archives for the Unexplained / Isaac Koi archive. (1960). /Saucer%20News%20-%20Whole%20Number%2040%20-%20Vol%2007%20No%2002%20-%201960.pdf) Attribution: Saucer News via Isaac Koi archive, hosted by Archives for the Unexplained</span><span class="citation-popover-title">Saucer News - Whole Number 40 - Vol 07 No</span></span></span><span class="citation-chip-wrap"><a class="citation-chip" href="#endnote-17" target="_blank" rel="noopener noreferrer nofollow" aria-label="[17] View source: Archives for the Unexplained / Isaac Koi archive. (1972). Attribution: APRO Bulletin via Isaac Koi archive, hosted by Archives for the Unexplained">[17]</a><span class="citation-popover" role="note"><span class="citation-popover-source">Archives for the Unexplained / Isaac Koi archive. (1972). Attribution: APRO Bulletin via Isaac Koi archive, hosted by Archives for the Unexplained</span><span class="citation-popover-title">APRO - 1972 05 - May to June</span></span></span><span class="citation-chip-wrap"><a class="citation-chip" href="https://files.afu.se/Downloads/Magazines/United%20States/Data%20Net/Data%20Net%20-%20No%2038%20-%201970.pdf" target="_blank" rel="noopener noreferrer nofollow" aria-label="[18] View source: Archives for the Unexplained / Isaac Koi archive. (1970). Attribution: Data-Net via Isaac Koi archive, hosted by Archives for the Unexplained">[18]</a><span class="citation-popover" role="note"><span class="citation-popover-source">Archives for the Unexplained / Isaac Koi archive. (1970). Attribution: Data-Net via Isaac Koi archive, hosted by Archives for the Unexplained</span><span class="citation-popover-title">Data Net - No</span></span></span><span class="citation-chip-wrap"><a class="citation-chip" href="https://files.afu.se/Downloads/Magazines/France/LDLN/LDLN%20-%20No%20202.pdf" target="_blank" rel="noopener noreferrer nofollow" aria-label="[19] View source: Archives for the Unexplained / Isaac Koi archive. Attribution: Lumieres dans la Nuit via Isaac Koi archive, hosted by Archives for the Unexplained">[19]</a><span class="citation-popover" role="note"><span class="citation-popover-source">Archives for the Unexplained / Isaac Koi archive. Attribution: Lumieres dans la Nuit via Isaac Koi archive, hosted by Archives for the Unexplained</span><span class="citation-popover-title">LDLN - No 202</span></span></span><span class="citation-chip-wrap"><a class="citation-chip" href="https://files.afu.se/Downloads/Magazines/United%20States/Orbit%20(CRIFO%2C%20Leonard%20Stringfield)/Orbit%20-%20Vol%202%20-%201955-1956.pdf" target="_blank" rel="noopener noreferrer nofollow" aria-label="[20] View source: Archives for the Unexplained / Isaac Koi archive. (1955). /Orbit%20-%20Vol%202%20-%201955-1956.pdf) Attribution: CRIFO Orbit via Isaac Koi archive, hosted by Archives for the Unexplained">[20]</a><span class="citation-popover" role="note"><span class="citation-popover-source">Archives for the Unexplained / Isaac Koi archive. (1955). /Orbit%20-%20Vol%202%20-%201955-1956.pdf) Attribution: CRIFO Orbit via Isaac Koi archive, hosted by Archives for the Unexplained</span><span class="citation-popover-title">Orbit - Vol</span></span></span>. They are not interchangeable with official records. The scans are OCR text and contain noise, broken words and misread names; some issues have no public URL and must be cited by series, issue and page<span class="citation-chip-wrap"><a class="citation-chip" href="#endnote-17" target="_blank" rel="noopener noreferrer nofollow" aria-label="[17] View source: Archives for the Unexplained / Isaac Koi archive. (1972). Attribution: APRO Bulletin via Isaac Koi archive, hosted by Archives for the Unexplained">[17]</a><span class="citation-popover" role="note"><span class="citation-popover-source">Archives for the Unexplained / Isaac Koi archive. (1972). Attribution: APRO Bulletin via Isaac Koi archive, hosted by Archives for the Unexplained</span><span class="citation-popover-title">APRO - 1972 05 - May to June</span></span></span><span class="citation-chip-wrap"><a class="citation-chip" href="#endnote-22" target="_blank" rel="noopener noreferrer nofollow" aria-label="[22] View source: Archives for the Unexplained / Isaac Koi archive. Attribution: Lumieres dans la Nuit via Isaac Koi archive, hosted by Archives for the Unexplained">[22]</a><span class="citation-popover" role="note"><span class="citation-popover-source">Archives for the Unexplained / Isaac Koi archive. Attribution: Lumieres dans la Nuit via Isaac Koi archive, hosted by Archives for the Unexplained</span><span class="citation-popover-title">LDLN - No 330</span></span></span>. A terse AFU item can be useful as a trace of archival reference without supporting a narrative claim: *Lumieres dans la Nuit* No. 330, p. 11, carries only a fragmentary Blue Book archive reference and a date<span class="citation-chip-wrap"><a class="citation-chip" href="#endnote-22" target="_blank" rel="noopener noreferrer nofollow" aria-label="[22] View source: Archives for the Unexplained / Isaac Koi archive. Attribution: Lumieres dans la Nuit via Isaac Koi archive, hosted by Archives for the Unexplained">[22]</a><span class="citation-popover" role="note"><span class="citation-popover-source">Archives for the Unexplained / Isaac Koi archive. Attribution: Lumieres dans la Nuit via Isaac Koi archive, hosted by Archives for the Unexplained</span><span class="citation-popover-title">LDLN - No 330</span></span></span>. Later clipping services, such as the April 1994 *UFO Newsclipping Service*, are useful for reception history rather than technical findings<span class="citation-chip-wrap"><a class="citation-chip" href="https://files.afu.se/Downloads/Magazines/United%20States/UFO%20Newsclipping%20Service/UFO%20Newsclipping%20Service%20-%201994%2004%20-%20no%20297.pdf" target="_blank" rel="noopener noreferrer nofollow" aria-label="[21] View source: Archives for the Unexplained / Isaac Koi archive. (1994). Attribution: UFO Newsclipping Service via Isaac Koi archive, hosted by Archives for the Unexplained">[21]</a><span class="citation-popover" role="note"><span class="citation-popover-source">Archives for the Unexplained / Isaac Koi archive. (1994). Attribution: UFO Newsclipping Service via Isaac Koi archive, hosted by Archives for the Unexplained</span><span class="citation-popover-title">UFO Newsclipping Service - 1994 04 - no 297</span></span></span>.
+
+The correct practice is to cite the official record for what Blue Book did and the periodical for what contemporaries said. The guide’s [How to Read the AFU Specialist Archive]({{ 'how-to-read-the-afu-archive/' | relative_url }}) sets out the citation and verification method in detail.
+
+
+
+<figure class="article-media-figure article-media-figure-illustration"><img src="{{ "/assets/images/Project_Blue_Book_82168e_ufo_evidence_standards_de6b21-Illustration-2-dark.svg" | relative_url }}" alt="Witness Testimony vs Instrument Data" data-theme-src-dark="{{ "/assets/images/Project_Blue_Book_82168e_ufo_evidence_standards_de6b21-Illustration-2-dark.svg" | relative_url }}" data-theme-src-light="{{ "/assets/images/Project_Blue_Book_82168e_ufo_evidence_standards_de6b21-Illustration-2-light.svg" | relative_url }}" width="1920" height="1080" loading="lazy" decoding="async" fetchpriority="low"><figcaption class="article-media-caption"><span class="article-media-caption-label">Illustration 2</span><span class="article-media-caption-text">Witness Testimony vs Instrument Data</span></figcaption></figure>
+
+## Where Project Blue Book met the standard and where it fell short {#where-project-blue-book-met-the-standard-and-where-it-fell-short}
+
+Project Blue Book met the standard in several respects. It created a central record, logged reports, compared them with known causes, maintained statistics and produced assessments<span class="citation-chip-wrap"><a class="citation-chip" href="https://www.archives.gov/research/military/air-force/ufos" target="_blank" rel="noopener noreferrer nofollow" aria-label="[1] View source: National Archives and Records Administration, “Project Blue Book,” Research in Military Records, https://www.archives.gov/research/military/air-force/ufos. Accessed December 25, 2026">[1]</a><span class="citation-popover" role="note"><span class="citation-popover-source">National Archives and Records Administration, “Project Blue Book,” Research in Military Records, https://www.archives.gov/research/military/air-force/ufos. Accessed December 25, 2026</span><span class="citation-popover-snippet">Source details in endnotes.</span></span></span><span class="citation-chip-wrap"><a class="citation-chip" href="https://www.afhistory.af.mil/FAQs/Fact-Sheets/Article/458957/unidentified-flying-objects-and-air-force-project-blue-book/" target="_blank" rel="noopener noreferrer nofollow" aria-label="[2] View source: Air Force Historical Support Division, “Unidentified Flying Objects and Air Force Project Blue Book,” https://www.afhistory.af.mil/FAQs/Fact-Sheets/Article/458957/unidentified-flying-objects-and-air-force-project-blue-book/. Accessed December 25, 2026">[2]</a><span class="citation-popover" role="note"><span class="citation-popover-source">Air Force Historical Support Division, “Unidentified Flying Objects and Air Force Project Blue Book,” https://www.afhistory.af.mil/FAQs/Fact-Sheets/Article/458957/unidentified-flying-objects-and-air-force-project-blue-book/. Accessed December 25, 2026</span><span class="citation-popover-snippet">Source details in endnotes.</span></span></span>. It retained a scientific adviser for most of its life, notably J. Allen Hynek, and it left case files that can now be checked<span class="citation-chip-wrap"><a class="citation-chip" href="https://www.afhistory.af.mil/FAQs/Fact-Sheets/Article/458957/unidentified-flying-objects-and-air-force-project-blue-book/" target="_blank" rel="noopener noreferrer nofollow" aria-label="[2] View source: Air Force Historical Support Division, “Unidentified Flying Objects and Air Force Project Blue Book,” https://www.afhistory.af.mil/FAQs/Fact-Sheets/Article/458957/unidentified-flying-objects-and-air-force-project-blue-book/. Accessed December 25, 2026">[2]</a><span class="citation-popover" role="note"><span class="citation-popover-source">Air Force Historical Support Division, “Unidentified Flying Objects and Air Force Project Blue Book,” https://www.afhistory.af.mil/FAQs/Fact-Sheets/Article/458957/unidentified-flying-objects-and-air-force-project-blue-book/. Accessed December 25, 2026</span><span class="citation-popover-snippet">Source details in endnotes.</span></span></span><span class="citation-chip-wrap"><a class="citation-chip" href="https://www.britannica.com/biography/J-Allen-Hynek" target="_blank" rel="noopener noreferrer nofollow" aria-label="[15] View source: Encyclopaedia Britannica, “J. Allen Hynek,” https://www.britannica.com/biography/J-Allen-Hynek. Accessed December 25, 2026">[15]</a><span class="citation-popover" role="note"><span class="citation-popover-source">Encyclopaedia Britannica, “J. Allen Hynek,” https://www.britannica.com/biography/J-Allen-Hynek. Accessed December 25, 2026</span><span class="citation-popover-snippet">Source details in endnotes.</span></span></span>. The Air Force also commissioned an external university study, the Condon project, rather than relying only on its own staff<span class="citation-chip-wrap"><a class="citation-chip" href="https://www.afhistory.af.mil/FAQs/Fact-Sheets/Article/458957/unidentified-flying-objects-and-air-force-project-blue-book/" target="_blank" rel="noopener noreferrer nofollow" aria-label="[2] View source: Air Force Historical Support Division, “Unidentified Flying Objects and Air Force Project Blue Book,” https://www.afhistory.af.mil/FAQs/Fact-Sheets/Article/458957/unidentified-flying-objects-and-air-force-project-blue-book/. Accessed December 25, 2026">[2]</a><span class="citation-popover" role="note"><span class="citation-popover-source">Air Force Historical Support Division, “Unidentified Flying Objects and Air Force Project Blue Book,” https://www.afhistory.af.mil/FAQs/Fact-Sheets/Article/458957/unidentified-flying-objects-and-air-force-project-blue-book/. Accessed December 25, 2026</span><span class="citation-popover-snippet">Source details in endnotes.</span></span></span><span class="citation-chip-wrap"><a class="citation-chip" href="https://files.ncas.org/condon/text/summary.htm" target="_blank" rel="noopener noreferrer nofollow" aria-label="[3] View source: University of Colorado, *Scientific Study of Unidentified Flying Objects* (Condon Report), Summary, https://files.ncas.org/condon/text/summary.htm. Accessed December 25, 2026">[3]</a><span class="citation-popover" role="note"><span class="citation-popover-source">University of Colorado, *Scientific Study of Unidentified Flying Objects* (Condon Report), Summary, https://files.ncas.org/condon/text/summary.htm. Accessed December 25, 2026</span><span class="citation-popover-snippet">Source details in endnotes.</span></span></span>. Those are real institutional strengths.
+
+It fell short in other ways. It was a small military office, not an independent laboratory with a field network, calibrated instruments and a research budget<span class="citation-chip-wrap"><a class="citation-chip" href="https://www.archives.gov/research/military/air-force/ufos" target="_blank" rel="noopener noreferrer nofollow" aria-label="[1] View source: National Archives and Records Administration, “Project Blue Book,” Research in Military Records, https://www.archives.gov/research/military/air-force/ufos. Accessed December 25, 2026">[1]</a><span class="citation-popover" role="note"><span class="citation-popover-source">National Archives and Records Administration, “Project Blue Book,” Research in Military Records, https://www.archives.gov/research/military/air-force/ufos. Accessed December 25, 2026</span><span class="citation-popover-snippet">Source details in endnotes.</span></span></span><span class="citation-chip-wrap"><a class="citation-chip" href="https://www.afhistory.af.mil/FAQs/Fact-Sheets/Article/458957/unidentified-flying-objects-and-air-force-project-blue-book/" target="_blank" rel="noopener noreferrer nofollow" aria-label="[2] View source: Air Force Historical Support Division, “Unidentified Flying Objects and Air Force Project Blue Book,” https://www.afhistory.af.mil/FAQs/Fact-Sheets/Article/458957/unidentified-flying-objects-and-air-force-project-blue-book/. Accessed December 25, 2026">[2]</a><span class="citation-popover" role="note"><span class="citation-popover-source">Air Force Historical Support Division, “Unidentified Flying Objects and Air Force Project Blue Book,” https://www.afhistory.af.mil/FAQs/Fact-Sheets/Article/458957/unidentified-flying-objects-and-air-force-project-blue-book/. Accessed December 25, 2026</span><span class="citation-popover-snippet">Source details in endnotes.</span></span></span>. It depended on witnesses, local units and other agencies for most information, so follow-up varied greatly. Its files are uneven: some contain photographs, correspondence and technical assessments, while others are brief reports or press items<span class="citation-chip-wrap"><a class="citation-chip" href="https://www.bluebookarchive.org/" target="_blank" rel="noopener noreferrer nofollow" aria-label="[11] View source: Project Blue Book Archive, https://www.bluebookarchive.org/. Accessed December 25, 2026">[11]</a><span class="citation-popover" role="note"><span class="citation-popover-source">Project Blue Book Archive, https://www.bluebookarchive.org/. Accessed December 25, 2026</span><span class="citation-popover-snippet">Source details in endnotes.</span></span></span>. Civilian researchers argued that strong reports were too quickly explained and that relevant information was not released or tested<span class="citation-chip-wrap"><a class="citation-chip" href="https://www.nicap.org/history.htm" target="_blank" rel="noopener noreferrer nofollow" aria-label="[8] View source: National Investigations Committee on Aerial Phenomena, “A Brief History of NICAP,” https://www.nicap.org/history.htm. Accessed December 25, 2026">[8]</a><span class="citation-popover" role="note"><span class="citation-popover-source">National Investigations Committee on Aerial Phenomena, “A Brief History of NICAP,” https://www.nicap.org/history.htm. Accessed December 25, 2026</span><span class="citation-popover-snippet">Source details in endnotes.</span></span></span><span class="citation-chip-wrap"><a class="citation-chip" href="https://www.nicap.org/ufoe/contents.htm" target="_blank" rel="noopener noreferrer nofollow" aria-label="[9] View source: National Investigations Committee on Aerial Phenomena, *The UFO Evidence* (1964), Contents, https://www.nicap.org/ufoe/contents.htm. Accessed December 25, 2026">[9]</a><span class="citation-popover" role="note"><span class="citation-popover-source">National Investigations Committee on Aerial Phenomena, *The UFO Evidence* (1964), Contents, https://www.nicap.org/ufoe/contents.htm. Accessed December 25, 2026</span><span class="citation-popover-snippet">Source details in endnotes.</span></span></span><span class="citation-chip-wrap"><a class="citation-chip" href="https://www.nicap.org/mcdonald/mcdonald.htm" target="_blank" rel="noopener noreferrer nofollow" aria-label="[10] View source: James E. McDonald, “Science in Default: Twenty-Two Years of Inadequate UFO Investigations” (1969), https://www.nicap.org/mcdonald/mcdonald.htm. Accessed December 25, 2026">[10]</a><span class="citation-popover" role="note"><span class="citation-popover-source">James E. McDonald, “Science in Default: Twenty-Two Years of Inadequate UFO Investigations” (1969), https://www.nicap.org/mcdonald/mcdonald.htm. Accessed December 25, 2026</span><span class="citation-popover-snippet">Source details in endnotes.</span></span></span>. The 1966 Michigan “swamp gas” controversy showed how a brief explanation could damage public confidence even where a conventional cause was plausible<span class="citation-chip-wrap"><a class="citation-chip" href="https://www.history.com/topics/paranormal/project-blue-book" target="_blank" rel="noopener noreferrer nofollow" aria-label="[13] View source: History.com, “Project Blue Book,” https://www.history.com/topics/paranormal/project-blue-book. Accessed December 25, 2026">[13]</a><span class="citation-popover" role="note"><span class="citation-popover-source">History.com, “Project Blue Book,” https://www.history.com/topics/paranormal/project-blue-book. Accessed December 25, 2026</span><span class="citation-popover-snippet">Source details in endnotes.</span></span></span><span class="citation-chip-wrap"><a class="citation-chip" href="https://www.britannica.com/biography/J-Allen-Hynek" target="_blank" rel="noopener noreferrer nofollow" aria-label="[15] View source: Encyclopaedia Britannica, “J. Allen Hynek,” https://www.britannica.com/biography/J-Allen-Hynek. Accessed December 25, 2026">[15]</a><span class="citation-popover" role="note"><span class="citation-popover-source">Encyclopaedia Britannica, “J. Allen Hynek,” https://www.britannica.com/biography/J-Allen-Hynek. Accessed December 25, 2026</span><span class="citation-popover-snippet">Source details in endnotes.</span></span></span>.
+
+The later *APRO Bulletin* retrospective went further, arguing that Blue Book’s assumptions, Pentagon discomfort and a cautious staff culture biased the project<span class="citation-chip-wrap"><a class="citation-chip" href="#endnote-17" target="_blank" rel="noopener noreferrer nofollow" aria-label="[17] View source: Archives for the Unexplained / Isaac Koi archive. (1972). Attribution: APRO Bulletin via Isaac Koi archive, hosted by Archives for the Unexplained">[17]</a><span class="citation-popover" role="note"><span class="citation-popover-source">Archives for the Unexplained / Isaac Koi archive. (1972). Attribution: APRO Bulletin via Isaac Koi archive, hosted by Archives for the Unexplained</span><span class="citation-popover-title">APRO - 1972 05 - May to June</span></span></span>. That is contemporary criticism, not an internal finding, but it identifies a documented risk: an office tasked with reassurance as well as investigation may close cases for institutional reasons. The honest assessment is therefore mixed. Blue Book provided a record and a filtering process, but it was not designed to meet the strongest scientific standard for extraordinary claims.
+
+
+
+<div class="youtube-embed-container youtube-embed-fallback"><div class="youtube-embed-card"><div class="youtube-embed-frame"><iframe src="https://www.youtube-nocookie.com/embed/2d1V82KJwvQ" title="Why Project Blue Book Never Truly Ended | UAP: Death of the UFO | Full Documentary" loading="lazy" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen></iframe></div><div class="youtube-embed-footer"><p class="youtube-embed-title"><a href="https://www.youtube.com/watch?v=2d1V82KJwvQ" target="_blank" rel="noopener noreferrer">Why Project Blue Book Never Truly Ended | UAP: Death of the UFO | Full Documentary</a></p><p class="youtube-embed-meta">Channel: Sci-Fi Central</p><p class="youtube-embed-actions"><a class="youtube-embed-watch-link" href="https://www.youtube.com/watch?v=2d1V82KJwvQ" target="_blank" rel="noopener noreferrer" title="https://www.youtube.com/watch?v=2d1V82KJwvQ">Open on YouTube</a></p></div></div></div>
+
+## “Unidentified” is not a conclusion of extraordinary origin {#unidentified-is-not-a-conclusion-of-extraordinary-origin}
+
+“Unidentified” is a residual label. It means that after the checks thought appropriate at the time, no satisfactory conventional explanation was recorded<span class="citation-chip-wrap"><a class="citation-chip" href="https://www.archives.gov/research/military/air-force/ufos" target="_blank" rel="noopener noreferrer nofollow" aria-label="[1] View source: National Archives and Records Administration, “Project Blue Book,” Research in Military Records, https://www.archives.gov/research/military/air-force/ufos. Accessed December 25, 2026">[1]</a><span class="citation-popover" role="note"><span class="citation-popover-source">National Archives and Records Administration, “Project Blue Book,” Research in Military Records, https://www.archives.gov/research/military/air-force/ufos. Accessed December 25, 2026</span><span class="citation-popover-snippet">Source details in endnotes.</span></span></span><span class="citation-chip-wrap"><a class="citation-chip" href="https://files.ncas.org/condon/text/summary.htm" target="_blank" rel="noopener noreferrer nofollow" aria-label="[3] View source: University of Colorado, *Scientific Study of Unidentified Flying Objects* (Condon Report), Summary, https://files.ncas.org/condon/text/summary.htm. Accessed December 25, 2026">[3]</a><span class="citation-popover" role="note"><span class="citation-popover-source">University of Colorado, *Scientific Study of Unidentified Flying Objects* (Condon Report), Summary, https://files.ncas.org/condon/text/summary.htm. Accessed December 25, 2026</span><span class="citation-popover-snippet">Source details in endnotes.</span></span></span>. It can reflect a genuinely puzzling event, but it can also reflect missing data, an inadequate investigation or a witness report that cannot be tested. The Condon Report’s negative conclusion did not prove that every case was mundane; equally, Blue Book’s 701 unresolved cases did not establish extraordinary technology<span class="citation-chip-wrap"><a class="citation-chip" href="https://www.archives.gov/research/military/air-force/ufos" target="_blank" rel="noopener noreferrer nofollow" aria-label="[1] View source: National Archives and Records Administration, “Project Blue Book,” Research in Military Records, https://www.archives.gov/research/military/air-force/ufos. Accessed December 25, 2026">[1]</a><span class="citation-popover" role="note"><span class="citation-popover-source">National Archives and Records Administration, “Project Blue Book,” Research in Military Records, https://www.archives.gov/research/military/air-force/ufos. Accessed December 25, 2026</span><span class="citation-popover-snippet">Source details in endnotes.</span></span></span><span class="citation-chip-wrap"><a class="citation-chip" href="https://files.ncas.org/condon/text/summary.htm" target="_blank" rel="noopener noreferrer nofollow" aria-label="[3] View source: University of Colorado, *Scientific Study of Unidentified Flying Objects* (Condon Report), Summary, https://files.ncas.org/condon/text/summary.htm. Accessed December 25, 2026">[3]</a><span class="citation-popover" role="note"><span class="citation-popover-source">University of Colorado, *Scientific Study of Unidentified Flying Objects* (Condon Report), Summary, https://files.ncas.org/condon/text/summary.htm. Accessed December 25, 2026</span><span class="citation-popover-snippet">Source details in endnotes.</span></span></span>.
+
+Uncertainty should be labelled explicitly. A usable scale is:
+
+- **Explained:** a specific conventional cause is documented and fits the evidence.
+- **Unresolved—insufficient data:** no explanation was established, but key measurements, records or corroboration are missing.
+- **Unresolved—multiple [sources]({{ 'sources-and-further-reading/' | relative_url }}):** more than one independent witness, sensor or trace supports the report, but the cause remains unidentified.
+- **Contested:** official and independent analyses disagree, or the primary record is disputed.
+- **Hoax or fabrication:** evidence indicates deliberate deception.
+
+Each label should say what would change the assessment. Recovered material, calibrated multi-sensor records, independent replication and a documented chain of custody would carry far more weight than another retelling. A credible witness gives a case value; it does not make the case extraordinary.
+
+
+
+<div class="youtube-embed-container youtube-embed-fallback"><div class="youtube-embed-card"><div class="youtube-embed-frame"><iframe src="https://www.youtube-nocookie.com/embed/QXXeVdMNzmY" title="Project Blue Book, the UFO Propaganda Wing" loading="lazy" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen></iframe></div><div class="youtube-embed-footer"><p class="youtube-embed-title"><a href="https://www.youtube.com/watch?v=QXXeVdMNzmY" target="_blank" rel="noopener noreferrer">Project Blue Book, the UFO Propaganda Wing</a></p><p class="youtube-embed-meta">Channel: Red Panda Koala</p><p class="youtube-embed-actions"><a class="youtube-embed-watch-link" href="https://www.youtube.com/watch?v=QXXeVdMNzmY" target="_blank" rel="noopener noreferrer" title="https://www.youtube.com/watch?v=QXXeVdMNzmY">Open on YouTube</a></p></div></div></div>
+
+## A practical checklist for evaluating a UFO claim {#a-practical-checklist-for-evaluating-a-ufo-claim}
+
+1. **State the claim precisely.** Is it a sighting, a radar return, a photograph, a trace, a landing report or a later interpretation? Treat each separately.
+
+2. **Identify the primary source.** Prefer the original report or official file over a summary, and distinguish the official record from a periodical or later book<span class="citation-chip-wrap"><a class="citation-chip" href="https://www.archives.gov/research/military/air-force/ufos" target="_blank" rel="noopener noreferrer nofollow" aria-label="[1] View source: National Archives and Records Administration, “Project Blue Book,” Research in Military Records, https://www.archives.gov/research/military/air-force/ufos. Accessed December 25, 2026">[1]</a><span class="citation-popover" role="note"><span class="citation-popover-source">National Archives and Records Administration, “Project Blue Book,” Research in Military Records, https://www.archives.gov/research/military/air-force/ufos. Accessed December 25, 2026</span><span class="citation-popover-snippet">Source details in endnotes.</span></span></span><span class="citation-chip-wrap"><a class="citation-chip" href="https://www.afu.se/" target="_blank" rel="noopener noreferrer nofollow" aria-label="[12] View source: Archives for the Unexplained (AFU), https://www.afu.se/. Accessed December 25, 2026">[12]</a><span class="citation-popover" role="note"><span class="citation-popover-source">Archives for the Unexplained (AFU), https://www.afu.se/. Accessed December 25, 2026</span><span class="citation-popover-snippet">Source details in endnotes.</span></span></span>.
+
+3. **Record the conditions.** Date, time, location, duration, viewing angle, weather, lighting and the witness’s activity all shape what could be seen.
+
+4. **Assess the witnesses.** How many were independent? Were they trained? Were accounts taken before discussion or media coverage? Testimony establishes perception, not identity.
+
+5. **Check ordinary causes first.** Aircraft, balloons, astronomical objects, meteors, satellites, clouds, birds, reflections and hoaxes should be tested against local records and timing<span class="citation-chip-wrap"><a class="citation-chip" href="https://files.ncas.org/condon/text/summary.htm" target="_blank" rel="noopener noreferrer nofollow" aria-label="[3] View source: University of Colorado, *Scientific Study of Unidentified Flying Objects* (Condon Report), Summary, https://files.ncas.org/condon/text/summary.htm. Accessed December 25, 2026">[3]</a><span class="citation-popover" role="note"><span class="citation-popover-source">University of Colorado, *Scientific Study of Unidentified Flying Objects* (Condon Report), Summary, https://files.ncas.org/condon/text/summary.htm. Accessed December 25, 2026</span><span class="citation-popover-snippet">Source details in endnotes.</span></span></span><span class="citation-chip-wrap"><a class="citation-chip" href="https://files.afu.se/Downloads/Magazines/United%20States/Data%20Net/Data%20Net%20-%20No%2038%20-%201970.pdf" target="_blank" rel="noopener noreferrer nofollow" aria-label="[18] View source: Archives for the Unexplained / Isaac Koi archive. (1970). Attribution: Data-Net via Isaac Koi archive, hosted by Archives for the Unexplained">[18]</a><span class="citation-popover" role="note"><span class="citation-popover-source">Archives for the Unexplained / Isaac Koi archive. (1970). Attribution: Data-Net via Isaac Koi archive, hosted by Archives for the Unexplained</span><span class="citation-popover-title">Data Net - No</span></span></span>.
+
+6. **Demand raw instrument data.** For radar or photographs, ask for calibration data, original media, logs and a chain of custody<span class="citation-chip-wrap"><a class="citation-chip" href="https://files.ncas.org/condon/text/contents.htm" target="_blank" rel="noopener noreferrer nofollow" aria-label="[4] View source: University of Colorado, *Scientific Study of Unidentified Flying Objects* (Condon Report), Contents, https://files.ncas.org/condon/text/contents.htm. Accessed December 25, 2026">[4]</a><span class="citation-popover" role="note"><span class="citation-popover-source">University of Colorado, *Scientific Study of Unidentified Flying Objects* (Condon Report), Contents, https://files.ncas.org/condon/text/contents.htm. Accessed December 25, 2026</span><span class="citation-popover-snippet">Source details in endnotes.</span></span></span><span class="citation-chip-wrap"><a class="citation-chip" href="https://www.bluebookarchive.org/" target="_blank" rel="noopener noreferrer nofollow" aria-label="[11] View source: Project Blue Book Archive, https://www.bluebookarchive.org/. Accessed December 25, 2026">[11]</a><span class="citation-popover" role="note"><span class="citation-popover-source">Project Blue Book Archive, https://www.bluebookarchive.org/. Accessed December 25, 2026</span><span class="citation-popover-snippet">Source details in endnotes.</span></span></span>.
+
+7. **Test physical traces.** Were control samples taken? Was the scene photographed before disturbance? Can the trace distinguish among candidate causes?
+
+8. **Inspect the file’s depth.** Did the project request follow-up, interview witnesses or consult specialists? A thin file supports only a weak conclusion .
+
+9. **Separate official conclusion from scientific proof.** The Air Force and the Condon Report made programme-level judgements; neither was a final answer to every case<span class="citation-chip-wrap"><a class="citation-chip" href="https://www.archives.gov/research/military/air-force/ufos" target="_blank" rel="noopener noreferrer nofollow" aria-label="[1] View source: National Archives and Records Administration, “Project Blue Book,” Research in Military Records, https://www.archives.gov/research/military/air-force/ufos. Accessed December 25, 2026">[1]</a><span class="citation-popover" role="note"><span class="citation-popover-source">National Archives and Records Administration, “Project Blue Book,” Research in Military Records, https://www.archives.gov/research/military/air-force/ufos. Accessed December 25, 2026</span><span class="citation-popover-snippet">Source details in endnotes.</span></span></span><span class="citation-chip-wrap"><a class="citation-chip" href="https://files.ncas.org/condon/text/summary.htm" target="_blank" rel="noopener noreferrer nofollow" aria-label="[3] View source: University of Colorado, *Scientific Study of Unidentified Flying Objects* (Condon Report), Summary, https://files.ncas.org/condon/text/summary.htm. Accessed December 25, 2026">[3]</a><span class="citation-popover" role="note"><span class="citation-popover-source">University of Colorado, *Scientific Study of Unidentified Flying Objects* (Condon Report), Summary, https://files.ncas.org/condon/text/summary.htm. Accessed December 25, 2026</span><span class="citation-popover-snippet">Source details in endnotes.</span></span></span>.
+
+10. **Label uncertainty and seek replication.** Use the categories above, say what is missing, and treat any single periodical, witness or official summary as one source among several.
+
+For the wider setting, see the Project Blue Book Archive Guide, [What Was Project Blue Book?]({{ 'what-was-project-blue-book/' | relative_url }}), [Project Sign, Project Grudge and Project Blue Book Compared]({{ 'sign-grudge-and-blue-book/' | relative_url }}), the guide’s [Glossary of Project Blue Book Terms]({{ 'glossary-of-project-blue-book-terms/' | relative_url }}) and [Frequently Asked Questions About Project Blue Book]({{ 'frequently-asked-questions-about-project/' | relative_url }}).
+
+
+
+<figure class="article-media-figure article-media-figure-illustration"><img src="{{ "/assets/images/Project_Blue_Book_82168e_ufo_evidence_standards_de6b21-Illustration-3-dark.svg" | relative_url }}" alt="UFO Evidence Certainty Scale" data-theme-src-dark="{{ "/assets/images/Project_Blue_Book_82168e_ufo_evidence_standards_de6b21-Illustration-3-dark.svg" | relative_url }}" data-theme-src-light="{{ "/assets/images/Project_Blue_Book_82168e_ufo_evidence_standards_de6b21-Illustration-3-light.svg" | relative_url }}" width="1920" height="1080" loading="lazy" decoding="async" fetchpriority="low"><figcaption class="article-media-caption"><span class="article-media-caption-label">Illustration 3</span><span class="article-media-caption-text">UFO Evidence Certainty Scale</span></figcaption></figure>
+
+## Endnotes {#endnotes}
+
+1.<a id="endnote-1"></a> National Archives and Records Administration, “Project Blue Book,” Research in Military Records, [https://www.archives.gov/research/military/air-force/ufos](https://www.archives.gov/research/military/air-force/ufos). Accessed December 25, 2026.
+2.<a id="endnote-2"></a> Air Force Historical Support Division, “Unidentified Flying Objects and Air Force Project Blue Book,” [https://www.afhistory.af.mil/FAQs/Fact-Sheets/Article/458957/unidentified-flying-objects-and-air-force-project-blue-book/](https://www.afhistory.af.mil/FAQs/Fact-Sheets/Article/458957/unidentified-flying-objects-and-air-force-project-blue-book/). Accessed December 25, 2026.
+3.<a id="endnote-3"></a> University of Colorado, *Scientific Study of Unidentified Flying Objects* (Condon Report), Summary, [https://files.ncas.org/condon/text/summary.htm](https://files.ncas.org/condon/text/summary.htm). Accessed December 25, 2026.
+4.<a id="endnote-4"></a> University of Colorado, *Scientific Study of Unidentified Flying Objects* (Condon Report), Contents, [https://files.ncas.org/condon/text/contents.htm](https://files.ncas.org/condon/text/contents.htm). Accessed December 25, 2026.
+5.<a id="endnote-5"></a> Edward J. Ruppelt, *The Report on Unidentified Flying Objects* (1956), [https://www.sacred-texts.com/ufo/ruppelt/index.htm](https://www.sacred-texts.com/ufo/ruppelt/index.htm). Accessed December 25, 2026.
+6.<a id="endnote-6"></a> CIA, *Report of Meetings of Scientific Advisory Panel on Unidentified Flying Objects* (Robertson Panel), January 1953, [https://www.cia.gov/readingroom/document/cia-rdp81r00560r000100010001-0](https://www.cia.gov/readingroom/document/cia-rdp81r00560r000100010001-0). Accessed December 25, 2026.
+7.<a id="endnote-7"></a> Gerald K. Haines, “CIA’s Role in the Study of UFOs, 1947–90,” *Studies in Intelligence*, 1997, [https://www.cia.gov/resources/csi/studies-in-intelligence/1997-issue-1/cia-s-role-in-the-study-of-ufos-1947-90/](https://www.cia.gov/resources/csi/studies-in-intelligence/1997-issue-1/cia-s-role-in-the-study-of-ufos-1947-90/). Accessed December 25, 2026.
+8.<a id="endnote-8"></a> National Investigations Committee on Aerial Phenomena, “A Brief History of NICAP,” [https://www.nicap.org/history.htm](https://www.nicap.org/history.htm). Accessed December 25, 2026.
+9.<a id="endnote-9"></a> National Investigations Committee on Aerial Phenomena, *The UFO Evidence* (1964), Contents, [https://www.nicap.org/ufoe/contents.htm](https://www.nicap.org/ufoe/contents.htm). Accessed December 25, 2026.
+10.<a id="endnote-10"></a> James E. McDonald, “Science in Default: Twenty-Two Years of Inadequate UFO Investigations” (1969), [https://www.nicap.org/mcdonald/mcdonald.htm](https://www.nicap.org/mcdonald/mcdonald.htm). Accessed December 25, 2026.
+11.<a id="endnote-11"></a> Project Blue Book Archive, [https://www.bluebookarchive.org/](https://www.bluebookarchive.org/). Accessed December 25, 2026.
+12.<a id="endnote-12"></a> Archives for the Unexplained (AFU), [https://www.afu.se/](https://www.afu.se/). Accessed December 25, 2026.
+13.<a id="endnote-13"></a> History.com, “Project Blue Book,” [https://www.history.com/topics/paranormal/project-blue-book](https://www.history.com/topics/paranormal/project-blue-book). Accessed December 25, 2026.
+14.<a id="endnote-14"></a> Encyclopaedia Britannica, “Project Blue Book,” [https://www.britannica.com/topic/Project-Blue-Book](https://www.britannica.com/topic/Project-Blue-Book). Accessed December 25, 2026.
+15.<a id="endnote-15"></a> Encyclopaedia Britannica, “J. Allen Hynek,” [https://www.britannica.com/biography/J-Allen-Hynek](https://www.britannica.com/biography/J-Allen-Hynek). Accessed December 25, 2026.
+16.<a id="endnote-16"></a> "Saucer News - Whole Number 40 - Vol 07 No 02 - 1960," Archives for the Unexplained / Isaac Koi archive. (1960). [https://files.afu.se/Downloads/Magazines/United%20States/Saucer%20News%20(James%20Moseley)/Saucer%20News%20-%20Whole%20Number%2040%20-%20Vol%2007%20No%2002%20-%201960.pdf](https://files.afu.se/Downloads/Magazines/United%20States/Saucer%20News%20(James%20Moseley)/Saucer%20News%20-%20Whole%20Number%2040%20-%20Vol%2007%20No%2002%20-%201960.pdf) Attribution: Saucer News via Isaac Koi archive, hosted by Archives for the Unexplained.
+17.<a id="endnote-17"></a> "APRO - 1972 05 - May to June," Archives for the Unexplained / Isaac Koi archive. (1972). Attribution: APRO Bulletin via Isaac Koi archive, hosted by Archives for the Unexplained.
+18.<a id="endnote-18"></a> "Data Net - No 38 - 1970," Archives for the Unexplained / Isaac Koi archive. (1970). [https://files.afu.se/Downloads/Magazines/United%20States/Data%20Net/Data%20Net%20-%20No%2038%20-%201970.pdf](https://files.afu.se/Downloads/Magazines/United%20States/Data%20Net/Data%20Net%20-%20No%2038%20-%201970.pdf) Attribution: Data-Net via Isaac Koi archive, hosted by Archives for the Unexplained.
+19.<a id="endnote-19"></a> "LDLN - No 202," Archives for the Unexplained / Isaac Koi archive. [https://files.afu.se/Downloads/Magazines/France/LDLN/LDLN%20-%20No%20202.pdf](https://files.afu.se/Downloads/Magazines/France/LDLN/LDLN%20-%20No%20202.pdf) Attribution: Lumieres dans la Nuit via Isaac Koi archive, hosted by Archives for the Unexplained.
+20.<a id="endnote-20"></a> "Orbit - Vol 2 - 1955-1956," Archives for the Unexplained / Isaac Koi archive. (1955). [https://files.afu.se/Downloads/Magazines/United%20States/Orbit%20(CRIFO%2C%20Leonard%20Stringfield)/Orbit%20-%20Vol%202%20-%201955-1956.pdf](https://files.afu.se/Downloads/Magazines/United%20States/Orbit%20(CRIFO%2C%20Leonard%20Stringfield)/Orbit%20-%20Vol%202%20-%201955-1956.pdf) Attribution: CRIFO Orbit via Isaac Koi archive, hosted by Archives for the Unexplained.
+21.<a id="endnote-21"></a> "UFO Newsclipping Service - 1994 04 - no 297," Archives for the Unexplained / Isaac Koi archive. (1994). [https://files.afu.se/Downloads/Magazines/United%20States/UFO%20Newsclipping%20Service/UFO%20Newsclipping%20Service%20-%201994%2004%20-%20no%20297.pdf](https://files.afu.se/Downloads/Magazines/United%20States/UFO%20Newsclipping%20Service/UFO%20Newsclipping%20Service%20-%201994%2004%20-%20no%20297.pdf) Attribution: UFO Newsclipping Service via Isaac Koi archive, hosted by Archives for the Unexplained.
+22.<a id="endnote-22"></a> "LDLN - No 330," Archives for the Unexplained / Isaac Koi archive. Attribution: Lumieres dans la Nuit via Isaac Koi archive, hosted by Archives for the Unexplained.

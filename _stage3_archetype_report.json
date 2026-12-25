@@ -1,0 +1,90 @@
+{
+  "pages": [
+    {
+      "archetype": "historical",
+      "item_count": 6,
+      "page_role": "overview",
+      "source": "front_matter",
+      "title": "Project Blue Book: The U.S. Air Force's UFO Investigation,"
+    },
+    {
+      "archetype": "historical",
+      "item_count": 6,
+      "page_role": "cause_effect",
+      "source": "front_matter",
+      "title": "The Condon Report and the Closing of Project Blue Book"
+    },
+    {
+      "archetype": "historical",
+      "item_count": 4,
+      "page_role": "primary_sources",
+      "source": "front_matter",
+      "title": "How to Read the AFU Specialist Archive"
+    },
+    {
+      "archetype": "historical",
+      "item_count": 0,
+      "page_role": "overview",
+      "source": "front_matter",
+      "title": "NICAP and the Civilian Critique of Project Blue Book"
+    },
+    {
+      "archetype": "historical",
+      "item_count": 1,
+      "page_role": "primary_sources",
+      "source": "front_matter",
+      "title": "Frequently Asked Questions About Project Blue Book"
+    },
+    {
+      "archetype": "historical",
+      "item_count": 7,
+      "page_role": "whos_who",
+      "source": "front_matter",
+      "title": "Glossary of Project Blue Book Terms"
+    },
+    {
+      "archetype": "historical",
+      "item_count": 6,
+      "page_role": "primary_sources",
+      "source": "front_matter",
+      "title": "Sources and Further Reading"
+    },
+    {
+      "archetype": "historical",
+      "item_count": 21,
+      "page_role": "timeline",
+      "source": "front_matter",
+      "title": "Timeline of Project Blue Book,"
+    },
+    {
+      "archetype": "historical",
+      "item_count": 0,
+      "page_role": "overview",
+      "source": "front_matter",
+      "title": "Project Sign, Project Grudge and Project Blue Book Compared"
+    },
+    {
+      "archetype": "historical",
+      "item_count": 1,
+      "page_role": "primary_sources",
+      "source": "front_matter",
+      "title": "Evidence Standards for UFO Reports"
+    }
+  ],
+  "role_counts": {
+    "cause_effect": 1,
+    "overview": 3,
+    "primary_sources": 4,
+    "timeline": 1,
+    "whos_who": 1
+  },
+  "schema_version": 1,
+  "site": {
+    "archetype": "historical",
+    "brief_chars": 3405,
+    "confidence": "high",
+    "scores": {},
+    "source": "config",
+    "workflow_config_found": true
+  }
+}
