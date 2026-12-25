@@ -4,25 +4,25 @@
    "id": "/project-blue-book-the-us-air-forces-ufo/",
    "label": "Project Blue Book: The U.S. Air Force's UFO Investigation, 1952–1969",
    "kind": "page",
-   "words": 1982
+   "words": 1984
   },
   {
    "id": "/condon-report-and-closure/",
    "label": "The Condon Report and the Closing of Project Blue Book",
    "kind": "page",
-   "words": 1975
+   "words": 1974
   },
   {
    "id": "/how-to-read-the-afu-archive/",
    "label": "How to Read the AFU Specialist Archive",
    "kind": "page",
-   "words": 2277
+   "words": 2276
   },
   {
    "id": "/key-cases-mantell-washington-1952/",
    "label": "Key Cases: Mantell, Washington 1952, Levelland, Socorro and Michigan",
    "kind": "page",
-   "words": 2691
+   "words": 2723
   },
   {
    "id": "/nicap-and-the-civilian-critique/",
@@ -34,49 +34,49 @@
    "id": "/frequently-asked-questions-about-project/",
    "label": "Frequently Asked Questions About Project Blue Book",
    "kind": "page",
-   "words": 1739
+   "words": 1697
   },
   {
    "id": "/glossary-of-project-blue-book-terms/",
    "label": "Glossary of Project Blue Book Terms",
    "kind": "page",
-   "words": 1356
+   "words": 1362
   },
   {
    "id": "/sources-and-further-reading/",
    "label": "Sources and Further Reading",
    "kind": "page",
-   "words": 1867
+   "words": 1881
   },
   {
    "id": "/timeline-of-project-blue-book-19471969/",
    "label": "Timeline of Project Blue Book, 1947–1969",
    "kind": "page",
-   "words": 1768
+   "words": 1781
   },
   {
    "id": "/sign-grudge-and-blue-book/",
    "label": "Project Sign, Project Grudge and Project Blue Book Compared",
    "kind": "page",
-   "words": 2289
+   "words": 2287
   },
   {
    "id": "/ruppelt-hynek-and-the-officers/",
    "label": "Edward J. Ruppelt, J. Allen Hynek and the Blue Book Officers",
    "kind": "page",
-   "words": 1997
+   "words": 1994
   },
   {
    "id": "/evidence-standards-for-ufo-reports/",
    "label": "Evidence Standards for UFO Reports",
    "kind": "page",
-   "words": 2793
+   "words": 2858
   },
   {
    "id": "/what-was-project-blue-book/",
    "label": "What Was Project Blue Book?",
    "kind": "page",
-   "words": 1989
+   "words": 1991
   }
  ],
  "edges": [
@@ -152,7 +152,7 @@
   },
   {
    "source": "/project-blue-book-the-us-air-forces-ufo/",
-   "target": "https://files.ncas.org/condon/text/summary.htm",
+   "target": "https://files.ncas.org/condon/text/sec-ii.htm",
    "kind": "cites"
   },
   {
@@ -167,7 +167,7 @@
   },
   {
    "source": "/project-blue-book-the-us-air-forces-ufo/",
-   "target": "https://files.ncas.org/condon/text/summary.htm",
+   "target": "https://files.ncas.org/condon/text/sec-ii.htm",
    "kind": "cites"
   },
   {
@@ -177,7 +177,7 @@
   },
   {
    "source": "/project-blue-book-the-us-air-forces-ufo/",
-   "target": "https://www.cia.gov/resources/csi/studies-in-intelligence/1997-issue-1/cia-s-role-in-the-study-of-ufos-1947-90/",
+   "target": "https://www.cia.gov/resources/csi/studies-in-intelligence/studies-in-intelligence-1997/cias-role-in-the-study-of-ufos-1947-1990",
    "kind": "cites"
   },
   {
@@ -207,7 +207,7 @@
   },
   {
    "source": "/project-blue-book-the-us-air-forces-ufo/",
-   "target": "https://www.nicap.org/history.htm",
+   "target": "https://www.nicap.org/articles/Nicap_history_1976.htm",
    "kind": "cites"
   },
   {
@@ -297,7 +297,7 @@
   },
   {
    "source": "/project-blue-book-the-us-air-forces-ufo/",
-   "target": "https://www.nicap.org/history.htm",
+   "target": "https://www.nicap.org/articles/Nicap_history_1976.htm",
    "kind": "cites"
   },
   {
@@ -312,7 +312,7 @@
   },
   {
    "source": "/project-blue-book-the-us-air-forces-ufo/",
-   "target": "https://www.nicap.org/mcdonald/mcdonald.htm",
+   "target": "https://www.nicap.org/papers/mcdonald/Science%20in%20Default-Twenty-Two_Years_aaas_69.pdf",
    "kind": "cites"
   },
   {
@@ -372,7 +372,7 @@
   },
   {
    "source": "/project-blue-book-the-us-air-forces-ufo/",
-   "target": "https://files.ncas.org/condon/text/summary.htm",
+   "target": "https://files.ncas.org/condon/text/sec-ii.htm",
    "kind": "cites"
   },
   {
@@ -382,7 +382,7 @@
   },
   {
    "source": "/project-blue-book-the-us-air-forces-ufo/",
-   "target": "https://files.ncas.org/condon/text/summary.htm",
+   "target": "https://files.ncas.org/condon/text/sec-ii.htm",
    "kind": "cites"
   },
   {
@@ -397,7 +397,7 @@
   },
   {
    "source": "/project-blue-book-the-us-air-forces-ufo/",
-   "target": "https://www.nicap.org/mcdonald/mcdonald.htm",
+   "target": "https://www.nicap.org/papers/mcdonald/Science%20in%20Default-Twenty-Two_Years_aaas_69.pdf",
    "kind": "cites"
   },
   {
@@ -507,7 +507,7 @@
   },
   {
    "source": "/condon-report-and-closure/",
-   "target": "https://files.ncas.org/condon/text/summary.htm",
+   "target": "https://files.ncas.org/condon/text/sec-ii.htm",
    "kind": "cites"
   },
   {
@@ -592,7 +592,7 @@
   },
   {
    "source": "/condon-report-and-closure/",
-   "target": "https://www.cia.gov/resources/csi/studies-in-intelligence/1997-issue-1/cia-s-role-in-the-study-of-ufos-1947-90/",
+   "target": "https://www.cia.gov/resources/csi/studies-in-intelligence/studies-in-intelligence-1997/cias-role-in-the-study-of-ufos-1947-1990",
    "kind": "cites"
   },
   {
@@ -607,7 +607,7 @@
   },
   {
    "source": "/condon-report-and-closure/",
-   "target": "https://files.ncas.org/condon/text/summary.htm",
+   "target": "https://files.ncas.org/condon/text/sec-ii.htm",
    "kind": "cites"
   },
   {
@@ -617,12 +617,12 @@
   },
   {
    "source": "/condon-report-and-closure/",
-   "target": "https://www.nicap.org/mcdonald/mcdonald.htm",
+   "target": "https://www.nicap.org/papers/mcdonald/Science%20in%20Default-Twenty-Two_Years_aaas_69.pdf",
    "kind": "cites"
   },
   {
    "source": "/condon-report-and-closure/",
-   "target": "https://files.ncas.org/condon/text/summary.htm",
+   "target": "https://files.ncas.org/condon/text/sec-ii.htm",
    "kind": "cites"
   },
   {
@@ -632,7 +632,7 @@
   },
   {
    "source": "/condon-report-and-closure/",
-   "target": "https://www.nicap.org/history.htm",
+   "target": "https://www.nicap.org/articles/Nicap_history_1976.htm",
    "kind": "cites"
   },
   {
@@ -647,22 +647,22 @@
   },
   {
    "source": "/condon-report-and-closure/",
-   "target": "https://www.nicap.org/history.htm",
+   "target": "https://www.nicap.org/articles/Nicap_history_1976.htm",
    "kind": "cites"
   },
   {
    "source": "/condon-report-and-closure/",
-   "target": "https://www.nicap.org/mcdonald/mcdonald.htm",
+   "target": "https://www.nicap.org/papers/mcdonald/Science%20in%20Default-Twenty-Two_Years_aaas_69.pdf",
    "kind": "cites"
   },
   {
    "source": "/condon-report-and-closure/",
-   "target": "https://files.ncas.org/condon/text/summary.htm",
+   "target": "https://files.ncas.org/condon/text/sec-ii.htm",
    "kind": "cites"
   },
   {
    "source": "/condon-report-and-closure/",
-   "target": "https://files.ncas.org/condon/text/summary.htm",
+   "target": "https://files.ncas.org/condon/text/sec-ii.htm",
    "kind": "cites"
   },
   {
@@ -677,12 +677,12 @@
   },
   {
    "source": "/condon-report-and-closure/",
-   "target": "https://files.ncas.org/condon/text/summary.htm",
+   "target": "https://files.ncas.org/condon/text/sec-ii.htm",
    "kind": "cites"
   },
   {
    "source": "/condon-report-and-closure/",
-   "target": "https://files.ncas.org/condon/text/summary.htm",
+   "target": "https://files.ncas.org/condon/text/sec-ii.htm",
    "kind": "cites"
   },
   {
@@ -702,27 +702,27 @@
   },
   {
    "source": "/condon-report-and-closure/",
-   "target": "https://files.ncas.org/condon/text/summary.htm",
+   "target": "https://files.ncas.org/condon/text/sec-ii.htm",
    "kind": "cites"
   },
   {
    "source": "/condon-report-and-closure/",
-   "target": "https://www.nicap.org/mcdonald/mcdonald.htm",
+   "target": "https://www.nicap.org/papers/mcdonald/Science%20in%20Default-Twenty-Two_Years_aaas_69.pdf",
    "kind": "cites"
   },
   {
    "source": "/condon-report-and-closure/",
-   "target": "https://www.nicap.org/mcdonald/mcdonald.htm",
+   "target": "https://www.nicap.org/papers/mcdonald/Science%20in%20Default-Twenty-Two_Years_aaas_69.pdf",
    "kind": "cites"
   },
   {
    "source": "/condon-report-and-closure/",
-   "target": "https://www.nicap.org/history.htm",
+   "target": "https://www.nicap.org/articles/Nicap_history_1976.htm",
    "kind": "cites"
   },
   {
    "source": "/condon-report-and-closure/",
-   "target": "https://www.nicap.org/mcdonald/mcdonald.htm",
+   "target": "https://www.nicap.org/papers/mcdonald/Science%20in%20Default-Twenty-Two_Years_aaas_69.pdf",
    "kind": "cites"
   },
   {
@@ -737,7 +737,7 @@
   },
   {
    "source": "/condon-report-and-closure/",
-   "target": "https://files.ncas.org/condon/text/summary.htm",
+   "target": "https://files.ncas.org/condon/text/sec-ii.htm",
    "kind": "cites"
   },
   {
@@ -777,7 +777,7 @@
   },
   {
    "source": "/condon-report-and-closure/",
-   "target": "https://files.ncas.org/condon/text/summary.htm",
+   "target": "https://files.ncas.org/condon/text/sec-ii.htm",
    "kind": "cites"
   },
   {
@@ -857,7 +857,7 @@
   },
   {
    "source": "/how-to-read-the-afu-archive/",
-   "target": "https://files.ncas.org/condon/text/summary.htm",
+   "target": "https://files.ncas.org/condon/text/sec-ii.htm",
    "kind": "cites"
   },
   {
@@ -972,7 +972,7 @@
   },
   {
    "source": "/how-to-read-the-afu-archive/",
-   "target": "https://files.ncas.org/condon/text/summary.htm",
+   "target": "https://files.ncas.org/condon/text/sec-ii.htm",
    "kind": "cites"
   },
   {
@@ -992,7 +992,7 @@
   },
   {
    "source": "/how-to-read-the-afu-archive/",
-   "target": "https://files.ncas.org/condon/text/summary.htm",
+   "target": "https://files.ncas.org/condon/text/sec-ii.htm",
    "kind": "cites"
   },
   {
@@ -1027,7 +1027,7 @@
   },
   {
    "source": "/how-to-read-the-afu-archive/",
-   "target": "https://files.ncas.org/condon/text/summary.htm",
+   "target": "https://files.ncas.org/condon/text/sec-ii.htm",
    "kind": "cites"
   },
   {
@@ -1047,7 +1047,7 @@
   },
   {
    "source": "/how-to-read-the-afu-archive/",
-   "target": "https://files.ncas.org/condon/text/summary.htm",
+   "target": "https://files.ncas.org/condon/text/sec-ii.htm",
    "kind": "cites"
   },
   {
@@ -1152,7 +1152,7 @@
   },
   {
    "source": "/key-cases-mantell-washington-1952/",
-   "target": "https://files.ncas.org/condon/text/summary.htm",
+   "target": "https://files.ncas.org/condon/text/sec-ii.htm",
    "kind": "cites"
   },
   {
@@ -1187,7 +1187,7 @@
   },
   {
    "source": "/key-cases-mantell-washington-1952/",
-   "target": "https://files.ncas.org/condon/text/summary.htm",
+   "target": "https://files.ncas.org/condon/text/sec-ii.htm",
    "kind": "cites"
   },
   {
@@ -1327,12 +1327,17 @@
   },
   {
    "source": "/key-cases-mantell-washington-1952/",
+   "target": "https://catalog.archives.gov/id/595553",
+   "kind": "cites"
+  },
+  {
+   "source": "/key-cases-mantell-washington-1952/",
    "target": "https://www.cia.gov/readingroom/document/cia-rdp81r00560r000100010001-0",
    "kind": "cites"
   },
   {
    "source": "/key-cases-mantell-washington-1952/",
-   "target": "https://www.cia.gov/resources/csi/studies-in-intelligence/1997-issue-1/cia-s-role-in-the-study-of-ufos-1947-90/",
+   "target": "https://www.cia.gov/resources/csi/studies-in-intelligence/studies-in-intelligence-1997/cias-role-in-the-study-of-ufos-1947-1990",
    "kind": "cites"
   },
   {
@@ -1357,6 +1362,11 @@
   },
   {
    "source": "/key-cases-mantell-washington-1952/",
+   "target": "https://catalog.archives.gov/id/28980542",
+   "kind": "cites"
+  },
+  {
+   "source": "/key-cases-mantell-washington-1952/",
    "target": "https://www.britannica.com/topic/Project-Blue-Book",
    "kind": "cites"
   },
@@ -1377,7 +1387,7 @@
   },
   {
    "source": "/key-cases-mantell-washington-1952/",
-   "target": "https://www.nicap.org/mcdonald/mcdonald.htm",
+   "target": "https://www.nicap.org/papers/mcdonald/Science%20in%20Default-Twenty-Two_Years_aaas_69.pdf",
    "kind": "cites"
   },
   {
@@ -1427,7 +1437,7 @@
   },
   {
    "source": "/key-cases-mantell-washington-1952/",
-   "target": "https://www.nicap.org/mcdonald/mcdonald.htm",
+   "target": "https://www.nicap.org/papers/mcdonald/Science%20in%20Default-Twenty-Two_Years_aaas_69.pdf",
    "kind": "cites"
   },
   {
@@ -1467,7 +1477,7 @@
   },
   {
    "source": "/key-cases-mantell-washington-1952/",
-   "target": "https://files.ncas.org/condon/text/summary.htm",
+   "target": "https://files.ncas.org/condon/text/sec-ii.htm",
    "kind": "cites"
   },
   {
@@ -1487,7 +1497,7 @@
   },
   {
    "source": "/key-cases-mantell-washington-1952/",
-   "target": "https://www.nicap.org/mcdonald/mcdonald.htm",
+   "target": "https://www.nicap.org/papers/mcdonald/Science%20in%20Default-Twenty-Two_Years_aaas_69.pdf",
    "kind": "cites"
   },
   {
@@ -1497,7 +1507,7 @@
   },
   {
    "source": "/key-cases-mantell-washington-1952/",
-   "target": "https://files.ncas.org/condon/text/summary.htm",
+   "target": "https://files.ncas.org/condon/text/sec-ii.htm",
    "kind": "cites"
   },
   {
@@ -1547,7 +1557,7 @@
   },
   {
    "source": "/nicap-and-the-civilian-critique/",
-   "target": "https://www.nicap.org/history.htm",
+   "target": "https://www.nicap.org/articles/Nicap_history_1976.htm",
    "kind": "cites"
   },
   {
@@ -1572,7 +1582,7 @@
   },
   {
    "source": "/nicap-and-the-civilian-critique/",
-   "target": "https://files.ncas.org/condon/text/summary.htm",
+   "target": "https://files.ncas.org/condon/text/sec-ii.htm",
    "kind": "cites"
   },
   {
@@ -1592,7 +1602,7 @@
   },
   {
    "source": "/nicap-and-the-civilian-critique/",
-   "target": "https://www.nicap.org/history.htm",
+   "target": "https://www.nicap.org/articles/Nicap_history_1976.htm",
    "kind": "cites"
   },
   {
@@ -1602,7 +1612,7 @@
   },
   {
    "source": "/nicap-and-the-civilian-critique/",
-   "target": "https://www.nicap.org/history.htm",
+   "target": "https://www.nicap.org/articles/Nicap_history_1976.htm",
    "kind": "cites"
   },
   {
@@ -1627,7 +1637,7 @@
   },
   {
    "source": "/nicap-and-the-civilian-critique/",
-   "target": "https://www.nicap.org/history.htm",
+   "target": "https://www.nicap.org/articles/Nicap_history_1976.htm",
    "kind": "cites"
   },
   {
@@ -1637,7 +1647,7 @@
   },
   {
    "source": "/nicap-and-the-civilian-critique/",
-   "target": "https://files.ncas.org/condon/text/summary.htm",
+   "target": "https://files.ncas.org/condon/text/sec-ii.htm",
    "kind": "cites"
   },
   {
@@ -1652,12 +1662,12 @@
   },
   {
    "source": "/nicap-and-the-civilian-critique/",
-   "target": "https://www.nicap.org/mcdonald/mcdonald.htm",
+   "target": "https://www.nicap.org/papers/mcdonald/Science%20in%20Default-Twenty-Two_Years_aaas_69.pdf",
    "kind": "cites"
   },
   {
    "source": "/nicap-and-the-civilian-critique/",
-   "target": "https://www.nicap.org/history.htm",
+   "target": "https://www.nicap.org/articles/Nicap_history_1976.htm",
    "kind": "cites"
   },
   {
@@ -1677,7 +1687,7 @@
   },
   {
    "source": "/nicap-and-the-civilian-critique/",
-   "target": "https://files.ncas.org/condon/text/summary.htm",
+   "target": "https://files.ncas.org/condon/text/sec-ii.htm",
    "kind": "cites"
   },
   {
@@ -1687,7 +1697,7 @@
   },
   {
    "source": "/nicap-and-the-civilian-critique/",
-   "target": "https://www.cia.gov/resources/csi/studies-in-intelligence/1997-issue-1/cia-s-role-in-the-study-of-ufos-1947-90/",
+   "target": "https://www.cia.gov/resources/csi/studies-in-intelligence/studies-in-intelligence-1997/cias-role-in-the-study-of-ufos-1947-1990",
    "kind": "cites"
   },
   {
@@ -1697,7 +1707,7 @@
   },
   {
    "source": "/nicap-and-the-civilian-critique/",
-   "target": "https://www.cia.gov/resources/csi/studies-in-intelligence/1997-issue-1/cia-s-role-in-the-study-of-ufos-1947-90/",
+   "target": "https://www.cia.gov/resources/csi/studies-in-intelligence/studies-in-intelligence-1997/cias-role-in-the-study-of-ufos-1947-1990",
    "kind": "cites"
   },
   {
@@ -1712,7 +1722,7 @@
   },
   {
    "source": "/nicap-and-the-civilian-critique/",
-   "target": "https://www.nicap.org/mcdonald/mcdonald.htm",
+   "target": "https://www.nicap.org/papers/mcdonald/Science%20in%20Default-Twenty-Two_Years_aaas_69.pdf",
    "kind": "cites"
   },
   {
@@ -1727,7 +1737,7 @@
   },
   {
    "source": "/nicap-and-the-civilian-critique/",
-   "target": "https://files.ncas.org/condon/text/summary.htm",
+   "target": "https://files.ncas.org/condon/text/sec-ii.htm",
    "kind": "cites"
   },
   {
@@ -1802,7 +1812,7 @@
   },
   {
    "source": "/nicap-and-the-civilian-critique/",
-   "target": "https://files.ncas.org/condon/text/summary.htm",
+   "target": "https://files.ncas.org/condon/text/sec-ii.htm",
    "kind": "cites"
   },
   {
@@ -1822,7 +1832,7 @@
   },
   {
    "source": "/nicap-and-the-civilian-critique/",
-   "target": "https://www.nicap.org/mcdonald/mcdonald.htm",
+   "target": "https://www.nicap.org/papers/mcdonald/Science%20in%20Default-Twenty-Two_Years_aaas_69.pdf",
    "kind": "cites"
   },
   {
@@ -1872,7 +1882,7 @@
   },
   {
    "source": "/nicap-and-the-civilian-critique/",
-   "target": "https://www.nicap.org/mcdonald/mcdonald.htm",
+   "target": "https://www.nicap.org/papers/mcdonald/Science%20in%20Default-Twenty-Two_Years_aaas_69.pdf",
    "kind": "cites"
   },
   {
@@ -1887,7 +1897,7 @@
   },
   {
    "source": "/nicap-and-the-civilian-critique/",
-   "target": "https://files.ncas.org/condon/text/summary.htm",
+   "target": "https://files.ncas.org/condon/text/sec-ii.htm",
    "kind": "cites"
   },
   {
@@ -1982,7 +1992,7 @@
   },
   {
    "source": "/frequently-asked-questions-about-project/",
-   "target": "https://files.ncas.org/condon/text/summary.htm",
+   "target": "https://files.ncas.org/condon/text/sec-ii.htm",
    "kind": "cites"
   },
   {
@@ -1997,12 +2007,12 @@
   },
   {
    "source": "/frequently-asked-questions-about-project/",
-   "target": "https://files.ncas.org/condon/text/summary.htm",
+   "target": "https://files.ncas.org/condon/text/sec-ii.htm",
    "kind": "cites"
   },
   {
    "source": "/frequently-asked-questions-about-project/",
-   "target": "https://www.nicap.org/history.htm",
+   "target": "https://www.nicap.org/articles/Nicap_history_1976.htm",
    "kind": "cites"
   },
   {
@@ -2012,7 +2022,7 @@
   },
   {
    "source": "/frequently-asked-questions-about-project/",
-   "target": "https://www.nicap.org/mcdonald/mcdonald.htm",
+   "target": "https://www.nicap.org/papers/mcdonald/Science%20in%20Default-Twenty-Two_Years_aaas_69.pdf",
    "kind": "cites"
   },
   {
@@ -2067,7 +2077,7 @@
   },
   {
    "source": "/frequently-asked-questions-about-project/",
-   "target": "https://files.ncas.org/condon/text/summary.htm",
+   "target": "https://files.ncas.org/condon/text/sec-ii.htm",
    "kind": "cites"
   },
   {
@@ -2077,7 +2087,7 @@
   },
   {
    "source": "/frequently-asked-questions-about-project/",
-   "target": "https://files.ncas.org/condon/text/summary.htm",
+   "target": "https://files.ncas.org/condon/text/sec-ii.htm",
    "kind": "cites"
   },
   {
@@ -2167,12 +2177,12 @@
   },
   {
    "source": "/frequently-asked-questions-about-project/",
-   "target": "https://files.ncas.org/condon/text/summary.htm",
+   "target": "https://files.ncas.org/condon/text/sec-ii.htm",
    "kind": "cites"
   },
   {
    "source": "/frequently-asked-questions-about-project/",
-   "target": "https://files.ncas.org/condon/text/summary.htm",
+   "target": "https://files.ncas.org/condon/text/sec-ii.htm",
    "kind": "cites"
   },
   {
@@ -2192,7 +2202,7 @@
   },
   {
    "source": "/frequently-asked-questions-about-project/",
-   "target": "https://www.nicap.org/mcdonald/mcdonald.htm",
+   "target": "https://www.nicap.org/papers/mcdonald/Science%20in%20Default-Twenty-Two_Years_aaas_69.pdf",
    "kind": "cites"
   },
   {
@@ -2222,7 +2232,7 @@
   },
   {
    "source": "/frequently-asked-questions-about-project/",
-   "target": "https://www.cia.gov/resources/csi/studies-in-intelligence/1997-issue-1/cia-s-role-in-the-study-of-ufos-1947-90/",
+   "target": "https://www.cia.gov/resources/csi/studies-in-intelligence/studies-in-intelligence-1997/cias-role-in-the-study-of-ufos-1947-1990",
    "kind": "cites"
   },
   {
@@ -2317,7 +2327,7 @@
   },
   {
    "source": "/glossary-of-project-blue-book-terms/",
-   "target": "https://files.ncas.org/condon/text/summary.htm",
+   "target": "https://files.ncas.org/condon/text/sec-ii.htm",
    "kind": "cites"
   },
   {
@@ -2387,12 +2397,12 @@
   },
   {
    "source": "/glossary-of-project-blue-book-terms/",
-   "target": "https://www.nicap.org/history.htm",
+   "target": "https://www.nicap.org/articles/Nicap_history_1976.htm",
    "kind": "cites"
   },
   {
    "source": "/glossary-of-project-blue-book-terms/",
-   "target": "https://www.nicap.org/history.htm",
+   "target": "https://www.nicap.org/articles/Nicap_history_1976.htm",
    "kind": "cites"
   },
   {
@@ -2437,7 +2447,7 @@
   },
   {
    "source": "/glossary-of-project-blue-book-terms/",
-   "target": "https://files.ncas.org/condon/text/summary.htm",
+   "target": "https://files.ncas.org/condon/text/sec-ii.htm",
    "kind": "cites"
   },
   {
@@ -2447,7 +2457,7 @@
   },
   {
    "source": "/glossary-of-project-blue-book-terms/",
-   "target": "https://files.ncas.org/condon/text/summary.htm",
+   "target": "https://files.ncas.org/condon/text/sec-ii.htm",
    "kind": "cites"
   },
   {
@@ -2487,7 +2497,7 @@
   },
   {
    "source": "/glossary-of-project-blue-book-terms/",
-   "target": "https://files.ncas.org/condon/text/summary.htm",
+   "target": "https://files.ncas.org/condon/text/sec-ii.htm",
    "kind": "cites"
   },
   {
@@ -2497,7 +2507,7 @@
   },
   {
    "source": "/glossary-of-project-blue-book-terms/",
-   "target": "https://files.ncas.org/condon/text/summary.htm",
+   "target": "https://files.ncas.org/condon/text/sec-ii.htm",
    "kind": "cites"
   },
   {
@@ -2532,7 +2542,7 @@
   },
   {
    "source": "/glossary-of-project-blue-book-terms/",
-   "target": "https://www.nicap.org/history.htm",
+   "target": "https://www.nicap.org/articles/Nicap_history_1976.htm",
    "kind": "cites"
   },
   {
@@ -2542,7 +2552,7 @@
   },
   {
    "source": "/glossary-of-project-blue-book-terms/",
-   "target": "https://www.cia.gov/resources/csi/studies-in-intelligence/1997-issue-1/cia-s-role-in-the-study-of-ufos-1947-90/",
+   "target": "https://www.cia.gov/resources/csi/studies-in-intelligence/studies-in-intelligence-1997/cias-role-in-the-study-of-ufos-1947-1990",
    "kind": "cites"
   },
   {
@@ -2552,7 +2562,7 @@
   },
   {
    "source": "/glossary-of-project-blue-book-terms/",
-   "target": "https://files.ncas.org/condon/text/summary.htm",
+   "target": "https://files.ncas.org/condon/text/sec-ii.htm",
    "kind": "cites"
   },
   {
@@ -2707,7 +2717,7 @@
   },
   {
    "source": "/sources-and-further-reading/",
-   "target": "https://files.ncas.org/condon/text/summary.htm",
+   "target": "https://files.ncas.org/condon/text/sec-ii.htm",
    "kind": "cites"
   },
   {
@@ -2722,7 +2732,7 @@
   },
   {
    "source": "/sources-and-further-reading/",
-   "target": "https://files.ncas.org/condon/text/summary.htm",
+   "target": "https://files.ncas.org/condon/text/sec-ii.htm",
    "kind": "cites"
   },
   {
@@ -2737,7 +2747,7 @@
   },
   {
    "source": "/sources-and-further-reading/",
-   "target": "https://www.nicap.org/history.htm",
+   "target": "https://www.nicap.org/articles/Nicap_history_1976.htm",
    "kind": "cites"
   },
   {
@@ -2812,7 +2822,7 @@
   },
   {
    "source": "/sources-and-further-reading/",
-   "target": "https://files.ncas.org/condon/text/summary.htm",
+   "target": "https://files.ncas.org/condon/text/sec-ii.htm",
    "kind": "cites"
   },
   {
@@ -2827,7 +2837,7 @@
   },
   {
    "source": "/sources-and-further-reading/",
-   "target": "https://www.cia.gov/resources/csi/studies-in-intelligence/1997-issue-1/cia-s-role-in-the-study-of-ufos-1947-90/",
+   "target": "https://www.cia.gov/resources/csi/studies-in-intelligence/studies-in-intelligence-1997/cias-role-in-the-study-of-ufos-1947-1990",
    "kind": "cites"
   },
   {
@@ -2842,12 +2852,12 @@
   },
   {
    "source": "/sources-and-further-reading/",
-   "target": "https://www.nicap.org/history.htm",
+   "target": "https://www.nicap.org/articles/Nicap_history_1976.htm",
    "kind": "cites"
   },
   {
    "source": "/sources-and-further-reading/",
-   "target": "https://www.nicap.org/mcdonald/mcdonald.htm",
+   "target": "https://www.nicap.org/papers/mcdonald/Science%20in%20Default-Twenty-Two_Years_aaas_69.pdf",
    "kind": "cites"
   },
   {
@@ -2931,6 +2941,16 @@
    "kind": "cites"
   },
   {
+   "source": "/sources-and-further-reading/",
+   "target": "https://files.ncas.org/condon/text/appndx-a.htm",
+   "kind": "cites"
+  },
+  {
+   "source": "/sources-and-further-reading/",
+   "target": "https://files.ncas.org/condon/text/appndx-c.htm",
+   "kind": "cites"
+  },
+  {
    "source": "/timeline-of-project-blue-book-19471969/",
    "target": "/condon-report-and-closure/",
    "kind": "links_to"
@@ -2997,6 +3017,11 @@
   },
   {
    "source": "/timeline-of-project-blue-book-19471969/",
+   "target": "https://files.ncas.org/condon/text/s5chap01.htm",
+   "kind": "cites"
+  },
+  {
+   "source": "/timeline-of-project-blue-book-19471969/",
    "target": "https://www.archives.gov/research/military/air-force/ufos",
    "kind": "cites"
   },
@@ -3087,7 +3112,7 @@
   },
   {
    "source": "/timeline-of-project-blue-book-19471969/",
-   "target": "https://www.cia.gov/resources/csi/studies-in-intelligence/1997-issue-1/cia-s-role-in-the-study-of-ufos-1947-90/",
+   "target": "https://www.cia.gov/resources/csi/studies-in-intelligence/studies-in-intelligence-1997/cias-role-in-the-study-of-ufos-1947-1990",
    "kind": "cites"
   },
   {
@@ -3107,7 +3132,7 @@
   },
   {
    "source": "/timeline-of-project-blue-book-19471969/",
-   "target": "https://www.nicap.org/history.htm",
+   "target": "https://www.nicap.org/articles/Nicap_history_1976.htm",
    "kind": "cites"
   },
   {
@@ -3157,17 +3182,17 @@
   },
   {
    "source": "/timeline-of-project-blue-book-19471969/",
-   "target": "https://files.ncas.org/condon/text/summary.htm",
+   "target": "https://files.ncas.org/condon/text/sec-ii.htm",
    "kind": "cites"
   },
   {
    "source": "/timeline-of-project-blue-book-19471969/",
-   "target": "https://files.ncas.org/condon/text/summary.htm",
+   "target": "https://files.ncas.org/condon/text/sec-ii.htm",
    "kind": "cites"
   },
   {
    "source": "/timeline-of-project-blue-book-19471969/",
-   "target": "https://files.ncas.org/condon/text/summary.htm",
+   "target": "https://files.ncas.org/condon/text/sec-ii.htm",
    "kind": "cites"
   },
   {
@@ -3322,7 +3347,7 @@
   },
   {
    "source": "/sign-grudge-and-blue-book/",
-   "target": "https://files.ncas.org/condon/text/summary.htm",
+   "target": "https://files.ncas.org/condon/text/sec-ii.htm",
    "kind": "cites"
   },
   {
@@ -3402,7 +3427,7 @@
   },
   {
    "source": "/sign-grudge-and-blue-book/",
-   "target": "https://files.ncas.org/condon/text/summary.htm",
+   "target": "https://files.ncas.org/condon/text/sec-ii.htm",
    "kind": "cites"
   },
   {
@@ -3412,7 +3437,7 @@
   },
   {
    "source": "/sign-grudge-and-blue-book/",
-   "target": "https://files.ncas.org/condon/text/summary.htm",
+   "target": "https://files.ncas.org/condon/text/sec-ii.htm",
    "kind": "cites"
   },
   {
@@ -3462,7 +3487,7 @@
   },
   {
    "source": "/sign-grudge-and-blue-book/",
-   "target": "https://www.cia.gov/resources/csi/studies-in-intelligence/1997-issue-1/cia-s-role-in-the-study-of-ufos-1947-90/",
+   "target": "https://www.cia.gov/resources/csi/studies-in-intelligence/studies-in-intelligence-1997/cias-role-in-the-study-of-ufos-1947-1990",
    "kind": "cites"
   },
   {
@@ -3492,7 +3517,7 @@
   },
   {
    "source": "/sign-grudge-and-blue-book/",
-   "target": "https://files.ncas.org/condon/text/summary.htm",
+   "target": "https://files.ncas.org/condon/text/sec-ii.htm",
    "kind": "cites"
   },
   {
@@ -3542,7 +3567,7 @@
   },
   {
    "source": "/sign-grudge-and-blue-book/",
-   "target": "https://files.ncas.org/condon/text/summary.htm",
+   "target": "https://files.ncas.org/condon/text/sec-ii.htm",
    "kind": "cites"
   },
   {
@@ -3642,7 +3667,7 @@
   },
   {
    "source": "/ruppelt-hynek-and-the-officers/",
-   "target": "https://www.cia.gov/resources/csi/studies-in-intelligence/1997-issue-1/cia-s-role-in-the-study-of-ufos-1947-90/",
+   "target": "https://www.cia.gov/resources/csi/studies-in-intelligence/studies-in-intelligence-1997/cias-role-in-the-study-of-ufos-1947-1990",
    "kind": "cites"
   },
   {
@@ -3967,7 +3992,7 @@
   },
   {
    "source": "/evidence-standards-for-ufo-reports/",
-   "target": "https://files.ncas.org/condon/text/summary.htm",
+   "target": "https://files.ncas.org/condon/text/sec-ii.htm",
    "kind": "cites"
   },
   {
@@ -3997,7 +4022,7 @@
   },
   {
    "source": "/evidence-standards-for-ufo-reports/",
-   "target": "https://files.ncas.org/condon/text/summary.htm",
+   "target": "https://files.ncas.org/condon/text/sec-ii.htm",
    "kind": "cites"
   },
   {
@@ -4007,7 +4032,7 @@
   },
   {
    "source": "/evidence-standards-for-ufo-reports/",
-   "target": "https://www.cia.gov/resources/csi/studies-in-intelligence/1997-issue-1/cia-s-role-in-the-study-of-ufos-1947-90/",
+   "target": "https://www.cia.gov/resources/csi/studies-in-intelligence/studies-in-intelligence-1997/cias-role-in-the-study-of-ufos-1947-1990",
    "kind": "cites"
   },
   {
@@ -4067,7 +4092,7 @@
   },
   {
    "source": "/evidence-standards-for-ufo-reports/",
-   "target": "https://files.ncas.org/condon/text/summary.htm",
+   "target": "https://files.ncas.org/condon/text/sec-ii.htm",
    "kind": "cites"
   },
   {
@@ -4122,6 +4147,26 @@
   },
   {
    "source": "/evidence-standards-for-ufo-reports/",
+   "target": "https://files.ncas.org/condon/text/s3chap02.htm",
+   "kind": "cites"
+  },
+  {
+   "source": "/evidence-standards-for-ufo-reports/",
+   "target": "https://files.ncas.org/condon/text/s3chap04.htm",
+   "kind": "cites"
+  },
+  {
+   "source": "/evidence-standards-for-ufo-reports/",
+   "target": "https://files.ncas.org/condon/text/s6chap01.htm",
+   "kind": "cites"
+  },
+  {
+   "source": "/evidence-standards-for-ufo-reports/",
+   "target": "https://files.ncas.org/condon/text/s4chap03.htm",
+   "kind": "cites"
+  },
+  {
+   "source": "/evidence-standards-for-ufo-reports/",
    "target": "https://www.history.com/topics/paranormal/project-blue-book",
    "kind": "cites"
   },
@@ -4137,12 +4182,17 @@
   },
   {
    "source": "/evidence-standards-for-ufo-reports/",
+   "target": "https://catalog.archives.gov/id/296642531",
+   "kind": "cites"
+  },
+  {
+   "source": "/evidence-standards-for-ufo-reports/",
    "target": "https://www.archives.gov/research/military/air-force/ufos",
    "kind": "cites"
   },
   {
    "source": "/evidence-standards-for-ufo-reports/",
-   "target": "https://files.ncas.org/condon/text/summary.htm",
+   "target": "https://files.ncas.org/condon/text/sec-ii.htm",
    "kind": "cites"
   },
   {
@@ -4157,7 +4207,7 @@
   },
   {
    "source": "/evidence-standards-for-ufo-reports/",
-   "target": "https://files.ncas.org/condon/text/summary.htm",
+   "target": "https://files.ncas.org/condon/text/sec-ii.htm",
    "kind": "cites"
   },
   {
@@ -4172,17 +4222,17 @@
   },
   {
    "source": "/evidence-standards-for-ufo-reports/",
-   "target": "https://files.ncas.org/condon/text/summary.htm",
+   "target": "https://files.ncas.org/condon/text/sec-ii.htm",
    "kind": "cites"
   },
   {
    "source": "/evidence-standards-for-ufo-reports/",
-   "target": "https://files.ncas.org/condon/text/summary.htm",
+   "target": "https://files.ncas.org/condon/text/sec-ii.htm",
    "kind": "cites"
   },
   {
    "source": "/evidence-standards-for-ufo-reports/",
-   "target": "https://www.nicap.org/history.htm",
+   "target": "https://www.nicap.org/articles/Nicap_history_1976.htm",
    "kind": "cites"
   },
   {
@@ -4212,7 +4262,7 @@
   },
   {
    "source": "/evidence-standards-for-ufo-reports/",
-   "target": "https://files.ncas.org/condon/text/summary.htm",
+   "target": "https://files.ncas.org/condon/text/sec-ii.htm",
    "kind": "cites"
   },
   {
@@ -4272,7 +4322,7 @@
   },
   {
    "source": "/evidence-standards-for-ufo-reports/",
-   "target": "https://files.ncas.org/condon/text/summary.htm",
+   "target": "https://files.ncas.org/condon/text/sec-ii.htm",
    "kind": "cites"
   },
   {
@@ -4292,7 +4342,7 @@
   },
   {
    "source": "/evidence-standards-for-ufo-reports/",
-   "target": "https://www.nicap.org/history.htm",
+   "target": "https://www.nicap.org/articles/Nicap_history_1976.htm",
    "kind": "cites"
   },
   {
@@ -4302,7 +4352,7 @@
   },
   {
    "source": "/evidence-standards-for-ufo-reports/",
-   "target": "https://www.nicap.org/mcdonald/mcdonald.htm",
+   "target": "https://www.nicap.org/papers/mcdonald/Science%20in%20Default-Twenty-Two_Years_aaas_69.pdf",
    "kind": "cites"
   },
   {
@@ -4322,7 +4372,7 @@
   },
   {
    "source": "/evidence-standards-for-ufo-reports/",
-   "target": "https://files.ncas.org/condon/text/summary.htm",
+   "target": "https://files.ncas.org/condon/text/sec-ii.htm",
    "kind": "cites"
   },
   {
@@ -4332,7 +4382,7 @@
   },
   {
    "source": "/evidence-standards-for-ufo-reports/",
-   "target": "https://files.ncas.org/condon/text/summary.htm",
+   "target": "https://files.ncas.org/condon/text/sec-ii.htm",
    "kind": "cites"
   },
   {
@@ -4347,7 +4397,7 @@
   },
   {
    "source": "/evidence-standards-for-ufo-reports/",
-   "target": "https://files.ncas.org/condon/text/summary.htm",
+   "target": "https://files.ncas.org/condon/text/sec-ii.htm",
    "kind": "cites"
   },
   {
@@ -4372,7 +4422,7 @@
   },
   {
    "source": "/evidence-standards-for-ufo-reports/",
-   "target": "https://files.ncas.org/condon/text/summary.htm",
+   "target": "https://files.ncas.org/condon/text/sec-ii.htm",
    "kind": "cites"
   },
   {
@@ -4432,7 +4482,7 @@
   },
   {
    "source": "/what-was-project-blue-book/",
-   "target": "https://files.ncas.org/condon/text/summary.htm",
+   "target": "https://files.ncas.org/condon/text/sec-ii.htm",
    "kind": "cites"
   },
   {
@@ -4472,7 +4522,7 @@
   },
   {
    "source": "/what-was-project-blue-book/",
-   "target": "https://files.ncas.org/condon/text/summary.htm",
+   "target": "https://files.ncas.org/condon/text/sec-ii.htm",
    "kind": "cites"
   },
   {
@@ -4507,7 +4557,7 @@
   },
   {
    "source": "/what-was-project-blue-book/",
-   "target": "https://www.cia.gov/resources/csi/studies-in-intelligence/1997-issue-1/cia-s-role-in-the-study-of-ufos-1947-90/",
+   "target": "https://www.cia.gov/resources/csi/studies-in-intelligence/studies-in-intelligence-1997/cias-role-in-the-study-of-ufos-1947-1990",
    "kind": "cites"
   },
   {
@@ -4532,7 +4582,7 @@
   },
   {
    "source": "/what-was-project-blue-book/",
-   "target": "https://files.ncas.org/condon/text/summary.htm",
+   "target": "https://files.ncas.org/condon/text/sec-ii.htm",
    "kind": "cites"
   },
   {
@@ -4577,7 +4627,7 @@
   },
   {
    "source": "/what-was-project-blue-book/",
-   "target": "https://files.ncas.org/condon/text/summary.htm",
+   "target": "https://files.ncas.org/condon/text/sec-ii.htm",
    "kind": "cites"
   },
   {
@@ -4592,7 +4642,7 @@
   },
   {
    "source": "/what-was-project-blue-book/",
-   "target": "https://www.nicap.org/history.htm",
+   "target": "https://www.nicap.org/articles/Nicap_history_1976.htm",
    "kind": "cites"
   },
   {
@@ -4602,7 +4652,7 @@
   },
   {
    "source": "/what-was-project-blue-book/",
-   "target": "https://www.nicap.org/history.htm",
+   "target": "https://www.nicap.org/articles/Nicap_history_1976.htm",
    "kind": "cites"
   },
   {
@@ -4647,7 +4697,7 @@
   },
   {
    "source": "/what-was-project-blue-book/",
-   "target": "https://files.ncas.org/condon/text/summary.htm",
+   "target": "https://files.ncas.org/condon/text/sec-ii.htm",
    "kind": "cites"
   }
  ]

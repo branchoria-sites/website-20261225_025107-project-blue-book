@@ -1,13 +1,13 @@
 {
  "schema": "phoenix-knowledge/1",
  "page_count": 13,
- "source_count": 45,
+ "source_count": 54,
  "pages": [
   {
    "url": "/project-blue-book-the-us-air-forces-ufo/",
    "title": "Project Blue Book: The U.S. Air Force's UFO Investigation, 1952–1969",
    "description": "Project Blue Book was the United States Air Force’s central office for receiving, checking and filing reports of unidentified flying objects between 1952...",
-   "word_count": 1982,
+   "word_count": 1984,
    "section_count": 13,
    "sections": [
     {
@@ -66,7 +66,7 @@
    "citation_count": 63,
    "unique_sources": 24,
    "modality_counts": {
-    "statement": 89,
+    "statement": 92,
     "reported_fact": 9,
     "inference": 4,
     "speculation": 1,
@@ -77,7 +77,7 @@
    "url": "/condon-report-and-closure/",
    "title": "The Condon Report and the Closing of Project Blue Book",
    "description": "Explain the University of Colorado UFO Project (1966–1968), led by physicist Edward U.",
-   "word_count": 1975,
+   "word_count": 1974,
    "section_count": 7,
    "sections": [
     {
@@ -110,9 +110,9 @@
     }
    ],
    "citation_count": 60,
-   "unique_sources": 21,
+   "unique_sources": 20,
    "modality_counts": {
-    "statement": 68,
+    "statement": 71,
     "inference": 13,
     "reported_fact": 8,
     "speculation": 1,
@@ -123,7 +123,7 @@
    "url": "/how-to-read-the-afu-archive/",
    "title": "How to Read the AFU Specialist Archive",
    "description": "Read the Archives for the Unexplained (AFU) specialist collection as contemporary periodical evidence, not as a substitute for the official Blue Book record.",
-   "word_count": 2277,
+   "word_count": 2276,
    "section_count": 8,
    "sections": [
     {
@@ -162,7 +162,7 @@
    "citation_count": 44,
    "unique_sources": 13,
    "modality_counts": {
-    "statement": 102,
+    "statement": 104,
     "inference": 8,
     "reported_fact": 10,
     "speculation": 3,
@@ -173,7 +173,7 @@
    "url": "/key-cases-mantell-washington-1952/",
    "title": "Key Cases: Mantell, Washington 1952, Levelland, Socorro and Michigan",
    "description": "Examine the cases that defined Project Blue Book and its predecessors: the 1948 Mantell incident (Captain Thomas F. Mantell Jr.), the 1952 Washington, D.C.",
-   "word_count": 2691,
+   "word_count": 2723,
    "section_count": 9,
    "sections": [
     {
@@ -213,13 +213,14 @@
      "text": "Endnotes"
     }
    ],
-   "citation_count": 78,
-   "unique_sources": 28,
+   "citation_count": 80,
+   "unique_sources": 30,
    "modality_counts": {
-    "statement": 91,
+    "statement": 99,
     "reported_fact": 12,
     "inference": 10,
-    "speculation": 2
+    "speculation": 2,
+    "disputed": 1
    }
   },
   {
@@ -265,7 +266,7 @@
    "citation_count": 74,
    "unique_sources": 17,
    "modality_counts": {
-    "statement": 100,
+    "statement": 101,
     "reported_fact": 10,
     "inference": 7,
     "disputed": 4
@@ -275,7 +276,7 @@
    "url": "/frequently-asked-questions-about-project/",
    "title": "Frequently Asked Questions About Project Blue Book",
    "description": "Answer the questions readers ask most about Project Blue Book: Was it a cover-up? What did the 701 unidentified cases mean? Did Blue Book investigate Roswell?",
-   "word_count": 1739,
+   "word_count": 1697,
    "section_count": 9,
    "sections": [
     {
@@ -320,7 +321,7 @@
    "modality_counts": {
     "inference": 8,
     "reported_fact": 11,
-    "statement": 60,
+    "statement": 63,
     "disputed": 2
    }
   },
@@ -328,7 +329,7 @@
    "url": "/glossary-of-project-blue-book-terms/",
    "title": "Glossary of Project Blue Book Terms",
    "description": "Define at least 15 key terms and acronyms a reader needs for Project Blue Book: Project Sign, Project Grudge, Project Blue Book, ATIC, Wright-Patterson AFB,...",
-   "word_count": 1356,
+   "word_count": 1362,
    "section_count": 6,
    "sections": [
     {
@@ -359,8 +360,8 @@
    "citation_count": 64,
    "unique_sources": 19,
    "modality_counts": {
+    "statement": 65,
     "reported_fact": 8,
-    "statement": 62,
     "speculation": 1,
     "inference": 3,
     "disputed": 1
@@ -370,7 +371,7 @@
    "url": "/sources-and-further-reading/",
    "title": "Sources and Further Reading",
    "description": "A source register for the site: the AFU archive series used (Saucer News, UFO Newsclipping Service, APRO Bulletin, CRIFO Orbit, CSI New York, Data Net),...",
-   "word_count": 1867,
+   "word_count": 1881,
    "section_count": 8,
    "sections": [
     {
@@ -406,13 +407,13 @@
      "text": "Endnotes"
     }
    ],
-   "citation_count": 49,
-   "unique_sources": 24,
+   "citation_count": 51,
+   "unique_sources": 26,
    "modality_counts": {
-    "statement": 82,
+    "statement": 85,
+    "reported_fact": 11,
     "disputed": 2,
     "inference": 3,
-    "reported_fact": 10,
     "speculation": 1
    }
   },
@@ -420,7 +421,7 @@
    "url": "/timeline-of-project-blue-book-19471969/",
    "title": "Timeline of Project Blue Book, 1947–1969",
    "description": "A dated chronology of the key events in the U.S.",
-   "word_count": 1768,
+   "word_count": 1781,
    "section_count": 8,
    "sections": [
     {
@@ -456,10 +457,10 @@
      "text": "Endnotes"
     }
    ],
-   "citation_count": 47,
-   "unique_sources": 14,
+   "citation_count": 48,
+   "unique_sources": 15,
    "modality_counts": {
-    "statement": 84,
+    "statement": 86,
     "disputed": 5,
     "speculation": 1,
     "reported_fact": 7,
@@ -470,7 +471,7 @@
    "url": "/sign-grudge-and-blue-book/",
    "title": "Project Sign, Project Grudge and Project Blue Book Compared",
    "description": "Compare the Air Force's three successive UFO projects — Project Sign (1948), Project Grudge (1949) and Project Blue Book (1952–1969) — on mandate,...",
-   "word_count": 2289,
+   "word_count": 2287,
    "section_count": 7,
    "sections": [
     {
@@ -505,7 +506,7 @@
    "citation_count": 57,
    "unique_sources": 16,
    "modality_counts": {
-    "statement": 91,
+    "statement": 97,
     "disputed": 4,
     "inference": 5,
     "speculation": 3,
@@ -516,7 +517,7 @@
    "url": "/ruppelt-hynek-and-the-officers/",
    "title": "Edward J. Ruppelt, J. Allen Hynek and the Blue Book Officers",
    "description": "Profile the people who ran and advised Project Blue Book: Edward J.",
-   "word_count": 1997,
+   "word_count": 1994,
    "section_count": 7,
    "sections": [
     {
@@ -552,7 +553,7 @@
    "unique_sources": 13,
    "modality_counts": {
     "inference": 8,
-    "statement": 78,
+    "statement": 82,
     "reported_fact": 4,
     "speculation": 5
    }
@@ -561,7 +562,7 @@
    "url": "/evidence-standards-for-ufo-reports/",
    "title": "Evidence Standards for UFO Reports",
    "description": "Set out the evidential standards that should be applied to UFO reports and assess where Project Blue Book met or fell short of them: witness reliability...",
-   "word_count": 2793,
+   "word_count": 2858,
    "section_count": 11,
    "sections": [
     {
@@ -609,10 +610,10 @@
      "text": "Endnotes"
     }
    ],
-   "citation_count": 86,
-   "unique_sources": 24,
+   "citation_count": 91,
+   "unique_sources": 29,
    "modality_counts": {
-    "statement": 119,
+    "statement": 128,
     "reported_fact": 17,
     "inference": 9,
     "disputed": 2,
@@ -623,7 +624,7 @@
    "url": "/what-was-project-blue-book/",
    "title": "What Was Project Blue Book?",
    "description": "Explain what Project Blue Book was: the U.S. Air Force's official UFO investigation from 1952 to 1969, its origins in Project Sign (1948) and Project Grudge...",
-   "word_count": 1989,
+   "word_count": 1991,
    "section_count": 8,
    "sections": [
     {
@@ -662,7 +663,7 @@
    "citation_count": 46,
    "unique_sources": 14,
    "modality_counts": {
-    "statement": 70,
+    "statement": 75,
     "inference": 7,
     "reported_fact": 16,
     "speculation": 3,
@@ -684,10 +685,10 @@
    "cited_by": 105
   },
   {
-   "href": "https://files.ncas.org/condon/text/summary.htm",
-   "label": "University of Colorado, *Scientific Study of Unidentified Flying Objects* (Condon Report), summary, https://files.ncas.org/condon/text/summary.htm. (1968). Accessed December 25, 2026",
+   "href": "https://files.ncas.org/condon/text/sec-ii.htm",
+   "label": "University of Colorado, *Scientific Study of Unidentified Flying Objects* (Condon Report), summary, https://files.ncas.org/condon/text/sec-ii.htm. (1968). Accessed December 25, 2026",
    "domain": "files.ncas.org",
-   "cited_by": 70
+   "cited_by": 71
   },
   {
    "href": "https://www.britannica.com/topic/Project-Blue-Book",
@@ -744,8 +745,8 @@
    "cited_by": 22
   },
   {
-   "href": "https://www.nicap.org/history.htm",
-   "label": "NICAP, “A Brief History of NICAP,” https://www.nicap.org/history.htm. Accessed December 25, 2026",
+   "href": "https://www.nicap.org/articles/Nicap_history_1976.htm",
+   "label": "NICAP, “A Brief History of NICAP,” https://www.nicap.org/articles/Nicap_history_1976.htm. Accessed December 25, 2026",
    "domain": "nicap.org",
    "cited_by": 21
   },
@@ -756,8 +757,8 @@
    "cited_by": 20
   },
   {
-   "href": "https://www.nicap.org/mcdonald/mcdonald.htm",
-   "label": "James E. McDonald, “Science in Default: Twenty-Two Years of Inadequate UFO Investigations” (1969), https://www.nicap.org/mcdonald/mcdonald.htm. Accessed December 25, 2026",
+   "href": "https://www.nicap.org/papers/mcdonald/Science%20in%20Default-Twenty-Two_Years_aaas_69.pdf",
+   "label": "James E. McDonald, “Science in Default: Twenty-Two Years of Inadequate UFO Investigations” (1969), https://www.nicap.org/papers/mcdonald/Science%20in%20Default-Twenty-Two_Years_aaas_69.pdf. Accessed December 25, 2026",
    "domain": "nicap.org",
    "cited_by": 18
   },
@@ -774,8 +775,8 @@
    "cited_by": 15
   },
   {
-   "href": "https://www.cia.gov/resources/csi/studies-in-intelligence/1997-issue-1/cia-s-role-in-the-study-of-ufos-1947-90/",
-   "label": "Gerald K. Haines, “CIA’s Role in the Study of UFOs, 1947–90,” *Studies in Intelligence*, 1997, https://www.cia.gov/resources/csi/studies-in-intelligence/1997-issue-1/cia-s-role-in-the-study-of-ufos-1947-90/. Accessed December 25, 2026",
+   "href": "https://www.cia.gov/resources/csi/studies-in-intelligence/studies-in-intelligence-1997/cias-role-in-the-study-of-ufos-1947-1990",
+   "label": "Gerald K. Haines, “CIA’s Role in the Study of UFOs, 1947–90,” *Studies in Intelligence*, 1997, https://www.cia.gov/resources/csi/studies-in-intelligence/studies-in-intelligence-1997/cias-role-in-the-study-of-ufos-1947-1990. Accessed December 25, 2026",
    "domain": "cia.gov",
    "cited_by": 13
   },
@@ -830,12 +831,6 @@
   {
    "href": "https://files.ncas.org/condon/text/sec-i.htm",
    "label": "University of Colorado, *Scientific Study of Unidentified Flying Objects* (Condon Report), “Conclusions and Recommendations,” https://files.ncas.org/condon/text/sec-i.htm. (1968). Accessed December 25, 2026",
-   "domain": "files.ncas.org",
-   "cited_by": 1
-  },
-  {
-   "href": "https://files.ncas.org/condon/text/sec-ii.htm",
-   "label": "University of Colorado, *Scientific Study of Unidentified Flying Objects* (Condon Report), “Summary of the Study,” https://files.ncas.org/condon/text/sec-ii.htm. (1968). Accessed December 25, 2026",
    "domain": "files.ncas.org",
    "cited_by": 1
   },
@@ -918,6 +913,18 @@
    "cited_by": 1
   },
   {
+   "href": "https://catalog.archives.gov/id/595553",
+   "label": "National Archives Catalog, “Saucers Over Washington, DC,” https://catalog.archives.gov/id/595553. (1952). Accessed December 25, 2026",
+   "domain": "catalog.archives.gov",
+   "cited_by": 1
+  },
+  {
+   "href": "https://catalog.archives.gov/id/28980542",
+   "label": "National Archives Catalog, “15 Mi S Of Cameron, Arizona, October 1958,” https://catalog.archives.gov/id/28980542. (1958). Accessed December 25, 2026",
+   "domain": "catalog.archives.gov",
+   "cited_by": 1
+  },
+  {
    "href": "https://vault.fbi.gov/UFO",
    "label": "Federal Bureau of Investigation, “UFO,” FBI Vault, https://vault.fbi.gov/UFO. Accessed December 25, 2026",
    "domain": "vault.fbi.gov",
@@ -936,9 +943,57 @@
    "cited_by": 1
   },
   {
+   "href": "https://files.ncas.org/condon/text/appndx-a.htm",
+   "label": "University of Colorado, *Scientific Study of Unidentified Flying Objects* (Condon Report), “Special Report of the USAF Scientific Advisory Board,” https://files.ncas.org/condon/text/appndx-a.htm. (1968). Accessed December 25, 2026",
+   "domain": "files.ncas.org",
+   "cited_by": 1
+  },
+  {
+   "href": "https://files.ncas.org/condon/text/appndx-c.htm",
+   "label": "University of Colorado, *Scientific Study of Unidentified Flying Objects* (Condon Report), “Gerald Kuiper 1967 Speech,” https://files.ncas.org/condon/text/appndx-c.htm. (1968). Accessed December 25, 2026",
+   "domain": "files.ncas.org",
+   "cited_by": 1
+  },
+  {
+   "href": "https://files.ncas.org/condon/text/s5chap01.htm",
+   "label": "University of Colorado, *Scientific Study of Unidentified Flying Objects* (Condon Report), “UFOs in History,” https://files.ncas.org/condon/text/s5chap01.htm. (1968). Accessed December 25, 2026",
+   "domain": "files.ncas.org",
+   "cited_by": 1
+  },
+  {
    "href": "https://files.ncas.org/condon/text/s5chap02.htm",
    "label": "University of Colorado, *Scientific Study of Unidentified Flying Objects* (Condon Report), “UFOs, 1947–1968,” https://files.ncas.org/condon/text/s5chap02.htm. (1968). Accessed December 25, 2026",
    "domain": "files.ncas.org",
+   "cited_by": 1
+  },
+  {
+   "href": "https://files.ncas.org/condon/text/s3chap02.htm",
+   "label": "University of Colorado, *Scientific Study of Unidentified Flying Objects* (Condon Report), “Analysis of UFO Photographic Evidence,” https://files.ncas.org/condon/text/s3chap02.htm. (1968). Accessed December 25, 2026",
+   "domain": "files.ncas.org",
+   "cited_by": 1
+  },
+  {
+   "href": "https://files.ncas.org/condon/text/s3chap04.htm",
+   "label": "University of Colorado, *Scientific Study of Unidentified Flying Objects* (Condon Report), “Indirect Physical Evidence,” https://files.ncas.org/condon/text/s3chap04.htm. (1968). Accessed December 25, 2026",
+   "domain": "files.ncas.org",
+   "cited_by": 1
+  },
+  {
+   "href": "https://files.ncas.org/condon/text/s6chap01.htm",
+   "label": "University of Colorado, *Scientific Study of Unidentified Flying Objects* (Condon Report), “Perceptual Problems,” https://files.ncas.org/condon/text/s6chap01.htm. (1968). Accessed December 25, 2026",
+   "domain": "files.ncas.org",
+   "cited_by": 1
+  },
+  {
+   "href": "https://files.ncas.org/condon/text/s4chap03.htm",
+   "label": "University of Colorado, *Scientific Study of Unidentified Flying Objects* (Condon Report), “Photographic Case Studies,” https://files.ncas.org/condon/text/s4chap03.htm. (1968). Accessed December 25, 2026",
+   "domain": "files.ncas.org",
+   "cited_by": 1
+  },
+  {
+   "href": "https://catalog.archives.gov/id/296642531",
+   "label": "National Archives Catalog, “Physical Specimen 7-3745-454 (Artifact 341-29-493) from Angelus Crest Highway, California, October 1947,” https://catalog.archives.gov/id/296642531. (1947). Accessed December 25, 2026",
+   "domain": "catalog.archives.gov",
    "cited_by": 1
   }
  ],
@@ -985,9 +1040,9 @@
    "refs": [
     {
      "marker": 4,
-     "href": "https://files.ncas.org/condon/text/summary.htm",
+     "href": "https://files.ncas.org/condon/text/sec-ii.htm",
      "domain": "files.ncas.org",
-     "label": "University of Colorado, *Scientific Study of Unidentified Flying Objects* (Condon Report), summary, https://files.ncas.org/condon/text/summary.htm. (1968). Accessed December 25, 2026"
+     "label": "University of Colorado, *Scientific Study of Unidentified Flying Objects* (Condon Report), summary, https://files.ncas.org/condon/text/sec-ii.htm. (1968). Accessed December 25, 2026"
     }
    ]
   },
@@ -1024,9 +1079,9 @@
     },
     {
      "marker": 4,
-     "href": "https://files.ncas.org/condon/text/summary.htm",
+     "href": "https://files.ncas.org/condon/text/sec-ii.htm",
      "domain": "files.ncas.org",
-     "label": "University of Colorado, *Scientific Study of Unidentified Flying Objects* (Condon Report), summary, https://files.ncas.org/condon/text/summary.htm. (1968). Accessed December 25, 2026"
+     "label": "University of Colorado, *Scientific Study of Unidentified Flying Objects* (Condon Report), summary, https://files.ncas.org/condon/text/sec-ii.htm. (1968). Accessed December 25, 2026"
     }
    ]
   },
@@ -1047,9 +1102,9 @@
     },
     {
      "marker": 8,
-     "href": "https://www.cia.gov/resources/csi/studies-in-intelligence/1997-issue-1/cia-s-role-in-the-study-of-ufos-1947-90/",
+     "href": "https://www.cia.gov/resources/csi/studies-in-intelligence/studies-in-intelligence-1997/cias-role-in-the-study-of-ufos-1947-1990",
      "domain": "cia.gov",
-     "label": "Gerald K. Haines, “CIA’s Role in the Study of UFOs, 1947–90,” *Studies in Intelligence*, 1997, https://www.cia.gov/resources/csi/studies-in-intelligence/1997-issue-1/cia-s-role-in-the-study-of-ufos-1947-90/. Accessed December 25, 2026"
+     "label": "Gerald K. Haines, “CIA’s Role in the Study of UFOs, 1947–90,” *Studies in Intelligence*, 1997, https://www.cia.gov/resources/csi/studies-in-intelligence/studies-in-intelligence-1997/cias-role-in-the-study-of-ufos-1947-1990. Accessed December 25, 2026"
     }
    ]
   },
@@ -1135,9 +1190,9 @@
    "refs": [
     {
      "marker": 9,
-     "href": "https://www.nicap.org/history.htm",
+     "href": "https://www.nicap.org/articles/Nicap_history_1976.htm",
      "domain": "nicap.org",
-     "label": "NICAP, “A Brief History of NICAP,” https://www.nicap.org/history.htm. Accessed December 25, 2026"
+     "label": "NICAP, “A Brief History of NICAP,” https://www.nicap.org/articles/Nicap_history_1976.htm. Accessed December 25, 2026"
     },
     {
      "marker": 16,
@@ -1289,7 +1344,7 @@
   },
   {
    "page": "/project-blue-book-the-us-air-forces-ufo/",
-   "text": "A 1955–56 issue of CRIFO Orbit described him as the former head of Blue Book at the Air Technical Intelligence Center and reported his categorical denial that UFOs were an American or other earthly development .",
+   "text": "It reported his categorical denial that UFOs were an American or other earthly development .",
    "modality": "reported_fact",
    "markers": [
     12
@@ -1369,9 +1424,9 @@
    "refs": [
     {
      "marker": 9,
-     "href": "https://www.nicap.org/history.htm",
+     "href": "https://www.nicap.org/articles/Nicap_history_1976.htm",
      "domain": "nicap.org",
-     "label": "NICAP, “A Brief History of NICAP,” https://www.nicap.org/history.htm. Accessed December 25, 2026"
+     "label": "NICAP, “A Brief History of NICAP,” https://www.nicap.org/articles/Nicap_history_1976.htm. Accessed December 25, 2026"
     },
     {
      "marker": 10,
@@ -1383,7 +1438,7 @@
   },
   {
    "page": "/project-blue-book-the-us-air-forces-ufo/",
-   "text": "Its central complaint was that Blue Book was too quick to explain sightings, failed to follow up strong radar and pilot reports, withheld information and treated witnesses as a public-relations nuisance rather than as sources of evidence .",
+   "text": "It treated witnesses as a public-relations nuisance rather than as sources of evidence .",
    "modality": "statement",
    "markers": [
     10,
@@ -1398,9 +1453,9 @@
     },
     {
      "marker": 15,
-     "href": "https://www.nicap.org/mcdonald/mcdonald.htm",
+     "href": "https://www.nicap.org/papers/mcdonald/Science%20in%20Default-Twenty-Two_Years_aaas_69.pdf",
      "domain": "nicap.org",
-     "label": "James E. McDonald, “Science in Default: Twenty-Two Years of Inadequate UFO Investigations” (1969), https://www.nicap.org/mcdonald/mcdonald.htm. Accessed December 25, 2026"
+     "label": "James E. McDonald, “Science in Default: Twenty-Two Years of Inadequate UFO Investigations” (1969), https://www.nicap.org/papers/mcdonald/Science%20in%20Default-Twenty-Two_Years_aaas_69.pdf. Accessed December 25, 2026"
     }
    ]
   },
@@ -1554,9 +1609,9 @@
     },
     {
      "marker": 4,
-     "href": "https://files.ncas.org/condon/text/summary.htm",
+     "href": "https://files.ncas.org/condon/text/sec-ii.htm",
      "domain": "files.ncas.org",
-     "label": "University of Colorado, *Scientific Study of Unidentified Flying Objects* (Condon Report), summary, https://files.ncas.org/condon/text/summary.htm. (1968). Accessed December 25, 2026"
+     "label": "University of Colorado, *Scientific Study of Unidentified Flying Objects* (Condon Report), summary, https://files.ncas.org/condon/text/sec-ii.htm. (1968). Accessed December 25, 2026"
     }
    ]
   },
@@ -1577,9 +1632,9 @@
     },
     {
      "marker": 4,
-     "href": "https://files.ncas.org/condon/text/summary.htm",
+     "href": "https://files.ncas.org/condon/text/sec-ii.htm",
      "domain": "files.ncas.org",
-     "label": "University of Colorado, *Scientific Study of Unidentified Flying Objects* (Condon Report), summary, https://files.ncas.org/condon/text/summary.htm. (1968). Accessed December 25, 2026"
+     "label": "University of Colorado, *Scientific Study of Unidentified Flying Objects* (Condon Report), summary, https://files.ncas.org/condon/text/sec-ii.htm. (1968). Accessed December 25, 2026"
     }
    ]
   },
@@ -1616,9 +1671,9 @@
    "refs": [
     {
      "marker": 15,
-     "href": "https://www.nicap.org/mcdonald/mcdonald.htm",
+     "href": "https://www.nicap.org/papers/mcdonald/Science%20in%20Default-Twenty-Two_Years_aaas_69.pdf",
      "domain": "nicap.org",
-     "label": "James E. McDonald, “Science in Default: Twenty-Two Years of Inadequate UFO Investigations” (1969), https://www.nicap.org/mcdonald/mcdonald.htm. Accessed December 25, 2026"
+     "label": "James E. McDonald, “Science in Default: Twenty-Two Years of Inadequate UFO Investigations” (1969), https://www.nicap.org/papers/mcdonald/Science%20in%20Default-Twenty-Two_Years_aaas_69.pdf. Accessed December 25, 2026"
     }
    ]
   },
@@ -1791,7 +1846,7 @@
   },
   {
    "page": "/condon-report-and-closure/",
-   "text": "The report did not prove that every UFO was mundane, nor did it resolve Blue Book’s 701 unidentified cases; it supplied a scientific rationale for ending a reporting programme that the Air Force had already found politically costly .",
+   "text": "It supplied a scientific rationale for ending a reporting programme that the Air Force had already found politically costly .",
    "modality": "reported_fact",
    "markers": [
     1,
@@ -1813,9 +1868,9 @@
     },
     {
      "marker": 3,
-     "href": "https://files.ncas.org/condon/text/summary.htm",
+     "href": "https://files.ncas.org/condon/text/sec-ii.htm",
      "domain": "files.ncas.org",
-     "label": "University of Colorado, *Scientific Study of Unidentified Flying Objects* (Condon Report), Summary, https://files.ncas.org/condon/text/summary.htm. (1968). Accessed December 25, 2026"
+     "label": "University of Colorado, *Scientific Study of Unidentified Flying Objects* (Condon Report), Summary, https://files.ncas.org/condon/text/sec-ii.htm. (1968). Accessed December 25, 2026"
     }
    ]
   },
@@ -1824,21 +1879,21 @@
    "text": "The report's conclusions and recommendations are set out in Section I , and its summary of the study is in Section II .",
    "modality": "statement",
    "markers": [
-    19,
-    20
+    3,
+    19
    ],
    "refs": [
+    {
+     "marker": 3,
+     "href": "https://files.ncas.org/condon/text/sec-ii.htm",
+     "domain": "files.ncas.org",
+     "label": "University of Colorado, *Scientific Study of Unidentified Flying Objects* (Condon Report), Summary, https://files.ncas.org/condon/text/sec-ii.htm. (1968). Accessed December 25, 2026"
+    },
     {
      "marker": 19,
      "href": "https://files.ncas.org/condon/text/sec-i.htm",
      "domain": "files.ncas.org",
      "label": "University of Colorado, *Scientific Study of Unidentified Flying Objects* (Condon Report), “Conclusions and Recommendations,” https://files.ncas.org/condon/text/sec-i.htm. (1968). Accessed December 25, 2026"
-    },
-    {
-     "marker": 20,
-     "href": "https://files.ncas.org/condon/text/sec-ii.htm",
-     "domain": "files.ncas.org",
-     "label": "University of Colorado, *Scientific Study of Unidentified Flying Objects* (Condon Report), “Summary of the Study,” https://files.ncas.org/condon/text/sec-ii.htm. (1968). Accessed December 25, 2026"
     }
    ]
   },
@@ -1847,18 +1902,18 @@
    "text": "Its review of direct physical evidence is in Section III, Chapter 3 , and its survey of foreign official programmes is in Section V, Chapter 3 .",
    "modality": "statement",
    "markers": [
-    21,
-    22
+    20,
+    21
    ],
    "refs": [
     {
-     "marker": 21,
+     "marker": 20,
      "href": "https://files.ncas.org/condon/text/s3chap03.htm",
      "domain": "files.ncas.org",
      "label": "University of Colorado, *Scientific Study of Unidentified Flying Objects* (Condon Report), “Direct Physical Evidence,” https://files.ncas.org/condon/text/s3chap03.htm. (1968). Accessed December 25, 2026"
     },
     {
-     "marker": 22,
+     "marker": 21,
      "href": "https://files.ncas.org/condon/text/s5chap03.htm",
      "domain": "files.ncas.org",
      "label": "University of Colorado, *Scientific Study of Unidentified Flying Objects* (Condon Report), “Official UFO Study Programs in Foreign Countries,” https://files.ncas.org/condon/text/s5chap03.htm. (1968). Accessed December 25, 2026"
@@ -2013,15 +2068,15 @@
     },
     {
      "marker": 7,
-     "href": "https://www.cia.gov/resources/csi/studies-in-intelligence/1997-issue-1/cia-s-role-in-the-study-of-ufos-1947-90/",
+     "href": "https://www.cia.gov/resources/csi/studies-in-intelligence/studies-in-intelligence-1997/cias-role-in-the-study-of-ufos-1947-1990",
      "domain": "cia.gov",
-     "label": "Gerald K. Haines, “CIA’s Role in the Study of UFOs, 1947–90,” *Studies in Intelligence*, 1997, https://www.cia.gov/resources/csi/studies-in-intelligence/1997-issue-1/cia-s-role-in-the-study-of-ufos-1947-90/. Accessed December 25, 2026"
+     "label": "Gerald K. Haines, “CIA’s Role in the Study of UFOs, 1947–90,” *Studies in Intelligence*, 1997, https://www.cia.gov/resources/csi/studies-in-intelligence/studies-in-intelligence-1997/cias-role-in-the-study-of-ufos-1947-1990. Accessed December 25, 2026"
     }
    ]
   },
   {
    "page": "/condon-report-and-closure/",
-   "text": "A later French bulletin, Lumieres dans la Nuit, recalled a Robertson Panel recommendation to study the phenomenon discreetly while an official body carried out “demystification” and described the panel as having been created to control Blue Book’s work .",
+   "text": "It described the panel as having been created to control Blue Book’s work .",
    "modality": "statement",
    "markers": [
     16
@@ -2062,9 +2117,9 @@
    "refs": [
     {
      "marker": 3,
-     "href": "https://files.ncas.org/condon/text/summary.htm",
+     "href": "https://files.ncas.org/condon/text/sec-ii.htm",
      "domain": "files.ncas.org",
-     "label": "University of Colorado, *Scientific Study of Unidentified Flying Objects* (Condon Report), Summary, https://files.ncas.org/condon/text/summary.htm. (1968). Accessed December 25, 2026"
+     "label": "University of Colorado, *Scientific Study of Unidentified Flying Objects* (Condon Report), Summary, https://files.ncas.org/condon/text/sec-ii.htm. (1968). Accessed December 25, 2026"
     },
     {
      "marker": 4,
@@ -2084,9 +2139,9 @@
    "refs": [
     {
      "marker": 10,
-     "href": "https://www.nicap.org/mcdonald/mcdonald.htm",
+     "href": "https://www.nicap.org/papers/mcdonald/Science%20in%20Default-Twenty-Two_Years_aaas_69.pdf",
      "domain": "nicap.org",
-     "label": "James E. McDonald, “Science in Default: Twenty-Two Years of Inadequate UFO Investigations” (1969), https://www.nicap.org/mcdonald/mcdonald.htm. Accessed December 25, 2026"
+     "label": "James E. McDonald, “Science in Default: Twenty-Two Years of Inadequate UFO Investigations” (1969), https://www.nicap.org/papers/mcdonald/Science%20in%20Default-Twenty-Two_Years_aaas_69.pdf. Accessed December 25, 2026"
     }
    ]
   },
@@ -2100,9 +2155,9 @@
    "refs": [
     {
      "marker": 3,
-     "href": "https://files.ncas.org/condon/text/summary.htm",
+     "href": "https://files.ncas.org/condon/text/sec-ii.htm",
      "domain": "files.ncas.org",
-     "label": "University of Colorado, *Scientific Study of Unidentified Flying Objects* (Condon Report), Summary, https://files.ncas.org/condon/text/summary.htm. (1968). Accessed December 25, 2026"
+     "label": "University of Colorado, *Scientific Study of Unidentified Flying Objects* (Condon Report), Summary, https://files.ncas.org/condon/text/sec-ii.htm. (1968). Accessed December 25, 2026"
     }
    ]
   },
@@ -2133,9 +2188,9 @@
    "refs": [
     {
      "marker": 8,
-     "href": "https://www.nicap.org/history.htm",
+     "href": "https://www.nicap.org/articles/Nicap_history_1976.htm",
      "domain": "nicap.org",
-     "label": "National Investigations Committee on Aerial Phenomena, “A Brief History of NICAP,” https://www.nicap.org/history.htm. Accessed December 25, 2026"
+     "label": "National Investigations Committee on Aerial Phenomena, “A Brief History of NICAP,” https://www.nicap.org/articles/Nicap_history_1976.htm. Accessed December 25, 2026"
     },
     {
      "marker": 9,
@@ -2172,15 +2227,15 @@
    "refs": [
     {
      "marker": 8,
-     "href": "https://www.nicap.org/history.htm",
+     "href": "https://www.nicap.org/articles/Nicap_history_1976.htm",
      "domain": "nicap.org",
-     "label": "National Investigations Committee on Aerial Phenomena, “A Brief History of NICAP,” https://www.nicap.org/history.htm. Accessed December 25, 2026"
+     "label": "National Investigations Committee on Aerial Phenomena, “A Brief History of NICAP,” https://www.nicap.org/articles/Nicap_history_1976.htm. Accessed December 25, 2026"
     },
     {
      "marker": 10,
-     "href": "https://www.nicap.org/mcdonald/mcdonald.htm",
+     "href": "https://www.nicap.org/papers/mcdonald/Science%20in%20Default-Twenty-Two_Years_aaas_69.pdf",
      "domain": "nicap.org",
-     "label": "James E. McDonald, “Science in Default: Twenty-Two Years of Inadequate UFO Investigations” (1969), https://www.nicap.org/mcdonald/mcdonald.htm. Accessed December 25, 2026"
+     "label": "James E. McDonald, “Science in Default: Twenty-Two Years of Inadequate UFO Investigations” (1969), https://www.nicap.org/papers/mcdonald/Science%20in%20Default-Twenty-Two_Years_aaas_69.pdf. Accessed December 25, 2026"
     }
    ]
   },
@@ -2194,9 +2249,9 @@
    "refs": [
     {
      "marker": 3,
-     "href": "https://files.ncas.org/condon/text/summary.htm",
+     "href": "https://files.ncas.org/condon/text/sec-ii.htm",
      "domain": "files.ncas.org",
-     "label": "University of Colorado, *Scientific Study of Unidentified Flying Objects* (Condon Report), Summary, https://files.ncas.org/condon/text/summary.htm. (1968). Accessed December 25, 2026"
+     "label": "University of Colorado, *Scientific Study of Unidentified Flying Objects* (Condon Report), Summary, https://files.ncas.org/condon/text/sec-ii.htm. (1968). Accessed December 25, 2026"
     }
    ]
   },
@@ -2210,9 +2265,9 @@
    "refs": [
     {
      "marker": 3,
-     "href": "https://files.ncas.org/condon/text/summary.htm",
+     "href": "https://files.ncas.org/condon/text/sec-ii.htm",
      "domain": "files.ncas.org",
-     "label": "University of Colorado, *Scientific Study of Unidentified Flying Objects* (Condon Report), Summary, https://files.ncas.org/condon/text/summary.htm. (1968). Accessed December 25, 2026"
+     "label": "University of Colorado, *Scientific Study of Unidentified Flying Objects* (Condon Report), Summary, https://files.ncas.org/condon/text/sec-ii.htm. (1968). Accessed December 25, 2026"
     }
    ]
   },
@@ -2240,9 +2295,9 @@
     },
     {
      "marker": 3,
-     "href": "https://files.ncas.org/condon/text/summary.htm",
+     "href": "https://files.ncas.org/condon/text/sec-ii.htm",
      "domain": "files.ncas.org",
-     "label": "University of Colorado, *Scientific Study of Unidentified Flying Objects* (Condon Report), Summary, https://files.ncas.org/condon/text/summary.htm. (1968). Accessed December 25, 2026"
+     "label": "University of Colorado, *Scientific Study of Unidentified Flying Objects* (Condon Report), Summary, https://files.ncas.org/condon/text/sec-ii.htm. (1968). Accessed December 25, 2026"
     }
    ]
   },
@@ -2257,9 +2312,9 @@
    "refs": [
     {
      "marker": 3,
-     "href": "https://files.ncas.org/condon/text/summary.htm",
+     "href": "https://files.ncas.org/condon/text/sec-ii.htm",
      "domain": "files.ncas.org",
-     "label": "University of Colorado, *Scientific Study of Unidentified Flying Objects* (Condon Report), Summary, https://files.ncas.org/condon/text/summary.htm. (1968). Accessed December 25, 2026"
+     "label": "University of Colorado, *Scientific Study of Unidentified Flying Objects* (Condon Report), Summary, https://files.ncas.org/condon/text/sec-ii.htm. (1968). Accessed December 25, 2026"
     },
     {
      "marker": 4,
@@ -2286,9 +2341,9 @@
     },
     {
      "marker": 3,
-     "href": "https://files.ncas.org/condon/text/summary.htm",
+     "href": "https://files.ncas.org/condon/text/sec-ii.htm",
      "domain": "files.ncas.org",
-     "label": "University of Colorado, *Scientific Study of Unidentified Flying Objects* (Condon Report), Summary, https://files.ncas.org/condon/text/summary.htm. (1968). Accessed December 25, 2026"
+     "label": "University of Colorado, *Scientific Study of Unidentified Flying Objects* (Condon Report), Summary, https://files.ncas.org/condon/text/sec-ii.htm. (1968). Accessed December 25, 2026"
     }
    ]
   },
@@ -2302,9 +2357,9 @@
    "refs": [
     {
      "marker": 10,
-     "href": "https://www.nicap.org/mcdonald/mcdonald.htm",
+     "href": "https://www.nicap.org/papers/mcdonald/Science%20in%20Default-Twenty-Two_Years_aaas_69.pdf",
      "domain": "nicap.org",
-     "label": "James E. McDonald, “Science in Default: Twenty-Two Years of Inadequate UFO Investigations” (1969), https://www.nicap.org/mcdonald/mcdonald.htm. Accessed December 25, 2026"
+     "label": "James E. McDonald, “Science in Default: Twenty-Two Years of Inadequate UFO Investigations” (1969), https://www.nicap.org/papers/mcdonald/Science%20in%20Default-Twenty-Two_Years_aaas_69.pdf. Accessed December 25, 2026"
     }
    ]
   },
@@ -2318,9 +2373,9 @@
    "refs": [
     {
      "marker": 10,
-     "href": "https://www.nicap.org/mcdonald/mcdonald.htm",
+     "href": "https://www.nicap.org/papers/mcdonald/Science%20in%20Default-Twenty-Two_Years_aaas_69.pdf",
      "domain": "nicap.org",
-     "label": "James E. McDonald, “Science in Default: Twenty-Two Years of Inadequate UFO Investigations” (1969), https://www.nicap.org/mcdonald/mcdonald.htm. Accessed December 25, 2026"
+     "label": "James E. McDonald, “Science in Default: Twenty-Two Years of Inadequate UFO Investigations” (1969), https://www.nicap.org/papers/mcdonald/Science%20in%20Default-Twenty-Two_Years_aaas_69.pdf. Accessed December 25, 2026"
     }
    ]
   },
@@ -2335,15 +2390,15 @@
    "refs": [
     {
      "marker": 8,
-     "href": "https://www.nicap.org/history.htm",
+     "href": "https://www.nicap.org/articles/Nicap_history_1976.htm",
      "domain": "nicap.org",
-     "label": "National Investigations Committee on Aerial Phenomena, “A Brief History of NICAP,” https://www.nicap.org/history.htm. Accessed December 25, 2026"
+     "label": "National Investigations Committee on Aerial Phenomena, “A Brief History of NICAP,” https://www.nicap.org/articles/Nicap_history_1976.htm. Accessed December 25, 2026"
     },
     {
      "marker": 10,
-     "href": "https://www.nicap.org/mcdonald/mcdonald.htm",
+     "href": "https://www.nicap.org/papers/mcdonald/Science%20in%20Default-Twenty-Two_Years_aaas_69.pdf",
      "domain": "nicap.org",
-     "label": "James E. McDonald, “Science in Default: Twenty-Two Years of Inadequate UFO Investigations” (1969), https://www.nicap.org/mcdonald/mcdonald.htm. Accessed December 25, 2026"
+     "label": "James E. McDonald, “Science in Default: Twenty-Two Years of Inadequate UFO Investigations” (1969), https://www.nicap.org/papers/mcdonald/Science%20in%20Default-Twenty-Two_Years_aaas_69.pdf. Accessed December 25, 2026"
     }
    ]
   },
@@ -2389,9 +2444,9 @@
     },
     {
      "marker": 3,
-     "href": "https://files.ncas.org/condon/text/summary.htm",
+     "href": "https://files.ncas.org/condon/text/sec-ii.htm",
      "domain": "files.ncas.org",
-     "label": "University of Colorado, *Scientific Study of Unidentified Flying Objects* (Condon Report), Summary, https://files.ncas.org/condon/text/summary.htm. (1968). Accessed December 25, 2026"
+     "label": "University of Colorado, *Scientific Study of Unidentified Flying Objects* (Condon Report), Summary, https://files.ncas.org/condon/text/sec-ii.htm. (1968). Accessed December 25, 2026"
     }
    ]
   },
@@ -2500,9 +2555,9 @@
    "refs": [
     {
      "marker": 3,
-     "href": "https://files.ncas.org/condon/text/summary.htm",
+     "href": "https://files.ncas.org/condon/text/sec-ii.htm",
      "domain": "files.ncas.org",
-     "label": "University of Colorado, *Scientific Study of Unidentified Flying Objects* (Condon Report), Summary, https://files.ncas.org/condon/text/summary.htm. (1968). Accessed December 25, 2026"
+     "label": "University of Colorado, *Scientific Study of Unidentified Flying Objects* (Condon Report), Summary, https://files.ncas.org/condon/text/sec-ii.htm. (1968). Accessed December 25, 2026"
     },
     {
      "marker": 5,
@@ -2575,9 +2630,9 @@
     },
     {
      "marker": 4,
-     "href": "https://files.ncas.org/condon/text/summary.htm",
+     "href": "https://files.ncas.org/condon/text/sec-ii.htm",
      "domain": "files.ncas.org",
-     "label": "University of Colorado, *Scientific Study of Unidentified Flying Objects* (Condon Report), Summary, https://files.ncas.org/condon/text/summary.htm. (1968). Accessed December 25, 2026"
+     "label": "University of Colorado, *Scientific Study of Unidentified Flying Objects* (Condon Report), Summary, https://files.ncas.org/condon/text/sec-ii.htm. (1968). Accessed December 25, 2026"
     }
    ]
   },
@@ -2930,9 +2985,9 @@
     },
     {
      "marker": 4,
-     "href": "https://files.ncas.org/condon/text/summary.htm",
+     "href": "https://files.ncas.org/condon/text/sec-ii.htm",
      "domain": "files.ncas.org",
-     "label": "University of Colorado, *Scientific Study of Unidentified Flying Objects* (Condon Report), Summary, https://files.ncas.org/condon/text/summary.htm. (1968). Accessed December 25, 2026"
+     "label": "University of Colorado, *Scientific Study of Unidentified Flying Objects* (Condon Report), Summary, https://files.ncas.org/condon/text/sec-ii.htm. (1968). Accessed December 25, 2026"
     }
    ]
   },
@@ -2995,9 +3050,9 @@
    "refs": [
     {
      "marker": 4,
-     "href": "https://files.ncas.org/condon/text/summary.htm",
+     "href": "https://files.ncas.org/condon/text/sec-ii.htm",
      "domain": "files.ncas.org",
-     "label": "University of Colorado, *Scientific Study of Unidentified Flying Objects* (Condon Report), Summary, https://files.ncas.org/condon/text/summary.htm. (1968). Accessed December 25, 2026"
+     "label": "University of Colorado, *Scientific Study of Unidentified Flying Objects* (Condon Report), Summary, https://files.ncas.org/condon/text/sec-ii.htm. (1968). Accessed December 25, 2026"
     },
     {
      "marker": 6,
@@ -3081,9 +3136,9 @@
     },
     {
      "marker": 4,
-     "href": "https://files.ncas.org/condon/text/summary.htm",
+     "href": "https://files.ncas.org/condon/text/sec-ii.htm",
      "domain": "files.ncas.org",
-     "label": "University of Colorado, *Scientific Study of Unidentified Flying Objects* (Condon Report), Summary, https://files.ncas.org/condon/text/summary.htm. (1968). Accessed December 25, 2026"
+     "label": "University of Colorado, *Scientific Study of Unidentified Flying Objects* (Condon Report), Summary, https://files.ncas.org/condon/text/sec-ii.htm. (1968). Accessed December 25, 2026"
     }
    ]
   },
@@ -3111,9 +3166,9 @@
     },
     {
      "marker": 4,
-     "href": "https://files.ncas.org/condon/text/summary.htm",
+     "href": "https://files.ncas.org/condon/text/sec-ii.htm",
      "domain": "files.ncas.org",
-     "label": "University of Colorado, *Scientific Study of Unidentified Flying Objects* (Condon Report), Summary, https://files.ncas.org/condon/text/summary.htm. (1968). Accessed December 25, 2026"
+     "label": "University of Colorado, *Scientific Study of Unidentified Flying Objects* (Condon Report), Summary, https://files.ncas.org/condon/text/sec-ii.htm. (1968). Accessed December 25, 2026"
     }
    ]
   },
@@ -3242,9 +3297,9 @@
     },
     {
      "marker": 3,
-     "href": "https://files.ncas.org/condon/text/summary.htm",
+     "href": "https://files.ncas.org/condon/text/sec-ii.htm",
      "domain": "files.ncas.org",
-     "label": "University of Colorado, *Scientific Study of Unidentified Flying Objects* (Condon Report), Summary, https://files.ncas.org/condon/text/summary.htm. (1968). Accessed December 25, 2026"
+     "label": "University of Colorado, *Scientific Study of Unidentified Flying Objects* (Condon Report), Summary, https://files.ncas.org/condon/text/sec-ii.htm. (1968). Accessed December 25, 2026"
     }
    ]
   },
@@ -3327,9 +3382,9 @@
    "refs": [
     {
      "marker": 3,
-     "href": "https://files.ncas.org/condon/text/summary.htm",
+     "href": "https://files.ncas.org/condon/text/sec-ii.htm",
      "domain": "files.ncas.org",
-     "label": "University of Colorado, *Scientific Study of Unidentified Flying Objects* (Condon Report), Summary, https://files.ncas.org/condon/text/summary.htm. (1968). Accessed December 25, 2026"
+     "label": "University of Colorado, *Scientific Study of Unidentified Flying Objects* (Condon Report), Summary, https://files.ncas.org/condon/text/sec-ii.htm. (1968). Accessed December 25, 2026"
     }
    ]
   },
@@ -3603,8 +3658,8 @@
   },
   {
    "page": "/key-cases-mantell-washington-1952/",
-   "text": "On the second occasion F-94 interceptor jets were scrambled from New Castle Air Force Base in Delaware, and one pilot reported an object; press coverage was intense and the affair became a national story .",
-   "modality": "reported_fact",
+   "text": "Press coverage was intense and the affair became a national story .",
+   "modality": "statement",
    "markers": [
     5,
     12
@@ -3649,7 +3704,7 @@
   },
   {
    "page": "/key-cases-mantell-washington-1952/",
-   "text": "The official explanation centred on temperature inversions: layers of warm air over cooler air can bend radar beams and produce returns that look like aircraft, and such conditions were present on the nights in question .",
+   "text": "Layers of warm air over cooler air can bend radar beams and produce returns that look like aircraft, and such conditions were present on the nights in question .",
    "modality": "statement",
    "markers": [
     5
@@ -3713,6 +3768,22 @@
   },
   {
    "page": "/key-cases-mantell-washington-1952/",
+   "text": "The National Archives catalog also holds a digitised “Saucers Over Washington, DC” item .",
+   "modality": "statement",
+   "markers": [
+    30
+   ],
+   "refs": [
+    {
+     "marker": 30,
+     "href": "https://catalog.archives.gov/id/595553",
+     "domain": "catalog.archives.gov",
+     "label": "National Archives Catalog, “Saucers Over Washington, DC,” https://catalog.archives.gov/id/595553. (1952). Accessed December 25, 2026"
+    }
+   ]
+  },
+  {
+   "page": "/key-cases-mantell-washington-1952/",
    "text": "The CIA’s Robertson Panel, convened in January 1953 partly in response to this climate, recommended monitoring and public-information measures rather than a large research programme .",
    "modality": "statement",
    "markers": [
@@ -3728,15 +3799,15 @@
     },
     {
      "marker": 8,
-     "href": "https://www.cia.gov/resources/csi/studies-in-intelligence/1997-issue-1/cia-s-role-in-the-study-of-ufos-1947-90/",
+     "href": "https://www.cia.gov/resources/csi/studies-in-intelligence/studies-in-intelligence-1997/cias-role-in-the-study-of-ufos-1947-1990",
      "domain": "cia.gov",
-     "label": "Gerald K. Haines, “CIA’s Role in the Study of UFOs, 1947–90,” *Studies in Intelligence*, 1997, https://www.cia.gov/resources/csi/studies-in-intelligence/1997-issue-1/cia-s-role-in-the-study-of-ufos-1947-90/. Accessed December 25, 2026"
+     "label": "Gerald K. Haines, “CIA’s Role in the Study of UFOs, 1947–90,” *Studies in Intelligence*, 1997, https://www.cia.gov/resources/csi/studies-in-intelligence/studies-in-intelligence-1997/cias-role-in-the-study-of-ufos-1947-1990. Accessed December 25, 2026"
     }
    ]
   },
   {
    "page": "/key-cases-mantell-washington-1952/",
-   "text": "A later French bulletin, Lumieres dans la Nuit, described the panel as having been created to control Blue Book’s work and cited a recommendation to study the phenomenon discreetly while an official body carried out demystification .",
+   "text": "It cited a recommendation to study the phenomenon discreetly while an official body carried out demystification .",
    "modality": "statement",
    "markers": [
     16
@@ -3775,7 +3846,7 @@
   },
   {
    "page": "/key-cases-mantell-washington-1952/",
-   "text": "Because some witnesses were police officers and because the effects were described as physical rather than merely visual, the case became a standard exhibit in civilian literature; NICAP’s 1964 compilation included the vehicle-interference category as one of its strongest .",
+   "text": "NICAP’s 1964 compilation included the vehicle-interference category as one of its strongest .",
    "modality": "statement",
    "markers": [
     9
@@ -3786,6 +3857,22 @@
      "href": "https://www.nicap.org/ufoe/contents.htm",
      "domain": "nicap.org",
      "label": "National Investigations Committee on Aerial Phenomena, *The UFO Evidence* (1964), Contents, https://www.nicap.org/ufoe/contents.htm. Accessed December 25, 2026"
+    }
+   ]
+  },
+  {
+   "page": "/key-cases-mantell-washington-1952/",
+   "text": "A separate NARA case file from Cameron, Arizona, in October 1958 records another report from the same period .",
+   "modality": "statement",
+   "markers": [
+    31
+   ],
+   "refs": [
+    {
+     "marker": 31,
+     "href": "https://catalog.archives.gov/id/28980542",
+     "domain": "catalog.archives.gov",
+     "label": "National Archives Catalog, “15 Mi S Of Cameron, Arizona, October 1958,” https://catalog.archives.gov/id/28980542. (1958). Accessed December 25, 2026"
     }
    ]
   },
@@ -3845,9 +3932,9 @@
     },
     {
      "marker": 11,
-     "href": "https://www.nicap.org/mcdonald/mcdonald.htm",
+     "href": "https://www.nicap.org/papers/mcdonald/Science%20in%20Default-Twenty-Two_Years_aaas_69.pdf",
      "domain": "nicap.org",
-     "label": "James E. McDonald, “Science in Default: Twenty-Two Years of Inadequate UFO Investigations” (1969), https://www.nicap.org/mcdonald/mcdonald.htm. Accessed December 25, 2026"
+     "label": "James E. McDonald, “Science in Default: Twenty-Two Years of Inadequate UFO Investigations” (1969), https://www.nicap.org/papers/mcdonald/Science%20in%20Default-Twenty-Two_Years_aaas_69.pdf. Accessed December 25, 2026"
     }
    ]
   },
@@ -3969,9 +4056,9 @@
     },
     {
      "marker": 11,
-     "href": "https://www.nicap.org/mcdonald/mcdonald.htm",
+     "href": "https://www.nicap.org/papers/mcdonald/Science%20in%20Default-Twenty-Two_Years_aaas_69.pdf",
      "domain": "nicap.org",
-     "label": "James E. McDonald, “Science in Default: Twenty-Two Years of Inadequate UFO Investigations” (1969), https://www.nicap.org/mcdonald/mcdonald.htm. Accessed December 25, 2026"
+     "label": "James E. McDonald, “Science in Default: Twenty-Two Years of Inadequate UFO Investigations” (1969), https://www.nicap.org/papers/mcdonald/Science%20in%20Default-Twenty-Two_Years_aaas_69.pdf. Accessed December 25, 2026"
     }
    ]
   },
@@ -4079,16 +4166,16 @@
    "refs": [
     {
      "marker": 3,
-     "href": "https://files.ncas.org/condon/text/summary.htm",
+     "href": "https://files.ncas.org/condon/text/sec-ii.htm",
      "domain": "files.ncas.org",
-     "label": "University of Colorado, *Scientific Study of Unidentified Flying Objects* (Condon Report), Summary, https://files.ncas.org/condon/text/summary.htm. (1968). Accessed December 25, 2026"
+     "label": "University of Colorado, *Scientific Study of Unidentified Flying Objects* (Condon Report), Summary, https://files.ncas.org/condon/text/sec-ii.htm. (1968). Accessed December 25, 2026"
     }
    ]
   },
   {
    "page": "/key-cases-mantell-washington-1952/",
-   "text": "The evidentiary issue in Michigan is less about the lights than about explanation. “Swamp gas” was a hypothesis offered for some reports, not a proven cause for all of them; later critics argued that the Air Force had offered a convenient explanation without thorough investigation .",
-   "modality": "speculation",
+   "text": "Later critics argued that the Air Force had offered a convenient explanation without thorough investigation .",
+   "modality": "disputed",
    "markers": [
     11,
     12
@@ -4096,9 +4183,9 @@
    "refs": [
     {
      "marker": 11,
-     "href": "https://www.nicap.org/mcdonald/mcdonald.htm",
+     "href": "https://www.nicap.org/papers/mcdonald/Science%20in%20Default-Twenty-Two_Years_aaas_69.pdf",
      "domain": "nicap.org",
-     "label": "James E. McDonald, “Science in Default: Twenty-Two Years of Inadequate UFO Investigations” (1969), https://www.nicap.org/mcdonald/mcdonald.htm. Accessed December 25, 2026"
+     "label": "James E. McDonald, “Science in Default: Twenty-Two Years of Inadequate UFO Investigations” (1969), https://www.nicap.org/papers/mcdonald/Science%20in%20Default-Twenty-Two_Years_aaas_69.pdf. Accessed December 25, 2026"
     },
     {
      "marker": 12,
@@ -4143,9 +4230,9 @@
     },
     {
      "marker": 3,
-     "href": "https://files.ncas.org/condon/text/summary.htm",
+     "href": "https://files.ncas.org/condon/text/sec-ii.htm",
      "domain": "files.ncas.org",
-     "label": "University of Colorado, *Scientific Study of Unidentified Flying Objects* (Condon Report), Summary, https://files.ncas.org/condon/text/summary.htm. (1968). Accessed December 25, 2026"
+     "label": "University of Colorado, *Scientific Study of Unidentified Flying Objects* (Condon Report), Summary, https://files.ncas.org/condon/text/sec-ii.htm. (1968). Accessed December 25, 2026"
     }
    ]
   },
@@ -4160,9 +4247,9 @@
    "refs": [
     {
      "marker": 7,
-     "href": "https://www.nicap.org/history.htm",
+     "href": "https://www.nicap.org/articles/Nicap_history_1976.htm",
      "domain": "nicap.org",
-     "label": "National Investigations Committee on Aerial Phenomena, “A Brief History of NICAP,” https://www.nicap.org/history.htm. Accessed December 25, 2026"
+     "label": "National Investigations Committee on Aerial Phenomena, “A Brief History of NICAP,” https://www.nicap.org/articles/Nicap_history_1976.htm. Accessed December 25, 2026"
     },
     {
      "marker": 8,
@@ -4189,9 +4276,9 @@
     },
     {
      "marker": 3,
-     "href": "https://files.ncas.org/condon/text/summary.htm",
+     "href": "https://files.ncas.org/condon/text/sec-ii.htm",
      "domain": "files.ncas.org",
-     "label": "University of Colorado, *Scientific Study of Unidentified Flying Objects* (Condon Report), Summary, https://files.ncas.org/condon/text/summary.htm. (1968). Accessed December 25, 2026"
+     "label": "University of Colorado, *Scientific Study of Unidentified Flying Objects* (Condon Report), Summary, https://files.ncas.org/condon/text/sec-ii.htm. (1968). Accessed December 25, 2026"
     }
    ]
   },
@@ -4245,9 +4332,9 @@
    "refs": [
     {
      "marker": 7,
-     "href": "https://www.nicap.org/history.htm",
+     "href": "https://www.nicap.org/articles/Nicap_history_1976.htm",
      "domain": "nicap.org",
-     "label": "National Investigations Committee on Aerial Phenomena, “A Brief History of NICAP,” https://www.nicap.org/history.htm. Accessed December 25, 2026"
+     "label": "National Investigations Committee on Aerial Phenomena, “A Brief History of NICAP,” https://www.nicap.org/articles/Nicap_history_1976.htm. Accessed December 25, 2026"
     },
     {
      "marker": 8,
@@ -4267,9 +4354,9 @@
    "refs": [
     {
      "marker": 7,
-     "href": "https://www.nicap.org/history.htm",
+     "href": "https://www.nicap.org/articles/Nicap_history_1976.htm",
      "domain": "nicap.org",
-     "label": "National Investigations Committee on Aerial Phenomena, “A Brief History of NICAP,” https://www.nicap.org/history.htm. Accessed December 25, 2026"
+     "label": "National Investigations Committee on Aerial Phenomena, “A Brief History of NICAP,” https://www.nicap.org/articles/Nicap_history_1976.htm. Accessed December 25, 2026"
     }
    ]
   },
@@ -4338,9 +4425,9 @@
    "refs": [
     {
      "marker": 7,
-     "href": "https://www.nicap.org/history.htm",
+     "href": "https://www.nicap.org/articles/Nicap_history_1976.htm",
      "domain": "nicap.org",
-     "label": "National Investigations Committee on Aerial Phenomena, “A Brief History of NICAP,” https://www.nicap.org/history.htm. Accessed December 25, 2026"
+     "label": "National Investigations Committee on Aerial Phenomena, “A Brief History of NICAP,” https://www.nicap.org/articles/Nicap_history_1976.htm. Accessed December 25, 2026"
     }
    ]
   },
@@ -4361,9 +4448,9 @@
     },
     {
      "marker": 3,
-     "href": "https://files.ncas.org/condon/text/summary.htm",
+     "href": "https://files.ncas.org/condon/text/sec-ii.htm",
      "domain": "files.ncas.org",
-     "label": "University of Colorado, *Scientific Study of Unidentified Flying Objects* (Condon Report), Summary, https://files.ncas.org/condon/text/summary.htm. (1968). Accessed December 25, 2026"
+     "label": "University of Colorado, *Scientific Study of Unidentified Flying Objects* (Condon Report), Summary, https://files.ncas.org/condon/text/sec-ii.htm. (1968). Accessed December 25, 2026"
     }
    ]
   },
@@ -4400,9 +4487,9 @@
    "refs": [
     {
      "marker": 9,
-     "href": "https://www.nicap.org/mcdonald/mcdonald.htm",
+     "href": "https://www.nicap.org/papers/mcdonald/Science%20in%20Default-Twenty-Two_Years_aaas_69.pdf",
      "domain": "nicap.org",
-     "label": "James E. McDonald, “Science in Default: Twenty-Two Years of Inadequate UFO Investigations” (1969), https://www.nicap.org/mcdonald/mcdonald.htm. Accessed December 25, 2026"
+     "label": "James E. McDonald, “Science in Default: Twenty-Two Years of Inadequate UFO Investigations” (1969), https://www.nicap.org/papers/mcdonald/Science%20in%20Default-Twenty-Two_Years_aaas_69.pdf. Accessed December 25, 2026"
     }
    ]
   },
@@ -4416,9 +4503,9 @@
    "refs": [
     {
      "marker": 7,
-     "href": "https://www.nicap.org/history.htm",
+     "href": "https://www.nicap.org/articles/Nicap_history_1976.htm",
      "domain": "nicap.org",
-     "label": "National Investigations Committee on Aerial Phenomena, “A Brief History of NICAP,” https://www.nicap.org/history.htm. Accessed December 25, 2026"
+     "label": "National Investigations Committee on Aerial Phenomena, “A Brief History of NICAP,” https://www.nicap.org/articles/Nicap_history_1976.htm. Accessed December 25, 2026"
     }
    ]
   },
@@ -4456,9 +4543,9 @@
    "refs": [
     {
      "marker": 3,
-     "href": "https://files.ncas.org/condon/text/summary.htm",
+     "href": "https://files.ncas.org/condon/text/sec-ii.htm",
      "domain": "files.ncas.org",
-     "label": "University of Colorado, *Scientific Study of Unidentified Flying Objects* (Condon Report), Summary, https://files.ncas.org/condon/text/summary.htm. (1968). Accessed December 25, 2026"
+     "label": "University of Colorado, *Scientific Study of Unidentified Flying Objects* (Condon Report), Summary, https://files.ncas.org/condon/text/sec-ii.htm. (1968). Accessed December 25, 2026"
     },
     {
      "marker": 8,
@@ -4495,9 +4582,9 @@
    "refs": [
     {
      "marker": 4,
-     "href": "https://www.cia.gov/resources/csi/studies-in-intelligence/1997-issue-1/cia-s-role-in-the-study-of-ufos-1947-90/",
+     "href": "https://www.cia.gov/resources/csi/studies-in-intelligence/studies-in-intelligence-1997/cias-role-in-the-study-of-ufos-1947-1990",
      "domain": "cia.gov",
-     "label": "Gerald K. Haines, “CIA’s Role in the Study of UFOs, 1947–90,” *Studies in Intelligence*, 1997, https://www.cia.gov/resources/csi/studies-in-intelligence/1997-issue-1/cia-s-role-in-the-study-of-ufos-1947-90/. Accessed December 25, 2026"
+     "label": "Gerald K. Haines, “CIA’s Role in the Study of UFOs, 1947–90,” *Studies in Intelligence*, 1997, https://www.cia.gov/resources/csi/studies-in-intelligence/studies-in-intelligence-1997/cias-role-in-the-study-of-ufos-1947-1990. Accessed December 25, 2026"
     },
     {
      "marker": 6,
@@ -4518,9 +4605,9 @@
    "refs": [
     {
      "marker": 4,
-     "href": "https://www.cia.gov/resources/csi/studies-in-intelligence/1997-issue-1/cia-s-role-in-the-study-of-ufos-1947-90/",
+     "href": "https://www.cia.gov/resources/csi/studies-in-intelligence/studies-in-intelligence-1997/cias-role-in-the-study-of-ufos-1947-1990",
      "domain": "cia.gov",
-     "label": "Gerald K. Haines, “CIA’s Role in the Study of UFOs, 1947–90,” *Studies in Intelligence*, 1997, https://www.cia.gov/resources/csi/studies-in-intelligence/1997-issue-1/cia-s-role-in-the-study-of-ufos-1947-90/. Accessed December 25, 2026"
+     "label": "Gerald K. Haines, “CIA’s Role in the Study of UFOs, 1947–90,” *Studies in Intelligence*, 1997, https://www.cia.gov/resources/csi/studies-in-intelligence/studies-in-intelligence-1997/cias-role-in-the-study-of-ufos-1947-1990. Accessed December 25, 2026"
     },
     {
      "marker": 6,
@@ -4557,9 +4644,9 @@
    "refs": [
     {
      "marker": 9,
-     "href": "https://www.nicap.org/mcdonald/mcdonald.htm",
+     "href": "https://www.nicap.org/papers/mcdonald/Science%20in%20Default-Twenty-Two_Years_aaas_69.pdf",
      "domain": "nicap.org",
-     "label": "James E. McDonald, “Science in Default: Twenty-Two Years of Inadequate UFO Investigations” (1969), https://www.nicap.org/mcdonald/mcdonald.htm. Accessed December 25, 2026"
+     "label": "James E. McDonald, “Science in Default: Twenty-Two Years of Inadequate UFO Investigations” (1969), https://www.nicap.org/papers/mcdonald/Science%20in%20Default-Twenty-Two_Years_aaas_69.pdf. Accessed December 25, 2026"
     },
     {
      "marker": 11,
@@ -4586,9 +4673,9 @@
     },
     {
      "marker": 3,
-     "href": "https://files.ncas.org/condon/text/summary.htm",
+     "href": "https://files.ncas.org/condon/text/sec-ii.htm",
      "domain": "files.ncas.org",
-     "label": "University of Colorado, *Scientific Study of Unidentified Flying Objects* (Condon Report), Summary, https://files.ncas.org/condon/text/summary.htm. (1968). Accessed December 25, 2026"
+     "label": "University of Colorado, *Scientific Study of Unidentified Flying Objects* (Condon Report), Summary, https://files.ncas.org/condon/text/sec-ii.htm. (1968). Accessed December 25, 2026"
     }
    ]
   },
@@ -4711,7 +4798,7 @@
   },
   {
    "page": "/nicap-and-the-civilian-critique/",
-   "text": "Ruppelt as the former head of Blue Book at the Air Technical Intelligence Center and reported his categorical denial that UFOs were a US or “worldly” development .",
+   "text": "It reported his categorical denial that UFOs were a US or “worldly” development .",
    "modality": "reported_fact",
    "markers": [
     16
@@ -4791,9 +4878,9 @@
    "refs": [
     {
      "marker": 3,
-     "href": "https://files.ncas.org/condon/text/summary.htm",
+     "href": "https://files.ncas.org/condon/text/sec-ii.htm",
      "domain": "files.ncas.org",
-     "label": "University of Colorado, *Scientific Study of Unidentified Flying Objects* (Condon Report), Summary, https://files.ncas.org/condon/text/summary.htm. (1968). Accessed December 25, 2026"
+     "label": "University of Colorado, *Scientific Study of Unidentified Flying Objects* (Condon Report), Summary, https://files.ncas.org/condon/text/sec-ii.htm. (1968). Accessed December 25, 2026"
     },
     {
      "marker": 12,
@@ -4836,9 +4923,9 @@
    "refs": [
     {
      "marker": 9,
-     "href": "https://www.nicap.org/mcdonald/mcdonald.htm",
+     "href": "https://www.nicap.org/papers/mcdonald/Science%20in%20Default-Twenty-Two_Years_aaas_69.pdf",
      "domain": "nicap.org",
-     "label": "James E. McDonald, “Science in Default: Twenty-Two Years of Inadequate UFO Investigations” (1969), https://www.nicap.org/mcdonald/mcdonald.htm. Accessed December 25, 2026"
+     "label": "James E. McDonald, “Science in Default: Twenty-Two Years of Inadequate UFO Investigations” (1969), https://www.nicap.org/papers/mcdonald/Science%20in%20Default-Twenty-Two_Years_aaas_69.pdf. Accessed December 25, 2026"
     }
    ]
   },
@@ -4969,9 +5056,9 @@
     },
     {
      "marker": 9,
-     "href": "https://www.nicap.org/mcdonald/mcdonald.htm",
+     "href": "https://www.nicap.org/papers/mcdonald/Science%20in%20Default-Twenty-Two_Years_aaas_69.pdf",
      "domain": "nicap.org",
-     "label": "James E. McDonald, “Science in Default: Twenty-Two Years of Inadequate UFO Investigations” (1969), https://www.nicap.org/mcdonald/mcdonald.htm. Accessed December 25, 2026"
+     "label": "James E. McDonald, “Science in Default: Twenty-Two Years of Inadequate UFO Investigations” (1969), https://www.nicap.org/papers/mcdonald/Science%20in%20Default-Twenty-Two_Years_aaas_69.pdf. Accessed December 25, 2026"
     }
    ]
   },
@@ -4999,9 +5086,9 @@
     },
     {
      "marker": 3,
-     "href": "https://files.ncas.org/condon/text/summary.htm",
+     "href": "https://files.ncas.org/condon/text/sec-ii.htm",
      "domain": "files.ncas.org",
-     "label": "University of Colorado, *Scientific Study of Unidentified Flying Objects* (Condon Report), Summary, https://files.ncas.org/condon/text/summary.htm. (1968). Accessed December 25, 2026"
+     "label": "University of Colorado, *Scientific Study of Unidentified Flying Objects* (Condon Report), Summary, https://files.ncas.org/condon/text/sec-ii.htm. (1968). Accessed December 25, 2026"
     }
    ]
   },
@@ -5124,9 +5211,9 @@
     },
     {
      "marker": 3,
-     "href": "https://files.ncas.org/condon/text/summary.htm",
+     "href": "https://files.ncas.org/condon/text/sec-ii.htm",
      "domain": "files.ncas.org",
-     "label": "University of Colorado, *Scientific Study of Unidentified Flying Objects* (Condon Report), Summary, https://files.ncas.org/condon/text/summary.htm. (1968). Accessed December 25, 2026"
+     "label": "University of Colorado, *Scientific Study of Unidentified Flying Objects* (Condon Report), Summary, https://files.ncas.org/condon/text/sec-ii.htm. (1968). Accessed December 25, 2026"
     }
    ]
   },
@@ -5163,9 +5250,9 @@
    "refs": [
     {
      "marker": 3,
-     "href": "https://files.ncas.org/condon/text/summary.htm",
+     "href": "https://files.ncas.org/condon/text/sec-ii.htm",
      "domain": "files.ncas.org",
-     "label": "University of Colorado, *Scientific Study of Unidentified Flying Objects* (Condon Report), Summary, https://files.ncas.org/condon/text/summary.htm. (1968). Accessed December 25, 2026"
+     "label": "University of Colorado, *Scientific Study of Unidentified Flying Objects* (Condon Report), Summary, https://files.ncas.org/condon/text/sec-ii.htm. (1968). Accessed December 25, 2026"
     }
    ]
   },
@@ -5180,9 +5267,9 @@
    "refs": [
     {
      "marker": 8,
-     "href": "https://www.nicap.org/history.htm",
+     "href": "https://www.nicap.org/articles/Nicap_history_1976.htm",
      "domain": "nicap.org",
-     "label": "National Investigations Committee on Aerial Phenomena, “A Brief History of NICAP,” https://www.nicap.org/history.htm. Accessed December 25, 2026"
+     "label": "National Investigations Committee on Aerial Phenomena, “A Brief History of NICAP,” https://www.nicap.org/articles/Nicap_history_1976.htm. Accessed December 25, 2026"
     },
     {
      "marker": 9,
@@ -5202,9 +5289,9 @@
    "refs": [
     {
      "marker": 19,
-     "href": "https://www.nicap.org/mcdonald/mcdonald.htm",
+     "href": "https://www.nicap.org/papers/mcdonald/Science%20in%20Default-Twenty-Two_Years_aaas_69.pdf",
      "domain": "nicap.org",
-     "label": "James E. McDonald, “Science in Default: Twenty-Two Years of Inadequate UFO Investigations” (1969), https://www.nicap.org/mcdonald/mcdonald.htm. Accessed December 25, 2026"
+     "label": "James E. McDonald, “Science in Default: Twenty-Two Years of Inadequate UFO Investigations” (1969), https://www.nicap.org/papers/mcdonald/Science%20in%20Default-Twenty-Two_Years_aaas_69.pdf. Accessed December 25, 2026"
     }
    ]
   },
@@ -5260,7 +5347,7 @@
   },
   {
    "page": "/frequently-asked-questions-about-project/",
-   "text": "Some material was genuinely restricted: Blue Book sat inside Air Force intelligence, first in the Air Technical Intelligence Center and later in the Foreign Technology Division, and its files were not a public reading room .",
+   "text": "Blue Book sat inside Air Force intelligence, first in the Air Technical Intelligence Center and later in the Foreign Technology Division, and its files were not a public reading room .",
    "modality": "statement",
    "markers": [
     1,
@@ -5360,9 +5447,9 @@
     },
     {
      "marker": 3,
-     "href": "https://files.ncas.org/condon/text/summary.htm",
+     "href": "https://files.ncas.org/condon/text/sec-ii.htm",
      "domain": "files.ncas.org",
-     "label": "University of Colorado, *Scientific Study of Unidentified Flying Objects* (Condon Report), Summary, https://files.ncas.org/condon/text/summary.htm. (1968). Accessed December 25, 2026"
+     "label": "University of Colorado, *Scientific Study of Unidentified Flying Objects* (Condon Report), Summary, https://files.ncas.org/condon/text/sec-ii.htm. (1968). Accessed December 25, 2026"
     }
    ]
   },
@@ -5392,9 +5479,9 @@
    "refs": [
     {
      "marker": 3,
-     "href": "https://files.ncas.org/condon/text/summary.htm",
+     "href": "https://files.ncas.org/condon/text/sec-ii.htm",
      "domain": "files.ncas.org",
-     "label": "University of Colorado, *Scientific Study of Unidentified Flying Objects* (Condon Report), Summary, https://files.ncas.org/condon/text/summary.htm. (1968). Accessed December 25, 2026"
+     "label": "University of Colorado, *Scientific Study of Unidentified Flying Objects* (Condon Report), Summary, https://files.ncas.org/condon/text/sec-ii.htm. (1968). Accessed December 25, 2026"
     }
    ]
   },
@@ -5485,8 +5572,8 @@
   },
   {
    "page": "/frequently-asked-questions-about-project/",
-   "text": "Ruppelt later reported that Sign produced an “Estimate of the Situation” favouring an interplanetary explanation, which senior officers rejected; no public copy of that document is available, so the claim rests on his memoir .",
-   "modality": "reported_fact",
+   "text": "No public copy of that document is available, so the claim rests on his memoir .",
+   "modality": "statement",
    "markers": [
     4
    ],
@@ -5601,9 +5688,9 @@
    "refs": [
     {
      "marker": 3,
-     "href": "https://files.ncas.org/condon/text/summary.htm",
+     "href": "https://files.ncas.org/condon/text/sec-ii.htm",
      "domain": "files.ncas.org",
-     "label": "University of Colorado, *Scientific Study of Unidentified Flying Objects* (Condon Report), Summary, https://files.ncas.org/condon/text/summary.htm. (1968). Accessed December 25, 2026"
+     "label": "University of Colorado, *Scientific Study of Unidentified Flying Objects* (Condon Report), Summary, https://files.ncas.org/condon/text/sec-ii.htm. (1968). Accessed December 25, 2026"
     }
    ]
   },
@@ -5656,9 +5743,9 @@
    "refs": [
     {
      "marker": 19,
-     "href": "https://www.nicap.org/mcdonald/mcdonald.htm",
+     "href": "https://www.nicap.org/papers/mcdonald/Science%20in%20Default-Twenty-Two_Years_aaas_69.pdf",
      "domain": "nicap.org",
-     "label": "James E. McDonald, “Science in Default: Twenty-Two Years of Inadequate UFO Investigations” (1969), https://www.nicap.org/mcdonald/mcdonald.htm. Accessed December 25, 2026"
+     "label": "James E. McDonald, “Science in Default: Twenty-Two Years of Inadequate UFO Investigations” (1969), https://www.nicap.org/papers/mcdonald/Science%20in%20Default-Twenty-Two_Years_aaas_69.pdf. Accessed December 25, 2026"
     }
    ]
   },
@@ -5696,7 +5783,7 @@
   },
   {
    "page": "/frequently-asked-questions-about-project/",
-   "text": "Ruppelt as the former head of Blue Book at the Air Technical Intelligence Center, Wright-Patterson, and reported his categorical denial that UFOs were a US or other worldly development .",
+   "text": "It reported his categorical denial that UFOs were a US or other worldly development .",
    "modality": "reported_fact",
    "markers": [
     13
@@ -5712,7 +5799,7 @@
   },
   {
    "page": "/frequently-asked-questions-about-project/",
-   "text": "A 1950s French bulletin, Lumieres dans la Nuit, described the Robertson Panel as having been created to control Blue Book’s work and cited a recommendation to study the phenomenon discreetly while an official body carried out demystification .",
+   "text": "It cited a recommendation to study the phenomenon discreetly while an official body carried out demystification .",
    "modality": "statement",
    "markers": [
     16
@@ -5743,15 +5830,15 @@
     },
     {
      "marker": 6,
-     "href": "https://www.cia.gov/resources/csi/studies-in-intelligence/1997-issue-1/cia-s-role-in-the-study-of-ufos-1947-90/",
+     "href": "https://www.cia.gov/resources/csi/studies-in-intelligence/studies-in-intelligence-1997/cias-role-in-the-study-of-ufos-1947-1990",
      "domain": "cia.gov",
-     "label": "Gerald K. Haines, “CIA’s Role in the Study of UFOs, 1947–90,” *Studies in Intelligence*, 1997, https://www.cia.gov/resources/csi/studies-in-intelligence/1997-issue-1/cia-s-role-in-the-study-of-ufos-1947-90/. Accessed December 25, 2026"
+     "label": "Gerald K. Haines, “CIA’s Role in the Study of UFOs, 1947–90,” *Studies in Intelligence*, 1997, https://www.cia.gov/resources/csi/studies-in-intelligence/studies-in-intelligence-1997/cias-role-in-the-study-of-ufos-1947-1990. Accessed December 25, 2026"
     }
    ]
   },
   {
    "page": "/frequently-asked-questions-about-project/",
-   "text": "Another issue of the same bulletin carries only a fragmentary “Archives du project Blue Book” reference and a dated Washington item, with no public URL; it is too thin to support any narrative claim .",
+   "text": "It is too thin to support any narrative claim .",
    "modality": "statement",
    "markers": [
     15
@@ -5881,7 +5968,7 @@
   },
   {
    "page": "/glossary-of-project-blue-book-terms/",
-   "text": "The single most important distinction is between a case classified as “unidentified” and a conclusion that something extraordinary occurred: “unidentified” was a residual category for reports without a satisfactory recorded explanation, not proof of exotic technology .",
+   "text": "The single most important distinction is between a case classified as “unidentified” and a conclusion that something extraordinary occurred. “unidentified” was a residual category for reports without a satisfactory recorded explanation, not proof of exotic technology .",
    "modality": "reported_fact",
    "markers": [
     1,
@@ -5896,9 +5983,9 @@
     },
     {
      "marker": 3,
-     "href": "https://files.ncas.org/condon/text/summary.htm",
+     "href": "https://files.ncas.org/condon/text/sec-ii.htm",
      "domain": "files.ncas.org",
-     "label": "University of Colorado, *Scientific Study of Unidentified Flying Objects* (Condon Report), Summary, https://files.ncas.org/condon/text/summary.htm. (1968). Accessed December 25, 2026"
+     "label": "University of Colorado, *Scientific Study of Unidentified Flying Objects* (Condon Report), Summary, https://files.ncas.org/condon/text/sec-ii.htm. (1968). Accessed December 25, 2026"
     }
    ]
   },
@@ -6084,9 +6171,9 @@
    "refs": [
     {
      "marker": 9,
-     "href": "https://www.nicap.org/history.htm",
+     "href": "https://www.nicap.org/articles/Nicap_history_1976.htm",
      "domain": "nicap.org",
-     "label": "National Investigations Committee on Aerial Phenomena, “A Brief History of NICAP,” https://www.nicap.org/history.htm. Accessed December 25, 2026"
+     "label": "National Investigations Committee on Aerial Phenomena, “A Brief History of NICAP,” https://www.nicap.org/articles/Nicap_history_1976.htm. Accessed December 25, 2026"
     }
    ]
   },
@@ -6101,9 +6188,9 @@
    "refs": [
     {
      "marker": 9,
-     "href": "https://www.nicap.org/history.htm",
+     "href": "https://www.nicap.org/articles/Nicap_history_1976.htm",
      "domain": "nicap.org",
-     "label": "National Investigations Committee on Aerial Phenomena, “A Brief History of NICAP,” https://www.nicap.org/history.htm. Accessed December 25, 2026"
+     "label": "National Investigations Committee on Aerial Phenomena, “A Brief History of NICAP,” https://www.nicap.org/articles/Nicap_history_1976.htm. Accessed December 25, 2026"
     },
     {
      "marker": 10,
@@ -6217,9 +6304,9 @@
     },
     {
      "marker": 3,
-     "href": "https://files.ncas.org/condon/text/summary.htm",
+     "href": "https://files.ncas.org/condon/text/sec-ii.htm",
      "domain": "files.ncas.org",
-     "label": "University of Colorado, *Scientific Study of Unidentified Flying Objects* (Condon Report), Summary, https://files.ncas.org/condon/text/summary.htm. (1968). Accessed December 25, 2026"
+     "label": "University of Colorado, *Scientific Study of Unidentified Flying Objects* (Condon Report), Summary, https://files.ncas.org/condon/text/sec-ii.htm. (1968). Accessed December 25, 2026"
     }
    ]
   },
@@ -6240,9 +6327,9 @@
     },
     {
      "marker": 3,
-     "href": "https://files.ncas.org/condon/text/summary.htm",
+     "href": "https://files.ncas.org/condon/text/sec-ii.htm",
      "domain": "files.ncas.org",
-     "label": "University of Colorado, *Scientific Study of Unidentified Flying Objects* (Condon Report), Summary, https://files.ncas.org/condon/text/summary.htm. (1968). Accessed December 25, 2026"
+     "label": "University of Colorado, *Scientific Study of Unidentified Flying Objects* (Condon Report), Summary, https://files.ncas.org/condon/text/sec-ii.htm. (1968). Accessed December 25, 2026"
     }
    ]
   },
@@ -6342,9 +6429,9 @@
    "refs": [
     {
      "marker": 3,
-     "href": "https://files.ncas.org/condon/text/summary.htm",
+     "href": "https://files.ncas.org/condon/text/sec-ii.htm",
      "domain": "files.ncas.org",
-     "label": "University of Colorado, *Scientific Study of Unidentified Flying Objects* (Condon Report), Summary, https://files.ncas.org/condon/text/summary.htm. (1968). Accessed December 25, 2026"
+     "label": "University of Colorado, *Scientific Study of Unidentified Flying Objects* (Condon Report), Summary, https://files.ncas.org/condon/text/sec-ii.htm. (1968). Accessed December 25, 2026"
     },
     {
      "marker": 15,
@@ -6365,9 +6452,9 @@
    "refs": [
     {
      "marker": 3,
-     "href": "https://files.ncas.org/condon/text/summary.htm",
+     "href": "https://files.ncas.org/condon/text/sec-ii.htm",
      "domain": "files.ncas.org",
-     "label": "University of Colorado, *Scientific Study of Unidentified Flying Objects* (Condon Report), Summary, https://files.ncas.org/condon/text/summary.htm. (1968). Accessed December 25, 2026"
+     "label": "University of Colorado, *Scientific Study of Unidentified Flying Objects* (Condon Report), Summary, https://files.ncas.org/condon/text/sec-ii.htm. (1968). Accessed December 25, 2026"
     },
     {
      "marker": 10,
@@ -6449,9 +6536,9 @@
    "refs": [
     {
      "marker": 9,
-     "href": "https://www.nicap.org/history.htm",
+     "href": "https://www.nicap.org/articles/Nicap_history_1976.htm",
      "domain": "nicap.org",
-     "label": "National Investigations Committee on Aerial Phenomena, “A Brief History of NICAP,” https://www.nicap.org/history.htm. Accessed December 25, 2026"
+     "label": "National Investigations Committee on Aerial Phenomena, “A Brief History of NICAP,” https://www.nicap.org/articles/Nicap_history_1976.htm. Accessed December 25, 2026"
     }
    ]
   },
@@ -6472,9 +6559,9 @@
     },
     {
      "marker": 7,
-     "href": "https://www.cia.gov/resources/csi/studies-in-intelligence/1997-issue-1/cia-s-role-in-the-study-of-ufos-1947-90/",
+     "href": "https://www.cia.gov/resources/csi/studies-in-intelligence/studies-in-intelligence-1997/cias-role-in-the-study-of-ufos-1947-1990",
      "domain": "cia.gov",
-     "label": "Gerald K. Haines, “CIA’s Role in the Study of UFOs, 1947–90,” *Studies in Intelligence*, 1997, https://www.cia.gov/resources/csi/studies-in-intelligence/1997-issue-1/cia-s-role-in-the-study-of-ufos-1947-90/. Accessed December 25, 2026"
+     "label": "Gerald K. Haines, “CIA’s Role in the Study of UFOs, 1947–90,” *Studies in Intelligence*, 1997, https://www.cia.gov/resources/csi/studies-in-intelligence/studies-in-intelligence-1997/cias-role-in-the-study-of-ufos-1947-1990. Accessed December 25, 2026"
     }
    ]
   },
@@ -6505,9 +6592,9 @@
    "refs": [
     {
      "marker": 3,
-     "href": "https://files.ncas.org/condon/text/summary.htm",
+     "href": "https://files.ncas.org/condon/text/sec-ii.htm",
      "domain": "files.ncas.org",
-     "label": "University of Colorado, *Scientific Study of Unidentified Flying Objects* (Condon Report), Summary, https://files.ncas.org/condon/text/summary.htm. (1968). Accessed December 25, 2026"
+     "label": "University of Colorado, *Scientific Study of Unidentified Flying Objects* (Condon Report), Summary, https://files.ncas.org/condon/text/sec-ii.htm. (1968). Accessed December 25, 2026"
     },
     {
      "marker": 4,
@@ -6710,7 +6797,7 @@
   },
   {
    "page": "/sources-and-further-reading/",
-   "text": "Official records are strongest for what Project Blue Book was required to do and what it recorded; periodicals are strongest for how claims were reported and contested; memoirs are participant testimony, not neutral findings .",
+   "text": "Periodicals are strongest for how claims were reported and contested; memoirs are participant testimony, not neutral findings .",
    "modality": "disputed",
    "markers": [
     1,
@@ -6755,9 +6842,9 @@
     },
     {
      "marker": 3,
-     "href": "https://files.ncas.org/condon/text/summary.htm",
+     "href": "https://files.ncas.org/condon/text/sec-ii.htm",
      "domain": "files.ncas.org",
-     "label": "University of Colorado, *Scientific Study of Unidentified Flying Objects* (Condon Report), Summary, https://files.ncas.org/condon/text/summary.htm. (1968). Accessed December 25, 2026"
+     "label": "University of Colorado, *Scientific Study of Unidentified Flying Objects* (Condon Report), Summary, https://files.ncas.org/condon/text/sec-ii.htm. (1968). Accessed December 25, 2026"
     }
    ]
   },
@@ -6795,9 +6882,9 @@
    "refs": [
     {
      "marker": 3,
-     "href": "https://files.ncas.org/condon/text/summary.htm",
+     "href": "https://files.ncas.org/condon/text/sec-ii.htm",
      "domain": "files.ncas.org",
-     "label": "University of Colorado, *Scientific Study of Unidentified Flying Objects* (Condon Report), Summary, https://files.ncas.org/condon/text/summary.htm. (1968). Accessed December 25, 2026"
+     "label": "University of Colorado, *Scientific Study of Unidentified Flying Objects* (Condon Report), Summary, https://files.ncas.org/condon/text/sec-ii.htm. (1968). Accessed December 25, 2026"
     },
     {
      "marker": 4,
@@ -6825,9 +6912,9 @@
     },
     {
      "marker": 9,
-     "href": "https://www.nicap.org/history.htm",
+     "href": "https://www.nicap.org/articles/Nicap_history_1976.htm",
      "domain": "nicap.org",
-     "label": "National Investigations Committee on Aerial Phenomena, “A Brief History of NICAP,” https://www.nicap.org/history.htm. Accessed December 25, 2026"
+     "label": "National Investigations Committee on Aerial Phenomena, “A Brief History of NICAP,” https://www.nicap.org/articles/Nicap_history_1976.htm. Accessed December 25, 2026"
     },
     {
      "marker": 12,
@@ -7083,9 +7170,9 @@
    "refs": [
     {
      "marker": 3,
-     "href": "https://files.ncas.org/condon/text/summary.htm",
+     "href": "https://files.ncas.org/condon/text/sec-ii.htm",
      "domain": "files.ncas.org",
-     "label": "University of Colorado, *Scientific Study of Unidentified Flying Objects* (Condon Report), Summary, https://files.ncas.org/condon/text/summary.htm. (1968). Accessed December 25, 2026"
+     "label": "University of Colorado, *Scientific Study of Unidentified Flying Objects* (Condon Report), Summary, https://files.ncas.org/condon/text/sec-ii.htm. (1968). Accessed December 25, 2026"
     }
    ]
   },
@@ -7131,9 +7218,9 @@
    "refs": [
     {
      "marker": 7,
-     "href": "https://www.cia.gov/resources/csi/studies-in-intelligence/1997-issue-1/cia-s-role-in-the-study-of-ufos-1947-90/",
+     "href": "https://www.cia.gov/resources/csi/studies-in-intelligence/studies-in-intelligence-1997/cias-role-in-the-study-of-ufos-1947-1990",
      "domain": "cia.gov",
-     "label": "Gerald K. Haines, “CIA’s Role in the Study of UFOs, 1947–90,” *Studies in Intelligence*, 1997, https://www.cia.gov/resources/csi/studies-in-intelligence/1997-issue-1/cia-s-role-in-the-study-of-ufos-1947-90/. Accessed December 25, 2026"
+     "label": "Gerald K. Haines, “CIA’s Role in the Study of UFOs, 1947–90,” *Studies in Intelligence*, 1997, https://www.cia.gov/resources/csi/studies-in-intelligence/studies-in-intelligence-1997/cias-role-in-the-study-of-ufos-1947-1990. Accessed December 25, 2026"
     }
    ]
   },
@@ -7179,9 +7266,9 @@
    "refs": [
     {
      "marker": 9,
-     "href": "https://www.nicap.org/history.htm",
+     "href": "https://www.nicap.org/articles/Nicap_history_1976.htm",
      "domain": "nicap.org",
-     "label": "National Investigations Committee on Aerial Phenomena, “A Brief History of NICAP,” https://www.nicap.org/history.htm. Accessed December 25, 2026"
+     "label": "National Investigations Committee on Aerial Phenomena, “A Brief History of NICAP,” https://www.nicap.org/articles/Nicap_history_1976.htm. Accessed December 25, 2026"
     }
    ]
   },
@@ -7195,9 +7282,9 @@
    "refs": [
     {
      "marker": 20,
-     "href": "https://www.nicap.org/mcdonald/mcdonald.htm",
+     "href": "https://www.nicap.org/papers/mcdonald/Science%20in%20Default-Twenty-Two_Years_aaas_69.pdf",
      "domain": "nicap.org",
-     "label": "James E. McDonald, “Science in Default: Twenty-Two Years of Inadequate UFO Investigations” (1969), https://www.nicap.org/mcdonald/mcdonald.htm. Accessed December 25, 2026"
+     "label": "James E. McDonald, “Science in Default: Twenty-Two Years of Inadequate UFO Investigations” (1969), https://www.nicap.org/papers/mcdonald/Science%20in%20Default-Twenty-Two_Years_aaas_69.pdf. Accessed December 25, 2026"
     }
    ]
   },
@@ -7441,6 +7528,29 @@
    ]
   },
   {
+   "page": "/sources-and-further-reading/",
+   "text": "The Condon Report also reproduces the USAF Scientific Advisory Board's special report and Gerald Kuiper's 1967 speech .",
+   "modality": "statement",
+   "markers": [
+    27,
+    28
+   ],
+   "refs": [
+    {
+     "marker": 27,
+     "href": "https://files.ncas.org/condon/text/appndx-a.htm",
+     "domain": "files.ncas.org",
+     "label": "University of Colorado, *Scientific Study of Unidentified Flying Objects* (Condon Report), “Special Report of the USAF Scientific Advisory Board,” https://files.ncas.org/condon/text/appndx-a.htm. (1968). Accessed December 25, 2026"
+    },
+    {
+     "marker": 28,
+     "href": "https://files.ncas.org/condon/text/appndx-c.htm",
+     "domain": "files.ncas.org",
+     "label": "University of Colorado, *Scientific Study of Unidentified Flying Objects* (Condon Report), “Gerald Kuiper 1967 Speech,” https://files.ncas.org/condon/text/appndx-c.htm. (1968). Accessed December 25, 2026"
+    }
+   ]
+  },
+  {
    "page": "/timeline-of-project-blue-book-19471969/",
    "text": "It continues through the Robertson Panel, the rise of NICAP, the Levelland and Socorro cases, the Michigan controversy, the Condon Report and the 1969 closure .",
    "modality": "statement",
@@ -7467,6 +7577,22 @@
      "href": "https://www.britannica.com/topic/Project-Blue-Book",
      "domain": "britannica.com",
      "label": "Encyclopaedia Britannica, “Project Blue Book,” https://www.britannica.com/topic/Project-Blue-Book. Accessed December 25, 2026"
+    }
+   ]
+  },
+  {
+   "page": "/timeline-of-project-blue-book-19471969/",
+   "text": "The Condon Report's chapter on UFOs in history sets the longer background .",
+   "modality": "statement",
+   "markers": [
+    16
+   ],
+   "refs": [
+    {
+     "marker": 16,
+     "href": "https://files.ncas.org/condon/text/s5chap01.htm",
+     "domain": "files.ncas.org",
+     "label": "University of Colorado, *Scientific Study of Unidentified Flying Objects* (Condon Report), “UFOs in History,” https://files.ncas.org/condon/text/s5chap01.htm. (1968). Accessed December 25, 2026"
     }
    ]
   },
@@ -7673,9 +7799,9 @@
     },
     {
      "marker": 7,
-     "href": "https://www.cia.gov/resources/csi/studies-in-intelligence/1997-issue-1/cia-s-role-in-the-study-of-ufos-1947-90/",
+     "href": "https://www.cia.gov/resources/csi/studies-in-intelligence/studies-in-intelligence-1997/cias-role-in-the-study-of-ufos-1947-1990",
      "domain": "cia.gov",
-     "label": "Gerald K. Haines, “CIA’s Role in the Study of UFOs, 1947–90,” *Studies in Intelligence*, 1997, https://www.cia.gov/resources/csi/studies-in-intelligence/1997-issue-1/cia-s-role-in-the-study-of-ufos-1947-90/. Accessed December 25, 2026"
+     "label": "Gerald K. Haines, “CIA’s Role in the Study of UFOs, 1947–90,” *Studies in Intelligence*, 1997, https://www.cia.gov/resources/csi/studies-in-intelligence/studies-in-intelligence-1997/cias-role-in-the-study-of-ufos-1947-1990. Accessed December 25, 2026"
     }
    ]
   },
@@ -7737,9 +7863,9 @@
    "refs": [
     {
      "marker": 8,
-     "href": "https://www.nicap.org/history.htm",
+     "href": "https://www.nicap.org/articles/Nicap_history_1976.htm",
      "domain": "nicap.org",
-     "label": "National Investigations Committee on Aerial Phenomena, “A Brief History of NICAP,” https://www.nicap.org/history.htm. Accessed December 25, 2026"
+     "label": "National Investigations Committee on Aerial Phenomena, “A Brief History of NICAP,” https://www.nicap.org/articles/Nicap_history_1976.htm. Accessed December 25, 2026"
     }
    ]
   },
@@ -7863,9 +7989,9 @@
    "refs": [
     {
      "marker": 3,
-     "href": "https://files.ncas.org/condon/text/summary.htm",
+     "href": "https://files.ncas.org/condon/text/sec-ii.htm",
      "domain": "files.ncas.org",
-     "label": "University of Colorado, *Scientific Study of Unidentified Flying Objects* (Condon Report), Summary, https://files.ncas.org/condon/text/summary.htm. (1968). Accessed December 25, 2026"
+     "label": "University of Colorado, *Scientific Study of Unidentified Flying Objects* (Condon Report), Summary, https://files.ncas.org/condon/text/sec-ii.htm. (1968). Accessed December 25, 2026"
     }
    ]
   },
@@ -7879,9 +8005,9 @@
    "refs": [
     {
      "marker": 3,
-     "href": "https://files.ncas.org/condon/text/summary.htm",
+     "href": "https://files.ncas.org/condon/text/sec-ii.htm",
      "domain": "files.ncas.org",
-     "label": "University of Colorado, *Scientific Study of Unidentified Flying Objects* (Condon Report), Summary, https://files.ncas.org/condon/text/summary.htm. (1968). Accessed December 25, 2026"
+     "label": "University of Colorado, *Scientific Study of Unidentified Flying Objects* (Condon Report), Summary, https://files.ncas.org/condon/text/sec-ii.htm. (1968). Accessed December 25, 2026"
     }
    ]
   },
@@ -7974,7 +8100,7 @@
   },
   {
    "page": "/timeline-of-project-blue-book-19471969/",
-   "text": "CRIFO Orbit in 1955–56 identified Ruppelt as the former head of Blue Book at ATIC, Wright-Patterson, and reported his categorical denial that UFOs were an American or other earthly development .",
+   "text": "It reported his categorical denial that UFOs were an American or other earthly development .",
    "modality": "reported_fact",
    "markers": [
     15
@@ -8023,7 +8149,7 @@
   },
   {
    "page": "/sign-grudge-and-blue-book/",
-   "text": "Project Sign (1948) was a short-lived intelligence assessment; Project Grudge (1949) was a reduced and more sceptical successor; Project Blue Book (1952–1969) was a longer-running, public-facing reporting and case-file office .",
+   "text": "Project Grudge (1949) was a reduced and more sceptical successor; Project Blue Book (1952–1969) was a longer-running, public-facing reporting and case-file office .",
    "modality": "statement",
    "markers": [
     1,
@@ -8144,9 +8270,9 @@
     },
     {
      "marker": 3,
-     "href": "https://files.ncas.org/condon/text/summary.htm",
+     "href": "https://files.ncas.org/condon/text/sec-ii.htm",
      "domain": "files.ncas.org",
-     "label": "University of Colorado, *Scientific Study of Unidentified Flying Objects* (Condon Report), Summary, https://files.ncas.org/condon/text/summary.htm. (1968). Accessed December 25, 2026"
+     "label": "University of Colorado, *Scientific Study of Unidentified Flying Objects* (Condon Report), Summary, https://files.ncas.org/condon/text/sec-ii.htm. (1968). Accessed December 25, 2026"
     }
    ]
   },
@@ -8346,9 +8472,9 @@
     },
     {
      "marker": 3,
-     "href": "https://files.ncas.org/condon/text/summary.htm",
+     "href": "https://files.ncas.org/condon/text/sec-ii.htm",
      "domain": "files.ncas.org",
-     "label": "University of Colorado, *Scientific Study of Unidentified Flying Objects* (Condon Report), Summary, https://files.ncas.org/condon/text/summary.htm. (1968). Accessed December 25, 2026"
+     "label": "University of Colorado, *Scientific Study of Unidentified Flying Objects* (Condon Report), Summary, https://files.ncas.org/condon/text/sec-ii.htm. (1968). Accessed December 25, 2026"
     }
    ]
   },
@@ -8378,9 +8504,9 @@
    "refs": [
     {
      "marker": 3,
-     "href": "https://files.ncas.org/condon/text/summary.htm",
+     "href": "https://files.ncas.org/condon/text/sec-ii.htm",
      "domain": "files.ncas.org",
-     "label": "University of Colorado, *Scientific Study of Unidentified Flying Objects* (Condon Report), Summary, https://files.ncas.org/condon/text/summary.htm. (1968). Accessed December 25, 2026"
+     "label": "University of Colorado, *Scientific Study of Unidentified Flying Objects* (Condon Report), Summary, https://files.ncas.org/condon/text/sec-ii.htm. (1968). Accessed December 25, 2026"
     }
    ]
   },
@@ -8457,7 +8583,7 @@
   },
   {
    "page": "/sign-grudge-and-blue-book/",
-   "text": "Captain Thomas Mantell died after his aircraft climbed toward an object, and the case became one of the earliest and most durable UFO controversies, with later explanations involving a high-altitude balloon and disputes over the evidence .",
+   "text": "The case became one of the earliest and most durable UFO controversies, with later explanations involving a high-altitude balloon and disputes over the evidence .",
    "modality": "statement",
    "markers": [
     4,
@@ -8511,15 +8637,15 @@
     },
     {
      "marker": 6,
-     "href": "https://www.cia.gov/resources/csi/studies-in-intelligence/1997-issue-1/cia-s-role-in-the-study-of-ufos-1947-90/",
+     "href": "https://www.cia.gov/resources/csi/studies-in-intelligence/studies-in-intelligence-1997/cias-role-in-the-study-of-ufos-1947-1990",
      "domain": "cia.gov",
-     "label": "Gerald K. Haines, “CIA’s Role in the Study of UFOs, 1947–90,” *Studies in Intelligence*, 1997, https://www.cia.gov/resources/csi/studies-in-intelligence/1997-issue-1/cia-s-role-in-the-study-of-ufos-1947-90/. Accessed December 25, 2026"
+     "label": "Gerald K. Haines, “CIA’s Role in the Study of UFOs, 1947–90,” *Studies in Intelligence*, 1997, https://www.cia.gov/resources/csi/studies-in-intelligence/studies-in-intelligence-1997/cias-role-in-the-study-of-ufos-1947-1990. Accessed December 25, 2026"
     }
    ]
   },
   {
    "page": "/sign-grudge-and-blue-book/",
-   "text": "A later French periodical, Lumieres dans la Nuit, cited a Robertson Panel recommendation that the phenomenon be studied discreetly while an official body carried out demystification; that is a periodical recollection of the panel’s stance, not the panel’s own text .",
+   "text": "That is a periodical recollection of the panel’s stance, not the panel’s own text .",
    "modality": "statement",
    "markers": [
     12
@@ -8551,7 +8677,7 @@
   },
   {
    "page": "/sign-grudge-and-blue-book/",
-   "text": "A 1955–56 issue of CRIFO Orbit identified Ruppelt as the former head of Blue Book at the Air Technical Intelligence Center and reported his categorical denial that UFOs were an American or other earthly development .",
+   "text": "It reported his categorical denial that UFOs were an American or other earthly development .",
    "modality": "reported_fact",
    "markers": [
     13
@@ -8592,8 +8718,8 @@
   },
   {
    "page": "/sign-grudge-and-blue-book/",
-   "text": "Project Sign left a disputed intelligence estimate and a reputation for early seriousness; Project Grudge left a reputation for sceptical retrenchment; Project Blue Book left the official case corpus and the Condon-era closure .",
-   "modality": "disputed",
+   "text": "Project Grudge left a reputation for sceptical retrenchment; Project Blue Book left the official case corpus and the Condon-era closure .",
+   "modality": "statement",
    "markers": [
     1,
     3,
@@ -8608,9 +8734,9 @@
     },
     {
      "marker": 3,
-     "href": "https://files.ncas.org/condon/text/summary.htm",
+     "href": "https://files.ncas.org/condon/text/sec-ii.htm",
      "domain": "files.ncas.org",
-     "label": "University of Colorado, *Scientific Study of Unidentified Flying Objects* (Condon Report), Summary, https://files.ncas.org/condon/text/summary.htm. (1968). Accessed December 25, 2026"
+     "label": "University of Colorado, *Scientific Study of Unidentified Flying Objects* (Condon Report), Summary, https://files.ncas.org/condon/text/sec-ii.htm. (1968). Accessed December 25, 2026"
     },
     {
      "marker": 4,
@@ -8708,7 +8834,7 @@
   },
   {
    "page": "/sign-grudge-and-blue-book/",
-   "text": "That is the central institutional lesson of the three-project sequence: each phase changed how UFO reports were managed, but none could turn a collection of witness reports and official files into a controlled scientific experiment .",
+   "text": "Each phase changed how UFO reports were managed, but none could turn a collection of witness reports and official files into a controlled scientific experiment .",
    "modality": "statement",
    "markers": [
     1,
@@ -8723,15 +8849,15 @@
     },
     {
      "marker": 3,
-     "href": "https://files.ncas.org/condon/text/summary.htm",
+     "href": "https://files.ncas.org/condon/text/sec-ii.htm",
      "domain": "files.ncas.org",
-     "label": "University of Colorado, *Scientific Study of Unidentified Flying Objects* (Condon Report), Summary, https://files.ncas.org/condon/text/summary.htm. (1968). Accessed December 25, 2026"
+     "label": "University of Colorado, *Scientific Study of Unidentified Flying Objects* (Condon Report), Summary, https://files.ncas.org/condon/text/sec-ii.htm. (1968). Accessed December 25, 2026"
     }
    ]
   },
   {
    "page": "/ruppelt-hynek-and-the-officers/",
-   "text": "Ruppelt reorganised the Air Force’s UFO work in 1951, became the first director of Project Blue Book when it was established in 1952, and later wrote the memoir that still frames popular understanding of the programme .",
+   "text": "He later wrote the memoir that still frames popular understanding of the programme .",
    "modality": "statement",
    "markers": [
     2,
@@ -8870,15 +8996,15 @@
     },
     {
      "marker": 6,
-     "href": "https://www.cia.gov/resources/csi/studies-in-intelligence/1997-issue-1/cia-s-role-in-the-study-of-ufos-1947-90/",
+     "href": "https://www.cia.gov/resources/csi/studies-in-intelligence/studies-in-intelligence-1997/cias-role-in-the-study-of-ufos-1947-1990",
      "domain": "cia.gov",
-     "label": "Gerald K. Haines, “CIA’s Role in the Study of UFOs, 1947–90,” *Studies in Intelligence*, 1997, https://www.cia.gov/resources/csi/studies-in-intelligence/1997-issue-1/cia-s-role-in-the-study-of-ufos-1947-90/. Accessed December 25, 2026"
+     "label": "Gerald K. Haines, “CIA’s Role in the Study of UFOs, 1947–90,” *Studies in Intelligence*, 1997, https://www.cia.gov/resources/csi/studies-in-intelligence/studies-in-intelligence-1997/cias-role-in-the-study-of-ufos-1947-1990. Accessed December 25, 2026"
     }
    ]
   },
   {
    "page": "/ruppelt-hynek-and-the-officers/",
-   "text": "A later French periodical, Lumieres dans la Nuit, described the panel as having been created to control Blue Book’s work and cited a recommendation to study the phenomenon discreetly while an official body carried out demystification .",
+   "text": "It cited a recommendation to study the phenomenon discreetly while an official body carried out demystification .",
    "modality": "statement",
    "markers": [
     11
@@ -8949,7 +9075,7 @@
   },
   {
    "page": "/ruppelt-hynek-and-the-officers/",
-   "text": "He left the project in 1953, and a 1955–56 issue of CRIFO Orbit later described him as the former head of Blue Book at the Air Technical Intelligence Center and as working at Northrop Aircraft .",
+   "text": "A 1955–56 issue of CRIFO Orbit later described him as the former head of Blue Book at the Air Technical Intelligence Center and as working at Northrop Aircraft .",
    "modality": "statement",
    "markers": [
     12
@@ -9321,7 +9447,7 @@
   },
   {
    "page": "/ruppelt-hynek-and-the-officers/",
-   "text": "Hynek’s later criticism of Blue Book grew partly out of that experience: he had seen how quickly a scientific adviser could be used to close a public controversy without resolving the underlying reports .",
+   "text": "He had seen how quickly a scientific adviser could be used to close a public controversy without resolving the underlying reports .",
    "modality": "speculation",
    "markers": [
     13,
@@ -9522,9 +9648,9 @@
     },
     {
      "marker": 3,
-     "href": "https://files.ncas.org/condon/text/summary.htm",
+     "href": "https://files.ncas.org/condon/text/sec-ii.htm",
      "domain": "files.ncas.org",
-     "label": "University of Colorado, *Scientific Study of Unidentified Flying Objects* (Condon Report), Summary, https://files.ncas.org/condon/text/summary.htm. (1968). Accessed December 25, 2026"
+     "label": "University of Colorado, *Scientific Study of Unidentified Flying Objects* (Condon Report), Summary, https://files.ncas.org/condon/text/sec-ii.htm. (1968). Accessed December 25, 2026"
     }
    ]
   },
@@ -9600,9 +9726,9 @@
    "refs": [
     {
      "marker": 3,
-     "href": "https://files.ncas.org/condon/text/summary.htm",
+     "href": "https://files.ncas.org/condon/text/sec-ii.htm",
      "domain": "files.ncas.org",
-     "label": "University of Colorado, *Scientific Study of Unidentified Flying Objects* (Condon Report), Summary, https://files.ncas.org/condon/text/summary.htm. (1968). Accessed December 25, 2026"
+     "label": "University of Colorado, *Scientific Study of Unidentified Flying Objects* (Condon Report), Summary, https://files.ncas.org/condon/text/sec-ii.htm. (1968). Accessed December 25, 2026"
     }
    ]
   },
@@ -9623,9 +9749,9 @@
     },
     {
      "marker": 7,
-     "href": "https://www.cia.gov/resources/csi/studies-in-intelligence/1997-issue-1/cia-s-role-in-the-study-of-ufos-1947-90/",
+     "href": "https://www.cia.gov/resources/csi/studies-in-intelligence/studies-in-intelligence-1997/cias-role-in-the-study-of-ufos-1947-1990",
      "domain": "cia.gov",
-     "label": "Gerald K. Haines, “CIA’s Role in the Study of UFOs, 1947–90,” *Studies in Intelligence*, 1997, https://www.cia.gov/resources/csi/studies-in-intelligence/1997-issue-1/cia-s-role-in-the-study-of-ufos-1947-90/. Accessed December 25, 2026"
+     "label": "Gerald K. Haines, “CIA’s Role in the Study of UFOs, 1947–90,” *Studies in Intelligence*, 1997, https://www.cia.gov/resources/csi/studies-in-intelligence/studies-in-intelligence-1997/cias-role-in-the-study-of-ufos-1947-1990. Accessed December 25, 2026"
     }
    ]
   },
@@ -9693,7 +9819,7 @@
   },
   {
    "page": "/evidence-standards-for-ufo-reports/",
-   "text": "Lonnie Zamora was a police officer whose 1964 Socorro account was detailed and vivid, and physical traces were reported at the scene, yet the case still rests on a single witness plus marks whose interpretation is disputed .",
+   "text": "Physical traces were reported at the scene, yet the case still rests on a single witness plus marks whose interpretation is disputed .",
    "modality": "disputed",
    "markers": [
     13,
@@ -9771,9 +9897,9 @@
    "refs": [
     {
      "marker": 3,
-     "href": "https://files.ncas.org/condon/text/summary.htm",
+     "href": "https://files.ncas.org/condon/text/sec-ii.htm",
      "domain": "files.ncas.org",
-     "label": "University of Colorado, *Scientific Study of Unidentified Flying Objects* (Condon Report), Summary, https://files.ncas.org/condon/text/summary.htm. (1968). Accessed December 25, 2026"
+     "label": "University of Colorado, *Scientific Study of Unidentified Flying Objects* (Condon Report), Summary, https://files.ncas.org/condon/text/sec-ii.htm. (1968). Accessed December 25, 2026"
     },
     {
      "marker": 4,
@@ -9801,7 +9927,7 @@
   },
   {
    "page": "/evidence-standards-for-ufo-reports/",
-   "text": "The specialist periodicals in the Archives for the Unexplained (AFU) are valuable here because they show how quickly claims were circulated and amplified; that is evidence of reception, not of the object’s nature .",
+   "text": "That is evidence of reception, not of the object’s nature .",
    "modality": "statement",
    "markers": [
     12,
@@ -9902,6 +10028,61 @@
   },
   {
    "page": "/evidence-standards-for-ufo-reports/",
+   "text": "The Condon Report's chapter on photographic evidence sets out the authentication problems in detail , and its chapter on indirect physical evidence covers traces and samples .",
+   "modality": "statement",
+   "markers": [
+    27,
+    28
+   ],
+   "refs": [
+    {
+     "marker": 27,
+     "href": "https://files.ncas.org/condon/text/s3chap02.htm",
+     "domain": "files.ncas.org",
+     "label": "University of Colorado, *Scientific Study of Unidentified Flying Objects* (Condon Report), “Analysis of UFO Photographic Evidence,” https://files.ncas.org/condon/text/s3chap02.htm. (1968). Accessed December 25, 2026"
+    },
+    {
+     "marker": 28,
+     "href": "https://files.ncas.org/condon/text/s3chap04.htm",
+     "domain": "files.ncas.org",
+     "label": "University of Colorado, *Scientific Study of Unidentified Flying Objects* (Condon Report), “Indirect Physical Evidence,” https://files.ncas.org/condon/text/s3chap04.htm. (1968). Accessed December 25, 2026"
+    }
+   ]
+  },
+  {
+   "page": "/evidence-standards-for-ufo-reports/",
+   "text": "Its chapter on perceptual problems is a useful check on witness interpretation .",
+   "modality": "statement",
+   "markers": [
+    29
+   ],
+   "refs": [
+    {
+     "marker": 29,
+     "href": "https://files.ncas.org/condon/text/s6chap01.htm",
+     "domain": "files.ncas.org",
+     "label": "University of Colorado, *Scientific Study of Unidentified Flying Objects* (Condon Report), “Perceptual Problems,” https://files.ncas.org/condon/text/s6chap01.htm. (1968). Accessed December 25, 2026"
+    }
+   ]
+  },
+  {
+   "page": "/evidence-standards-for-ufo-reports/",
+   "text": "Its photographic case studies show how individual images were examined .",
+   "modality": "statement",
+   "markers": [
+    31
+   ],
+   "refs": [
+    {
+     "marker": 31,
+     "href": "https://files.ncas.org/condon/text/s4chap03.htm",
+     "domain": "files.ncas.org",
+     "label": "University of Colorado, *Scientific Study of Unidentified Flying Objects* (Condon Report), “Photographic Case Studies,” https://files.ncas.org/condon/text/s4chap03.htm. (1968). Accessed December 25, 2026"
+    }
+   ]
+  },
+  {
+   "page": "/evidence-standards-for-ufo-reports/",
    "text": "Socorro is often cited because the reported traces were seen by investigators, but the scene was not sealed in modern forensic fashion and no object was recovered .",
    "modality": "reported_fact",
    "markers": [
@@ -9941,6 +10122,22 @@
   },
   {
    "page": "/evidence-standards-for-ufo-reports/",
+   "text": "A surviving National Archives physical-specimen record from the 1947 Angelus Crest Highway case shows how such material was catalogued .",
+   "modality": "statement",
+   "markers": [
+    30
+   ],
+   "refs": [
+    {
+     "marker": 30,
+     "href": "https://catalog.archives.gov/id/296642531",
+     "domain": "catalog.archives.gov",
+     "label": "National Archives Catalog, “Physical Specimen 7-3745-454 (Artifact 341-29-493) from Angelus Crest Highway, California, October 1947,” https://catalog.archives.gov/id/296642531. (1947). Accessed December 25, 2026"
+    }
+   ]
+  },
+  {
+   "page": "/evidence-standards-for-ufo-reports/",
    "text": "In the official record as summarised by the Air Force and the Condon Report, no recovered material established technology beyond contemporary science .",
    "modality": "statement",
    "markers": [
@@ -9956,9 +10153,9 @@
     },
     {
      "marker": 3,
-     "href": "https://files.ncas.org/condon/text/summary.htm",
+     "href": "https://files.ncas.org/condon/text/sec-ii.htm",
      "domain": "files.ncas.org",
-     "label": "University of Colorado, *Scientific Study of Unidentified Flying Objects* (Condon Report), Summary, https://files.ncas.org/condon/text/summary.htm. (1968). Accessed December 25, 2026"
+     "label": "University of Colorado, *Scientific Study of Unidentified Flying Objects* (Condon Report), Summary, https://files.ncas.org/condon/text/sec-ii.htm. (1968). Accessed December 25, 2026"
     }
    ]
   },
@@ -10004,9 +10201,9 @@
    "refs": [
     {
      "marker": 3,
-     "href": "https://files.ncas.org/condon/text/summary.htm",
+     "href": "https://files.ncas.org/condon/text/sec-ii.htm",
      "domain": "files.ncas.org",
-     "label": "University of Colorado, *Scientific Study of Unidentified Flying Objects* (Condon Report), Summary, https://files.ncas.org/condon/text/summary.htm. (1968). Accessed December 25, 2026"
+     "label": "University of Colorado, *Scientific Study of Unidentified Flying Objects* (Condon Report), Summary, https://files.ncas.org/condon/text/sec-ii.htm. (1968). Accessed December 25, 2026"
     }
    ]
   },
@@ -10052,9 +10249,9 @@
    "refs": [
     {
      "marker": 3,
-     "href": "https://files.ncas.org/condon/text/summary.htm",
+     "href": "https://files.ncas.org/condon/text/sec-ii.htm",
      "domain": "files.ncas.org",
-     "label": "University of Colorado, *Scientific Study of Unidentified Flying Objects* (Condon Report), Summary, https://files.ncas.org/condon/text/summary.htm. (1968). Accessed December 25, 2026"
+     "label": "University of Colorado, *Scientific Study of Unidentified Flying Objects* (Condon Report), Summary, https://files.ncas.org/condon/text/sec-ii.htm. (1968). Accessed December 25, 2026"
     }
    ]
   },
@@ -10069,9 +10266,9 @@
    "refs": [
     {
      "marker": 8,
-     "href": "https://www.nicap.org/history.htm",
+     "href": "https://www.nicap.org/articles/Nicap_history_1976.htm",
      "domain": "nicap.org",
-     "label": "National Investigations Committee on Aerial Phenomena, “A Brief History of NICAP,” https://www.nicap.org/history.htm. Accessed December 25, 2026"
+     "label": "National Investigations Committee on Aerial Phenomena, “A Brief History of NICAP,” https://www.nicap.org/articles/Nicap_history_1976.htm. Accessed December 25, 2026"
     },
     {
      "marker": 9,
@@ -10083,7 +10280,7 @@
   },
   {
    "page": "/evidence-standards-for-ufo-reports/",
-   "text": "Periodicals also amplified particular cases: Saucer News tracked Blue Book reports and civilian publishing , while later APRO Bulletin commentary argued that assumptions that UFOs were misperceptions, Pentagon discomfort and a cautious staff attitude shaped Blue Book’s work .",
+   "text": "Saucer News tracked Blue Book reports and civilian publishing , while later APRO Bulletin commentary argued that assumptions that UFOs were misperceptions, Pentagon discomfort and a cautious staff attitude shaped Blue Book’s work .",
    "modality": "statement",
    "markers": [
     16,
@@ -10100,7 +10297,7 @@
   },
   {
    "page": "/evidence-standards-for-ufo-reports/",
-   "text": "The National Archives holds the official case files and related records; the Project Blue Book Archive provides digitised copies and finding aids, but it is an access collection rather than the originating authority .",
+   "text": "The Project Blue Book Archive provides digitised copies and finding aids, but it is an access collection rather than the originating authority .",
    "modality": "statement",
    "markers": [
     1,
@@ -10148,9 +10345,9 @@
    "refs": [
     {
      "marker": 3,
-     "href": "https://files.ncas.org/condon/text/summary.htm",
+     "href": "https://files.ncas.org/condon/text/sec-ii.htm",
      "domain": "files.ncas.org",
-     "label": "University of Colorado, *Scientific Study of Unidentified Flying Objects* (Condon Report), Summary, https://files.ncas.org/condon/text/summary.htm. (1968). Accessed December 25, 2026"
+     "label": "University of Colorado, *Scientific Study of Unidentified Flying Objects* (Condon Report), Summary, https://files.ncas.org/condon/text/sec-ii.htm. (1968). Accessed December 25, 2026"
     },
     {
      "marker": 4,
@@ -10296,9 +10493,9 @@
     },
     {
      "marker": 3,
-     "href": "https://files.ncas.org/condon/text/summary.htm",
+     "href": "https://files.ncas.org/condon/text/sec-ii.htm",
      "domain": "files.ncas.org",
-     "label": "University of Colorado, *Scientific Study of Unidentified Flying Objects* (Condon Report), Summary, https://files.ncas.org/condon/text/summary.htm. (1968). Accessed December 25, 2026"
+     "label": "University of Colorado, *Scientific Study of Unidentified Flying Objects* (Condon Report), Summary, https://files.ncas.org/condon/text/sec-ii.htm. (1968). Accessed December 25, 2026"
     }
    ]
   },
@@ -10353,9 +10550,9 @@
    "refs": [
     {
      "marker": 8,
-     "href": "https://www.nicap.org/history.htm",
+     "href": "https://www.nicap.org/articles/Nicap_history_1976.htm",
      "domain": "nicap.org",
-     "label": "National Investigations Committee on Aerial Phenomena, “A Brief History of NICAP,” https://www.nicap.org/history.htm. Accessed December 25, 2026"
+     "label": "National Investigations Committee on Aerial Phenomena, “A Brief History of NICAP,” https://www.nicap.org/articles/Nicap_history_1976.htm. Accessed December 25, 2026"
     },
     {
      "marker": 9,
@@ -10365,9 +10562,9 @@
     },
     {
      "marker": 10,
-     "href": "https://www.nicap.org/mcdonald/mcdonald.htm",
+     "href": "https://www.nicap.org/papers/mcdonald/Science%20in%20Default-Twenty-Two_Years_aaas_69.pdf",
      "domain": "nicap.org",
-     "label": "James E. McDonald, “Science in Default: Twenty-Two Years of Inadequate UFO Investigations” (1969), https://www.nicap.org/mcdonald/mcdonald.htm. Accessed December 25, 2026"
+     "label": "James E. McDonald, “Science in Default: Twenty-Two Years of Inadequate UFO Investigations” (1969), https://www.nicap.org/papers/mcdonald/Science%20in%20Default-Twenty-Two_Years_aaas_69.pdf. Accessed December 25, 2026"
     }
    ]
   },
@@ -10420,9 +10617,9 @@
     },
     {
      "marker": 3,
-     "href": "https://files.ncas.org/condon/text/summary.htm",
+     "href": "https://files.ncas.org/condon/text/sec-ii.htm",
      "domain": "files.ncas.org",
-     "label": "University of Colorado, *Scientific Study of Unidentified Flying Objects* (Condon Report), Summary, https://files.ncas.org/condon/text/summary.htm. (1968). Accessed December 25, 2026"
+     "label": "University of Colorado, *Scientific Study of Unidentified Flying Objects* (Condon Report), Summary, https://files.ncas.org/condon/text/sec-ii.htm. (1968). Accessed December 25, 2026"
     }
    ]
   },
@@ -10443,9 +10640,9 @@
     },
     {
      "marker": 3,
-     "href": "https://files.ncas.org/condon/text/summary.htm",
+     "href": "https://files.ncas.org/condon/text/sec-ii.htm",
      "domain": "files.ncas.org",
-     "label": "University of Colorado, *Scientific Study of Unidentified Flying Objects* (Condon Report), Summary, https://files.ncas.org/condon/text/summary.htm. (1968). Accessed December 25, 2026"
+     "label": "University of Colorado, *Scientific Study of Unidentified Flying Objects* (Condon Report), Summary, https://files.ncas.org/condon/text/sec-ii.htm. (1968). Accessed December 25, 2026"
     }
    ]
   },
@@ -10483,9 +10680,9 @@
    "refs": [
     {
      "marker": 3,
-     "href": "https://files.ncas.org/condon/text/summary.htm",
+     "href": "https://files.ncas.org/condon/text/sec-ii.htm",
      "domain": "files.ncas.org",
-     "label": "University of Colorado, *Scientific Study of Unidentified Flying Objects* (Condon Report), Summary, https://files.ncas.org/condon/text/summary.htm. (1968). Accessed December 25, 2026"
+     "label": "University of Colorado, *Scientific Study of Unidentified Flying Objects* (Condon Report), Summary, https://files.ncas.org/condon/text/sec-ii.htm. (1968). Accessed December 25, 2026"
     },
     {
      "marker": 18,
@@ -10535,9 +10732,9 @@
     },
     {
      "marker": 3,
-     "href": "https://files.ncas.org/condon/text/summary.htm",
+     "href": "https://files.ncas.org/condon/text/sec-ii.htm",
      "domain": "files.ncas.org",
-     "label": "University of Colorado, *Scientific Study of Unidentified Flying Objects* (Condon Report), Summary, https://files.ncas.org/condon/text/summary.htm. (1968). Accessed December 25, 2026"
+     "label": "University of Colorado, *Scientific Study of Unidentified Flying Objects* (Condon Report), Summary, https://files.ncas.org/condon/text/sec-ii.htm. (1968). Accessed December 25, 2026"
     }
    ]
   },
@@ -10574,9 +10771,9 @@
     },
     {
      "marker": 3,
-     "href": "https://files.ncas.org/condon/text/summary.htm",
+     "href": "https://files.ncas.org/condon/text/sec-ii.htm",
      "domain": "files.ncas.org",
-     "label": "University of Colorado, *Scientific Study of Unidentified Flying Objects* (Condon Report), Summary, https://files.ncas.org/condon/text/summary.htm. (1968). Accessed December 25, 2026"
+     "label": "University of Colorado, *Scientific Study of Unidentified Flying Objects* (Condon Report), Summary, https://files.ncas.org/condon/text/sec-ii.htm. (1968). Accessed December 25, 2026"
     }
    ]
   },
@@ -10614,7 +10811,7 @@
   },
   {
    "page": "/what-was-project-blue-book/",
-   "text": "It collected reports, compared them with known aircraft, balloons, astronomical objects, weather phenomena and other candidates, referred some cases to local Air Force units for follow-up, and maintained case files, correspondence, photographs, clippings and statistical summaries .",
+   "text": "It maintained case files, correspondence, photographs, clippings and statistical summaries .",
    "modality": "statement",
    "markers": [
     1,
@@ -10668,9 +10865,9 @@
    "refs": [
     {
      "marker": 3,
-     "href": "https://files.ncas.org/condon/text/summary.htm",
+     "href": "https://files.ncas.org/condon/text/sec-ii.htm",
      "domain": "files.ncas.org",
-     "label": "University of Colorado, *Scientific Study of Unidentified Flying Objects* (Condon Report), Summary, https://files.ncas.org/condon/text/summary.htm. (1968). Accessed December 25, 2026"
+     "label": "University of Colorado, *Scientific Study of Unidentified Flying Objects* (Condon Report), Summary, https://files.ncas.org/condon/text/sec-ii.htm. (1968). Accessed December 25, 2026"
     }
    ]
   },
@@ -10762,9 +10959,9 @@
     },
     {
      "marker": 6,
-     "href": "https://www.cia.gov/resources/csi/studies-in-intelligence/1997-issue-1/cia-s-role-in-the-study-of-ufos-1947-90/",
+     "href": "https://www.cia.gov/resources/csi/studies-in-intelligence/studies-in-intelligence-1997/cias-role-in-the-study-of-ufos-1947-1990",
      "domain": "cia.gov",
-     "label": "Gerald K. Haines, “CIA’s Role in the Study of UFOs, 1947–90,” *Studies in Intelligence*, 1997, https://www.cia.gov/resources/csi/studies-in-intelligence/1997-issue-1/cia-s-role-in-the-study-of-ufos-1947-90/. Accessed December 25, 2026"
+     "label": "Gerald K. Haines, “CIA’s Role in the Study of UFOs, 1947–90,” *Studies in Intelligence*, 1997, https://www.cia.gov/resources/csi/studies-in-intelligence/studies-in-intelligence-1997/cias-role-in-the-study-of-ufos-1947-1990. Accessed December 25, 2026"
     }
    ]
   },
@@ -10842,9 +11039,9 @@
    "refs": [
     {
      "marker": 3,
-     "href": "https://files.ncas.org/condon/text/summary.htm",
+     "href": "https://files.ncas.org/condon/text/sec-ii.htm",
      "domain": "files.ncas.org",
-     "label": "University of Colorado, *Scientific Study of Unidentified Flying Objects* (Condon Report), Summary, https://files.ncas.org/condon/text/summary.htm. (1968). Accessed December 25, 2026"
+     "label": "University of Colorado, *Scientific Study of Unidentified Flying Objects* (Condon Report), Summary, https://files.ncas.org/condon/text/sec-ii.htm. (1968). Accessed December 25, 2026"
     }
    ]
   },
@@ -10905,7 +11102,7 @@
   },
   {
    "page": "/what-was-project-blue-book/",
-   "text": "It identified Ruppelt as the former head of Blue Book at ATIC, Wright-Patterson, and reported his categorical denial that UFOs were an American or other earthly development .",
+   "text": "It reported his categorical denial that UFOs were an American or other earthly development .",
    "modality": "reported_fact",
    "markers": [
     15
@@ -10968,15 +11165,15 @@
    "refs": [
     {
      "marker": 3,
-     "href": "https://files.ncas.org/condon/text/summary.htm",
+     "href": "https://files.ncas.org/condon/text/sec-ii.htm",
      "domain": "files.ncas.org",
-     "label": "University of Colorado, *Scientific Study of Unidentified Flying Objects* (Condon Report), Summary, https://files.ncas.org/condon/text/summary.htm. (1968). Accessed December 25, 2026"
+     "label": "University of Colorado, *Scientific Study of Unidentified Flying Objects* (Condon Report), Summary, https://files.ncas.org/condon/text/sec-ii.htm. (1968). Accessed December 25, 2026"
     }
    ]
   },
   {
    "page": "/what-was-project-blue-book/",
-   "text": "In 1970, Data-Net repeated the charge that material made available to the Colorado committee had been carefully selected from Air Force files; the available scan has poor OCR, so this should be paraphrased rather than quoted as clean text .",
+   "text": "The available scan has poor OCR, so this should be paraphrased rather than quoted as clean text .",
    "modality": "statement",
    "markers": [
     13
@@ -11007,9 +11204,9 @@
     },
     {
      "marker": 7,
-     "href": "https://www.nicap.org/history.htm",
+     "href": "https://www.nicap.org/articles/Nicap_history_1976.htm",
      "domain": "nicap.org",
-     "label": "National Investigations Committee on Aerial Phenomena, “A Brief History of NICAP,” https://www.nicap.org/history.htm. Accessed December 25, 2026"
+     "label": "National Investigations Committee on Aerial Phenomena, “A Brief History of NICAP,” https://www.nicap.org/articles/Nicap_history_1976.htm. Accessed December 25, 2026"
     }
    ]
   },
@@ -11031,8 +11228,8 @@
   },
   {
    "page": "/what-was-project-blue-book/",
-   "text": "A 1972 APRO Bulletin retrospective, published after Blue Book had closed, asserted that the project’s environment included a tendency to regard UFO reports as misperceptions, Pentagon discomfort with the subject and a “don’t rock the boat” attitude among staff .",
-   "modality": "reported_fact",
+   "text": "It asserted that the project’s environment included a tendency to regard UFO reports as misperceptions, Pentagon discomfort with the subject and a “don’t rock the boat” attitude among staff .",
+   "modality": "statement",
    "markers": [
     11
    ],
@@ -11049,9 +11246,9 @@
    "refs": [
     {
      "marker": 7,
-     "href": "https://www.nicap.org/history.htm",
+     "href": "https://www.nicap.org/articles/Nicap_history_1976.htm",
      "domain": "nicap.org",
-     "label": "National Investigations Committee on Aerial Phenomena, “A Brief History of NICAP,” https://www.nicap.org/history.htm. Accessed December 25, 2026"
+     "label": "National Investigations Committee on Aerial Phenomena, “A Brief History of NICAP,” https://www.nicap.org/articles/Nicap_history_1976.htm. Accessed December 25, 2026"
     },
     {
      "marker": 8,
@@ -11147,9 +11344,9 @@
     },
     {
      "marker": 3,
-     "href": "https://files.ncas.org/condon/text/summary.htm",
+     "href": "https://files.ncas.org/condon/text/sec-ii.htm",
      "domain": "files.ncas.org",
-     "label": "University of Colorado, *Scientific Study of Unidentified Flying Objects* (Condon Report), Summary, https://files.ncas.org/condon/text/summary.htm. (1968). Accessed December 25, 2026"
+     "label": "University of Colorado, *Scientific Study of Unidentified Flying Objects* (Condon Report), Summary, https://files.ncas.org/condon/text/sec-ii.htm. (1968). Accessed December 25, 2026"
     }
    ]
   }

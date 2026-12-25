@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
-  "links_scanned": 245,
-  "unreadable_destination_total": 197,
+  "links_scanned": 254,
+  "unreadable_destination_total": 194,
   "links": [
     {
       "page": "Project_Blue_Book_82168e.md",
@@ -26,8 +26,8 @@
     },
     {
       "page": "Project_Blue_Book_82168e.md",
-      "anchor": "https://files.ncas.org/condon/text/summary.htm",
-      "target": "https://files.ncas.org/condon/text/summary.htm",
+      "anchor": "https://files.ncas.org/condon/text/sec-ii.htm",
+      "target": "https://files.ncas.org/condon/text/sec-ii.htm",
       "generic": false,
       "probable_mismatch": false
     },
@@ -54,15 +54,15 @@
     },
     {
       "page": "Project_Blue_Book_82168e.md",
-      "anchor": "https://www.cia.gov/resources/csi/studies-in-intelligence/1997-issue-1/cia-s-role-in-the-study-of-ufos-1947-90/",
-      "target": "https://www.cia.gov/resources/csi/studies-in-intelligence/1997-issue-1/cia-s-role-in-the-study-of-ufos-1947-90/",
+      "anchor": "https://www.cia.gov/resources/csi/studies-in-intelligence/studies-in-intelligence-1997/cias-role-in-the-study-of-ufos-1947-1990",
+      "target": "https://www.cia.gov/resources/csi/studies-in-intelligence/studies-in-intelligence-1997/cias-role-in-the-study-of-ufos-1947-1990",
       "generic": false,
       "probable_mismatch": false
     },
     {
       "page": "Project_Blue_Book_82168e.md",
-      "anchor": "https://www.nicap.org/history.htm",
-      "target": "https://www.nicap.org/history.htm",
+      "anchor": "https://www.nicap.org/articles/Nicap\\_history\\_1976.htm",
+      "target": "https://www.nicap.org/articles/Nicap_history_1976.htm",
       "generic": false,
       "probable_mismatch": false
     },
@@ -103,8 +103,8 @@
     },
     {
       "page": "Project_Blue_Book_82168e.md",
-      "anchor": "https://www.nicap.org/mcdonald/mcdonald.htm",
-      "target": "https://www.nicap.org/mcdonald/mcdonald.htm",
+      "anchor": "https://www.nicap.org/papers/mcdonald/Science%20in%20Default-Twenty-Two\\_Years\\_aaas\\_69.pdf",
+      "target": "https://www.nicap.org/papers/mcdonald/Science%20in%20Default-Twenty-Two_Years_aaas_69.pdf",
       "generic": false,
       "probable_mismatch": false
     },
@@ -187,8 +187,8 @@
     },
     {
       "page": "Project_Blue_Book_82168e_condon_report_end_of_blue_book_b3dbb3.md",
-      "anchor": "https://files.ncas.org/condon/text/summary.htm",
-      "target": "https://files.ncas.org/condon/text/summary.htm",
+      "anchor": "https://files.ncas.org/condon/text/sec-ii.htm",
+      "target": "https://files.ncas.org/condon/text/sec-ii.htm",
       "generic": false,
       "probable_mismatch": false
     },
@@ -215,15 +215,15 @@
     },
     {
       "page": "Project_Blue_Book_82168e_condon_report_end_of_blue_book_b3dbb3.md",
-      "anchor": "https://www.cia.gov/resources/csi/studies-in-intelligence/1997-issue-1/cia-s-role-in-the-study-of-ufos-1947-90/",
-      "target": "https://www.cia.gov/resources/csi/studies-in-intelligence/1997-issue-1/cia-s-role-in-the-study-of-ufos-1947-90/",
+      "anchor": "https://www.cia.gov/resources/csi/studies-in-intelligence/studies-in-intelligence-1997/cias-role-in-the-study-of-ufos-1947-1990",
+      "target": "https://www.cia.gov/resources/csi/studies-in-intelligence/studies-in-intelligence-1997/cias-role-in-the-study-of-ufos-1947-1990",
       "generic": false,
       "probable_mismatch": false
     },
     {
       "page": "Project_Blue_Book_82168e_condon_report_end_of_blue_book_b3dbb3.md",
-      "anchor": "https://www.nicap.org/history.htm",
-      "target": "https://www.nicap.org/history.htm",
+      "anchor": "https://www.nicap.org/articles/Nicap\\_history\\_1976.htm",
+      "target": "https://www.nicap.org/articles/Nicap_history_1976.htm",
       "generic": false,
       "probable_mismatch": false
     },
@@ -236,8 +236,8 @@
     },
     {
       "page": "Project_Blue_Book_82168e_condon_report_end_of_blue_book_b3dbb3.md",
-      "anchor": "https://www.nicap.org/mcdonald/mcdonald.htm",
-      "target": "https://www.nicap.org/mcdonald/mcdonald.htm",
+      "anchor": "https://www.nicap.org/papers/mcdonald/Science%20in%20Default-Twenty-Two\\_Years\\_aaas\\_69.pdf",
+      "target": "https://www.nicap.org/papers/mcdonald/Science%20in%20Default-Twenty-Two_Years_aaas_69.pdf",
       "generic": false,
       "probable_mismatch": false
     },
@@ -299,13 +299,6 @@
     },
     {
       "page": "Project_Blue_Book_82168e_condon_report_end_of_blue_book_b3dbb3.md",
-      "anchor": "https://files.ncas.org/condon/text/sec-ii.htm",
-      "target": "https://files.ncas.org/condon/text/sec-ii.htm",
-      "generic": false,
-      "probable_mismatch": false
-    },
-    {
-      "page": "Project_Blue_Book_82168e_condon_report_end_of_blue_book_b3dbb3.md",
       "anchor": "https://files.ncas.org/condon/text/s3chap03.htm",
       "target": "https://files.ncas.org/condon/text/s3chap03.htm",
       "generic": false,
@@ -341,8 +334,8 @@
     },
     {
       "page": "Project_Blue_Book_82168e_how_to_read_afu_archive_c47af5.md",
-      "anchor": "https://files.ncas.org/condon/text/summary.htm",
-      "target": "https://files.ncas.org/condon/text/summary.htm",
+      "anchor": "https://files.ncas.org/condon/text/sec-ii.htm",
+      "target": "https://files.ncas.org/condon/text/sec-ii.htm",
       "generic": false,
       "probable_mismatch": false
     },
@@ -425,8 +418,8 @@
     },
     {
       "page": "Project_Blue_Book_82168e_key_project_blue_book_cases_a1e761.md",
-      "anchor": "https://files.ncas.org/condon/text/summary.htm",
-      "target": "https://files.ncas.org/condon/text/summary.htm",
+      "anchor": "https://files.ncas.org/condon/text/sec-ii.htm",
+      "target": "https://files.ncas.org/condon/text/sec-ii.htm",
       "generic": false,
       "probable_mismatch": false
     },
@@ -460,8 +453,8 @@
     },
     {
       "page": "Project_Blue_Book_82168e_key_project_blue_book_cases_a1e761.md",
-      "anchor": "https://www.cia.gov/resources/csi/studies-in-intelligence/1997-issue-1/cia-s-role-in-the-study-of-ufos-1947-90/",
-      "target": "https://www.cia.gov/resources/csi/studies-in-intelligence/1997-issue-1/cia-s-role-in-the-study-of-ufos-1947-90/",
+      "anchor": "https://www.cia.gov/resources/csi/studies-in-intelligence/studies-in-intelligence-1997/cias-role-in-the-study-of-ufos-1947-1990",
+      "target": "https://www.cia.gov/resources/csi/studies-in-intelligence/studies-in-intelligence-1997/cias-role-in-the-study-of-ufos-1947-1990",
       "generic": false,
       "probable_mismatch": false
     },
@@ -481,8 +474,8 @@
     },
     {
       "page": "Project_Blue_Book_82168e_key_project_blue_book_cases_a1e761.md",
-      "anchor": "https://www.nicap.org/mcdonald/mcdonald.htm",
-      "target": "https://www.nicap.org/mcdonald/mcdonald.htm",
+      "anchor": "https://www.nicap.org/papers/mcdonald/Science%20in%20Default-Twenty-Two\\_Years\\_aaas\\_69.pdf",
+      "target": "https://www.nicap.org/papers/mcdonald/Science%20in%20Default-Twenty-Two_Years_aaas_69.pdf",
       "generic": false,
       "probable_mismatch": false
     },
@@ -606,6 +599,20 @@
       "probable_mismatch": false
     },
     {
+      "page": "Project_Blue_Book_82168e_key_project_blue_book_cases_a1e761.md",
+      "anchor": "https://catalog.archives.gov/id/595553",
+      "target": "https://catalog.archives.gov/id/595553",
+      "generic": false,
+      "probable_mismatch": false
+    },
+    {
+      "page": "Project_Blue_Book_82168e_key_project_blue_book_cases_a1e761.md",
+      "anchor": "https://catalog.archives.gov/id/28980542",
+      "target": "https://catalog.archives.gov/id/28980542",
+      "generic": false,
+      "probable_mismatch": false
+    },
+    {
       "page": "Project_Blue_Book_82168e_nicap_civilian_critique_23433f.md",
       "anchor": "https://www.archives.gov/research/military/air-force/ufos",
       "target": "https://www.archives.gov/research/military/air-force/ufos",
@@ -621,15 +628,15 @@
     },
     {
       "page": "Project_Blue_Book_82168e_nicap_civilian_critique_23433f.md",
-      "anchor": "https://files.ncas.org/condon/text/summary.htm",
-      "target": "https://files.ncas.org/condon/text/summary.htm",
+      "anchor": "https://files.ncas.org/condon/text/sec-ii.htm",
+      "target": "https://files.ncas.org/condon/text/sec-ii.htm",
       "generic": false,
       "probable_mismatch": false
     },
     {
       "page": "Project_Blue_Book_82168e_nicap_civilian_critique_23433f.md",
-      "anchor": "https://www.cia.gov/resources/csi/studies-in-intelligence/1997-issue-1/cia-s-role-in-the-study-of-ufos-1947-90/",
-      "target": "https://www.cia.gov/resources/csi/studies-in-intelligence/1997-issue-1/cia-s-role-in-the-study-of-ufos-1947-90/",
+      "anchor": "https://www.cia.gov/resources/csi/studies-in-intelligence/studies-in-intelligence-1997/cias-role-in-the-study-of-ufos-1947-1990",
+      "target": "https://www.cia.gov/resources/csi/studies-in-intelligence/studies-in-intelligence-1997/cias-role-in-the-study-of-ufos-1947-1990",
       "generic": false,
       "probable_mismatch": false
     },
@@ -649,8 +656,8 @@
     },
     {
       "page": "Project_Blue_Book_82168e_nicap_civilian_critique_23433f.md",
-      "anchor": "https://www.nicap.org/history.htm",
-      "target": "https://www.nicap.org/history.htm",
+      "anchor": "https://www.nicap.org/articles/Nicap\\_history\\_1976.htm",
+      "target": "https://www.nicap.org/articles/Nicap_history_1976.htm",
       "generic": false,
       "probable_mismatch": false
     },
@@ -663,8 +670,8 @@
     },
     {
       "page": "Project_Blue_Book_82168e_nicap_civilian_critique_23433f.md",
-      "anchor": "https://www.nicap.org/mcdonald/mcdonald.htm",
-      "target": "https://www.nicap.org/mcdonald/mcdonald.htm",
+      "anchor": "https://www.nicap.org/papers/mcdonald/Science%20in%20Default-Twenty-Two\\_Years\\_aaas\\_69.pdf",
+      "target": "https://www.nicap.org/papers/mcdonald/Science%20in%20Default-Twenty-Two_Years_aaas_69.pdf",
       "generic": false,
       "probable_mismatch": false
     },
@@ -740,8 +747,8 @@
     },
     {
       "page": "Project_Blue_Book_82168e_project_blue_book_faq_2d2d70.md",
-      "anchor": "https://files.ncas.org/condon/text/summary.htm",
-      "target": "https://files.ncas.org/condon/text/summary.htm",
+      "anchor": "https://files.ncas.org/condon/text/sec-ii.htm",
+      "target": "https://files.ncas.org/condon/text/sec-ii.htm",
       "generic": false,
       "probable_mismatch": false
     },
@@ -761,8 +768,8 @@
     },
     {
       "page": "Project_Blue_Book_82168e_project_blue_book_faq_2d2d70.md",
-      "anchor": "https://www.cia.gov/resources/csi/studies-in-intelligence/1997-issue-1/cia-s-role-in-the-study-of-ufos-1947-90/",
-      "target": "https://www.cia.gov/resources/csi/studies-in-intelligence/1997-issue-1/cia-s-role-in-the-study-of-ufos-1947-90/",
+      "anchor": "https://www.cia.gov/resources/csi/studies-in-intelligence/studies-in-intelligence-1997/cias-role-in-the-study-of-ufos-1947-1990",
+      "target": "https://www.cia.gov/resources/csi/studies-in-intelligence/studies-in-intelligence-1997/cias-role-in-the-study-of-ufos-1947-1990",
       "generic": false,
       "probable_mismatch": false
     },
@@ -775,8 +782,8 @@
     },
     {
       "page": "Project_Blue_Book_82168e_project_blue_book_faq_2d2d70.md",
-      "anchor": "https://www.nicap.org/history.htm",
-      "target": "https://www.nicap.org/history.htm",
+      "anchor": "https://www.nicap.org/articles/Nicap\\_history\\_1976.htm",
+      "target": "https://www.nicap.org/articles/Nicap_history_1976.htm",
       "generic": false,
       "probable_mismatch": false
     },
@@ -838,8 +845,8 @@
     },
     {
       "page": "Project_Blue_Book_82168e_project_blue_book_faq_2d2d70.md",
-      "anchor": "https://www.nicap.org/mcdonald/mcdonald.htm",
-      "target": "https://www.nicap.org/mcdonald/mcdonald.htm",
+      "anchor": "https://www.nicap.org/papers/mcdonald/Science%20in%20Default-Twenty-Two\\_Years\\_aaas\\_69.pdf",
+      "target": "https://www.nicap.org/papers/mcdonald/Science%20in%20Default-Twenty-Two_Years_aaas_69.pdf",
       "generic": false,
       "probable_mismatch": false
     },
@@ -866,8 +873,8 @@
     },
     {
       "page": "Project_Blue_Book_82168e_project_blue_book_glossary_476f0e.md",
-      "anchor": "https://files.ncas.org/condon/text/summary.htm",
-      "target": "https://files.ncas.org/condon/text/summary.htm",
+      "anchor": "https://files.ncas.org/condon/text/sec-ii.htm",
+      "target": "https://files.ncas.org/condon/text/sec-ii.htm",
       "generic": false,
       "probable_mismatch": false
     },
@@ -894,8 +901,8 @@
     },
     {
       "page": "Project_Blue_Book_82168e_project_blue_book_glossary_476f0e.md",
-      "anchor": "https://www.cia.gov/resources/csi/studies-in-intelligence/1997-issue-1/cia-s-role-in-the-study-of-ufos-1947-90/",
-      "target": "https://www.cia.gov/resources/csi/studies-in-intelligence/1997-issue-1/cia-s-role-in-the-study-of-ufos-1947-90/",
+      "anchor": "https://www.cia.gov/resources/csi/studies-in-intelligence/studies-in-intelligence-1997/cias-role-in-the-study-of-ufos-1947-1990",
+      "target": "https://www.cia.gov/resources/csi/studies-in-intelligence/studies-in-intelligence-1997/cias-role-in-the-study-of-ufos-1947-1990",
       "generic": false,
       "probable_mismatch": false
     },
@@ -908,8 +915,8 @@
     },
     {
       "page": "Project_Blue_Book_82168e_project_blue_book_glossary_476f0e.md",
-      "anchor": "https://www.nicap.org/history.htm",
-      "target": "https://www.nicap.org/history.htm",
+      "anchor": "https://www.nicap.org/articles/Nicap\\_history\\_1976.htm",
+      "target": "https://www.nicap.org/articles/Nicap_history_1976.htm",
       "generic": false,
       "probable_mismatch": false
     },
@@ -999,8 +1006,8 @@
     },
     {
       "page": "Project_Blue_Book_82168e_project_blue_book_sources_6a8a7a.md",
-      "anchor": "https://files.ncas.org/condon/text/summary.htm",
-      "target": "https://files.ncas.org/condon/text/summary.htm",
+      "anchor": "https://files.ncas.org/condon/text/sec-ii.htm",
+      "target": "https://files.ncas.org/condon/text/sec-ii.htm",
       "generic": false,
       "probable_mismatch": false
     },
@@ -1027,8 +1034,8 @@
     },
     {
       "page": "Project_Blue_Book_82168e_project_blue_book_sources_6a8a7a.md",
-      "anchor": "https://www.cia.gov/resources/csi/studies-in-intelligence/1997-issue-1/cia-s-role-in-the-study-of-ufos-1947-90/",
-      "target": "https://www.cia.gov/resources/csi/studies-in-intelligence/1997-issue-1/cia-s-role-in-the-study-of-ufos-1947-90/",
+      "anchor": "https://www.cia.gov/resources/csi/studies-in-intelligence/studies-in-intelligence-1997/cias-role-in-the-study-of-ufos-1947-1990",
+      "target": "https://www.cia.gov/resources/csi/studies-in-intelligence/studies-in-intelligence-1997/cias-role-in-the-study-of-ufos-1947-1990",
       "generic": false,
       "probable_mismatch": false
     },
@@ -1041,8 +1048,8 @@
     },
     {
       "page": "Project_Blue_Book_82168e_project_blue_book_sources_6a8a7a.md",
-      "anchor": "https://www.nicap.org/history.htm",
-      "target": "https://www.nicap.org/history.htm",
+      "anchor": "https://www.nicap.org/articles/Nicap\\_history\\_1976.htm",
+      "target": "https://www.nicap.org/articles/Nicap_history_1976.htm",
       "generic": false,
       "probable_mismatch": false
     },
@@ -1104,8 +1111,8 @@
     },
     {
       "page": "Project_Blue_Book_82168e_project_blue_book_sources_6a8a7a.md",
-      "anchor": "https://www.nicap.org/mcdonald/mcdonald.htm",
-      "target": "https://www.nicap.org/mcdonald/mcdonald.htm",
+      "anchor": "https://www.nicap.org/papers/mcdonald/Science%20in%20Default-Twenty-Two\\_Years\\_aaas\\_69.pdf",
+      "target": "https://www.nicap.org/papers/mcdonald/Science%20in%20Default-Twenty-Two_Years_aaas_69.pdf",
       "generic": false,
       "probable_mismatch": false
     },
@@ -1152,6 +1159,20 @@
       "probable_mismatch": false
     },
     {
+      "page": "Project_Blue_Book_82168e_project_blue_book_sources_6a8a7a.md",
+      "anchor": "https://files.ncas.org/condon/text/appndx-a.htm",
+      "target": "https://files.ncas.org/condon/text/appndx-a.htm",
+      "generic": false,
+      "probable_mismatch": false
+    },
+    {
+      "page": "Project_Blue_Book_82168e_project_blue_book_sources_6a8a7a.md",
+      "anchor": "https://files.ncas.org/condon/text/appndx-c.htm",
+      "target": "https://files.ncas.org/condon/text/appndx-c.htm",
+      "generic": false,
+      "probable_mismatch": false
+    },
+    {
       "page": "Project_Blue_Book_82168e_project_blue_book_timeline_52b114.md",
       "anchor": "https://www.archives.gov/research/military/air-force/ufos",
       "target": "https://www.archives.gov/research/military/air-force/ufos",
@@ -1167,8 +1188,8 @@
     },
     {
       "page": "Project_Blue_Book_82168e_project_blue_book_timeline_52b114.md",
-      "anchor": "https://files.ncas.org/condon/text/summary.htm",
-      "target": "https://files.ncas.org/condon/text/summary.htm",
+      "anchor": "https://files.ncas.org/condon/text/sec-ii.htm",
+      "target": "https://files.ncas.org/condon/text/sec-ii.htm",
       "generic": false,
       "probable_mismatch": false
     },
@@ -1195,15 +1216,15 @@
     },
     {
       "page": "Project_Blue_Book_82168e_project_blue_book_timeline_52b114.md",
-      "anchor": "https://www.cia.gov/resources/csi/studies-in-intelligence/1997-issue-1/cia-s-role-in-the-study-of-ufos-1947-90/",
-      "target": "https://www.cia.gov/resources/csi/studies-in-intelligence/1997-issue-1/cia-s-role-in-the-study-of-ufos-1947-90/",
+      "anchor": "https://www.cia.gov/resources/csi/studies-in-intelligence/studies-in-intelligence-1997/cias-role-in-the-study-of-ufos-1947-1990",
+      "target": "https://www.cia.gov/resources/csi/studies-in-intelligence/studies-in-intelligence-1997/cias-role-in-the-study-of-ufos-1947-1990",
       "generic": false,
       "probable_mismatch": false
     },
     {
       "page": "Project_Blue_Book_82168e_project_blue_book_timeline_52b114.md",
-      "anchor": "https://www.nicap.org/history.htm",
-      "target": "https://www.nicap.org/history.htm",
+      "anchor": "https://www.nicap.org/articles/Nicap\\_history\\_1976.htm",
+      "target": "https://www.nicap.org/articles/Nicap_history_1976.htm",
       "generic": false,
       "probable_mismatch": false
     },
@@ -1250,6 +1271,13 @@
       "probable_mismatch": false
     },
     {
+      "page": "Project_Blue_Book_82168e_project_blue_book_timeline_52b114.md",
+      "anchor": "https://files.ncas.org/condon/text/s5chap01.htm",
+      "target": "https://files.ncas.org/condon/text/s5chap01.htm",
+      "generic": false,
+      "probable_mismatch": false
+    },
+    {
       "page": "Project_Blue_Book_82168e_project_sign_grudge_blue_book_comp_270067.md",
       "anchor": "https://www.archives.gov/research/military/air-force/ufos",
       "target": "https://www.archives.gov/research/military/air-force/ufos",
@@ -1265,8 +1293,8 @@
     },
     {
       "page": "Project_Blue_Book_82168e_project_sign_grudge_blue_book_comp_270067.md",
-      "anchor": "https://files.ncas.org/condon/text/summary.htm",
-      "target": "https://files.ncas.org/condon/text/summary.htm",
+      "anchor": "https://files.ncas.org/condon/text/sec-ii.htm",
+      "target": "https://files.ncas.org/condon/text/sec-ii.htm",
       "generic": false,
       "probable_mismatch": false
     },
@@ -1286,8 +1314,8 @@
     },
     {
       "page": "Project_Blue_Book_82168e_project_sign_grudge_blue_book_comp_270067.md",
-      "anchor": "https://www.cia.gov/resources/csi/studies-in-intelligence/1997-issue-1/cia-s-role-in-the-study-of-ufos-1947-90/",
-      "target": "https://www.cia.gov/resources/csi/studies-in-intelligence/1997-issue-1/cia-s-role-in-the-study-of-ufos-1947-90/",
+      "anchor": "https://www.cia.gov/resources/csi/studies-in-intelligence/studies-in-intelligence-1997/cias-role-in-the-study-of-ufos-1947-1990",
+      "target": "https://www.cia.gov/resources/csi/studies-in-intelligence/studies-in-intelligence-1997/cias-role-in-the-study-of-ufos-1947-1990",
       "generic": false,
       "probable_mismatch": false
     },
@@ -1398,8 +1426,8 @@
     },
     {
       "page": "Project_Blue_Book_82168e_ruppelt_hynek_blue_book_officers_dfd9bd.md",
-      "anchor": "https://www.cia.gov/resources/csi/studies-in-intelligence/1997-issue-1/cia-s-role-in-the-study-of-ufos-1947-90/",
-      "target": "https://www.cia.gov/resources/csi/studies-in-intelligence/1997-issue-1/cia-s-role-in-the-study-of-ufos-1947-90/",
+      "anchor": "https://www.cia.gov/resources/csi/studies-in-intelligence/studies-in-intelligence-1997/cias-role-in-the-study-of-ufos-1947-1990",
+      "target": "https://www.cia.gov/resources/csi/studies-in-intelligence/studies-in-intelligence-1997/cias-role-in-the-study-of-ufos-1947-1990",
       "generic": false,
       "probable_mismatch": false
     },
@@ -1468,8 +1496,8 @@
     },
     {
       "page": "Project_Blue_Book_82168e_ufo_evidence_standards_de6b21.md",
-      "anchor": "https://files.ncas.org/condon/text/summary.htm",
-      "target": "https://files.ncas.org/condon/text/summary.htm",
+      "anchor": "https://files.ncas.org/condon/text/sec-ii.htm",
+      "target": "https://files.ncas.org/condon/text/sec-ii.htm",
       "generic": false,
       "probable_mismatch": false
     },
@@ -1496,15 +1524,15 @@
     },
     {
       "page": "Project_Blue_Book_82168e_ufo_evidence_standards_de6b21.md",
-      "anchor": "https://www.cia.gov/resources/csi/studies-in-intelligence/1997-issue-1/cia-s-role-in-the-study-of-ufos-1947-90/",
-      "target": "https://www.cia.gov/resources/csi/studies-in-intelligence/1997-issue-1/cia-s-role-in-the-study-of-ufos-1947-90/",
+      "anchor": "https://www.cia.gov/resources/csi/studies-in-intelligence/studies-in-intelligence-1997/cias-role-in-the-study-of-ufos-1947-1990",
+      "target": "https://www.cia.gov/resources/csi/studies-in-intelligence/studies-in-intelligence-1997/cias-role-in-the-study-of-ufos-1947-1990",
       "generic": false,
       "probable_mismatch": false
     },
     {
       "page": "Project_Blue_Book_82168e_ufo_evidence_standards_de6b21.md",
-      "anchor": "https://www.nicap.org/history.htm",
-      "target": "https://www.nicap.org/history.htm",
+      "anchor": "https://www.nicap.org/articles/Nicap\\_history\\_1976.htm",
+      "target": "https://www.nicap.org/articles/Nicap_history_1976.htm",
       "generic": false,
       "probable_mismatch": false
     },
@@ -1517,8 +1545,8 @@
     },
     {
       "page": "Project_Blue_Book_82168e_ufo_evidence_standards_de6b21.md",
-      "anchor": "https://www.nicap.org/mcdonald/mcdonald.htm",
-      "target": "https://www.nicap.org/mcdonald/mcdonald.htm",
+      "anchor": "https://www.nicap.org/papers/mcdonald/Science%20in%20Default-Twenty-Two\\_Years\\_aaas\\_69.pdf",
+      "target": "https://www.nicap.org/papers/mcdonald/Science%20in%20Default-Twenty-Two_Years_aaas_69.pdf",
       "generic": false,
       "probable_mismatch": false
     },
@@ -1621,6 +1649,41 @@
       "probable_mismatch": false
     },
     {
+      "page": "Project_Blue_Book_82168e_ufo_evidence_standards_de6b21.md",
+      "anchor": "https://files.ncas.org/condon/text/s3chap02.htm",
+      "target": "https://files.ncas.org/condon/text/s3chap02.htm",
+      "generic": false,
+      "probable_mismatch": false
+    },
+    {
+      "page": "Project_Blue_Book_82168e_ufo_evidence_standards_de6b21.md",
+      "anchor": "https://files.ncas.org/condon/text/s3chap04.htm",
+      "target": "https://files.ncas.org/condon/text/s3chap04.htm",
+      "generic": false,
+      "probable_mismatch": false
+    },
+    {
+      "page": "Project_Blue_Book_82168e_ufo_evidence_standards_de6b21.md",
+      "anchor": "https://files.ncas.org/condon/text/s6chap01.htm",
+      "target": "https://files.ncas.org/condon/text/s6chap01.htm",
+      "generic": false,
+      "probable_mismatch": false
+    },
+    {
+      "page": "Project_Blue_Book_82168e_ufo_evidence_standards_de6b21.md",
+      "anchor": "https://catalog.archives.gov/id/296642531",
+      "target": "https://catalog.archives.gov/id/296642531",
+      "generic": false,
+      "probable_mismatch": false
+    },
+    {
+      "page": "Project_Blue_Book_82168e_ufo_evidence_standards_de6b21.md",
+      "anchor": "https://files.ncas.org/condon/text/s4chap03.htm",
+      "target": "https://files.ncas.org/condon/text/s4chap03.htm",
+      "generic": false,
+      "probable_mismatch": false
+    },
+    {
       "page": "Project_Blue_Book_82168e_what_was_project_blue_book_6694ce.md",
       "anchor": "https://www.archives.gov/research/military/air-force/ufos",
       "target": "https://www.archives.gov/research/military/air-force/ufos",
@@ -1636,8 +1699,8 @@
     },
     {
       "page": "Project_Blue_Book_82168e_what_was_project_blue_book_6694ce.md",
-      "anchor": "https://files.ncas.org/condon/text/summary.htm",
-      "target": "https://files.ncas.org/condon/text/summary.htm",
+      "anchor": "https://files.ncas.org/condon/text/sec-ii.htm",
+      "target": "https://files.ncas.org/condon/text/sec-ii.htm",
       "generic": false,
       "probable_mismatch": false
     },
@@ -1657,15 +1720,15 @@
     },
     {
       "page": "Project_Blue_Book_82168e_what_was_project_blue_book_6694ce.md",
-      "anchor": "https://www.cia.gov/resources/csi/studies-in-intelligence/1997-issue-1/cia-s-role-in-the-study-of-ufos-1947-90/",
-      "target": "https://www.cia.gov/resources/csi/studies-in-intelligence/1997-issue-1/cia-s-role-in-the-study-of-ufos-1947-90/",
+      "anchor": "https://www.cia.gov/resources/csi/studies-in-intelligence/studies-in-intelligence-1997/cias-role-in-the-study-of-ufos-1947-1990",
+      "target": "https://www.cia.gov/resources/csi/studies-in-intelligence/studies-in-intelligence-1997/cias-role-in-the-study-of-ufos-1947-1990",
       "generic": false,
       "probable_mismatch": false
     },
     {
       "page": "Project_Blue_Book_82168e_what_was_project_blue_book_6694ce.md",
-      "anchor": "https://www.nicap.org/history.htm",
-      "target": "https://www.nicap.org/history.htm",
+      "anchor": "https://www.nicap.org/articles/Nicap\\_history\\_1976.htm",
+      "target": "https://www.nicap.org/articles/Nicap_history_1976.htm",
       "generic": false,
       "probable_mismatch": false
     },

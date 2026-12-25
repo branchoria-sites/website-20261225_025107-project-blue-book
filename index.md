@@ -5,7 +5,7 @@ page_heading_title: "Project Blue Book: The U.S. Air Force's UFO Investigation, 
 heading_title: "Project Blue Book: The U.S. Air Force's UFO Investigation, 1952\u20131969"
 permalink: /
 home: true
-last_modified_at: "2026-12-25 09:28:28"
+last_modified_at: "2026-12-25 10:56:03"
 structured_data_article: false
 homepage_audience_mode: production
 homepage_copy_policy: polished
@@ -299,12 +299,12 @@ ui_strings:
   not_found_description: The page you were looking for does not exist or may have moved.
   not_found_home: Go to the homepage
   not_found_contents: Browse the full site index
-  home_stat_shape: Topics
-  home_stat_pages: Pages
-  home_stat_depth: Guides
-  home_stat_widest_layer: Sections
+  home_stat_shape: Coverage
+  home_stat_pages: Length
+  home_stat_depth: Reading guides
+  home_stat_widest_layer: Structure
   home_stat_main_branches: Main branches
-  home_stat_major_sections: Major sections
+  home_stat_major_sections: Structure
   topics_label: topics
   guides_label: guides
   levels_label: levels
@@ -395,19 +395,19 @@ social_card_layout: image
 </nav>
 <dl class="home-structure-stats">
 <div class="home-structure-stat">
-<dt>Topics</dt>
+<dt>Coverage</dt>
 <dd>1 topic</dd>
 </div>
 <div class="home-structure-stat">
-<dt>Pages</dt>
+<dt>Length</dt>
 <dd>13 pages</dd>
 </div>
 <div class="home-structure-stat">
-<dt>Guides</dt>
+<dt>Reading guides</dt>
 <dd>12 guides</dd>
 </div>
 <div class="home-structure-stat">
-<dt>Major sections</dt>
+<dt>Structure</dt>
 <dd>12 sections</dd>
 </div>
 </dl>

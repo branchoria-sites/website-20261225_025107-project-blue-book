@@ -321,6 +321,16 @@
  {
   "year": 1947,
   "date": "1947",
+  "text": "A surviving National Archives physical-specimen record from the 1947 Angelus Crest Highway case shows how such material was catalogued .",
+  "markers": [
+   30
+  ],
+  "page": "/evidence-standards-for-ufo-reports/",
+  "page_title": "Evidence Standards for UFO Reports"
+ },
+ {
+  "year": 1947,
+  "date": "1947",
   "text": "Individual digitised case files from the T1206 microfilm, such as the Phoenix, Arizona, July 1947 file , show what a surviving file looks like.",
   "markers": [
    25
@@ -378,7 +388,7 @@
  {
   "year": 1947,
   "date": "1947",
-  "text": "For readers who want the rest of the story, the guide’s Project Sign, Project Grudge and Project Blue Book Compared sets out the institutional differences; the Timeline of Project Blue Book, 1947–1969 supplies the chronology; and Edward J.",
+  "text": "The Timeline of Project Blue Book, 1947–1969 supplies the chronology; and Edward J.",
   "markers": [],
   "page": "/what-was-project-blue-book/",
   "page_title": "What Was Project Blue Book?"
@@ -453,19 +463,15 @@
  {
   "year": 1948,
   "date": "1948",
-  "text": "Project Sign (1948) was a short-lived intelligence assessment; Project Grudge (1949) was a reduced and more sceptical successor; Project Blue Book (1952–1969) was a longer-running, public-facing reporting and case-file office .",
-  "markers": [
-   1,
-   2,
-   4
-  ],
+  "text": "Project Sign (1948) was a short-lived intelligence assessment.",
+  "markers": [],
   "page": "/sign-grudge-and-blue-book/",
   "page_title": "Project Sign, Project Grudge and Project Blue Book Compared"
  },
  {
   "year": 1948,
   "date": "1948",
-  "text": "Keeping the three phases separate matters when reading claims about what “the Air Force concluded,” because a 1948 intelligence judgment, a 1949 sceptical review and a 1969 closure decision were not the same kind of statement.",
+  "text": "Keeping the three phases separate matters when reading claims about what “the Air Force concluded.” A 1948 intelligence judgment, a 1949 sceptical review and a 1969 closure decision were not the same kind of statement.",
   "markers": [],
   "page": "/sign-grudge-and-blue-book/",
   "page_title": "Project Sign, Project Grudge and Project Blue Book Compared"
@@ -567,6 +573,18 @@
  {
   "year": 1949,
   "date": "1949",
+  "text": "Project Grudge (1949) was a reduced and more sceptical successor; Project Blue Book (1952–1969) was a longer-running, public-facing reporting and case-file office .",
+  "markers": [
+   1,
+   2,
+   4
+  ],
+  "page": "/sign-grudge-and-blue-book/",
+  "page_title": "Project Sign, Project Grudge and Project Blue Book Compared"
+ },
+ {
+  "year": 1949,
+  "date": "1949",
   "text": "Project Grudge (1949) was the shorter, more sceptical successor.",
   "markers": [],
   "page": "/sign-grudge-and-blue-book/",
@@ -610,11 +628,8 @@
  {
   "year": 1951,
   "date": "1951",
-  "text": "Ruppelt reorganised the Air Force’s UFO work in 1951, became the first director of Project Blue Book when it was established in 1952, and later wrote the memoir that still frames popular understanding of the programme .",
-  "markers": [
-   2,
-   3
-  ],
+  "text": "Ruppelt reorganised the Air Force’s UFO work in 1951, became the first director of Project Blue Book when it was established in 1952.",
+  "markers": [],
   "page": "/ruppelt-hynek-and-the-officers/",
   "page_title": "Edward J. Ruppelt, J. Allen Hynek and the Blue Book Officers"
  },
@@ -968,16 +983,6 @@
  {
   "year": 1953,
   "date": "1953",
-  "text": "He left the project in 1953, and a 1955–56 issue of CRIFO Orbit later described him as the former head of Blue Book at the Air Technical Intelligence Center and as working at Northrop Aircraft .",
-  "markers": [
-   12
-  ],
-  "page": "/ruppelt-hynek-and-the-officers/",
-  "page_title": "Edward J. Ruppelt, J. Allen Hynek and the Blue Book Officers"
- },
- {
-  "year": 1953,
-  "date": "1953",
   "text": "The 1953 Robertson Panel similarly treated reports chiefly as an intelligence and public-confidence problem and recommended monitoring rather than a large research programme .",
   "markers": [
    6,
@@ -1015,10 +1020,8 @@
  {
   "year": 1955,
   "date": "1955",
-  "text": "A 1955–56 issue of CRIFO Orbit described him as the former head of Blue Book at the Air Technical Intelligence Center and reported his categorical denial that UFOs were an American or other earthly development .",
-  "markers": [
-   12
-  ],
+  "text": "A 1955–56 issue of CRIFO Orbit described him as the former head of Blue Book at the Air Technical Intelligence Center.",
+  "markers": [],
   "page": "/project-blue-book-the-us-air-forces-ufo/",
   "page_title": "Project Blue Book: The U.S. Air Force's UFO Investigation, 1952–1969"
  },
@@ -1081,22 +1084,28 @@
  {
   "year": 1955,
   "date": "1955",
-  "text": "CRIFO Orbit in 1955–56 identified Ruppelt as the former head of Blue Book at ATIC, Wright-Patterson, and reported his categorical denial that UFOs were an American or other earthly development .",
-  "markers": [
-   15
-  ],
+  "text": "CRIFO Orbit in 1955–56 identified Ruppelt as the former head of Blue Book at ATIC, Wright-Patterson.",
+  "markers": [],
   "page": "/timeline-of-project-blue-book-19471969/",
   "page_title": "Timeline of Project Blue Book, 1947–1969"
  },
  {
   "year": 1955,
   "date": "1955",
-  "text": "A 1955–56 issue of CRIFO Orbit identified Ruppelt as the former head of Blue Book at the Air Technical Intelligence Center and reported his categorical denial that UFOs were an American or other earthly development .",
-  "markers": [
-   13
-  ],
+  "text": "A 1955–56 issue of CRIFO Orbit identified Ruppelt as the former head of Blue Book at the Air Technical Intelligence Center.",
+  "markers": [],
   "page": "/sign-grudge-and-blue-book/",
   "page_title": "Project Sign, Project Grudge and Project Blue Book Compared"
+ },
+ {
+  "year": 1955,
+  "date": "1955",
+  "text": "A 1955–56 issue of CRIFO Orbit later described him as the former head of Blue Book at the Air Technical Intelligence Center and as working at Northrop Aircraft .",
+  "markers": [
+   12
+  ],
+  "page": "/ruppelt-hynek-and-the-officers/",
+  "page_title": "Edward J. Ruppelt, J. Allen Hynek and the Blue Book Officers"
  },
  {
   "year": 1955,
@@ -1258,6 +1267,16 @@
   "page_title": "Evidence Standards for UFO Reports"
  },
  {
+  "year": 1958,
+  "date": "1958",
+  "text": "A separate NARA case file from Cameron, Arizona, in October 1958 records another report from the same period .",
+  "markers": [
+   31
+  ],
+  "page": "/key-cases-mantell-washington-1952/",
+  "page_title": "Key Cases: Mantell, Washington 1952, Levelland, Socorro and Michigan"
+ },
+ {
   "year": 1960,
   "date": "1960",
   "text": "Saucer News in 1960 noted Leon Davidson’s connection with Blue Book Special Report No.",
@@ -1384,7 +1403,7 @@
  {
   "year": 1964,
   "date": "1964",
-  "text": "Because some witnesses were police officers and because the effects were described as physical rather than merely visual, the case became a standard exhibit in civilian literature; NICAP’s 1964 compilation included the vehicle-interference category as one of its strongest .",
+  "text": "NICAP’s 1964 compilation included the vehicle-interference category as one of its strongest .",
   "markers": [
    9
   ],
@@ -1462,11 +1481,8 @@
  {
   "year": 1964,
   "date": "1964",
-  "text": "Lonnie Zamora was a police officer whose 1964 Socorro account was detailed and vivid, and physical traces were reported at the scene, yet the case still rests on a single witness plus marks whose interpretation is disputed .",
-  "markers": [
-   13,
-   14
-  ],
+  "text": "Lonnie Zamora was a police officer whose 1964 Socorro account was detailed and vivid.",
+  "markers": [],
   "page": "/evidence-standards-for-ufo-reports/",
   "page_title": "Evidence Standards for UFO Reports"
  },
@@ -1680,6 +1696,17 @@
   ],
   "page": "/evidence-standards-for-ufo-reports/",
   "page_title": "Evidence Standards for UFO Reports"
+ },
+ {
+  "year": 1967,
+  "date": "1967",
+  "text": "The Condon Report also reproduces the USAF Scientific Advisory Board's special report and Gerald Kuiper's 1967 speech .",
+  "markers": [
+   27,
+   28
+  ],
+  "page": "/sources-and-further-reading/",
+  "page_title": "Sources and Further Reading"
  },
  {
   "year": 1968,
@@ -1993,10 +2020,8 @@
  {
   "year": 1970,
   "date": "1970",
-  "text": "In 1970, Data-Net repeated the charge that material made available to the Colorado committee had been carefully selected from Air Force files; the available scan has poor OCR, so this should be paraphrased rather than quoted as clean text .",
-  "markers": [
-   13
-  ],
+  "text": "In 1970, Data-Net repeated the charge that material made available to the Colorado committee had been carefully selected from Air Force files.",
+  "markers": [],
   "page": "/what-was-project-blue-book/",
   "page_title": "What Was Project Blue Book?"
  },
@@ -2100,10 +2125,8 @@
  {
   "year": 1972,
   "date": "1972",
-  "text": "A 1972 APRO Bulletin retrospective, published after Blue Book had closed, asserted that the project’s environment included a tendency to regard UFO reports as misperceptions, Pentagon discomfort with the subject and a “don’t rock the boat” attitude among staff .",
-  "markers": [
-   11
-  ],
+  "text": "A 1972 APRO Bulletin retrospective was published after Blue Book had closed.",
+  "markers": [],
   "page": "/what-was-project-blue-book/",
   "page_title": "What Was Project Blue Book?"
  },

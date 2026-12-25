@@ -18,8 +18,8 @@ description: 'Guide to sub-topic pages of Project Blue Book: The U.S. Air Force'
   AFU archive and Key cases and more.'
 breadcrumb_title: 'Project Blue Book: The U.S. Air Force''s UFO Investigation, 1952–1969:
   All Topics'
-date: '2026-12-25 09:27:11'
-last_modified_at: '2026-12-25 09:27:11'
+date: '2026-12-25 10:54:40'
+last_modified_at: '2026-12-25 10:54:40'
 media_optional: true
 layout: default
 is_topic_index: true

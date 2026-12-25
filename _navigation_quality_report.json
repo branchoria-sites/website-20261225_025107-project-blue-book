@@ -1,5 +1,5 @@
 {
-  "generated_at_utc": "2026-12-25T09:29:44.744574Z",
+  "generated_at_utc": "2026-12-25T10:57:30.568442Z",
   "report_schema_version": 1,
   "summary": {
     "total_pages_with_permalink": 14,
@@ -1513,17 +1513,17 @@
       },
       {
         "from": "Project_Blue_Book_82168e_project_blue_book_glossary_476f0e",
+        "to": "Project_Blue_Book_82168e_how_to_read_afu_archive_c47af5",
+        "type": "inline_internal"
+      },
+      {
+        "from": "Project_Blue_Book_82168e_project_blue_book_glossary_476f0e",
         "to": "Project_Blue_Book_82168e_project_blue_book_faq_2d2d70",
         "type": "inline_internal"
       },
       {
         "from": "Project_Blue_Book_82168e_project_blue_book_glossary_476f0e",
         "to": "Project_Blue_Book_82168e_what_was_project_blue_book_6694ce",
-        "type": "inline_internal"
-      },
-      {
-        "from": "Project_Blue_Book_82168e_project_blue_book_glossary_476f0e",
-        "to": "Project_Blue_Book_82168e_how_to_read_afu_archive_c47af5",
         "type": "inline_internal"
       },
       {
