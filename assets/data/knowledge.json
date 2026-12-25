@@ -562,7 +562,7 @@
    "url": "/evidence-standards-for-ufo-reports/",
    "title": "Evidence Standards for UFO Reports",
    "description": "Set out the evidential standards that should be applied to UFO reports and assess where Project Blue Book met or fell short of them: witness reliability...",
-   "word_count": 2858,
+   "word_count": 2824,
    "section_count": 11,
    "sections": [
     {
@@ -613,9 +613,9 @@
    "citation_count": 91,
    "unique_sources": 29,
    "modality_counts": {
-    "statement": 128,
+    "statement": 127,
     "reported_fact": 17,
-    "inference": 9,
+    "inference": 8,
     "disputed": 2,
     "speculation": 2
    }
@@ -624,7 +624,7 @@
    "url": "/what-was-project-blue-book/",
    "title": "What Was Project Blue Book?",
    "description": "Explain what Project Blue Book was: the U.S. Air Force's official UFO investigation from 1952 to 1969, its origins in Project Sign (1948) and Project Grudge...",
-   "word_count": 1991,
+   "word_count": 1942,
    "section_count": 8,
    "sections": [
     {
@@ -663,9 +663,9 @@
    "citation_count": 46,
    "unique_sources": 14,
    "modality_counts": {
-    "statement": 75,
+    "statement": 73,
     "inference": 7,
-    "reported_fact": 16,
+    "reported_fact": 15,
     "speculation": 3,
     "disputed": 1
    }

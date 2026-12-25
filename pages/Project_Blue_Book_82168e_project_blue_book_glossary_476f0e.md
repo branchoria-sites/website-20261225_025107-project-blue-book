@@ -522,8 +522,8 @@ next_link:
   permalink: /how-to-read-the-afu-archive/
   short_title: How to read the AFU archive
   heading_title: How to Read the AFU Specialist Archive
-date: '2026-12-25 11:38:28'
-last_modified_at: '2026-12-25 11:38:28'
+date: '2026-12-25 12:15:20'
+last_modified_at: '2026-12-25 12:15:20'
 header:
   og_image: /assets/images/Project_Blue_Book_82168e_project_blue_book_glossary_476f0e-overview-social-5930a274fb.jpg
   preview_image: /assets/images/Project_Blue_Book_82168e_project_blue_book_glossary_476f0e-overview.webp
@@ -604,7 +604,6 @@ This glossary defines the working vocabulary of [Project Blue Book]({{ 'project-
 
 
 
-<figure class="article-media-figure article-media-figure-illustration"><img src="{{ "/assets/images/Project_Blue_Book_82168e_project_blue_book_glossary_476f0e-Illustration-3-dark.svg" | relative_url }}" alt="Archives for the Unexplained Entities" data-theme-src-dark="{{ "/assets/images/Project_Blue_Book_82168e_project_blue_book_glossary_476f0e-Illustration-3-dark.svg" | relative_url }}" data-theme-src-light="{{ "/assets/images/Project_Blue_Book_82168e_project_blue_book_glossary_476f0e-Illustration-3-light.svg" | relative_url }}" width="1920" height="1080" loading="lazy" decoding="async" fetchpriority="low"><figcaption class="article-media-caption"><span class="article-media-caption-label">Illustration 3</span><span class="article-media-caption-text">Archives for the Unexplained Entities</span></figcaption></figure>
 
 
 
@@ -702,9 +701,6 @@ This glossary defines the working vocabulary of [Project Blue Book]({{ 'project-
 
 
 
-
-
-
 <figure class="article-media-figure article-media-figure-illustration"><img src="{{ "/assets/images/Project_Blue_Book_82168e_project_blue_book_glossary_476f0e-Illustration-2-dark.svg" | relative_url }}" alt="Project Blue Book Case Categories" data-theme-src-dark="{{ "/assets/images/Project_Blue_Book_82168e_project_blue_book_glossary_476f0e-Illustration-2-dark.svg" | relative_url }}" data-theme-src-light="{{ "/assets/images/Project_Blue_Book_82168e_project_blue_book_glossary_476f0e-Illustration-2-light.svg" | relative_url }}" width="1920" height="1080" loading="lazy" decoding="async" fetchpriority="low"><figcaption class="article-media-caption"><span class="article-media-caption-label">Illustration 2</span><span class="article-media-caption-text">Project Blue Book Case Categories</span></figcaption></figure>
 
 ## Archive and rights terms {#archive-and-rights-terms}
@@ -734,6 +730,7 @@ This glossary defines the working vocabulary of [Project Blue Book]({{ 'project-
 For narrative context, see the [Blue Book Guide]({{ 'project-blue-book-the-us-air-forces-ufo/' | relative_url }}), [What Was Project Blue Book?]({{ 'what-was-project-blue-book/' | relative_url }}), [Project Sign, Project Grudge and Project Blue Book Compared]({{ 'sign-grudge-and-blue-book/' | relative_url }}). For quick reference, see the [Frequently Asked Questions About Project Blue Book]({{ 'frequently-asked-questions-about-project/' | relative_url }}) and [Sources and Further Reading]({{ 'sources-and-further-reading/' | relative_url }}). 
 
 
+<figure class="article-media-figure article-media-figure-illustration"><img src="{{ "/assets/images/Project_Blue_Book_82168e_project_blue_book_glossary_476f0e-Illustration-3-dark.svg" | relative_url }}" alt="Archives for the Unexplained Entities" data-theme-src-dark="{{ "/assets/images/Project_Blue_Book_82168e_project_blue_book_glossary_476f0e-Illustration-3-dark.svg" | relative_url }}" data-theme-src-light="{{ "/assets/images/Project_Blue_Book_82168e_project_blue_book_glossary_476f0e-Illustration-3-light.svg" | relative_url }}" width="1920" height="1080" loading="lazy" decoding="async" fetchpriority="low"><figcaption class="article-media-caption"><span class="article-media-caption-label">Illustration 3</span><span class="article-media-caption-text">Archives for the Unexplained Entities</span></figcaption></figure>
 
 ## Endnotes {#endnotes}
 

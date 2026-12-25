@@ -528,8 +528,8 @@ next_link:
   permalink: /ruppelt-hynek-and-the-officers/
   short_title: Ruppelt, Hynek and the officers
   heading_title: Edward J. Ruppelt, J. Allen Hynek and the Blue Book Officers
-date: '2026-12-25 11:38:21'
-last_modified_at: '2026-12-25 11:38:21'
+date: '2026-12-25 12:15:13'
+last_modified_at: '2026-12-25 12:15:13'
 header:
   og_image: /assets/images/Project_Blue_Book_82168e_nicap_civilian_critique_23433f-overview-social-41ceaaf6d4.jpg
   preview_image: /assets/images/Project_Blue_Book_82168e_nicap_civilian_critique_23433f-overview.webp
@@ -644,9 +644,6 @@ That response was defensible on resources but weak on public communication. The 
 
 Later critics offered a harsher retrospective. A 1972 *APRO Bulletin* article, published after Blue Book had closed, asserted that assumptions that UFOs were misperceptions, Pentagon discomfort and a “don’t rock the boat” attitude had shaped the project<span class="citation-chip-wrap"><a class="citation-chip" href="#endnote-13" target="_blank" rel="noopener noreferrer nofollow" aria-label="[13] View source: Archives for the Unexplained / Isaac Koi archive. (1972). Attribution: APRO Bulletin via Isaac Koi archive, hosted by Archives for the Unexplained">[13]</a><span class="citation-popover" role="note"><span class="citation-popover-source">Archives for the Unexplained / Isaac Koi archive. (1972). Attribution: APRO Bulletin via Isaac Koi archive, hosted by Archives for the Unexplained</span><span class="citation-popover-title">APRO - 1972 05 - May to June</span></span></span>. That is later civilian testimony, not an internal Air Force finding. It is useful evidence of how the project was remembered, and it supports the view that institutional caution mattered. It does not prove that every officer in every case was acting in bad faith.
 
-
-
-
 ## The 1966 hearings and the road to Condon {#the-1966-hearings-and-the-road-to-condon}
 
 The Michigan reports of March 1966 turned a local controversy into a national one. Hynek’s swamp-gas suggestion was widely mocked, and the Air Force’s handling of the case became a political embarrassment<span class="citation-chip-wrap"><a class="citation-chip" href="https://www.britannica.com/topic/Project-Blue-Book" target="_blank" rel="noopener noreferrer nofollow" aria-label="[6] View source: Encyclopaedia Britannica, “Project Blue Book,” https://www.britannica.com/topic/Project-Blue-Book. Accessed December 25, 2026">[6]</a><span class="citation-popover" role="note"><span class="citation-popover-source">Encyclopaedia Britannica, “Project Blue Book,” https://www.britannica.com/topic/Project-Blue-Book. Accessed December 25, 2026</span><span class="citation-popover-snippet">Source details in endnotes.</span></span></span><span class="citation-chip-wrap"><a class="citation-chip" href="https://www.britannica.com/biography/J-Allen-Hynek" target="_blank" rel="noopener noreferrer nofollow" aria-label="[18] View source: Encyclopaedia Britannica, “J. Allen Hynek,” https://www.britannica.com/biography/J-Allen-Hynek. Accessed December 25, 2026">[18]</a><span class="citation-popover" role="note"><span class="citation-popover-source">Encyclopaedia Britannica, “J. Allen Hynek,” https://www.britannica.com/biography/J-Allen-Hynek. Accessed December 25, 2026</span><span class="citation-popover-snippet">Source details in endnotes.</span></span></span>. In April 1966 the House Armed Services Committee held hearings on unidentified flying objects, with Hynek and Blue Book officials testifying<span class="citation-chip-wrap"><a class="citation-chip" href="https://www.britannica.com/topic/Project-Blue-Book" target="_blank" rel="noopener noreferrer nofollow" aria-label="[6] View source: Encyclopaedia Britannica, “Project Blue Book,” https://www.britannica.com/topic/Project-Blue-Book. Accessed December 25, 2026">[6]</a><span class="citation-popover" role="note"><span class="citation-popover-source">Encyclopaedia Britannica, “Project Blue Book,” https://www.britannica.com/topic/Project-Blue-Book. Accessed December 25, 2026</span><span class="citation-popover-snippet">Source details in endnotes.</span></span></span><span class="citation-chip-wrap"><a class="citation-chip" href="https://www.history.com/topics/paranormal/project-blue-book" target="_blank" rel="noopener noreferrer nofollow" aria-label="[12] View source: History.com, “Project Blue Book,” https://www.history.com/topics/paranormal/project-blue-book. Accessed December 25, 2026">[12]</a><span class="citation-popover" role="note"><span class="citation-popover-source">History.com, “Project Blue Book,” https://www.history.com/topics/paranormal/project-blue-book. Accessed December 25, 2026</span><span class="citation-popover-snippet">Source details in endnotes.</span></span></span>. The hearings did not settle the nature of UFOs or prove a cover-up. They exposed a procedural problem: the Air Force had a small, defensive reporting office and no convincing public explanation for how it handled strong cases.
@@ -659,6 +656,7 @@ A later French periodical, *Lumieres dans la Nuit*, cited a Robertson Panel reco
 
 
 
+<figure class="article-media-figure article-media-figure-illustration"><img src="{{ "/assets/images/Project_Blue_Book_82168e_nicap_civilian_critique_23433f-Illustration-3-dark.svg" | relative_url }}" alt="Evidence Types in Civilian UFO Research" data-theme-src-dark="{{ "/assets/images/Project_Blue_Book_82168e_nicap_civilian_critique_23433f-Illustration-3-dark.svg" | relative_url }}" data-theme-src-light="{{ "/assets/images/Project_Blue_Book_82168e_nicap_civilian_critique_23433f-Illustration-3-light.svg" | relative_url }}" width="1920" height="1080" loading="lazy" decoding="async" fetchpriority="low"><figcaption class="article-media-caption"><span class="article-media-caption-label">Illustration 3</span><span class="article-media-caption-text">Evidence Types in Civilian UFO Research</span></figcaption></figure>
 
 ## Documented criticism versus later myth {#documented-criticism-versus-later-myth}
 
@@ -672,7 +670,6 @@ The balanced judgment is that NICAP forced a public accounting of Blue Book’s 
 
 
 
-<figure class="article-media-figure article-media-figure-illustration"><img src="{{ "/assets/images/Project_Blue_Book_82168e_nicap_civilian_critique_23433f-Illustration-3-dark.svg" | relative_url }}" alt="Evidence Types in Civilian UFO Research" data-theme-src-dark="{{ "/assets/images/Project_Blue_Book_82168e_nicap_civilian_critique_23433f-Illustration-3-dark.svg" | relative_url }}" data-theme-src-light="{{ "/assets/images/Project_Blue_Book_82168e_nicap_civilian_critique_23433f-Illustration-3-light.svg" | relative_url }}" width="1920" height="1080" loading="lazy" decoding="async" fetchpriority="low"><figcaption class="article-media-caption"><span class="article-media-caption-label">Illustration 3</span><span class="article-media-caption-text">Evidence Types in Civilian UFO Research</span></figcaption></figure>
 
 ## Endnotes {#endnotes}
 

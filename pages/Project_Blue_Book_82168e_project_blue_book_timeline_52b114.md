@@ -523,8 +523,8 @@ next_link:
   permalink: /what-was-project-blue-book/
   short_title: What was Blue Book?
   heading_title: What Was Project Blue Book?
-date: '2026-12-25 11:38:39'
-last_modified_at: '2026-12-25 11:38:39'
+date: '2026-12-25 12:15:26'
+last_modified_at: '2026-12-25 12:15:26'
 header:
   og_image: /assets/images/Project_Blue_Book_82168e_project_blue_book_timeline_52b114-overview-social-52f0b82516.jpg
   preview_image: /assets/images/Project_Blue_Book_82168e_project_blue_book_timeline_52b114-overview.webp
@@ -638,8 +638,6 @@ Related pages in this guide: [Sign, Grudge and Blue Book]({{ 'sign-grudge-and-bl
 
 [Project Blue Book]({{ 'project-blue-book-the-us-air-forces-ufo/' | relative_url }}) is usually dated 1952–1969, but the events that made it necessary begin in 1947. This chronology follows the US Air Force’s UFO investigation from the first postwar reporting wave through Project Sign and Project Grudge and Blue Book’s creation. It continues through the Robertson Panel, the rise of NICAP, the Levelland and Socorro cases, the Michigan controversy, the [Condon Report and]({{ 'condon-report-and-closure/' | relative_url }}) the 1969 closure<span class="citation-chip-wrap"><a class="citation-chip" href="https://www.archives.gov/research/military/air-force/ufos" target="_blank" rel="noopener noreferrer nofollow" aria-label="[1] View source: National Archives and Records Administration, “Project Blue Book,” https://www.archives.gov/research/military/air-force/ufos. Accessed December 25, 2026">[1]</a><span class="citation-popover" role="note"><span class="citation-popover-source">National Archives and Records Administration, “Project Blue Book,” https://www.archives.gov/research/military/air-force/ufos. Accessed December 25, 2026</span><span class="citation-popover-snippet">Source details in endnotes.</span></span></span><span class="citation-chip-wrap"><a class="citation-chip" href="https://www.afhistory.af.mil/FAQs/Fact-Sheets/Article/458957/unidentified-flying-objects-and-air-force-project-blue-book/" target="_blank" rel="noopener noreferrer nofollow" aria-label="[2] View source: Air Force Historical Support Division, “Unidentified Flying Objects and Air Force Project Blue Book,” https://www.afhistory.af.mil/FAQs/Fact-Sheets/Article/458957/unidentified-flying-objects-and-air-force-project-blue-book/. Accessed December 25, 2026">[2]</a><span class="citation-popover" role="note"><span class="citation-popover-source">Air Force Historical Support Division, “Unidentified Flying Objects and Air Force Project Blue Book,” https://www.afhistory.af.mil/FAQs/Fact-Sheets/Article/458957/unidentified-flying-objects-and-air-force-project-blue-book/. Accessed December 25, 2026</span><span class="citation-popover-snippet">Source details in endnotes.</span></span></span><span class="citation-chip-wrap"><a class="citation-chip" href="https://www.britannica.com/topic/Project-Blue-Book" target="_blank" rel="noopener noreferrer nofollow" aria-label="[5] View source: Encyclopaedia Britannica, “Project Blue Book,” https://www.britannica.com/topic/Project-Blue-Book. Accessed December 25, 2026">[5]</a><span class="citation-popover" role="note"><span class="citation-popover-source">Encyclopaedia Britannica, “Project Blue Book,” https://www.britannica.com/topic/Project-Blue-Book. Accessed December 25, 2026</span><span class="citation-popover-snippet">Source details in endnotes.</span></span></span>. The Condon Report's chapter on UFOs in history sets the longer background<span class="citation-chip-wrap"><a class="citation-chip" href="https://files.ncas.org/condon/text/s5chap01.htm" target="_blank" rel="noopener noreferrer nofollow" aria-label="[16] View source: University of Colorado, *Scientific Study of Unidentified Flying Objects* (Condon Report), “UFOs in History,” https://files.ncas.org/condon/text/s5chap01.htm. (1968). Accessed December 25, 2026">[16]</a><span class="citation-popover" role="note"><span class="citation-popover-source">University of Colorado, *Scientific Study of Unidentified Flying Objects* (Condon Report), “UFOs in History,” https://files.ncas.org/condon/text/s5chap01.htm. (1968). Accessed December 25, 2026</span><span class="citation-popover-snippet">Source details in endnotes.</span></span></span>.
 
-The key pattern is not one steady investigation but a series of institutional adjustments to public reports, intelligence concerns and political criticism. Blue Book’s record of 12,618 sightings and 701 unidentified cases belongs to the 1947–69 period, not to a single office acting without interruption<span class="citation-chip-wrap"><a class="citation-chip" href="https://www.archives.gov/research/military/air-force/ufos" target="_blank" rel="noopener noreferrer nofollow" aria-label="[1] View source: National Archives and Records Administration, “Project Blue Book,” https://www.archives.gov/research/military/air-force/ufos. Accessed December 25, 2026">[1]</a><span class="citation-popover" role="note"><span class="citation-popover-source">National Archives and Records Administration, “Project Blue Book,” https://www.archives.gov/research/military/air-force/ufos. Accessed December 25, 2026</span><span class="citation-popover-snippet">Source details in endnotes.</span></span></span>. The dates below establish what happened; they do not by themselves establish what any witness saw.
-
 
 
 <!-- HIERARCHY_NAV_START -->
@@ -660,6 +658,8 @@ The key pattern is not one steady investigation but a series of institutional ad
 </div>
 </aside>
 <!-- HIERARCHY_NAV_END -->
+
+The key pattern is not one steady investigation but a series of institutional adjustments to public reports, intelligence concerns and political criticism. Blue Book’s record of 12,618 sightings and 701 unidentified cases belongs to the 1947–69 period, not to a single office acting without interruption<span class="citation-chip-wrap"><a class="citation-chip" href="https://www.archives.gov/research/military/air-force/ufos" target="_blank" rel="noopener noreferrer nofollow" aria-label="[1] View source: National Archives and Records Administration, “Project Blue Book,” https://www.archives.gov/research/military/air-force/ufos. Accessed December 25, 2026">[1]</a><span class="citation-popover" role="note"><span class="citation-popover-source">National Archives and Records Administration, “Project Blue Book,” https://www.archives.gov/research/military/air-force/ufos. Accessed December 25, 2026</span><span class="citation-popover-snippet">Source details in endnotes.</span></span></span>. The dates below establish what happened; they do not by themselves establish what any witness saw.
 
 ## 1947–1949: From the first wave to Project Grudge {#from-the-first-wave-to-project-grudge}
 
@@ -714,10 +714,6 @@ In the late 1950s, Blue Book faced organised civilian scrutiny for the first tim
 
 NICAP’s alternative case record and its criticism of Blue Book are examined in [NICAP and the Civilian Critique of Project Blue Book]({{ 'nicap-and-the-civilian-critique/' | relative_url }}).
 
-
-
-<figure class="article-media-figure article-media-figure-illustration"><img src="{{ "/assets/images/Project_Blue_Book_82168e_project_blue_book_timeline_52b114-Illustration-2-dark.svg" | relative_url }}" alt="Blue Book Data Statistics" data-theme-src-dark="{{ "/assets/images/Project_Blue_Book_82168e_project_blue_book_timeline_52b114-Illustration-2-dark.svg" | relative_url }}" data-theme-src-light="{{ "/assets/images/Project_Blue_Book_82168e_project_blue_book_timeline_52b114-Illustration-2-light.svg" | relative_url }}" width="1920" height="1080" loading="lazy" decoding="async" fetchpriority="low"><figcaption class="article-media-caption"><span class="article-media-caption-label">Illustration 2</span><span class="article-media-caption-text">Blue Book Data Statistics</span></figcaption></figure>
-
 ## 1964–1966: Socorro, Michigan and the hearings {#socorro-michigan-and-the-hearings}
 
 The 1960s produced cases that tested Blue Book’s credibility and eventually pushed the Air Force toward an outside scientific review.
@@ -734,6 +730,7 @@ The 1960s produced cases that tested Blue Book’s credibility and eventually pu
 
 
 
+<figure class="article-media-figure article-media-figure-illustration"><img src="{{ "/assets/images/Project_Blue_Book_82168e_project_blue_book_timeline_52b114-Illustration-2-dark.svg" | relative_url }}" alt="Blue Book Data Statistics" data-theme-src-dark="{{ "/assets/images/Project_Blue_Book_82168e_project_blue_book_timeline_52b114-Illustration-2-dark.svg" | relative_url }}" data-theme-src-light="{{ "/assets/images/Project_Blue_Book_82168e_project_blue_book_timeline_52b114-Illustration-2-light.svg" | relative_url }}" width="1920" height="1080" loading="lazy" decoding="async" fetchpriority="low"><figcaption class="article-media-caption"><span class="article-media-caption-label">Illustration 2</span><span class="article-media-caption-text">Blue Book Data Statistics</span></figcaption></figure>
 
 ## 1968–1969: The Condon Report and closure {#the-condon-report-and-closure}
 

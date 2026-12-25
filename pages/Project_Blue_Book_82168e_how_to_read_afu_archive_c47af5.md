@@ -528,8 +528,8 @@ next_link:
   permalink: /key-cases-mantell-washington-1952/
   short_title: Key cases
   heading_title: 'Key Cases: Mantell, Washington 1952, Levelland, Socorro and Michigan'
-date: '2026-12-25 11:38:11'
-last_modified_at: '2026-12-25 11:38:11'
+date: '2026-12-25 12:15:08'
+last_modified_at: '2026-12-25 12:15:08'
 header:
   og_image: /assets/images/Project_Blue_Book_82168e_how_to_read_afu_archive_c47af5-overview-social-c915c8e612.jpg
   preview_image: /assets/images/Project_Blue_Book_82168e_how_to_read_afu_archive_c47af5-overview.webp
@@ -657,10 +657,6 @@ That distinction matters because the official and periodical records answer diff
 
 A practical consequence is that AFU [sources]({{ 'sources-and-further-reading/' | relative_url }}) are strongest for reception and debate. A 1960 issue of *Saucer News*, for example, reported that Leon Davidson, publisher of the Air Force Project Blue Book Special Report No. 14, had announced a book titled *Flying Saucers: Weapons of the Cold War*<span class="citation-chip-wrap"><a class="citation-chip" href="https://files.afu.se/Downloads/Magazines/United%20States/Saucer%20News%20(James%20Moseley)/Saucer%20News%20-%20Whole%20Number%2040%20-%20Vol%2007%20No%2002%20-%201960.pdf" target="_blank" rel="noopener noreferrer nofollow" aria-label="[6] View source: Archives for the Unexplained / Isaac Koi archive. (1960). Attribution: Saucer News via Isaac Koi archive, hosted by Archives for the Unexplained">[6]</a><span class="citation-popover" role="note"><span class="citation-popover-source">Archives for the Unexplained / Isaac Koi archive. (1960). Attribution: Saucer News via Isaac Koi archive, hosted by Archives for the Unexplained</span><span class="citation-popover-title">Saucer News - Whole Number 40 - Vol 07 No</span></span></span>. That is good evidence that Blue Book reports were being drawn into Cold War arguments. It is not evidence that the Air Force had reached the conclusion Davidson was promoting.
 
-
-
-<figure class="article-media-figure article-media-figure-illustration"><img src="{{ "/assets/images/Project_Blue_Book_82168e_how_to_read_afu_archive_c47af5-Illustration-1-dark.svg" | relative_url }}" alt="AFU vs Official Blue Book Records" data-theme-src-dark="{{ "/assets/images/Project_Blue_Book_82168e_how_to_read_afu_archive_c47af5-Illustration-1-dark.svg" | relative_url }}" data-theme-src-light="{{ "/assets/images/Project_Blue_Book_82168e_how_to_read_afu_archive_c47af5-Illustration-1-light.svg" | relative_url }}" width="1920" height="1080" loading="lazy" decoding="async" fetchpriority="low"><figcaption class="article-media-caption"><span class="article-media-caption-label">Illustration 1</span><span class="article-media-caption-text">AFU vs Official Blue Book Records</span></figcaption></figure>
-
 ## The series that document Blue Book {#the-series-that-document-blue-book}
 
 The AFU catalogue is organised by title and issue, with individual PDFs for each number. The citation unit is therefore the series, not the website. The following runs are among those most directly useful for Blue Book research; the list is illustrative rather than exhaustive.
@@ -685,6 +681,7 @@ Other AFU holdings and related series can be found through the archive’s catal
 
 
 
+<figure class="article-media-figure article-media-figure-illustration"><img src="{{ "/assets/images/Project_Blue_Book_82168e_how_to_read_afu_archive_c47af5-Illustration-1-dark.svg" | relative_url }}" alt="AFU vs Official Blue Book Records" data-theme-src-dark="{{ "/assets/images/Project_Blue_Book_82168e_how_to_read_afu_archive_c47af5-Illustration-1-dark.svg" | relative_url }}" data-theme-src-light="{{ "/assets/images/Project_Blue_Book_82168e_how_to_read_afu_archive_c47af5-Illustration-1-light.svg" | relative_url }}" width="1920" height="1080" loading="lazy" decoding="async" fetchpriority="low"><figcaption class="article-media-caption"><span class="article-media-caption-label">Illustration 1</span><span class="article-media-caption-text">AFU vs Official Blue Book Records</span></figcaption></figure>
 
 ## Reading OCR and scanned periodicals {#reading-ocr-and-scanned-periodicals}
 
@@ -700,7 +697,7 @@ Page numbering needs care. The page cited in a bibliography should normally be t
 
 
 
-<figure class="article-media-figure article-media-figure-illustration"><img src="{{ "/assets/images/Project_Blue_Book_82168e_how_to_read_afu_archive_c47af5-Illustration-2-dark.svg" | relative_url }}" alt="Verifying AFU Scanned Periodicals" data-theme-src-dark="{{ "/assets/images/Project_Blue_Book_82168e_how_to_read_afu_archive_c47af5-Illustration-2-dark.svg" | relative_url }}" data-theme-src-light="{{ "/assets/images/Project_Blue_Book_82168e_how_to_read_afu_archive_c47af5-Illustration-2-light.svg" | relative_url }}" width="1920" height="1080" loading="lazy" decoding="async" fetchpriority="low"><figcaption class="article-media-caption"><span class="article-media-caption-label">Illustration 2</span><span class="article-media-caption-text">Verifying AFU Scanned Periodicals</span></figcaption></figure>
+<figure class="article-media-figure article-media-figure-illustration"><img src="{{ "/assets/images/Project_Blue_Book_82168e_how_to_read_afu_archive_c47af5-Illustration-3-dark.svg" | relative_url }}" alt="Key AFU Research Series" data-theme-src-dark="{{ "/assets/images/Project_Blue_Book_82168e_how_to_read_afu_archive_c47af5-Illustration-3-dark.svg" | relative_url }}" data-theme-src-light="{{ "/assets/images/Project_Blue_Book_82168e_how_to_read_afu_archive_c47af5-Illustration-3-light.svg" | relative_url }}" width="1920" height="1080" loading="lazy" decoding="async" fetchpriority="low"><figcaption class="article-media-caption"><span class="article-media-caption-label">Illustration 3</span><span class="article-media-caption-text">Key AFU Research Series</span></figcaption></figure>
 
 ## Rights, attribution and citation practice {#rights-attribution-and-citation-practice}
 
@@ -741,7 +738,7 @@ If the quotation cannot be verified cleanly, paraphrase. If the paraphrase depen
 
 
 
-<figure class="article-media-figure article-media-figure-illustration"><img src="{{ "/assets/images/Project_Blue_Book_82168e_how_to_read_afu_archive_c47af5-Illustration-3-dark.svg" | relative_url }}" alt="Key AFU Research Series" data-theme-src-dark="{{ "/assets/images/Project_Blue_Book_82168e_how_to_read_afu_archive_c47af5-Illustration-3-dark.svg" | relative_url }}" data-theme-src-light="{{ "/assets/images/Project_Blue_Book_82168e_how_to_read_afu_archive_c47af5-Illustration-3-light.svg" | relative_url }}" width="1920" height="1080" loading="lazy" decoding="async" fetchpriority="low"><figcaption class="article-media-caption"><span class="article-media-caption-label">Illustration 3</span><span class="article-media-caption-text">Key AFU Research Series</span></figcaption></figure>
+<figure class="article-media-figure article-media-figure-illustration"><img src="{{ "/assets/images/Project_Blue_Book_82168e_how_to_read_afu_archive_c47af5-Illustration-2-dark.svg" | relative_url }}" alt="Verifying AFU Scanned Periodicals" data-theme-src-dark="{{ "/assets/images/Project_Blue_Book_82168e_how_to_read_afu_archive_c47af5-Illustration-2-dark.svg" | relative_url }}" data-theme-src-light="{{ "/assets/images/Project_Blue_Book_82168e_how_to_read_afu_archive_c47af5-Illustration-2-light.svg" | relative_url }}" width="1920" height="1080" loading="lazy" decoding="async" fetchpriority="low"><figcaption class="article-media-caption"><span class="article-media-caption-label">Illustration 2</span><span class="article-media-caption-text">Verifying AFU Scanned Periodicals</span></figcaption></figure>
 
 ## What the archive can and cannot prove {#what-the-archive-can-and-cannot-prove}
 

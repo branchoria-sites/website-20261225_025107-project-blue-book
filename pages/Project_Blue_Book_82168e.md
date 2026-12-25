@@ -505,8 +505,8 @@ toc_items:
   id: endnotes
 has_inline_related_reports_panel: true
 branch_nav_suppressed: false
-date: '2026-12-25 11:37:55'
-last_modified_at: '2026-12-25 11:37:55'
+date: '2026-12-25 12:14:55'
+last_modified_at: '2026-12-25 12:14:55'
 header:
   og_image: /assets/images/Project_Blue_Book_82168e-overview-social-63f3515b78.jpg
   preview_image: /assets/images/Project_Blue_Book_82168e-overview.webp
@@ -573,10 +573,6 @@ The vocabulary itself was part of the process. [Edward J. Ruppelt]({{ 'ruppelt-h
 
 This matters because governments do not investigate every claim in the same way, and the decision about what counts as a credible report is itself part of the history. The 1953 Robertson Panel, convened by the CIA, treated UFO reports chiefly as a possible intelligence and public-order problem and recommended monitoring and public-information measures rather than a large scientific programme<span class="citation-chip-wrap"><a class="citation-chip" href="https://www.cia.gov/readingroom/document/cia-rdp81r00560r000100010001-0" target="_blank" rel="noopener noreferrer nofollow" aria-label="[7] View source: CIA, *Report of Meetings of Scientific Advisory Panel on Unidentified Flying Objects* (Robertson Panel), January 1953, https://www.cia.gov/readingroom/document/cia-rdp81r00560r000100010001-0. Accessed December 25, 2026">[7]</a><span class="citation-popover" role="note"><span class="citation-popover-source">CIA, *Report of Meetings of Scientific Advisory Panel on Unidentified Flying Objects* (Robertson Panel), January 1953, https://www.cia.gov/readingroom/document/cia-rdp81r00560r000100010001-0. Accessed December 25, 2026</span><span class="citation-popover-snippet">Source details in endnotes.</span></span></span><span class="citation-chip-wrap"><a class="citation-chip" href="https://www.cia.gov/resources/csi/static/cia-role-study-UFOs.pdf" target="_blank" rel="noopener noreferrer nofollow" aria-label="[8] View source: Gerald K. Haines, “CIA’s Role in the Study of UFOs, 1947–90,” *Studies in Intelligence*, 1997, https://www.cia.gov/resources/csi/static/cia-role-study-UFOs.pdf. Accessed December 25, 2026">[8]</a><span class="citation-popover" role="note"><span class="citation-popover-source">Gerald K. Haines, “CIA’s Role in the Study of UFOs, 1947–90,” *Studies in Intelligence*, 1997, https://www.cia.gov/resources/csi/static/cia-role-study-UFOs.pdf. Accessed December 25, 2026</span><span class="citation-popover-snippet">Source details in endnotes.</span></span></span>. Blue Book thereafter sat between intelligence, public relations and scientific advice. Its files record that tension; they do not resolve it.
 
-
-
-<figure class="article-media-figure article-media-figure-illustration"><img src="{{ "/assets/images/Project_Blue_Book_82168e-Illustration-1-dark.svg" | relative_url }}" alt="Project Blue Book Milestones 1947–1969" data-theme-src-dark="{{ "/assets/images/Project_Blue_Book_82168e-Illustration-1-dark.svg" | relative_url }}" data-theme-src-light="{{ "/assets/images/Project_Blue_Book_82168e-Illustration-1-light.svg" | relative_url }}" width="1920" height="1080" loading="lazy" decoding="async" fetchpriority="low"><figcaption class="article-media-caption"><span class="article-media-caption-label">Illustration 1</span><span class="article-media-caption-text">Project Blue Book Milestones 1947–1969</span></figcaption></figure>
-
 ## Turning points from 1947 to 1969 {#turning-points-from-1947-to-1969}
 
 - **1947–49: the precedents.** Kenneth Arnold’s 1947 reports helped launch the “flying saucer” wave. Project Sign began in 1948 and Project Grudge followed in 1949<span class="citation-chip-wrap"><a class="citation-chip" href="https://www.sacred-texts.com/ufo/ruppelt/index.htm" target="_blank" rel="noopener noreferrer nofollow" aria-label="[5] View source: Edward J. Ruppelt, *The Report on Unidentified Flying Objects* (1956), https://www.sacred-texts.com/ufo/ruppelt/index.htm. Accessed December 25, 2026">[5]</a><span class="citation-popover" role="note"><span class="citation-popover-source">Edward J. Ruppelt, *The Report on Unidentified Flying Objects* (1956), https://www.sacred-texts.com/ufo/ruppelt/index.htm. Accessed December 25, 2026</span><span class="citation-popover-snippet">Source details in endnotes.</span></span></span><span class="citation-chip-wrap"><a class="citation-chip" href="https://www.britannica.com/topic/Project-Blue-Book" target="_blank" rel="noopener noreferrer nofollow" aria-label="[6] View source: Encyclopaedia Britannica, “Project Blue Book,” https://www.britannica.com/topic/Project-Blue-Book. Accessed December 25, 2026">[6]</a><span class="citation-popover" role="note"><span class="citation-popover-source">Encyclopaedia Britannica, “Project Blue Book,” https://www.britannica.com/topic/Project-Blue-Book. Accessed December 25, 2026</span><span class="citation-popover-snippet">Source details in endnotes.</span></span></span>.
@@ -593,7 +589,7 @@ A fuller chronology, with the administrative changes and case-file references be
 
 
 
-<div class="youtube-embed-container youtube-embed-fallback"><div class="youtube-embed-card"><div class="youtube-embed-frame"><iframe src="https://www.youtube-nocookie.com/embed/eWoKAm9z7ug" title="Project Blue Book: What the US Government Actually Filed" loading="lazy" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen></iframe></div><div class="youtube-embed-footer"><p class="youtube-embed-title"><a href="https://www.youtube.com/watch?v=eWoKAm9z7ug" target="_blank" rel="noopener noreferrer">Project Blue Book: What the US Government Actually Filed</a></p><p class="youtube-embed-meta">Channel: The Veil Log</p><p class="youtube-embed-actions"><a class="youtube-embed-watch-link" href="https://www.youtube.com/watch?v=eWoKAm9z7ug" target="_blank" rel="noopener noreferrer" title="https://www.youtube.com/watch?v=eWoKAm9z7ug">Open on YouTube</a></p></div></div></div>
+<figure class="article-media-figure article-media-figure-illustration"><img src="{{ "/assets/images/Project_Blue_Book_82168e-Illustration-1-dark.svg" | relative_url }}" alt="Project Blue Book Milestones 1947–1969" data-theme-src-dark="{{ "/assets/images/Project_Blue_Book_82168e-Illustration-1-dark.svg" | relative_url }}" data-theme-src-light="{{ "/assets/images/Project_Blue_Book_82168e-Illustration-1-light.svg" | relative_url }}" width="1920" height="1080" loading="lazy" decoding="async" fetchpriority="low"><figcaption class="article-media-caption"><span class="article-media-caption-label">Illustration 1</span><span class="article-media-caption-text">Project Blue Book Milestones 1947–1969</span></figcaption></figure>
 
 ## [Sign, Grudge and Blue Book]({{ 'sign-grudge-and-blue-book/' | relative_url }}): different names, different postures
 
@@ -615,7 +611,7 @@ Those criticisms had force, but civilian groups were advocates as well as audito
 
 
 
-<figure class="article-media-figure article-media-figure-illustration"><img src="{{ "/assets/images/Project_Blue_Book_82168e-Illustration-2-dark.svg" | relative_url }}" alt="Official vs Civilian UFO Perspectives" data-theme-src-dark="{{ "/assets/images/Project_Blue_Book_82168e-Illustration-2-dark.svg" | relative_url }}" data-theme-src-light="{{ "/assets/images/Project_Blue_Book_82168e-Illustration-2-light.svg" | relative_url }}" width="1920" height="1080" loading="lazy" decoding="async" fetchpriority="low"><figcaption class="article-media-caption"><span class="article-media-caption-label">Illustration 2</span><span class="article-media-caption-text">Official vs Civilian UFO Perspectives</span></figcaption></figure>
+<div class="youtube-embed-container youtube-embed-fallback"><div class="youtube-embed-card"><div class="youtube-embed-frame"><iframe src="https://www.youtube-nocookie.com/embed/eWoKAm9z7ug" title="Project Blue Book: What the US Government Actually Filed" loading="lazy" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen></iframe></div><div class="youtube-embed-footer"><p class="youtube-embed-title"><a href="https://www.youtube.com/watch?v=eWoKAm9z7ug" target="_blank" rel="noopener noreferrer">Project Blue Book: What the US Government Actually Filed</a></p><p class="youtube-embed-meta">Channel: The Veil Log</p><p class="youtube-embed-actions"><a class="youtube-embed-watch-link" href="https://www.youtube.com/watch?v=eWoKAm9z7ug" target="_blank" rel="noopener noreferrer" title="https://www.youtube.com/watch?v=eWoKAm9z7ug">Open on YouTube</a></p></div></div></div>
 
 ## Cases that defined the public argument {#cases-that-defined-the-public-argument}
 
@@ -634,7 +630,7 @@ The evidential lesson is consistent: a well-documented report is not automatical
 
 
 
-<div class="youtube-embed-container youtube-embed-fallback"><div class="youtube-embed-card"><div class="youtube-embed-frame"><iframe src="https://www.youtube-nocookie.com/embed/egN9ubm3vg0" title="Project Blue Book: The Government&#x27;s Real UFO Files" loading="lazy" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen></iframe></div><div class="youtube-embed-footer"><p class="youtube-embed-title"><a href="https://www.youtube.com/watch?v=egN9ubm3vg0" target="_blank" rel="noopener noreferrer">Project Blue Book: The Government&#x27;s Real UFO Files</a></p><p class="youtube-embed-meta">Channel: Vanished America</p><p class="youtube-embed-actions"><a class="youtube-embed-watch-link" href="https://www.youtube.com/watch?v=egN9ubm3vg0" target="_blank" rel="noopener noreferrer" title="https://www.youtube.com/watch?v=egN9ubm3vg0">Open on YouTube</a></p></div></div></div>
+<figure class="article-media-figure article-media-figure-illustration"><img src="{{ "/assets/images/Project_Blue_Book_82168e-Illustration-2-dark.svg" | relative_url }}" alt="Official vs Civilian UFO Perspectives" data-theme-src-dark="{{ "/assets/images/Project_Blue_Book_82168e-Illustration-2-dark.svg" | relative_url }}" data-theme-src-light="{{ "/assets/images/Project_Blue_Book_82168e-Illustration-2-light.svg" | relative_url }}" width="1920" height="1080" loading="lazy" decoding="async" fetchpriority="low"><figcaption class="article-media-caption"><span class="article-media-caption-label">Illustration 2</span><span class="article-media-caption-text">Official vs Civilian UFO Perspectives</span></figcaption></figure>
 
 ## The Condon Report and the end of Blue Book {#the-condon-report-and-the-end-of-blue-book}
 
@@ -660,15 +656,15 @@ This guide covers Blue Book’s institutional history from its 1947–49 anteced
 
 It deliberately leaves out post-1969 US government UAP programmes, current congressional hearings, extraterrestrial hypotheses treated as established fact, popular films and television, and a case-by-case reconstruction of every Blue Book file. Those subjects either fall outside the 1947–69 scope or belong to a different evidential enquiry.
 
+
+
+<div class="youtube-embed-container youtube-embed-fallback"><div class="youtube-embed-card"><div class="youtube-embed-frame"><iframe src="https://www.youtube-nocookie.com/embed/egN9ubm3vg0" title="Project Blue Book: The Government&#x27;s Real UFO Files" loading="lazy" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen></iframe></div><div class="youtube-embed-footer"><p class="youtube-embed-title"><a href="https://www.youtube.com/watch?v=egN9ubm3vg0" target="_blank" rel="noopener noreferrer">Project Blue Book: The Government&#x27;s Real UFO Files</a></p><p class="youtube-embed-meta">Channel: Vanished America</p><p class="youtube-embed-actions"><a class="youtube-embed-watch-link" href="https://www.youtube.com/watch?v=egN9ubm3vg0" target="_blank" rel="noopener noreferrer" title="https://www.youtube.com/watch?v=egN9ubm3vg0">Open on YouTube</a></p></div></div></div>
+
 ## How to use this guide {#how-to-use-this-guide}
 
 ### Start here: a five-step reading path {#start-here-a-five-step-reading-path}
 
 A five-step reading path works for most readers:
-
-
-
-<div class="youtube-embed-container youtube-embed-fallback"><div class="youtube-embed-card"><div class="youtube-embed-frame"><iframe src="https://www.youtube-nocookie.com/embed/d9OU3peLVx4" title="Project Blue Book (1964) Alien Interview Video." loading="lazy" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen></iframe></div><div class="youtube-embed-footer"><p class="youtube-embed-title"><a href="https://www.youtube.com/watch?v=d9OU3peLVx4" target="_blank" rel="noopener noreferrer">Project Blue Book (1964) Alien Interview Video.</a></p><p class="youtube-embed-meta">Channel: Yasser Aliyan</p><p class="youtube-embed-actions"><a class="youtube-embed-watch-link" href="https://www.youtube.com/watch?v=d9OU3peLVx4" target="_blank" rel="noopener noreferrer" title="https://www.youtube.com/watch?v=d9OU3peLVx4">Open on YouTube</a></p></div></div></div>
 
 1. Start with [What Was Project Blue Book?]({{ 'what-was-project-blue-book/' | relative_url }}) for the basic mandate and case totals.
 2. Read the [Timeline of Project Blue Book, 1947–1969]({{ 'timeline-of-project-blue-book-19471969/' | relative_url }}) for the sequence of events.

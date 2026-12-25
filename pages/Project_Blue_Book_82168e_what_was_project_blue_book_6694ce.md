@@ -520,8 +520,8 @@ prev_link:
   permalink: /timeline-of-project-blue-book-19471969/
   short_title: Timeline 1947–1969
   heading_title: Timeline of Project Blue Book, 1947–1969
-date: '2026-12-25 11:38:45'
-last_modified_at: '2026-12-25 11:38:45'
+date: '2026-12-25 12:15:32'
+last_modified_at: '2026-12-25 12:15:32'
 header:
   og_image: /assets/images/Project_Blue_Book_82168e_what_was_project_blue_book_6694ce-overview-social-820ed48d1b.jpg
   preview_image: /assets/images/Project_Blue_Book_82168e_what_was_project_blue_book_6694ce-overview.webp
@@ -698,9 +698,6 @@ Those periodical sources need to be read as evidence of debate, not as substitut
 For readers who want the rest of the story, the guide’s [Project Sign, Project Grudge and Project Blue Book Compared]({{ 'sign-grudge-and-blue-book/' | relative_url }}) sets out the institutional differences. The [Timeline of Project Blue Book, 1947–1969]({{ 'timeline-of-project-blue-book-19471969/' | relative_url }}) supplies the chronology; and [Edward J. Ruppelt, J. Allen Hynek and the Blue Book Officers]({{ 'ruppelt-hynek-and-the-officers/' | relative_url }}) covers the people who shaped the record. A [Glossary of Project Blue Book Terms]({{ 'glossary-of-project-blue-book-terms/' | relative_url }}) and the [Frequently Asked Questions About Project Blue Book]({{ 'frequently-asked-questions-about-project/' | relative_url }}) provide quick orientation, while the parent [guide hub]({{ 'project-blue-book-the-us-air-forces-ufo/' | relative_url }}) connects the full set of pages.
 
 The lasting lesson is methodological. Blue Book’s files can tell a reader what was reported, what checks were thought worth making, what remained unexplained and how official and civilian interpreters disagreed. They cannot, by themselves, establish an extraordinary conclusion. Reading them well means keeping those levels of evidence separate. 
-
-
-
 ## Endnotes {#endnotes}
 
 1. <a id="endnote-1"></a> National Archives and Records Administration, “Project Blue Book,” Research in Military Records, [https://www.archives.gov/research/military/air-force/ufos](https://www.archives.gov/research/military/air-force/ufos). Accessed December 25, 2026.

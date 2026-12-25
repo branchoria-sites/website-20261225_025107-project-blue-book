@@ -523,8 +523,8 @@ next_link:
   permalink: /sources-and-further-reading/
   short_title: Sources
   heading_title: Sources and Further Reading
-date: '2026-12-25 11:39:01'
-last_modified_at: '2026-12-25 11:39:01'
+date: '2026-12-25 12:15:46'
+last_modified_at: '2026-12-25 12:15:46'
 header:
   og_image: /assets/images/Project_Blue_Book_82168e_project_sign_grudge_blue_book_comp_270067-overview-social-b804eda1a3.jpg
   preview_image: /assets/images/Project_Blue_Book_82168e_project_sign_grudge_blue_book_comp_270067-overview.webp
@@ -583,9 +583,6 @@ If the question is whether Project Sign, Project Grudge and [Project Blue Book](
 <!-- HIERARCHY_NAV_END -->
 
 The decisive comparison is this. Sign is remembered for a disputed “Estimate of the Situation” that allegedly favoured an interplanetary answer. Grudge is associated with explaining reports away. Blue Book left the large official record of 12,618 reports and 701 unidentified cases and was closed after [the Condon Report]({{ 'condon-report-and-closure/' | relative_url }})<span class="citation-chip-wrap"><a class="citation-chip" href="https://www.archives.gov/research/military/air-force/ufos" target="_blank" rel="noopener noreferrer nofollow" aria-label="[1] View source: National Archives and Records Administration, “Project Blue Book,” Research in Military Records, https://www.archives.gov/research/military/air-force/ufos. Accessed December 25, 2026">[1]</a><span class="citation-popover" role="note"><span class="citation-popover-source">National Archives and Records Administration, “Project Blue Book,” Research in Military Records, https://www.archives.gov/research/military/air-force/ufos. Accessed December 25, 2026</span><span class="citation-popover-snippet">Source details in endnotes.</span></span></span><span class="citation-chip-wrap"><a class="citation-chip" href="https://www.afhistory.af.mil/FAQs/Fact-Sheets/Article/458957/unidentified-flying-objects-and-air-force-project-blue-book/" target="_blank" rel="noopener noreferrer nofollow" aria-label="[2] View source: Air Force Historical Support Division, “Unidentified Flying Objects and Air Force Project Blue Book,” https://www.afhistory.af.mil/FAQs/Fact-Sheets/Article/458957/unidentified-flying-objects-and-air-force-project-blue-book/. Accessed December 25, 2026">[2]</a><span class="citation-popover" role="note"><span class="citation-popover-source">Air Force Historical Support Division, “Unidentified Flying Objects and Air Force Project Blue Book,” https://www.afhistory.af.mil/FAQs/Fact-Sheets/Article/458957/unidentified-flying-objects-and-air-force-project-blue-book/. Accessed December 25, 2026</span><span class="citation-popover-snippet">Source details in endnotes.</span></span></span><span class="citation-chip-wrap"><a class="citation-chip" href="https://www.sacred-texts.com/ufo/ruppelt/index.htm" target="_blank" rel="noopener noreferrer nofollow" aria-label="[4] View source: Edward J. Ruppelt, *The Report on Unidentified Flying Objects* (1956), https://www.sacred-texts.com/ufo/ruppelt/index.htm. Accessed December 25, 2026">[4]</a><span class="citation-popover" role="note"><span class="citation-popover-source">Edward J. Ruppelt, *The Report on Unidentified Flying Objects* (1956), https://www.sacred-texts.com/ufo/ruppelt/index.htm. Accessed December 25, 2026</span><span class="citation-popover-snippet">Source details in endnotes.</span></span></span>. Blue Book was therefore the longest and best-documented phase of a sequence, not the whole sequence. Keeping the three phases separate matters when reading claims about what “the Air Force concluded.” A 1948 intelligence judgment, a 1949 sceptical review and a 1969 closure decision were not the same kind of statement.
-
-
-
 
 ## The verdict: one problem, three different instruments {#the-verdict-one-problem-three-different-instruments}
 
@@ -658,6 +655,7 @@ Criticism continued after closure. A 1972 *APRO Bulletin* retrospective asserted
 
 
 
+<figure class="article-media-figure article-media-figure-illustration"><img src="{{ "/assets/images/Project_Blue_Book_82168e_project_sign_grudge_blue_book_comp_270067-Illustration-3-dark.svg" | relative_url }}" alt="Project Blue Book Case Statistics" data-theme-src-dark="{{ "/assets/images/Project_Blue_Book_82168e_project_sign_grudge_blue_book_comp_270067-Illustration-3-dark.svg" | relative_url }}" data-theme-src-light="{{ "/assets/images/Project_Blue_Book_82168e_project_sign_grudge_blue_book_comp_270067-Illustration-3-light.svg" | relative_url }}" width="1920" height="1080" loading="lazy" decoding="async" fetchpriority="low"><figcaption class="article-media-caption"><span class="article-media-caption-label">Illustration 3</span><span class="article-media-caption-text">Project Blue Book Case Statistics</span></figcaption></figure>
 
 ## Outcomes and what changed—and what did not {#outcomes-and-what-changedand-what-did-not}
 
@@ -674,7 +672,6 @@ The Blue Book comparison also shows why its closure did not settle the question.
 For narrative orientation, see the [Blue Book Guide]({{ 'project-blue-book-the-us-air-forces-ufo/' | relative_url }}), the [Timeline of Project Blue Book, 1947–1969]({{ 'timeline-of-project-blue-book-19471969/' | relative_url }}), and the guide’s [Glossary of Project Blue Book Terms]({{ 'glossary-of-project-blue-book-terms/' | relative_url }}). 
 
 
-<figure class="article-media-figure article-media-figure-illustration"><img src="{{ "/assets/images/Project_Blue_Book_82168e_project_sign_grudge_blue_book_comp_270067-Illustration-3-dark.svg" | relative_url }}" alt="Project Blue Book Case Statistics" data-theme-src-dark="{{ "/assets/images/Project_Blue_Book_82168e_project_sign_grudge_blue_book_comp_270067-Illustration-3-dark.svg" | relative_url }}" data-theme-src-light="{{ "/assets/images/Project_Blue_Book_82168e_project_sign_grudge_blue_book_comp_270067-Illustration-3-light.svg" | relative_url }}" width="1920" height="1080" loading="lazy" decoding="async" fetchpriority="low"><figcaption class="article-media-caption"><span class="article-media-caption-label">Illustration 3</span><span class="article-media-caption-text">Project Blue Book Case Statistics</span></figcaption></figure>
 
 ## Endnotes {#endnotes}
 

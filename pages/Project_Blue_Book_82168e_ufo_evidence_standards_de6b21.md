@@ -537,8 +537,8 @@ next_link:
   permalink: /frequently-asked-questions-about-project/
   short_title: Frequently Asked Questions About Project Blue Book
   heading_title: Frequently Asked Questions About Project Blue Book
-date: '2026-12-25 11:38:09'
-last_modified_at: '2026-12-25 11:38:09'
+date: '2026-12-25 12:15:06'
+last_modified_at: '2026-12-25 12:15:06'
 header:
   og_image: /assets/images/Project_Blue_Book_82168e_ufo_evidence_standards_de6b21-overview-social-0f23678095.jpg
   preview_image: /assets/images/Project_Blue_Book_82168e_ufo_evidence_standards_de6b21-overview.webp
@@ -709,6 +709,7 @@ Each label should say what would change the assessment. Recovered material, cali
 
 
 
+<figure class="article-media-figure article-media-figure-illustration"><img src="{{ "/assets/images/Project_Blue_Book_82168e_ufo_evidence_standards_de6b21-Illustration-3-dark.svg" | relative_url }}" alt="UFO Evidence Certainty Scale" data-theme-src-dark="{{ "/assets/images/Project_Blue_Book_82168e_ufo_evidence_standards_de6b21-Illustration-3-dark.svg" | relative_url }}" data-theme-src-light="{{ "/assets/images/Project_Blue_Book_82168e_ufo_evidence_standards_de6b21-Illustration-3-light.svg" | relative_url }}" width="1920" height="1080" loading="lazy" decoding="async" fetchpriority="low"><figcaption class="article-media-caption"><span class="article-media-caption-label">Illustration 3</span><span class="article-media-caption-text">UFO Evidence Certainty Scale</span></figcaption></figure>
 
 ## A practical checklist for evaluating a UFO claim {#a-practical-checklist-for-evaluating-a-ufo-claim}
 
@@ -734,7 +735,6 @@ Each label should say what would change the assessment. Recovered material, cali
 
 
 
-<figure class="article-media-figure article-media-figure-illustration"><img src="{{ "/assets/images/Project_Blue_Book_82168e_ufo_evidence_standards_de6b21-Illustration-3-dark.svg" | relative_url }}" alt="UFO Evidence Certainty Scale" data-theme-src-dark="{{ "/assets/images/Project_Blue_Book_82168e_ufo_evidence_standards_de6b21-Illustration-3-dark.svg" | relative_url }}" data-theme-src-light="{{ "/assets/images/Project_Blue_Book_82168e_ufo_evidence_standards_de6b21-Illustration-3-light.svg" | relative_url }}" width="1920" height="1080" loading="lazy" decoding="async" fetchpriority="low"><figcaption class="article-media-caption"><span class="article-media-caption-label">Illustration 3</span><span class="article-media-caption-text">UFO Evidence Certainty Scale</span></figcaption></figure>
 
 ## Test your understanding {#test-your-understanding}
 
@@ -766,9 +766,6 @@ Use these five questions to check whether you can apply the standards above. Ope
 </details>
 
 For the wider setting, see the [Blue Book Guide]({{ 'project-blue-book-the-us-air-forces-ufo/' | relative_url }}), [What Was Project Blue Book?]({{ 'what-was-project-blue-book/' | relative_url }}). For quick reference, see the guide’s [Glossary of Project Blue Book Terms]({{ 'glossary-of-project-blue-book-terms/' | relative_url }}) and [Frequently Asked Questions About Project Blue Book]({{ 'frequently-asked-questions-about-project/' | relative_url }}). 
-
-
-
 ## Endnotes {#endnotes}
 
 1. <a id="endnote-1"></a> National Archives and Records Administration, “Project Blue Book,” Research in Military Records, [https://www.archives.gov/research/military/air-force/ufos](https://www.archives.gov/research/military/air-force/ufos). Accessed December 25, 2026.
