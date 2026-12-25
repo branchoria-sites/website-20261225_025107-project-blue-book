@@ -523,8 +523,8 @@ next_link:
   permalink: /sign-grudge-and-blue-book/
   short_title: Sign, Grudge and Blue Book
   heading_title: Project Sign, Project Grudge and Project Blue Book Compared
-date: '2026-12-25 06:13:36'
-last_modified_at: '2026-12-25 06:13:36'
+date: '2026-12-25 06:35:29'
+last_modified_at: '2026-12-25 06:35:29'
 header:
   og_image: /assets/images/Project_Blue_Book_82168e_ruppelt_hynek_blue_book_officers_dfd9bd-overview-social-d9a2d0ccba.jpg
   preview_image: /assets/images/Project_Blue_Book_82168e_ruppelt_hynek_blue_book_officers_dfd9bd-overview.webp
@@ -564,6 +564,13 @@ role_data:
     consequence: ''
     evidence: Researchers should therefore avoid treating Ruppelt’s account as a portrait of Blue Book throughout its entire 17-year life.
   count: 6
+  key_facts:
+  - Project Blue Book was shaped by a small group of uniformed officers and one long-serving scientific adviser.
+  - Ruppelt reorganised the Air Force’s UFO work in 1951, became the first director of Project Blue Book when it was established in 1952, and later wrote the memoir that still frames popular understanding of the programme.
+  - Allen Hynek advised the Air Force on astronomical questions from 1948 until 1969 and became a public critic after the 1966 Michigan “swamp gas” controversy.
+  - Later directors, including Major Robert Friend and Lieutenant Colonel Hector Quintanilla, carried the office through its final years.
+  - The key point is that these were participant accounts, not neutral findings.
+  - Ruppelt and Hynek saw the files from inside, which makes their testimony valuable; it also means their recollections were shaped by institutional pressure, later controversy and the desire to explain themselves.
   heading: Edward J. Ruppelt, J. Allen Hynek and the Blue Book Officers
 source_count: 14
 ---

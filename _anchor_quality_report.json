@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "links_scanned": 234,
+  "links_scanned": 242,
   "unreadable_destination_total": 197,
   "links": [
     {
@@ -291,6 +291,34 @@
       "probable_mismatch": false
     },
     {
+      "page": "Project_Blue_Book_82168e_condon_report_end_of_blue_book_b3dbb3.md",
+      "anchor": "https://files.ncas.org/condon/text/sec-i.htm",
+      "target": "https://files.ncas.org/condon/text/sec-i.htm",
+      "generic": false,
+      "probable_mismatch": false
+    },
+    {
+      "page": "Project_Blue_Book_82168e_condon_report_end_of_blue_book_b3dbb3.md",
+      "anchor": "https://files.ncas.org/condon/text/sec-ii.htm",
+      "target": "https://files.ncas.org/condon/text/sec-ii.htm",
+      "generic": false,
+      "probable_mismatch": false
+    },
+    {
+      "page": "Project_Blue_Book_82168e_condon_report_end_of_blue_book_b3dbb3.md",
+      "anchor": "https://files.ncas.org/condon/text/s3chap03.htm",
+      "target": "https://files.ncas.org/condon/text/s3chap03.htm",
+      "generic": false,
+      "probable_mismatch": false
+    },
+    {
+      "page": "Project_Blue_Book_82168e_condon_report_end_of_blue_book_b3dbb3.md",
+      "anchor": "https://files.ncas.org/condon/text/s5chap03.htm",
+      "target": "https://files.ncas.org/condon/text/s5chap03.htm",
+      "generic": false,
+      "probable_mismatch": false
+    },
+    {
       "page": "Project_Blue_Book_82168e_how_to_read_afu_archive_c47af5.md",
       "anchor": "https://www.afu.se/",
       "target": "https://www.afu.se/",
@@ -546,6 +574,34 @@
       "page": "Project_Blue_Book_82168e_key_project_blue_book_cases_a1e761.md",
       "anchor": "https://files.ncas.org/condon/text/s4chap02.htm",
       "target": "https://files.ncas.org/condon/text/s4chap02.htm",
+      "generic": false,
+      "probable_mismatch": false
+    },
+    {
+      "page": "Project_Blue_Book_82168e_key_project_blue_book_cases_a1e761.md",
+      "anchor": "https://files.ncas.org/condon/text/s3chap05.htm",
+      "target": "https://files.ncas.org/condon/text/s3chap05.htm",
+      "generic": false,
+      "probable_mismatch": false
+    },
+    {
+      "page": "Project_Blue_Book_82168e_key_project_blue_book_cases_a1e761.md",
+      "anchor": "https://files.ncas.org/condon/text/s6chap08.htm",
+      "target": "https://files.ncas.org/condon/text/s6chap08.htm",
+      "generic": false,
+      "probable_mismatch": false
+    },
+    {
+      "page": "Project_Blue_Book_82168e_key_project_blue_book_cases_a1e761.md",
+      "anchor": "https://files.ncas.org/condon/text/appndx-u.htm",
+      "target": "https://files.ncas.org/condon/text/appndx-u.htm",
+      "generic": false,
+      "probable_mismatch": false
+    },
+    {
+      "page": "Project_Blue_Book_82168e_key_project_blue_book_cases_a1e761.md",
+      "anchor": "https://files.ncas.org/condon/text/appndx-b.htm",
+      "target": "https://files.ncas.org/condon/text/appndx-b.htm",
       "generic": false,
       "probable_mismatch": false
     },

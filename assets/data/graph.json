@@ -10,7 +10,7 @@
    "id": "/condon-report-and-closure/",
    "label": "The Condon Report and the Closing of Project Blue Book",
    "kind": "page",
-   "words": 1927
+   "words": 1977
   },
   {
    "id": "/how-to-read-the-afu-archive/",
@@ -22,19 +22,19 @@
    "id": "/key-cases-mantell-washington-1952/",
    "label": "Key Cases: Mantell, Washington 1952, Levelland, Socorro and Michigan",
    "kind": "page",
-   "words": 2643
+   "words": 2693
   },
   {
    "id": "/nicap-and-the-civilian-critique/",
    "label": "NICAP and the Civilian Critique of Project Blue Book",
    "kind": "page",
-   "words": 2204
+   "words": 2213
   },
   {
    "id": "/frequently-asked-questions-about-project/",
    "label": "Frequently Asked Questions About Project Blue Book",
    "kind": "page",
-   "words": 1739
+   "words": 1741
   },
   {
    "id": "/glossary-of-project-blue-book-terms/",
@@ -46,13 +46,13 @@
    "id": "/sources-and-further-reading/",
    "label": "Sources and Further Reading",
    "kind": "page",
-   "words": 1791
+   "words": 1798
   },
   {
    "id": "/timeline-of-project-blue-book-19471969/",
    "label": "Timeline of Project Blue Book, 1947–1969",
    "kind": "page",
-   "words": 1766
+   "words": 1770
   },
   {
    "id": "/sign-grudge-and-blue-book/",
@@ -70,7 +70,7 @@
    "id": "/evidence-standards-for-ufo-reports/",
    "label": "Evidence Standards for UFO Reports",
    "kind": "page",
-   "words": 2793
+   "words": 2795
   },
   {
    "id": "/what-was-project-blue-book/",
@@ -508,6 +508,26 @@
   {
    "source": "/condon-report-and-closure/",
    "target": "https://files.ncas.org/condon/text/summary.htm",
+   "kind": "cites"
+  },
+  {
+   "source": "/condon-report-and-closure/",
+   "target": "https://files.ncas.org/condon/text/sec-i.htm",
+   "kind": "cites"
+  },
+  {
+   "source": "/condon-report-and-closure/",
+   "target": "https://files.ncas.org/condon/text/sec-ii.htm",
+   "kind": "cites"
+  },
+  {
+   "source": "/condon-report-and-closure/",
+   "target": "https://files.ncas.org/condon/text/s3chap03.htm",
+   "kind": "cites"
+  },
+  {
+   "source": "/condon-report-and-closure/",
+   "target": "https://files.ncas.org/condon/text/s5chap03.htm",
    "kind": "cites"
   },
   {
@@ -1133,6 +1153,26 @@
   {
    "source": "/key-cases-mantell-washington-1952/",
    "target": "https://files.ncas.org/condon/text/summary.htm",
+   "kind": "cites"
+  },
+  {
+   "source": "/key-cases-mantell-washington-1952/",
+   "target": "https://files.ncas.org/condon/text/s3chap05.htm",
+   "kind": "cites"
+  },
+  {
+   "source": "/key-cases-mantell-washington-1952/",
+   "target": "https://files.ncas.org/condon/text/s6chap08.htm",
+   "kind": "cites"
+  },
+  {
+   "source": "/key-cases-mantell-washington-1952/",
+   "target": "https://files.ncas.org/condon/text/appndx-u.htm",
+   "kind": "cites"
+  },
+  {
+   "source": "/key-cases-mantell-washington-1952/",
+   "target": "https://files.ncas.org/condon/text/appndx-b.htm",
    "kind": "cites"
   },
   {

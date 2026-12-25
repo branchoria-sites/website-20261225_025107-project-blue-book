@@ -12,6 +12,19 @@ placeholders, and only filters the Jekyll 3.10 build supports.
 {%- assign archetype_role = page.page_role | default: '' -%}
 {%- assign role_data = page.role_data -%}
 {%- if archetype_role != '' and role_data -%}
+{%- if archetype_role != 'overview' and role_data.key_facts and role_data.key_facts.size > 0 -%}
+<section class="archetype-panel archetype-panel-at-a-glance" data-archetype="{{ page.archetype | default: 'generic' | escape }}" data-page-role="at-a-glance" aria-labelledby="at-a-glance-title">
+  <header class="archetype-panel-head">
+    <p class="archetype-panel-kicker">At a glance</p>
+    <h2 class="archetype-panel-title" id="at-a-glance-title">{{ page.title | escape }}</h2>
+  </header>
+  <ul class="archetype-facts">
+    {%- for fact in role_data.key_facts -%}
+    <li>{{ fact | escape }}</li>
+    {%- endfor -%}
+  </ul>
+</section>
+{%- endif -%}
 <section class="archetype-panel archetype-panel-{{ archetype_role | replace: '_', '-' }}" data-archetype="{{ page.archetype | default: 'generic' | escape }}" data-page-role="{{ archetype_role | replace: '_', '-' | escape }}" aria-labelledby="archetype-panel-title">
   <header class="archetype-panel-head">
     {%- if archetype_role == 'timeline' -%}

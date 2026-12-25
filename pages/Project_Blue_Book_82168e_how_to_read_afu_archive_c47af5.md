@@ -528,8 +528,8 @@ next_link:
   permalink: /key-cases-mantell-washington-1952/
   short_title: Key cases
   heading_title: 'Key Cases: Mantell, Washington 1952, Levelland, Socorro and Michigan'
-date: '2026-12-25 06:13:02'
-last_modified_at: '2026-12-25 06:13:02'
+date: '2026-12-25 06:34:51'
+last_modified_at: '2026-12-25 06:34:51'
 header:
   og_image: /assets/images/Project_Blue_Book_82168e_how_to_read_afu_archive_c47af5-overview-social-3cb9b5edc9.jpg
   preview_image: /assets/images/Project_Blue_Book_82168e_how_to_read_afu_archive_c47af5-overview.webp
@@ -593,6 +593,13 @@ role_data:
     excerpt: is a searchable compilation of UFO reports hosted by the AFU; its full text is available as a PDF. It is a finding aid and dataset, not a primary case file.
     shows: is a searchable compilation of UFO reports hosted by the AFU; its full text is available as a PDF. It is a finding aid and dataset, not a primary case file.
   count: 6
+  key_facts:
+  - Saucer News, edited by James Moseley, is a civilian periodical that tracked Blue Book reports, special publications and personalities. Its Whole No. 40, Vol. 7 No. 2 (1960), p. 18, carries the Leon Davidson item noted above. It is useful…
+  - CRIFO Orbit, associated with Leonard Stringfield’s Civilian Research, Interplanetary Flying Objects group, preserved statements by former Blue Book personnel. Its Vol. 2 (1955–1956), pp. 15 and 48, identifies Edward J. Ruppelt as the…
+  - Data-Net is a later newsletter whose 1970 issue No. 38, pp. 5 and 12, commented on the closure of Blue Book after the Colorado report and repeated charges about the selection of material supplied to the Condon committee. The scan is badly…
+  - Lumieres dans la Nuit is a French periodical that reported on American developments for a European readership. No. 202, pp. 3 and 5, discussed the Robertson Panel’s recommendation for discreet study alongside official “demystification” and…
+  - The *APRO Bulletin*, published by the Aerial Phenomena Research Organization, is a key civilian source from the 1970s. Its May–June 1972 issue, p. 7, offered a retrospective critique of Blue Book’s assumptions, Pentagon pressure and staff…
+  - The *UFO Newsclipping Service* collected press coverage for subscribers. The April 1994 issue, No. 297, shows how UFO stories continued to be clipped and circulated long after Blue Book closed. The March 1979 issue, No. 116, is another…
   heading: How to Read the AFU Specialist Archive
 source_count: 16
 ---
