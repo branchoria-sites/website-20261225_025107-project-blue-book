@@ -3,7 +3,7 @@ layout: default
 title: "About Blue Book Guide"
 permalink: /about/
 description: "What Blue Book Guide covers and how its content is produced."
-last_modified_at: "2026-12-25 12:15:51"
+last_modified_at: "2026-12-25 16:46:19"
 structured_data_article: false
 toc_items:
   - level: 2
@@ -27,6 +27,16 @@ toc_items:
   - level: 2
     text: "Contact"
     id: "contact"
+overview_data:
+  heading: "About Blue Book Guide"
+  intro: "Published by Blue Book Guide. Pages are researched and drafted with AI assistance and reviewed by the site's editorial team before publication. No individual byline is used; the publisher named here is accountable for the site."
+  summary: "Published by Blue Book Guide. Pages are researched and drafted with AI assistance and reviewed by the site's editorial team before publication. No individual byline is used; the publisher named here is accountable for the site."
+  key_facts:
+    - "2026-12-25: Site generated and published. See the project repository for the source history."
+    - "Published by Blue Book Guide."
+    - "Pages are researched and drafted with AI assistance and reviewed by the site's editorial team before publication."
+    - "No individual byline is used; the publisher named here is accountable for the site."
+    - "Research starts from primary and secondary sources, and each page cites its sources in endnotes so claims can be checked against the original material."
 ---
 Blue Book Guide is an independently published reference site.
 

@@ -1,5 +1,5 @@
 {
-  "generated_at_utc": "2026-12-25T12:17:05.505405Z",
+  "generated_at_utc": "2026-12-25T16:49:32.294595Z",
   "report_schema_version": 1,
   "summary": {
     "total_pages_with_permalink": 14,
@@ -136,19 +136,19 @@
         "basename": "Project_Blue_Book_82168e_project_blue_book_faq_2d2d70",
         "title": "Frequently Asked Questions About Project Blue Book",
         "permalink": "/frequently-asked-questions-about-project/",
-        "related_panel_inbound_count": 12
+        "related_panel_inbound_count": 11
       },
       {
         "basename": "Project_Blue_Book_82168e_project_sign_grudge_blue_book_comp_270067",
         "title": "Sign, Grudge and Blue Book",
         "permalink": "/sign-grudge-and-blue-book/",
-        "related_panel_inbound_count": 12
+        "related_panel_inbound_count": 11
       },
       {
         "basename": "Project_Blue_Book_82168e_nicap_civilian_critique_23433f",
         "title": "NICAP and the Civilian Critique of Project Blue Book",
         "permalink": "/nicap-and-the-civilian-critique/",
-        "related_panel_inbound_count": 8
+        "related_panel_inbound_count": 10
       },
       {
         "basename": "Project_Blue_Book_82168e_ruppelt_hynek_blue_book_officers_dfd9bd",
@@ -166,7 +166,19 @@
         "basename": "Project_Blue_Book_82168e_how_to_read_afu_archive_c47af5",
         "title": "How to read the AFU archive",
         "permalink": "/how-to-read-the-afu-archive/",
-        "related_panel_inbound_count": 6
+        "related_panel_inbound_count": 4
+      },
+      {
+        "basename": "Project_Blue_Book_82168e_what_was_project_blue_book_6694ce",
+        "title": "What was Blue Book?",
+        "permalink": "/what-was-project-blue-book/",
+        "related_panel_inbound_count": 4
+      },
+      {
+        "basename": "Project_Blue_Book_82168e_project_blue_book_sources_6a8a7a",
+        "title": "Sources and Further Reading",
+        "permalink": "/sources-and-further-reading/",
+        "related_panel_inbound_count": 3
       },
       {
         "basename": "Project_Blue_Book_82168e_ufo_evidence_standards_de6b21",
@@ -175,21 +187,9 @@
         "related_panel_inbound_count": 3
       },
       {
-        "basename": "Project_Blue_Book_82168e_what_was_project_blue_book_6694ce",
-        "title": "What was Blue Book?",
-        "permalink": "/what-was-project-blue-book/",
-        "related_panel_inbound_count": 3
-      },
-      {
         "basename": "Project_Blue_Book_82168e_project_blue_book_glossary_476f0e",
         "title": "Glossary of Project Blue Book Terms",
         "permalink": "/glossary-of-project-blue-book-terms/",
-        "related_panel_inbound_count": 2
-      },
-      {
-        "basename": "Project_Blue_Book_82168e_project_blue_book_sources_6a8a7a",
-        "title": "Sources and Further Reading",
-        "permalink": "/sources-and-further-reading/",
         "related_panel_inbound_count": 2
       },
       {
@@ -1880,6 +1880,12 @@
       },
       {
         "from": "Project_Blue_Book_82168e_ufo_evidence_standards_de6b21",
+        "to": "Project_Blue_Book_82168e",
+        "type": "related_report",
+        "cross_root": false
+      },
+      {
+        "from": "Project_Blue_Book_82168e_ufo_evidence_standards_de6b21",
         "to": "Project_Blue_Book_82168e_project_sign_grudge_blue_book_comp_270067",
         "type": "related_report",
         "cross_root": false
@@ -1903,8 +1909,8 @@
         "cross_root": false
       },
       {
-        "from": "Project_Blue_Book_82168e_ufo_evidence_standards_de6b21",
-        "to": "Project_Blue_Book_82168e_how_to_read_afu_archive_c47af5",
+        "from": "Project_Blue_Book_82168e_how_to_read_afu_archive_c47af5",
+        "to": "Project_Blue_Book_82168e_ufo_evidence_standards_de6b21",
         "type": "related_report",
         "cross_root": false
       },
@@ -1929,12 +1935,6 @@
       {
         "from": "Project_Blue_Book_82168e_how_to_read_afu_archive_c47af5",
         "to": "Project_Blue_Book_82168e_nicap_civilian_critique_23433f",
-        "type": "related_report",
-        "cross_root": false
-      },
-      {
-        "from": "Project_Blue_Book_82168e_how_to_read_afu_archive_c47af5",
-        "to": "Project_Blue_Book_82168e_ruppelt_hynek_blue_book_officers_dfd9bd",
         "type": "related_report",
         "cross_root": false
       },
@@ -1970,12 +1970,6 @@
       },
       {
         "from": "Project_Blue_Book_82168e_project_blue_book_sources_6a8a7a",
-        "to": "Project_Blue_Book_82168e_ufo_evidence_standards_de6b21",
-        "type": "related_report",
-        "cross_root": false
-      },
-      {
-        "from": "Project_Blue_Book_82168e_project_blue_book_sources_6a8a7a",
         "to": "Project_Blue_Book_82168e_project_sign_grudge_blue_book_comp_270067",
         "type": "related_report",
         "cross_root": false
@@ -1999,80 +1993,68 @@
         "cross_root": false
       },
       {
-        "from": "Project_Blue_Book_82168e_project_blue_book_glossary_476f0e",
+        "from": "Project_Blue_Book_82168e_project_blue_book_sources_6a8a7a",
         "to": "Project_Blue_Book_82168e_how_to_read_afu_archive_c47af5",
         "type": "related_report",
         "cross_root": false
       },
       {
         "from": "Project_Blue_Book_82168e_project_blue_book_glossary_476f0e",
-        "to": "Project_Blue_Book_82168e",
-        "type": "related_report",
-        "cross_root": false
-      },
-      {
-        "from": "Project_Blue_Book_82168e_project_blue_book_glossary_476f0e",
-        "to": "Project_Blue_Book_82168e_project_sign_grudge_blue_book_comp_270067",
-        "type": "related_report",
-        "cross_root": false
-      },
-      {
-        "from": "Project_Blue_Book_82168e_project_blue_book_glossary_476f0e",
-        "to": "Project_Blue_Book_82168e_project_blue_book_faq_2d2d70",
-        "type": "related_report",
-        "cross_root": false
-      },
-      {
-        "from": "Project_Blue_Book_82168e_project_blue_book_glossary_476f0e",
-        "to": "Project_Blue_Book_82168e_nicap_civilian_critique_23433f",
-        "type": "related_report",
-        "cross_root": false
-      },
-      {
-        "from": "Project_Blue_Book_82168e_project_blue_book_timeline_52b114",
-        "to": "Project_Blue_Book_82168e_project_blue_book_faq_2d2d70",
-        "type": "related_report",
-        "cross_root": false
-      },
-      {
-        "from": "Project_Blue_Book_82168e_project_blue_book_timeline_52b114",
-        "to": "Project_Blue_Book_82168e_nicap_civilian_critique_23433f",
-        "type": "related_report",
-        "cross_root": false
-      },
-      {
-        "from": "Project_Blue_Book_82168e_project_blue_book_timeline_52b114",
-        "to": "Project_Blue_Book_82168e_ruppelt_hynek_blue_book_officers_dfd9bd",
-        "type": "related_report",
-        "cross_root": false
-      },
-      {
-        "from": "Project_Blue_Book_82168e_project_blue_book_timeline_52b114",
-        "to": "Project_Blue_Book_82168e_how_to_read_afu_archive_c47af5",
-        "type": "related_report",
-        "cross_root": false
-      },
-      {
-        "from": "Project_Blue_Book_82168e_project_blue_book_timeline_52b114",
-        "to": "Project_Blue_Book_82168e_project_sign_grudge_blue_book_comp_270067",
-        "type": "related_report",
-        "cross_root": false
-      },
-      {
-        "from": "Project_Blue_Book_82168e_what_was_project_blue_book_6694ce",
-        "to": "Project_Blue_Book_82168e_ufo_evidence_standards_de6b21",
-        "type": "related_report",
-        "cross_root": false
-      },
-      {
-        "from": "Project_Blue_Book_82168e_what_was_project_blue_book_6694ce",
         "to": "Project_Blue_Book_82168e_project_blue_book_sources_6a8a7a",
         "type": "related_report",
         "cross_root": false
       },
       {
-        "from": "Project_Blue_Book_82168e_what_was_project_blue_book_6694ce",
+        "from": "Project_Blue_Book_82168e_project_blue_book_glossary_476f0e",
         "to": "Project_Blue_Book_82168e_project_sign_grudge_blue_book_comp_270067",
+        "type": "related_report",
+        "cross_root": false
+      },
+      {
+        "from": "Project_Blue_Book_82168e_project_blue_book_glossary_476f0e",
+        "to": "Project_Blue_Book_82168e_project_blue_book_faq_2d2d70",
+        "type": "related_report",
+        "cross_root": false
+      },
+      {
+        "from": "Project_Blue_Book_82168e_project_blue_book_glossary_476f0e",
+        "to": "Project_Blue_Book_82168e_nicap_civilian_critique_23433f",
+        "type": "related_report",
+        "cross_root": false
+      },
+      {
+        "from": "Project_Blue_Book_82168e_project_blue_book_glossary_476f0e",
+        "to": "Project_Blue_Book_82168e_ruppelt_hynek_blue_book_officers_dfd9bd",
+        "type": "related_report",
+        "cross_root": false
+      },
+      {
+        "from": "Project_Blue_Book_82168e_project_blue_book_timeline_52b114",
+        "to": "Project_Blue_Book_82168e_how_to_read_afu_archive_c47af5",
+        "type": "related_report",
+        "cross_root": false
+      },
+      {
+        "from": "Project_Blue_Book_82168e_project_blue_book_timeline_52b114",
+        "to": "Project_Blue_Book_82168e_ufo_evidence_standards_de6b21",
+        "type": "related_report",
+        "cross_root": false
+      },
+      {
+        "from": "Project_Blue_Book_82168e_project_blue_book_timeline_52b114",
+        "to": "Project_Blue_Book_82168e",
+        "type": "related_report",
+        "cross_root": false
+      },
+      {
+        "from": "Project_Blue_Book_82168e_project_blue_book_timeline_52b114",
+        "to": "Project_Blue_Book_82168e_project_blue_book_faq_2d2d70",
+        "type": "related_report",
+        "cross_root": false
+      },
+      {
+        "from": "Project_Blue_Book_82168e_project_blue_book_timeline_52b114",
+        "to": "Project_Blue_Book_82168e_nicap_civilian_critique_23433f",
         "type": "related_report",
         "cross_root": false
       },
@@ -2084,13 +2066,25 @@
       },
       {
         "from": "Project_Blue_Book_82168e_what_was_project_blue_book_6694ce",
+        "to": "Project_Blue_Book_82168e_nicap_civilian_critique_23433f",
+        "type": "related_report",
+        "cross_root": false
+      },
+      {
+        "from": "Project_Blue_Book_82168e_what_was_project_blue_book_6694ce",
+        "to": "Project_Blue_Book_82168e_project_sign_grudge_blue_book_comp_270067",
+        "type": "related_report",
+        "cross_root": false
+      },
+      {
+        "from": "Project_Blue_Book_82168e_what_was_project_blue_book_6694ce",
         "to": "Project_Blue_Book_82168e",
         "type": "related_report",
         "cross_root": false
       },
       {
-        "from": "Project_Blue_Book_82168e_key_project_blue_book_cases_a1e761",
-        "to": "Project_Blue_Book_82168e_how_to_read_afu_archive_c47af5",
+        "from": "Project_Blue_Book_82168e_what_was_project_blue_book_6694ce",
+        "to": "Project_Blue_Book_82168e_ruppelt_hynek_blue_book_officers_dfd9bd",
         "type": "related_report",
         "cross_root": false
       },
@@ -2102,7 +2096,7 @@
       },
       {
         "from": "Project_Blue_Book_82168e_key_project_blue_book_cases_a1e761",
-        "to": "Project_Blue_Book_82168e",
+        "to": "Project_Blue_Book_82168e_project_blue_book_sources_6a8a7a",
         "type": "related_report",
         "cross_root": false
       },
@@ -2115,6 +2109,12 @@
       {
         "from": "Project_Blue_Book_82168e_key_project_blue_book_cases_a1e761",
         "to": "Project_Blue_Book_82168e_project_blue_book_faq_2d2d70",
+        "type": "related_report",
+        "cross_root": false
+      },
+      {
+        "from": "Project_Blue_Book_82168e_key_project_blue_book_cases_a1e761",
+        "to": "Project_Blue_Book_82168e_nicap_civilian_critique_23433f",
         "type": "related_report",
         "cross_root": false
       },
@@ -2132,7 +2132,7 @@
       },
       {
         "from": "Project_Blue_Book_82168e_condon_report_end_of_blue_book_b3dbb3",
-        "to": "Project_Blue_Book_82168e_project_blue_book_timeline_52b114",
+        "to": "Project_Blue_Book_82168e_what_was_project_blue_book_6694ce",
         "type": "related_report",
         "cross_root": false
       },
@@ -2150,7 +2150,7 @@
       },
       {
         "from": "Project_Blue_Book_82168e_ruppelt_hynek_blue_book_officers_dfd9bd",
-        "to": "Project_Blue_Book_82168e_what_was_project_blue_book_6694ce",
+        "to": "Project_Blue_Book_82168e_how_to_read_afu_archive_c47af5",
         "type": "related_report",
         "cross_root": false
       },
@@ -2162,25 +2162,19 @@
       },
       {
         "from": "Project_Blue_Book_82168e_ruppelt_hynek_blue_book_officers_dfd9bd",
-        "to": "Project_Blue_Book_82168e_project_blue_book_sources_6a8a7a",
+        "to": "Project_Blue_Book_82168e",
+        "type": "related_report",
+        "cross_root": false
+      },
+      {
+        "from": "Project_Blue_Book_82168e_ruppelt_hynek_blue_book_officers_dfd9bd",
+        "to": "Project_Blue_Book_82168e_project_blue_book_timeline_52b114",
         "type": "related_report",
         "cross_root": false
       },
       {
         "from": "Project_Blue_Book_82168e_ruppelt_hynek_blue_book_officers_dfd9bd",
         "to": "Project_Blue_Book_82168e_project_sign_grudge_blue_book_comp_270067",
-        "type": "related_report",
-        "cross_root": false
-      },
-      {
-        "from": "Project_Blue_Book_82168e_ruppelt_hynek_blue_book_officers_dfd9bd",
-        "to": "Project_Blue_Book_82168e_project_blue_book_faq_2d2d70",
-        "type": "related_report",
-        "cross_root": false
-      },
-      {
-        "from": "Project_Blue_Book_82168e_project_sign_grudge_blue_book_comp_270067",
-        "to": "Project_Blue_Book_82168e_how_to_read_afu_archive_c47af5",
         "type": "related_report",
         "cross_root": false
       },
@@ -2198,13 +2192,19 @@
       },
       {
         "from": "Project_Blue_Book_82168e_project_sign_grudge_blue_book_comp_270067",
-        "to": "Project_Blue_Book_82168e",
+        "to": "Project_Blue_Book_82168e_project_blue_book_sources_6a8a7a",
         "type": "related_report",
         "cross_root": false
       },
       {
         "from": "Project_Blue_Book_82168e_project_sign_grudge_blue_book_comp_270067",
         "to": "Project_Blue_Book_82168e_project_blue_book_faq_2d2d70",
+        "type": "related_report",
+        "cross_root": false
+      },
+      {
+        "from": "Project_Blue_Book_82168e_project_sign_grudge_blue_book_comp_270067",
+        "to": "Project_Blue_Book_82168e_what_was_project_blue_book_6694ce",
         "type": "related_report",
         "cross_root": false
       }

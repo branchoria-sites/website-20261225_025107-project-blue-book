@@ -1,0 +1,286 @@
+{
+ "schema": "case_timeline_data/1",
+ "title": "Project Blue Book case and timeline explorer",
+ "lede": "Five cases recur in almost every account of Project Blue Book. Filter them by the official outcome or a keyword, then open a dot on the timeline for the dated events behind them. Each entry links to the sourced page.",
+ "statuses": [
+  {
+   "slug": "identified",
+   "label": "Identified / explained",
+   "count": 2
+  },
+  {
+   "slug": "unidentified",
+   "label": "Unidentified",
+   "count": 3
+  }
+ ],
+ "cases": [
+  {
+   "id": "mantell-1948-a-fatal-chase",
+   "name": "Mantell, 1948: a fatal chase",
+   "year": 1948,
+   "date": "1948",
+   "place": "",
+   "witnesses": "",
+   "status": "unidentified",
+   "status_label": "Unidentified",
+   "summary": "On 7 January 1948 Captain Thomas F. Mantell Jr. of the Kentucky Air National Guard was flying a P-51 Mustang as part of a flight of National Guard aircraft when he reported an object overhead and gave chase [5]Edward J.",
+   "evidence": "",
+   "outcome": "Unidentified",
+   "gap": "",
+   "page": "/key-cases-mantell-washington-1952/",
+   "page_title": "Key Cases: Mantell, Washington 1952, Levelland, Socorro and Michigan"
+  },
+  {
+   "id": "washington-d-c-1952-radar-and-visual-reports",
+   "name": "Washington, D.C., 1952: radar and visual reports",
+   "year": 1952,
+   "date": "1952",
+   "place": "",
+   "witnesses": "",
+   "status": "identified",
+   "status_label": "Temperature inversion offered",
+   "summary": "In July 1952 radar operators in the Washington area recorded returns that they could not readily identify, and pilots and controllers reported visual objects in the same period [5]Edward J.",
+   "evidence": "",
+   "outcome": "Temperature inversion offered",
+   "gap": "",
+   "page": "/key-cases-mantell-washington-1952/",
+   "page_title": "Key Cases: Mantell, Washington 1952, Levelland, Socorro and Michigan"
+  },
+  {
+   "id": "levelland-1957-vehicles-and-a-wave",
+   "name": "Levelland, 1957: vehicles and a wave",
+   "year": 1957,
+   "date": "1957",
+   "place": "",
+   "witnesses": "",
+   "status": "unidentified",
+   "status_label": "Unidentified",
+   "summary": "On the night of 2\u20133 November 1957, a wave of reports came from the Levelland area of Texas. Sheriff Weir Clem, patrol officer A. J. Fowler and other witnesses described a bright object that approached and receded, and in several accounts vehicle engines stalled and headlights failed as the object passed [9]University\u2026",
+   "evidence": "",
+   "outcome": "Unidentified",
+   "gap": "",
+   "page": "/key-cases-mantell-washington-1952/",
+   "page_title": "Key Cases: Mantell, Washington 1952, Levelland, Socorro and Michigan"
+  },
+  {
+   "id": "socorro-1964-a-landed-object",
+   "name": "Socorro, 1964: a landed object?",
+   "year": 1964,
+   "date": "1964",
+   "place": "",
+   "witnesses": "",
+   "status": "unidentified",
+   "status_label": "Unidentified",
+   "summary": "On 24 April 1964 police officer Lonnie Zamora, on duty in Socorro, New Mexico, broke off a vehicle pursuit to investigate a bright flash and a flame in the desert [12]History.com, \u201cProject Blue Book\u201d (updated 2025), https://www.history.com/topics/paranormal/project-blue-book.",
+   "evidence": "",
+   "outcome": "Unidentified",
+   "gap": "",
+   "page": "/key-cases-mantell-washington-1952/",
+   "page_title": "Key Cases: Mantell, Washington 1952, Levelland, Socorro and Michigan"
+  },
+  {
+   "id": "michigan-1966-swamp-gas-and-its-aftermath",
+   "name": "Michigan, 1966: swamp gas and its aftermath",
+   "year": 1966,
+   "date": "1966",
+   "place": "",
+   "witnesses": "",
+   "status": "identified",
+   "status_label": "\u201cSwamp gas\u201d hypothesis",
+   "summary": "In March 1966 reports of strange lights came from southern Michigan, including sightings by sheriff\u2019s deputies and other witnesses [12]History.com, \u201cProject Blue Book\u201d (updated 2025), https://www.history.com/topics/paranormal/project-blue-book.",
+   "evidence": "",
+   "outcome": "\u201cSwamp gas\u201d hypothesis",
+   "gap": "",
+   "page": "/key-cases-mantell-washington-1952/",
+   "page_title": "Key Cases: Mantell, Washington 1952, Levelland, Socorro and Michigan"
+  }
+ ],
+ "timeline": [
+  {
+   "date": "24 June 1947",
+   "year": 1947,
+   "title": "Kenneth Arnold's report near Mount Rainier",
+   "detail": "Arnold's account of unusual objects in the Pacific Northwest helped set off the \u201cflying saucer\u201d reporting wave and gave the subject a lasting public label. It was not yet a Blue Book case.",
+   "page": "/timeline-of-project-blue-book-19471969/",
+   "page_title": "Timeline of Project Blue Book, 1947\u20131969"
+  },
+  {
+   "date": "July 1947",
+   "year": 1947,
+   "title": "Nationwide reporting wave",
+   "detail": "Reports spread across the United States and reached military intelligence channels. UFO reports became a recurring administrative problem rather than isolated local stories.",
+   "page": "/timeline-of-project-blue-book-19471969/",
+   "page_title": "Timeline of Project Blue Book, 1947\u20131969"
+  },
+  {
+   "date": "7 January 1948",
+   "year": 1948,
+   "title": "Captain Thomas Mantell's fatal crash",
+   "detail": "Mantell died after his aircraft climbed toward an object near Franklin, Kentucky. The case became one of the earliest and most durable UFO controversies.",
+   "page": "/timeline-of-project-blue-book-19471969/",
+   "page_title": "Timeline of Project Blue Book, 1947\u20131969"
+  },
+  {
+   "date": "January 1948",
+   "year": 1948,
+   "title": "Project Sign established",
+   "detail": "Project Sign began at the Air Technical Intelligence Center at Wright-Patterson Air Force Base, Ohio. It was the Air Force's first formal UFO investigation.",
+   "page": "/timeline-of-project-blue-book-19471969/",
+   "page_title": "Timeline of Project Blue Book, 1947\u20131969"
+  },
+  {
+   "date": "1948",
+   "year": 1948,
+   "title": "The disputed \u201cEstimate of the Situation\u201d",
+   "detail": "Edward J. Ruppelt later wrote that Project Sign produced an estimate favouring an interplanetary explanation, which senior officers rejected. The document is not available in the public record.",
+   "page": "/timeline-of-project-blue-book-19471969/",
+   "page_title": "Timeline of Project Blue Book, 1947\u20131969"
+  },
+  {
+   "date": "February 1949",
+   "year": 1949,
+   "title": "Project Grudge replaces Sign",
+   "detail": "Project Grudge took over with a more sceptical posture and a narrower investigative effort, beginning the pattern of explaining reports away and reducing investigative work.",
+   "page": "/timeline-of-project-blue-book-19471969/",
+   "page_title": "Timeline of Project Blue Book, 1947\u20131969"
+  },
+  {
+   "date": "1951",
+   "year": 1951,
+   "title": "Ruppelt takes charge of the revived effort",
+   "detail": "Captain Edward J. Ruppelt was assigned to the Air Force's UFO project and helped reorganise it.",
+   "page": "/timeline-of-project-blue-book-19471969/",
+   "page_title": "Timeline of Project Blue Book, 1947\u20131969"
+  },
+  {
+   "date": "1952",
+   "year": 1952,
+   "title": "Project Blue Book established",
+   "detail": "Blue Book was established at Wright-Patterson Air Force Base under the Air Technical Intelligence Center. Ruppelt became its first director.",
+   "page": "/timeline-of-project-blue-book-19471969/",
+   "page_title": "Timeline of Project Blue Book, 1947\u20131969"
+  },
+  {
+   "date": "July 1952",
+   "year": 1952,
+   "title": "Washington, D.C. radar and visual reports",
+   "detail": "Reports over Washington National Airport and Andrews Air Force Base produced national headlines and official concern.",
+   "page": "/timeline-of-project-blue-book-19471969/",
+   "page_title": "Timeline of Project Blue Book, 1947\u20131969"
+  },
+  {
+   "date": "January 1953",
+   "year": 1953,
+   "title": "The Robertson Panel",
+   "detail": "The CIA convened a panel of scientists chaired by H. P. Robertson. It concluded that most UFO reports could be explained by known phenomena and recommended monitoring and public-information measures rather than a large research programme.",
+   "page": "/timeline-of-project-blue-book-19471969/",
+   "page_title": "Timeline of Project Blue Book, 1947\u20131969"
+  },
+  {
+   "date": "1953",
+   "year": 1953,
+   "title": "Ruppelt leaves the project",
+   "detail": "By 1953 Ruppelt had left Blue Book; his 1956 memoir later became a major source for the project's early history.",
+   "page": "/timeline-of-project-blue-book-19471969/",
+   "page_title": "Timeline of Project Blue Book, 1947\u20131969"
+  },
+  {
+   "date": "1956",
+   "year": 1956,
+   "title": "NICAP founded",
+   "detail": "The National Investigations Committee on Aerial Phenomena became the best-known civilian UFO organisation in the United States, eventually led by Donald Keyhoe.",
+   "page": "/timeline-of-project-blue-book-19471969/",
+   "page_title": "Timeline of Project Blue Book, 1947\u20131969"
+  },
+  {
+   "date": "November 1957",
+   "year": 1957,
+   "title": "Levelland, Texas reports",
+   "detail": "Police officers described a glowing object and electrical interference with vehicles near Levelland.",
+   "page": "/timeline-of-project-blue-book-19471969/",
+   "page_title": "Timeline of Project Blue Book, 1947\u20131969"
+  },
+  {
+   "date": "1960",
+   "year": 1960,
+   "title": "Saucer News tracks Blue Book's report",
+   "detail": "A 1960 issue of Saucer News reported that Leon Davidson, publisher of the Air Force Project Blue Book Special Report No. 14, had announced a forthcoming book titled Flying Saucers: Weapons of the Cold War.",
+   "page": "/timeline-of-project-blue-book-19471969/",
+   "page_title": "Timeline of Project Blue Book, 1947\u20131969"
+  },
+  {
+   "date": "1964",
+   "year": 1964,
+   "title": "NICAP publishes The UFO Evidence",
+   "detail": "NICAP's compilation of case testimony sharpened the civilian critique of official summaries.",
+   "page": "/timeline-of-project-blue-book-19471969/",
+   "page_title": "Timeline of Project Blue Book, 1947\u20131969"
+  },
+  {
+   "date": "April 1964",
+   "year": 1964,
+   "title": "Socorro, New Mexico",
+   "detail": "Lonnie Zamora reported a landed object and small figures near Socorro. Blue Book investigated and the case remained unresolved.",
+   "page": "/timeline-of-project-blue-book-19471969/",
+   "page_title": "Timeline of Project Blue Book, 1947\u20131969"
+  },
+  {
+   "date": "March 1966",
+   "year": 1966,
+   "title": "Michigan \u201cswamp gas\u201d controversy",
+   "detail": "Reports from swampy countryside in Michigan led J. Allen Hynek to suggest swamp gas as an explanation. The public backlash was severe and made the official response look evasive.",
+   "page": "/timeline-of-project-blue-book-19471969/",
+   "page_title": "Timeline of Project Blue Book, 1947\u20131969"
+  },
+  {
+   "date": "April 1966",
+   "year": 1966,
+   "title": "Congressional hearings",
+   "detail": "The House Armed Services Committee examined the UFO question, with Hynek and Blue Book officials involved.",
+   "page": "/timeline-of-project-blue-book-19471969/",
+   "page_title": "Timeline of Project Blue Book, 1947\u20131969"
+  },
+  {
+   "date": "Late 1966",
+   "year": 1966,
+   "title": "University of Colorado study commissioned",
+   "detail": "The Air Force contracted the University of Colorado to conduct an independent scientific study under Edward U. Condon.",
+   "page": "/timeline-of-project-blue-book-19471969/",
+   "page_title": "Timeline of Project Blue Book, 1947\u20131969"
+  },
+  {
+   "date": "1968",
+   "year": 1968,
+   "title": "Condon Report completed",
+   "detail": "The University of Colorado's Scientific Study of Unidentified Flying Objects concluded that nothing in the study had added to scientific knowledge and that further extensive study probably could not be justified.",
+   "page": "/timeline-of-project-blue-book-19471969/",
+   "page_title": "Timeline of Project Blue Book, 1947\u20131969"
+  },
+  {
+   "date": "Early 1969",
+   "year": 1969,
+   "title": "Report publicised and contested",
+   "detail": "The report's conclusions were publicised and criticised by researchers who argued that strong cases had been poorly investigated.",
+   "page": "/timeline-of-project-blue-book-19471969/",
+   "page_title": "Timeline of Project Blue Book, 1947\u20131969"
+  },
+  {
+   "date": "December 1969",
+   "year": 1969,
+   "title": "Project Blue Book terminated",
+   "detail": "The Air Force announced the termination of Blue Book and transferred its files to the National Archives.",
+   "page": "/timeline-of-project-blue-book-19471969/",
+   "page_title": "Timeline of Project Blue Book, 1947\u20131969"
+  },
+  {
+   "date": "1970",
+   "year": 1970,
+   "title": "Post-closure commentary",
+   "detail": "A 1970 Data-Net item recorded that Blue Book had been discontinued the previous year on the Colorado report's recommendation and repeated criticism that material supplied to the study had been selected from Air Force files.",
+   "page": "/timeline-of-project-blue-book-19471969/",
+   "page_title": "Timeline of Project Blue Book, 1947\u20131969"
+  }
+ ],
+ "sources": []
+}

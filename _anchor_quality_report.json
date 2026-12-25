@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "links_scanned": 254,
+  "links_scanned": 259,
   "unreadable_destination_total": 194,
   "links": [
     {
@@ -19,15 +19,15 @@
     },
     {
       "page": "Project_Blue_Book_82168e.md",
-      "anchor": "https://files.ncas.org/condon/text/contents.htm",
-      "target": "https://files.ncas.org/condon/text/contents.htm",
+      "anchor": "https://files.ncas.org/condon/text/sec-i.htm",
+      "target": "https://files.ncas.org/condon/text/sec-i.htm",
       "generic": false,
       "probable_mismatch": false
     },
     {
       "page": "Project_Blue_Book_82168e.md",
-      "anchor": "https://files.ncas.org/condon/text/sec-ii.htm",
-      "target": "https://files.ncas.org/condon/text/sec-ii.htm",
+      "anchor": "https://files.ncas.org/condon/text/s6chap10.htm",
+      "target": "https://files.ncas.org/condon/text/s6chap10.htm",
       "generic": false,
       "probable_mismatch": false
     },
@@ -40,8 +40,8 @@
     },
     {
       "page": "Project_Blue_Book_82168e.md",
-      "anchor": "https://www.britannica.com/topic/Project-Blue-Book",
-      "target": "https://www.britannica.com/topic/Project-Blue-Book",
+      "anchor": "https://files.ncas.org/condon/text/s5chap02.htm",
+      "target": "https://files.ncas.org/condon/text/s5chap02.htm",
       "generic": false,
       "probable_mismatch": false
     },
@@ -54,8 +54,8 @@
     },
     {
       "page": "Project_Blue_Book_82168e.md",
-      "anchor": "https://www.cia.gov/resources/csi/static/cia-role-study-UFOs.pdf",
-      "target": "https://www.cia.gov/resources/csi/static/cia-role-study-UFOs.pdf",
+      "anchor": "https://files.ncas.org/condon/text/appndx-u.htm",
+      "target": "https://files.ncas.org/condon/text/appndx-u.htm",
       "generic": false,
       "probable_mismatch": false
     },
@@ -117,15 +117,15 @@
     },
     {
       "page": "Project_Blue_Book_82168e.md",
-      "anchor": "https://catalog.archives.gov/id/28929539",
-      "target": "https://catalog.archives.gov/id/28929539",
+      "anchor": "https://catalog.archives.gov/id/542184",
+      "target": "https://catalog.archives.gov/id/542184",
       "generic": false,
       "probable_mismatch": false
     },
     {
       "page": "Project_Blue_Book_82168e.md",
-      "anchor": "https://www.bluebookarchive.org/",
-      "target": "https://www.bluebookarchive.org/",
+      "anchor": "https://catalog.archives.gov/id/597821",
+      "target": "https://catalog.archives.gov/id/597821",
       "generic": false,
       "probable_mismatch": false
     },
@@ -187,8 +187,8 @@
     },
     {
       "page": "Project_Blue_Book_82168e_condon_report_end_of_blue_book_b3dbb3.md",
-      "anchor": "https://files.ncas.org/condon/text/sec-ii.htm",
-      "target": "https://files.ncas.org/condon/text/sec-ii.htm",
+      "anchor": "https://files.ncas.org/condon/text/sec-iii.htm",
+      "target": "https://files.ncas.org/condon/text/sec-iii.htm",
       "generic": false,
       "probable_mismatch": false
     },
@@ -201,8 +201,8 @@
     },
     {
       "page": "Project_Blue_Book_82168e_condon_report_end_of_blue_book_b3dbb3.md",
-      "anchor": "https://www.britannica.com/topic/Project-Blue-Book",
-      "target": "https://www.britannica.com/topic/Project-Blue-Book",
+      "anchor": "https://files.ncas.org/condon/text/sec-i.htm",
+      "target": "https://files.ncas.org/condon/text/sec-i.htm",
       "generic": false,
       "probable_mismatch": false
     },
@@ -215,8 +215,8 @@
     },
     {
       "page": "Project_Blue_Book_82168e_condon_report_end_of_blue_book_b3dbb3.md",
-      "anchor": "https://www.cia.gov/resources/csi/static/cia-role-study-UFOs.pdf",
-      "target": "https://www.cia.gov/resources/csi/static/cia-role-study-UFOs.pdf",
+      "anchor": "https://files.ncas.org/condon/text/appndx-u.htm",
+      "target": "https://files.ncas.org/condon/text/appndx-u.htm",
       "generic": false,
       "probable_mismatch": false
     },
@@ -243,15 +243,22 @@
     },
     {
       "page": "Project_Blue_Book_82168e_condon_report_end_of_blue_book_b3dbb3.md",
-      "anchor": "https://www.bluebookarchive.org/",
-      "target": "https://www.bluebookarchive.org/",
+      "anchor": "https://catalog.archives.gov/id/542184",
+      "target": "https://catalog.archives.gov/id/542184",
       "generic": false,
       "probable_mismatch": false
     },
     {
       "page": "Project_Blue_Book_82168e_condon_report_end_of_blue_book_b3dbb3.md",
-      "anchor": "https://www.history.com/topics/paranormal/project-blue-book",
-      "target": "https://www.history.com/topics/paranormal/project-blue-book",
+      "anchor": "https://catalog.archives.gov/id/597821",
+      "target": "https://catalog.archives.gov/id/597821",
+      "generic": false,
+      "probable_mismatch": false
+    },
+    {
+      "page": "Project_Blue_Book_82168e_condon_report_end_of_blue_book_b3dbb3.md",
+      "anchor": "https://files.ncas.org/condon/text/s6chap03.htm",
+      "target": "https://files.ncas.org/condon/text/s6chap03.htm",
       "generic": false,
       "probable_mismatch": false
     },
@@ -264,15 +271,15 @@
     },
     {
       "page": "Project_Blue_Book_82168e_condon_report_end_of_blue_book_b3dbb3.md",
-      "anchor": "https://files.afu.se/Downloads/Magazines/United%20States/Data%20Net/Data%20Net%20-%20No%2038%20-%201970.pdf",
-      "target": "https://files.afu.se/Downloads/Magazines/United%20States/Data%20Net/Data%20Net%20-%20No%2038%20-%201970.pdf",
+      "anchor": "https://files.ncas.org/condon/text/s6chap10.htm",
+      "target": "https://files.ncas.org/condon/text/s6chap10.htm",
       "generic": false,
       "probable_mismatch": false
     },
     {
       "page": "Project_Blue_Book_82168e_condon_report_end_of_blue_book_b3dbb3.md",
-      "anchor": "https://files.afu.se/Downloads/Magazines/France/LDLN/LDLN%20-%20No%20202.pdf",
-      "target": "https://files.afu.se/Downloads/Magazines/France/LDLN/LDLN%20-%20No%20202.pdf",
+      "anchor": "https://files.ncas.org/condon/text/s5chap03.htm",
+      "target": "https://files.ncas.org/condon/text/s5chap03.htm",
       "generic": false,
       "probable_mismatch": false
     },
@@ -285,15 +292,15 @@
     },
     {
       "page": "Project_Blue_Book_82168e_condon_report_end_of_blue_book_b3dbb3.md",
-      "anchor": "https://www.afu.se/",
-      "target": "https://www.afu.se/",
+      "anchor": "https://files.ncas.org/condon/text/s3chap07.htm",
+      "target": "https://files.ncas.org/condon/text/s3chap07.htm",
       "generic": false,
       "probable_mismatch": false
     },
     {
       "page": "Project_Blue_Book_82168e_condon_report_end_of_blue_book_b3dbb3.md",
-      "anchor": "https://files.ncas.org/condon/text/sec-i.htm",
-      "target": "https://files.ncas.org/condon/text/sec-i.htm",
+      "anchor": "https://files.ncas.org/condon/text/sec-ii.htm",
+      "target": "https://files.ncas.org/condon/text/sec-ii.htm",
       "generic": false,
       "probable_mismatch": false
     },
@@ -301,13 +308,6 @@
       "page": "Project_Blue_Book_82168e_condon_report_end_of_blue_book_b3dbb3.md",
       "anchor": "https://files.ncas.org/condon/text/s3chap03.htm",
       "target": "https://files.ncas.org/condon/text/s3chap03.htm",
-      "generic": false,
-      "probable_mismatch": false
-    },
-    {
-      "page": "Project_Blue_Book_82168e_condon_report_end_of_blue_book_b3dbb3.md",
-      "anchor": "https://files.ncas.org/condon/text/s5chap03.htm",
-      "target": "https://files.ncas.org/condon/text/s5chap03.htm",
       "generic": false,
       "probable_mismatch": false
     },
@@ -327,22 +327,22 @@
     },
     {
       "page": "Project_Blue_Book_82168e_how_to_read_afu_archive_c47af5.md",
-      "anchor": "https://www.afhistory.af.mil/FAQs/Fact-Sheets/Article/458957/unidentified-flying-objects-and-air-force-project-blue-book/",
-      "target": "https://www.afhistory.af.mil/FAQs/Fact-Sheets/Article/458957/unidentified-flying-objects-and-air-force-project-blue-book/",
+      "anchor": "https://files.ncas.org/condon/text/sec-i.htm",
+      "target": "https://files.ncas.org/condon/text/sec-i.htm",
       "generic": false,
       "probable_mismatch": false
     },
     {
       "page": "Project_Blue_Book_82168e_how_to_read_afu_archive_c47af5.md",
-      "anchor": "https://files.ncas.org/condon/text/sec-ii.htm",
-      "target": "https://files.ncas.org/condon/text/sec-ii.htm",
+      "anchor": "https://files.ncas.org/condon/text/sec-iii.htm",
+      "target": "https://files.ncas.org/condon/text/sec-iii.htm",
       "generic": false,
       "probable_mismatch": false
     },
     {
       "page": "Project_Blue_Book_82168e_how_to_read_afu_archive_c47af5.md",
-      "anchor": "https://www.bluebookarchive.org/",
-      "target": "https://www.bluebookarchive.org/",
+      "anchor": "https://catalog.archives.gov/id/597821",
+      "target": "https://catalog.archives.gov/id/597821",
       "generic": false,
       "probable_mismatch": false
     },
@@ -418,8 +418,8 @@
     },
     {
       "page": "Project_Blue_Book_82168e_key_project_blue_book_cases_a1e761.md",
-      "anchor": "https://files.ncas.org/condon/text/sec-ii.htm",
-      "target": "https://files.ncas.org/condon/text/sec-ii.htm",
+      "anchor": "https://files.ncas.org/condon/text/sec-i.htm",
+      "target": "https://files.ncas.org/condon/text/sec-i.htm",
       "generic": false,
       "probable_mismatch": false
     },
@@ -439,15 +439,15 @@
     },
     {
       "page": "Project_Blue_Book_82168e_key_project_blue_book_cases_a1e761.md",
-      "anchor": "https://www.britannica.com/topic/Project-Blue-Book",
-      "target": "https://www.britannica.com/topic/Project-Blue-Book",
+      "anchor": "https://files.ncas.org/condon/text/s5chap02.htm",
+      "target": "https://files.ncas.org/condon/text/s5chap02.htm",
       "generic": false,
       "probable_mismatch": false
     },
     {
       "page": "Project_Blue_Book_82168e_key_project_blue_book_cases_a1e761.md",
-      "anchor": "https://www.cia.gov/readingroom/document/cia-rdp81r00560r000100010001-0",
-      "target": "https://www.cia.gov/readingroom/document/cia-rdp81r00560r000100010001-0",
+      "anchor": "https://files.ncas.org/condon/text/appndx-u.htm",
+      "target": "https://files.ncas.org/condon/text/appndx-u.htm",
       "generic": false,
       "probable_mismatch": false
     },
@@ -460,15 +460,15 @@
     },
     {
       "page": "Project_Blue_Book_82168e_key_project_blue_book_cases_a1e761.md",
-      "anchor": "https://www.nicap.org/ufoe/contents.htm",
-      "target": "https://www.nicap.org/ufoe/contents.htm",
+      "anchor": "https://files.ncas.org/condon/text/s6chap03.htm",
+      "target": "https://files.ncas.org/condon/text/s6chap03.htm",
       "generic": false,
       "probable_mismatch": false
     },
     {
       "page": "Project_Blue_Book_82168e_key_project_blue_book_cases_a1e761.md",
-      "anchor": "https://www.bluebookarchive.org/",
-      "target": "https://www.bluebookarchive.org/",
+      "anchor": "https://catalog.archives.gov/id/23857160",
+      "target": "https://catalog.archives.gov/id/23857160",
       "generic": false,
       "probable_mismatch": false
     },
@@ -502,8 +502,8 @@
     },
     {
       "page": "Project_Blue_Book_82168e_key_project_blue_book_cases_a1e761.md",
-      "anchor": "https://files.afu.se/Downloads/Magazines/France/LDLN/LDLN%20-%20No%20202.pdf",
-      "target": "https://files.afu.se/Downloads/Magazines/France/LDLN/LDLN%20-%20No%20202.pdf",
+      "anchor": "https://files.ncas.org/condon/text/s5chap03.htm",
+      "target": "https://files.ncas.org/condon/text/s5chap03.htm",
       "generic": false,
       "probable_mismatch": false
     },
@@ -586,13 +586,6 @@
     },
     {
       "page": "Project_Blue_Book_82168e_key_project_blue_book_cases_a1e761.md",
-      "anchor": "https://files.ncas.org/condon/text/appndx-u.htm",
-      "target": "https://files.ncas.org/condon/text/appndx-u.htm",
-      "generic": false,
-      "probable_mismatch": false
-    },
-    {
-      "page": "Project_Blue_Book_82168e_key_project_blue_book_cases_a1e761.md",
       "anchor": "https://files.ncas.org/condon/text/appndx-b.htm",
       "target": "https://files.ncas.org/condon/text/appndx-b.htm",
       "generic": false,
@@ -628,15 +621,15 @@
     },
     {
       "page": "Project_Blue_Book_82168e_nicap_civilian_critique_23433f.md",
-      "anchor": "https://files.ncas.org/condon/text/sec-ii.htm",
-      "target": "https://files.ncas.org/condon/text/sec-ii.htm",
+      "anchor": "https://files.ncas.org/condon/text/sec-i.htm",
+      "target": "https://files.ncas.org/condon/text/sec-i.htm",
       "generic": false,
       "probable_mismatch": false
     },
     {
       "page": "Project_Blue_Book_82168e_nicap_civilian_critique_23433f.md",
-      "anchor": "https://www.cia.gov/resources/csi/static/cia-role-study-UFOs.pdf",
-      "target": "https://www.cia.gov/resources/csi/static/cia-role-study-UFOs.pdf",
+      "anchor": "https://files.ncas.org/condon/text/appndx-u.htm",
+      "target": "https://files.ncas.org/condon/text/appndx-u.htm",
       "generic": false,
       "probable_mismatch": false
     },
@@ -649,8 +642,8 @@
     },
     {
       "page": "Project_Blue_Book_82168e_nicap_civilian_critique_23433f.md",
-      "anchor": "https://www.britannica.com/topic/Project-Blue-Book",
-      "target": "https://www.britannica.com/topic/Project-Blue-Book",
+      "anchor": "https://files.ncas.org/condon/text/s5chap02.htm",
+      "target": "https://files.ncas.org/condon/text/s5chap02.htm",
       "generic": false,
       "probable_mismatch": false
     },
@@ -684,8 +677,15 @@
     },
     {
       "page": "Project_Blue_Book_82168e_nicap_civilian_critique_23433f.md",
-      "anchor": "https://www.bluebookarchive.org/",
-      "target": "https://www.bluebookarchive.org/",
+      "anchor": "https://catalog.archives.gov/id/597821",
+      "target": "https://catalog.archives.gov/id/597821",
+      "generic": false,
+      "probable_mismatch": false
+    },
+    {
+      "page": "Project_Blue_Book_82168e_nicap_civilian_critique_23433f.md",
+      "anchor": "https://catalog.archives.gov/id/542184",
+      "target": "https://catalog.archives.gov/id/542184",
       "generic": false,
       "probable_mismatch": false
     },
@@ -698,22 +698,22 @@
     },
     {
       "page": "Project_Blue_Book_82168e_nicap_civilian_critique_23433f.md",
-      "anchor": "https://files.afu.se/Downloads/Magazines/United%20States/Data%20Net/Data%20Net%20-%20No%2038%20-%201970.pdf",
-      "target": "https://files.afu.se/Downloads/Magazines/United%20States/Data%20Net/Data%20Net%20-%20No%2038%20-%201970.pdf",
+      "anchor": "https://files.ncas.org/condon/text/s6chap10.htm",
+      "target": "https://files.ncas.org/condon/text/s6chap10.htm",
       "generic": false,
       "probable_mismatch": false
     },
     {
       "page": "Project_Blue_Book_82168e_nicap_civilian_critique_23433f.md",
-      "anchor": "https://files.afu.se/Downloads/Magazines/France/LDLN/LDLN%20-%20No%20202.pdf",
-      "target": "https://files.afu.se/Downloads/Magazines/France/LDLN/LDLN%20-%20No%20202.pdf",
+      "anchor": "https://files.ncas.org/condon/text/s5chap03.htm",
+      "target": "https://files.ncas.org/condon/text/s5chap03.htm",
       "generic": false,
       "probable_mismatch": false
     },
     {
       "page": "Project_Blue_Book_82168e_nicap_civilian_critique_23433f.md",
-      "anchor": "https://files.afu.se/Downloads/Magazines/United%20States/Orbit%20(CRIFO%2C%20Leonard%20Stringfield)/Orbit%20-%20Vol%202%20-%201955-1956.pdf",
-      "target": "https://files.afu.se/Downloads/Magazines/United%20States/Orbit%20(CRIFO%2C%20Leonard%20Stringfield)/Orbit%20-%20Vol%202%20-%201955-1956.pdf",
+      "anchor": "https://files.ncas.org/condon/text/s6chap03.htm",
+      "target": "https://files.ncas.org/condon/text/s6chap03.htm",
       "generic": false,
       "probable_mismatch": false
     },
@@ -747,8 +747,8 @@
     },
     {
       "page": "Project_Blue_Book_82168e_project_blue_book_faq_2d2d70.md",
-      "anchor": "https://files.ncas.org/condon/text/sec-ii.htm",
-      "target": "https://files.ncas.org/condon/text/sec-ii.htm",
+      "anchor": "https://files.ncas.org/condon/text/sec-i.htm",
+      "target": "https://files.ncas.org/condon/text/sec-i.htm",
       "generic": false,
       "probable_mismatch": false
     },
@@ -761,8 +761,8 @@
     },
     {
       "page": "Project_Blue_Book_82168e_project_blue_book_faq_2d2d70.md",
-      "anchor": "https://www.cia.gov/readingroom/document/cia-rdp81r00560r000100010001-0",
-      "target": "https://www.cia.gov/readingroom/document/cia-rdp81r00560r000100010001-0",
+      "anchor": "https://files.ncas.org/condon/text/appndx-u.htm",
+      "target": "https://files.ncas.org/condon/text/appndx-u.htm",
       "generic": false,
       "probable_mismatch": false
     },
@@ -775,8 +775,8 @@
     },
     {
       "page": "Project_Blue_Book_82168e_project_blue_book_faq_2d2d70.md",
-      "anchor": "https://www.history.com/topics/paranormal/project-blue-book",
-      "target": "https://www.history.com/topics/paranormal/project-blue-book",
+      "anchor": "https://files.ncas.org/condon/text/s5chap02.htm",
+      "target": "https://files.ncas.org/condon/text/s5chap02.htm",
       "generic": false,
       "probable_mismatch": false
     },
@@ -796,8 +796,22 @@
     },
     {
       "page": "Project_Blue_Book_82168e_project_blue_book_faq_2d2d70.md",
-      "anchor": "https://www.bluebookarchive.org/",
-      "target": "https://www.bluebookarchive.org/",
+      "anchor": "https://catalog.archives.gov/id/597821",
+      "target": "https://catalog.archives.gov/id/597821",
+      "generic": false,
+      "probable_mismatch": false
+    },
+    {
+      "page": "Project_Blue_Book_82168e_project_blue_book_faq_2d2d70.md",
+      "anchor": "https://catalog.archives.gov/id/542184",
+      "target": "https://catalog.archives.gov/id/542184",
+      "generic": false,
+      "probable_mismatch": false
+    },
+    {
+      "page": "Project_Blue_Book_82168e_project_blue_book_faq_2d2d70.md",
+      "anchor": "https://files.ncas.org/condon/text/s6chap03.htm",
+      "target": "https://files.ncas.org/condon/text/s6chap03.htm",
       "generic": false,
       "probable_mismatch": false
     },
@@ -817,15 +831,15 @@
     },
     {
       "page": "Project_Blue_Book_82168e_project_blue_book_faq_2d2d70.md",
-      "anchor": "https://files.afu.se/Downloads/Magazines/United%20States/Data%20Net/Data%20Net%20-%20No%2038%20-%201970.pdf",
-      "target": "https://files.afu.se/Downloads/Magazines/United%20States/Data%20Net/Data%20Net%20-%20No%2038%20-%201970.pdf",
+      "anchor": "https://files.ncas.org/condon/text/s6chap10.htm",
+      "target": "https://files.ncas.org/condon/text/s6chap10.htm",
       "generic": false,
       "probable_mismatch": false
     },
     {
       "page": "Project_Blue_Book_82168e_project_blue_book_faq_2d2d70.md",
-      "anchor": "https://files.afu.se/Downloads/Magazines/France/LDLN/LDLN%20-%20No%20202.pdf",
-      "target": "https://files.afu.se/Downloads/Magazines/France/LDLN/LDLN%20-%20No%20202.pdf",
+      "anchor": "https://files.ncas.org/condon/text/s5chap03.htm",
+      "target": "https://files.ncas.org/condon/text/s5chap03.htm",
       "generic": false,
       "probable_mismatch": false
     },
@@ -873,29 +887,29 @@
     },
     {
       "page": "Project_Blue_Book_82168e_project_blue_book_glossary_476f0e.md",
-      "anchor": "https://files.ncas.org/condon/text/sec-ii.htm",
-      "target": "https://files.ncas.org/condon/text/sec-ii.htm",
+      "anchor": "https://files.ncas.org/condon/text/sec-i.htm",
+      "target": "https://files.ncas.org/condon/text/sec-i.htm",
       "generic": false,
       "probable_mismatch": false
     },
     {
       "page": "Project_Blue_Book_82168e_project_blue_book_glossary_476f0e.md",
-      "anchor": "https://files.ncas.org/condon/text/contents.htm",
-      "target": "https://files.ncas.org/condon/text/contents.htm",
+      "anchor": "https://files.ncas.org/condon/text/sec-iii.htm",
+      "target": "https://files.ncas.org/condon/text/sec-iii.htm",
       "generic": false,
       "probable_mismatch": false
     },
     {
       "page": "Project_Blue_Book_82168e_project_blue_book_glossary_476f0e.md",
-      "anchor": "https://www.sacred-texts.com/ufo/ruppelt/index.htm",
-      "target": "https://www.sacred-texts.com/ufo/ruppelt/index.htm",
+      "anchor": "https://files.ncas.org/condon/text/appndx-v.htm",
+      "target": "https://files.ncas.org/condon/text/appndx-v.htm",
       "generic": false,
       "probable_mismatch": false
     },
     {
       "page": "Project_Blue_Book_82168e_project_blue_book_glossary_476f0e.md",
-      "anchor": "https://www.cia.gov/readingroom/document/cia-rdp81r00560r000100010001-0",
-      "target": "https://www.cia.gov/readingroom/document/cia-rdp81r00560r000100010001-0",
+      "anchor": "https://files.ncas.org/condon/text/appndx-u.htm",
+      "target": "https://files.ncas.org/condon/text/appndx-u.htm",
       "generic": false,
       "probable_mismatch": false
     },
@@ -908,8 +922,8 @@
     },
     {
       "page": "Project_Blue_Book_82168e_project_blue_book_glossary_476f0e.md",
-      "anchor": "https://www.britannica.com/topic/Project-Blue-Book",
-      "target": "https://www.britannica.com/topic/Project-Blue-Book",
+      "anchor": "https://files.ncas.org/condon/text/s5chap02.htm",
+      "target": "https://files.ncas.org/condon/text/s5chap02.htm",
       "generic": false,
       "probable_mismatch": false
     },
@@ -929,8 +943,15 @@
     },
     {
       "page": "Project_Blue_Book_82168e_project_blue_book_glossary_476f0e.md",
-      "anchor": "https://www.bluebookarchive.org/",
-      "target": "https://www.bluebookarchive.org/",
+      "anchor": "https://catalog.archives.gov/id/597821",
+      "target": "https://catalog.archives.gov/id/597821",
+      "generic": false,
+      "probable_mismatch": false
+    },
+    {
+      "page": "Project_Blue_Book_82168e_project_blue_book_glossary_476f0e.md",
+      "anchor": "https://catalog.archives.gov/id/542184",
+      "target": "https://catalog.archives.gov/id/542184",
       "generic": false,
       "probable_mismatch": false
     },
@@ -950,15 +971,15 @@
     },
     {
       "page": "Project_Blue_Book_82168e_project_blue_book_glossary_476f0e.md",
-      "anchor": "https://files.afu.se/Downloads/Magazines/United%20States/Data%20Net/Data%20Net%20-%20No%2038%20-%201970.pdf",
-      "target": "https://files.afu.se/Downloads/Magazines/United%20States/Data%20Net/Data%20Net%20-%20No%2038%20-%201970.pdf",
+      "anchor": "https://files.ncas.org/condon/text/s6chap10.htm",
+      "target": "https://files.ncas.org/condon/text/s6chap10.htm",
       "generic": false,
       "probable_mismatch": false
     },
     {
       "page": "Project_Blue_Book_82168e_project_blue_book_glossary_476f0e.md",
-      "anchor": "https://files.afu.se/Downloads/Magazines/France/LDLN/LDLN%20-%20No%20202.pdf",
-      "target": "https://files.afu.se/Downloads/Magazines/France/LDLN/LDLN%20-%20No%20202.pdf",
+      "anchor": "https://files.ncas.org/condon/text/s5chap03.htm",
+      "target": "https://files.ncas.org/condon/text/s5chap03.htm",
       "generic": false,
       "probable_mismatch": false
     },
@@ -971,8 +992,8 @@
     },
     {
       "page": "Project_Blue_Book_82168e_project_blue_book_glossary_476f0e.md",
-      "anchor": "https://www.history.com/topics/paranormal/project-blue-book",
-      "target": "https://www.history.com/topics/paranormal/project-blue-book",
+      "anchor": "https://files.ncas.org/condon/text/s6chap03.htm",
+      "target": "https://files.ncas.org/condon/text/s6chap03.htm",
       "generic": false,
       "probable_mismatch": false
     },
@@ -1006,15 +1027,15 @@
     },
     {
       "page": "Project_Blue_Book_82168e_project_blue_book_sources_6a8a7a.md",
-      "anchor": "https://files.ncas.org/condon/text/sec-ii.htm",
-      "target": "https://files.ncas.org/condon/text/sec-ii.htm",
+      "anchor": "https://files.ncas.org/condon/text/sec-i.htm",
+      "target": "https://files.ncas.org/condon/text/sec-i.htm",
       "generic": false,
       "probable_mismatch": false
     },
     {
       "page": "Project_Blue_Book_82168e_project_blue_book_sources_6a8a7a.md",
-      "anchor": "https://files.ncas.org/condon/text/contents.htm",
-      "target": "https://files.ncas.org/condon/text/contents.htm",
+      "anchor": "https://files.ncas.org/condon/text/sec-iii.htm",
+      "target": "https://files.ncas.org/condon/text/sec-iii.htm",
       "generic": false,
       "probable_mismatch": false
     },
@@ -1027,8 +1048,8 @@
     },
     {
       "page": "Project_Blue_Book_82168e_project_blue_book_sources_6a8a7a.md",
-      "anchor": "https://www.cia.gov/readingroom/document/cia-rdp81r00560r000100010001-0",
-      "target": "https://www.cia.gov/readingroom/document/cia-rdp81r00560r000100010001-0",
+      "anchor": "https://files.ncas.org/condon/text/appndx-u.htm",
+      "target": "https://files.ncas.org/condon/text/appndx-u.htm",
       "generic": false,
       "probable_mismatch": false
     },
@@ -1041,8 +1062,8 @@
     },
     {
       "page": "Project_Blue_Book_82168e_project_blue_book_sources_6a8a7a.md",
-      "anchor": "https://www.history.com/topics/paranormal/project-blue-book",
-      "target": "https://www.history.com/topics/paranormal/project-blue-book",
+      "anchor": "https://files.ncas.org/condon/text/s5chap02.htm",
+      "target": "https://files.ncas.org/condon/text/s5chap02.htm",
       "generic": false,
       "probable_mismatch": false
     },
@@ -1062,8 +1083,15 @@
     },
     {
       "page": "Project_Blue_Book_82168e_project_blue_book_sources_6a8a7a.md",
-      "anchor": "https://www.bluebookarchive.org/",
-      "target": "https://www.bluebookarchive.org/",
+      "anchor": "https://catalog.archives.gov/id/595466",
+      "target": "https://catalog.archives.gov/id/595466",
+      "generic": false,
+      "probable_mismatch": false
+    },
+    {
+      "page": "Project_Blue_Book_82168e_project_blue_book_sources_6a8a7a.md",
+      "anchor": "https://www.archives.gov/research/catalog/catalog-bulk-downloads/uap-bulk-download",
+      "target": "https://www.archives.gov/research/catalog/catalog-bulk-downloads/uap-bulk-download",
       "generic": false,
       "probable_mismatch": false
     },
@@ -1188,29 +1216,29 @@
     },
     {
       "page": "Project_Blue_Book_82168e_project_blue_book_timeline_52b114.md",
-      "anchor": "https://files.ncas.org/condon/text/sec-ii.htm",
-      "target": "https://files.ncas.org/condon/text/sec-ii.htm",
+      "anchor": "https://files.ncas.org/condon/text/sec-iii.htm",
+      "target": "https://files.ncas.org/condon/text/sec-iii.htm",
       "generic": false,
       "probable_mismatch": false
     },
     {
       "page": "Project_Blue_Book_82168e_project_blue_book_timeline_52b114.md",
-      "anchor": "https://www.sacred-texts.com/ufo/ruppelt/index.htm",
-      "target": "https://www.sacred-texts.com/ufo/ruppelt/index.htm",
+      "anchor": "https://files.ncas.org/condon/text/s5chap02.htm",
+      "target": "https://files.ncas.org/condon/text/s5chap02.htm",
       "generic": false,
       "probable_mismatch": false
     },
     {
       "page": "Project_Blue_Book_82168e_project_blue_book_timeline_52b114.md",
-      "anchor": "https://www.britannica.com/topic/Project-Blue-Book",
-      "target": "https://www.britannica.com/topic/Project-Blue-Book",
+      "anchor": "https://files.ncas.org/condon/text/sec-i.htm",
+      "target": "https://files.ncas.org/condon/text/sec-i.htm",
       "generic": false,
       "probable_mismatch": false
     },
     {
       "page": "Project_Blue_Book_82168e_project_blue_book_timeline_52b114.md",
-      "anchor": "https://www.cia.gov/readingroom/document/cia-rdp81r00560r000100010001-0",
-      "target": "https://www.cia.gov/readingroom/document/cia-rdp81r00560r000100010001-0",
+      "anchor": "https://files.ncas.org/condon/text/appndx-u.htm",
+      "target": "https://files.ncas.org/condon/text/appndx-u.htm",
       "generic": false,
       "probable_mismatch": false
     },
@@ -1237,8 +1265,8 @@
     },
     {
       "page": "Project_Blue_Book_82168e_project_blue_book_timeline_52b114.md",
-      "anchor": "https://www.bluebookarchive.org/",
-      "target": "https://www.bluebookarchive.org/",
+      "anchor": "https://catalog.archives.gov/id/597821",
+      "target": "https://catalog.archives.gov/id/597821",
       "generic": false,
       "probable_mismatch": false
     },
@@ -1251,15 +1279,15 @@
     },
     {
       "page": "Project_Blue_Book_82168e_project_blue_book_timeline_52b114.md",
-      "anchor": "https://files.afu.se/Downloads/Magazines/United%20States/Data%20Net/Data%20Net%20-%20No%2038%20-%201970.pdf",
-      "target": "https://files.afu.se/Downloads/Magazines/United%20States/Data%20Net/Data%20Net%20-%20No%2038%20-%201970.pdf",
+      "anchor": "https://files.ncas.org/condon/text/s6chap10.htm",
+      "target": "https://files.ncas.org/condon/text/s6chap10.htm",
       "generic": false,
       "probable_mismatch": false
     },
     {
       "page": "Project_Blue_Book_82168e_project_blue_book_timeline_52b114.md",
-      "anchor": "https://files.afu.se/Downloads/Magazines/France/LDLN/LDLN%20-%20No%20202.pdf",
-      "target": "https://files.afu.se/Downloads/Magazines/France/LDLN/LDLN%20-%20No%20202.pdf",
+      "anchor": "https://files.ncas.org/condon/text/s5chap03.htm",
+      "target": "https://files.ncas.org/condon/text/s5chap03.htm",
       "generic": false,
       "probable_mismatch": false
     },
@@ -1293,8 +1321,8 @@
     },
     {
       "page": "Project_Blue_Book_82168e_project_sign_grudge_blue_book_comp_270067.md",
-      "anchor": "https://files.ncas.org/condon/text/sec-ii.htm",
-      "target": "https://files.ncas.org/condon/text/sec-ii.htm",
+      "anchor": "https://files.ncas.org/condon/text/sec-i.htm",
+      "target": "https://files.ncas.org/condon/text/sec-i.htm",
       "generic": false,
       "probable_mismatch": false
     },
@@ -1307,8 +1335,8 @@
     },
     {
       "page": "Project_Blue_Book_82168e_project_sign_grudge_blue_book_comp_270067.md",
-      "anchor": "https://www.cia.gov/readingroom/document/cia-rdp81r00560r000100010001-0",
-      "target": "https://www.cia.gov/readingroom/document/cia-rdp81r00560r000100010001-0",
+      "anchor": "https://files.ncas.org/condon/text/appndx-u.htm",
+      "target": "https://files.ncas.org/condon/text/appndx-u.htm",
       "generic": false,
       "probable_mismatch": false
     },
@@ -1321,15 +1349,15 @@
     },
     {
       "page": "Project_Blue_Book_82168e_project_sign_grudge_blue_book_comp_270067.md",
-      "anchor": "https://www.britannica.com/topic/Project-Blue-Book",
-      "target": "https://www.britannica.com/topic/Project-Blue-Book",
+      "anchor": "https://files.ncas.org/condon/text/s5chap02.htm",
+      "target": "https://files.ncas.org/condon/text/s5chap02.htm",
       "generic": false,
       "probable_mismatch": false
     },
     {
       "page": "Project_Blue_Book_82168e_project_sign_grudge_blue_book_comp_270067.md",
-      "anchor": "https://www.bluebookarchive.org/",
-      "target": "https://www.bluebookarchive.org/",
+      "anchor": "https://catalog.archives.gov/id/597821",
+      "target": "https://catalog.archives.gov/id/597821",
       "generic": false,
       "probable_mismatch": false
     },
@@ -1383,13 +1411,6 @@
       "probable_mismatch": false
     },
     {
-      "page": "Project_Blue_Book_82168e_project_sign_grudge_blue_book_comp_270067.md",
-      "anchor": "https://files.ncas.org/condon/text/s5chap02.htm",
-      "target": "https://files.ncas.org/condon/text/s5chap02.htm",
-      "generic": false,
-      "probable_mismatch": false
-    },
-    {
       "page": "Project_Blue_Book_82168e_ruppelt_hynek_blue_book_officers_dfd9bd.md",
       "anchor": "https://www.archives.gov/research/military/air-force/ufos",
       "target": "https://www.archives.gov/research/military/air-force/ufos",
@@ -1412,15 +1433,15 @@
     },
     {
       "page": "Project_Blue_Book_82168e_ruppelt_hynek_blue_book_officers_dfd9bd.md",
-      "anchor": "https://www.britannica.com/topic/Project-Blue-Book",
-      "target": "https://www.britannica.com/topic/Project-Blue-Book",
+      "anchor": "https://files.ncas.org/condon/text/s5chap02.htm",
+      "target": "https://files.ncas.org/condon/text/s5chap02.htm",
       "generic": false,
       "probable_mismatch": false
     },
     {
       "page": "Project_Blue_Book_82168e_ruppelt_hynek_blue_book_officers_dfd9bd.md",
-      "anchor": "https://www.cia.gov/readingroom/document/cia-rdp81r00560r000100010001-0",
-      "target": "https://www.cia.gov/readingroom/document/cia-rdp81r00560r000100010001-0",
+      "anchor": "https://files.ncas.org/condon/text/appndx-u.htm",
+      "target": "https://files.ncas.org/condon/text/appndx-u.htm",
       "generic": false,
       "probable_mismatch": false
     },
@@ -1440,8 +1461,8 @@
     },
     {
       "page": "Project_Blue_Book_82168e_ruppelt_hynek_blue_book_officers_dfd9bd.md",
-      "anchor": "https://www.bluebookarchive.org/",
-      "target": "https://www.bluebookarchive.org/",
+      "anchor": "https://catalog.archives.gov/id/597821",
+      "target": "https://catalog.archives.gov/id/597821",
       "generic": false,
       "probable_mismatch": false
     },
@@ -1496,15 +1517,15 @@
     },
     {
       "page": "Project_Blue_Book_82168e_ufo_evidence_standards_de6b21.md",
-      "anchor": "https://files.ncas.org/condon/text/sec-ii.htm",
-      "target": "https://files.ncas.org/condon/text/sec-ii.htm",
+      "anchor": "https://files.ncas.org/condon/text/sec-i.htm",
+      "target": "https://files.ncas.org/condon/text/sec-i.htm",
       "generic": false,
       "probable_mismatch": false
     },
     {
       "page": "Project_Blue_Book_82168e_ufo_evidence_standards_de6b21.md",
-      "anchor": "https://files.ncas.org/condon/text/contents.htm",
-      "target": "https://files.ncas.org/condon/text/contents.htm",
+      "anchor": "https://files.ncas.org/condon/text/s6chap02.htm",
+      "target": "https://files.ncas.org/condon/text/s6chap02.htm",
       "generic": false,
       "probable_mismatch": false
     },
@@ -1517,8 +1538,8 @@
     },
     {
       "page": "Project_Blue_Book_82168e_ufo_evidence_standards_de6b21.md",
-      "anchor": "https://www.cia.gov/readingroom/document/cia-rdp81r00560r000100010001-0",
-      "target": "https://www.cia.gov/readingroom/document/cia-rdp81r00560r000100010001-0",
+      "anchor": "https://files.ncas.org/condon/text/appndx-u.htm",
+      "target": "https://files.ncas.org/condon/text/appndx-u.htm",
       "generic": false,
       "probable_mismatch": false
     },
@@ -1552,8 +1573,15 @@
     },
     {
       "page": "Project_Blue_Book_82168e_ufo_evidence_standards_de6b21.md",
-      "anchor": "https://www.bluebookarchive.org/",
-      "target": "https://www.bluebookarchive.org/",
+      "anchor": "https://catalog.archives.gov/id/595466",
+      "target": "https://catalog.archives.gov/id/595466",
+      "generic": false,
+      "probable_mismatch": false
+    },
+    {
+      "page": "Project_Blue_Book_82168e_ufo_evidence_standards_de6b21.md",
+      "anchor": "https://catalog.archives.gov/id/597821",
+      "target": "https://catalog.archives.gov/id/597821",
       "generic": false,
       "probable_mismatch": false
     },
@@ -1566,36 +1594,43 @@
     },
     {
       "page": "Project_Blue_Book_82168e_ufo_evidence_standards_de6b21.md",
-      "anchor": "https://www.history.com/topics/paranormal/project-blue-book",
-      "target": "https://www.history.com/topics/paranormal/project-blue-book",
+      "anchor": "https://files.ncas.org/condon/text/s6chap05.htm",
+      "target": "https://files.ncas.org/condon/text/s6chap05.htm",
       "generic": false,
       "probable_mismatch": false
     },
     {
       "page": "Project_Blue_Book_82168e_ufo_evidence_standards_de6b21.md",
-      "anchor": "https://www.britannica.com/topic/Project-Blue-Book",
-      "target": "https://www.britannica.com/topic/Project-Blue-Book",
+      "anchor": "https://files.ncas.org/condon/text/s6chap08.htm",
+      "target": "https://files.ncas.org/condon/text/s6chap08.htm",
       "generic": false,
       "probable_mismatch": false
     },
     {
       "page": "Project_Blue_Book_82168e_ufo_evidence_standards_de6b21.md",
-      "anchor": "https://www.britannica.com/biography/J-Allen-Hynek",
-      "target": "https://www.britannica.com/biography/J-Allen-Hynek",
+      "anchor": "https://files.ncas.org/condon/text/s6chap03.htm",
+      "target": "https://files.ncas.org/condon/text/s6chap03.htm",
       "generic": false,
       "probable_mismatch": false
     },
     {
       "page": "Project_Blue_Book_82168e_ufo_evidence_standards_de6b21.md",
-      "anchor": "https://files.afu.se/Downloads/Magazines/United%20States/Saucer%20News%20(James%20Moseley)/Saucer%20News%20-%20Whole%20Number%2040%20-%20Vol%2007%20No%2002%20-%201960.pdf",
-      "target": "https://files.afu.se/Downloads/Magazines/United%20States/Saucer%20News%20(James%20Moseley)/Saucer%20News%20-%20Whole%20Number%2040%20-%20Vol%2007%20No%2002%20-%201960.pdf",
+      "anchor": "https://files.ncas.org/condon/text/s3chap07.htm",
+      "target": "https://files.ncas.org/condon/text/s3chap07.htm",
       "generic": false,
       "probable_mismatch": false
     },
     {
       "page": "Project_Blue_Book_82168e_ufo_evidence_standards_de6b21.md",
-      "anchor": "https://files.afu.se/Downloads/Magazines/United%20States/Data%20Net/Data%20Net%20-%20No%2038%20-%201970.pdf",
-      "target": "https://files.afu.se/Downloads/Magazines/United%20States/Data%20Net/Data%20Net%20-%20No%2038%20-%201970.pdf",
+      "anchor": "https://files.ncas.org/condon/text/s5chap02.htm",
+      "target": "https://files.ncas.org/condon/text/s5chap02.htm",
+      "generic": false,
+      "probable_mismatch": false
+    },
+    {
+      "page": "Project_Blue_Book_82168e_ufo_evidence_standards_de6b21.md",
+      "anchor": "https://files.ncas.org/condon/text/s6chap10.htm",
+      "target": "https://files.ncas.org/condon/text/s6chap10.htm",
       "generic": false,
       "probable_mismatch": false
     },
@@ -1699,8 +1734,8 @@
     },
     {
       "page": "Project_Blue_Book_82168e_what_was_project_blue_book_6694ce.md",
-      "anchor": "https://files.ncas.org/condon/text/sec-ii.htm",
-      "target": "https://files.ncas.org/condon/text/sec-ii.htm",
+      "anchor": "https://files.ncas.org/condon/text/sec-i.htm",
+      "target": "https://files.ncas.org/condon/text/sec-i.htm",
       "generic": false,
       "probable_mismatch": false
     },
@@ -1713,8 +1748,8 @@
     },
     {
       "page": "Project_Blue_Book_82168e_what_was_project_blue_book_6694ce.md",
-      "anchor": "https://www.cia.gov/readingroom/document/cia-rdp81r00560r000100010001-0",
-      "target": "https://www.cia.gov/readingroom/document/cia-rdp81r00560r000100010001-0",
+      "anchor": "https://files.ncas.org/condon/text/appndx-u.htm",
+      "target": "https://files.ncas.org/condon/text/appndx-u.htm",
       "generic": false,
       "probable_mismatch": false
     },
@@ -1727,22 +1762,22 @@
     },
     {
       "page": "Project_Blue_Book_82168e_what_was_project_blue_book_6694ce.md",
-      "anchor": "https://www.nicap.org/articles/Nicap\\_history\\_1976.htm",
-      "target": "https://www.nicap.org/articles/Nicap_history_1976.htm",
+      "anchor": "https://files.ncas.org/condon/text/s5chap02.htm",
+      "target": "https://files.ncas.org/condon/text/s5chap02.htm",
       "generic": false,
       "probable_mismatch": false
     },
     {
       "page": "Project_Blue_Book_82168e_what_was_project_blue_book_6694ce.md",
-      "anchor": "https://www.nicap.org/ufoe/contents.htm",
-      "target": "https://www.nicap.org/ufoe/contents.htm",
+      "anchor": "https://files.ncas.org/condon/text/s6chap03.htm",
+      "target": "https://files.ncas.org/condon/text/s6chap03.htm",
       "generic": false,
       "probable_mismatch": false
     },
     {
       "page": "Project_Blue_Book_82168e_what_was_project_blue_book_6694ce.md",
-      "anchor": "https://www.bluebookarchive.org/",
-      "target": "https://www.bluebookarchive.org/",
+      "anchor": "https://catalog.archives.gov/id/597821",
+      "target": "https://catalog.archives.gov/id/597821",
       "generic": false,
       "probable_mismatch": false
     },
