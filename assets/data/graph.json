@@ -2,7 +2,7 @@
  "nodes": [
   {
    "id": "/project-blue-book-the-us-air-forces-ufo/",
-   "label": "Project Blue Book: The U.S. Air Force's UFO Investigation, 1952–1969",
+   "label": "Project Blue Book: The U.S. Air Force's UFO Investigation, 1952\u20131969",
    "kind": "page",
    "words": 1984
   },
@@ -50,7 +50,7 @@
   },
   {
    "id": "/timeline-of-project-blue-book-19471969/",
-   "label": "Timeline of Project Blue Book, 1947–1969",
+   "label": "Timeline of Project Blue Book, 1947\u20131969",
    "kind": "page",
    "words": 1781
   },
@@ -177,7 +177,7 @@
   },
   {
    "source": "/project-blue-book-the-us-air-forces-ufo/",
-   "target": "https://www.cia.gov/resources/csi/studies-in-intelligence/studies-in-intelligence-1997/cias-role-in-the-study-of-ufos-1947-1990",
+   "target": "https://www.cia.gov/resources/csi/static/cia-role-study-UFOs.pdf",
    "kind": "cites"
   },
   {
@@ -592,7 +592,7 @@
   },
   {
    "source": "/condon-report-and-closure/",
-   "target": "https://www.cia.gov/resources/csi/studies-in-intelligence/studies-in-intelligence-1997/cias-role-in-the-study-of-ufos-1947-1990",
+   "target": "https://www.cia.gov/resources/csi/static/cia-role-study-UFOs.pdf",
    "kind": "cites"
   },
   {
@@ -1337,7 +1337,7 @@
   },
   {
    "source": "/key-cases-mantell-washington-1952/",
-   "target": "https://www.cia.gov/resources/csi/studies-in-intelligence/studies-in-intelligence-1997/cias-role-in-the-study-of-ufos-1947-1990",
+   "target": "https://www.cia.gov/resources/csi/static/cia-role-study-UFOs.pdf",
    "kind": "cites"
   },
   {
@@ -1697,7 +1697,7 @@
   },
   {
    "source": "/nicap-and-the-civilian-critique/",
-   "target": "https://www.cia.gov/resources/csi/studies-in-intelligence/studies-in-intelligence-1997/cias-role-in-the-study-of-ufos-1947-1990",
+   "target": "https://www.cia.gov/resources/csi/static/cia-role-study-UFOs.pdf",
    "kind": "cites"
   },
   {
@@ -1707,7 +1707,7 @@
   },
   {
    "source": "/nicap-and-the-civilian-critique/",
-   "target": "https://www.cia.gov/resources/csi/studies-in-intelligence/studies-in-intelligence-1997/cias-role-in-the-study-of-ufos-1947-1990",
+   "target": "https://www.cia.gov/resources/csi/static/cia-role-study-UFOs.pdf",
    "kind": "cites"
   },
   {
@@ -2232,7 +2232,7 @@
   },
   {
    "source": "/frequently-asked-questions-about-project/",
-   "target": "https://www.cia.gov/resources/csi/studies-in-intelligence/studies-in-intelligence-1997/cias-role-in-the-study-of-ufos-1947-1990",
+   "target": "https://www.cia.gov/resources/csi/static/cia-role-study-UFOs.pdf",
    "kind": "cites"
   },
   {
@@ -2552,7 +2552,7 @@
   },
   {
    "source": "/glossary-of-project-blue-book-terms/",
-   "target": "https://www.cia.gov/resources/csi/studies-in-intelligence/studies-in-intelligence-1997/cias-role-in-the-study-of-ufos-1947-1990",
+   "target": "https://www.cia.gov/resources/csi/static/cia-role-study-UFOs.pdf",
    "kind": "cites"
   },
   {
@@ -2837,7 +2837,7 @@
   },
   {
    "source": "/sources-and-further-reading/",
-   "target": "https://www.cia.gov/resources/csi/studies-in-intelligence/studies-in-intelligence-1997/cias-role-in-the-study-of-ufos-1947-1990",
+   "target": "https://www.cia.gov/resources/csi/static/cia-role-study-UFOs.pdf",
    "kind": "cites"
   },
   {
@@ -3112,7 +3112,7 @@
   },
   {
    "source": "/timeline-of-project-blue-book-19471969/",
-   "target": "https://www.cia.gov/resources/csi/studies-in-intelligence/studies-in-intelligence-1997/cias-role-in-the-study-of-ufos-1947-1990",
+   "target": "https://www.cia.gov/resources/csi/static/cia-role-study-UFOs.pdf",
    "kind": "cites"
   },
   {
@@ -3487,7 +3487,7 @@
   },
   {
    "source": "/sign-grudge-and-blue-book/",
-   "target": "https://www.cia.gov/resources/csi/studies-in-intelligence/studies-in-intelligence-1997/cias-role-in-the-study-of-ufos-1947-1990",
+   "target": "https://www.cia.gov/resources/csi/static/cia-role-study-UFOs.pdf",
    "kind": "cites"
   },
   {
@@ -3667,7 +3667,7 @@
   },
   {
    "source": "/ruppelt-hynek-and-the-officers/",
-   "target": "https://www.cia.gov/resources/csi/studies-in-intelligence/studies-in-intelligence-1997/cias-role-in-the-study-of-ufos-1947-1990",
+   "target": "https://www.cia.gov/resources/csi/static/cia-role-study-UFOs.pdf",
    "kind": "cites"
   },
   {
@@ -4032,7 +4032,7 @@
   },
   {
    "source": "/evidence-standards-for-ufo-reports/",
-   "target": "https://www.cia.gov/resources/csi/studies-in-intelligence/studies-in-intelligence-1997/cias-role-in-the-study-of-ufos-1947-1990",
+   "target": "https://www.cia.gov/resources/csi/static/cia-role-study-UFOs.pdf",
    "kind": "cites"
   },
   {
@@ -4557,7 +4557,7 @@
   },
   {
    "source": "/what-was-project-blue-book/",
-   "target": "https://www.cia.gov/resources/csi/studies-in-intelligence/studies-in-intelligence-1997/cias-role-in-the-study-of-ufos-1947-1990",
+   "target": "https://www.cia.gov/resources/csi/static/cia-role-study-UFOs.pdf",
    "kind": "cites"
   },
   {

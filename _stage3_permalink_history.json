@@ -59,13 +59,5 @@
       "title": "What Was Project Blue Book?"
     }
   },
-  "records": [
-    {
-      "base_name": "Project_Blue_Book_82168e_index",
-      "pairing": "base_name",
-      "status": "redirect",
-      "target": "/project-blue-book-the-us-air-forces-ufo-investigation-19521969/contents/",
-      "url": "/project-blue-book-the-us-air-forces-ufo-investigation/contents/"
-    }
-  ]
+  "records": []
 }

@@ -5,7 +5,7 @@ page_heading_title: "Project Blue Book: The U.S. Air Force's UFO Investigation, 
 heading_title: "Project Blue Book: The U.S. Air Force's UFO Investigation, 1952\u20131969"
 permalink: /
 home: true
-last_modified_at: "2026-12-25 10:56:03"
+last_modified_at: "2026-12-25 11:39:08"
 structured_data_article: false
 homepage_audience_mode: production
 homepage_copy_policy: polished
