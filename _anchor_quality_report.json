@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "links_scanned": 259,
+  "links_scanned": 483,
   "unreadable_destination_total": 194,
   "links": [
     {
@@ -172,6 +172,118 @@
       "probable_mismatch": false
     },
     {
+      "page": "Project_Blue_Book_82168e.md",
+      "anchor": "https://www.nytimes.com/2019/01/15/arts/television/project-blue-book-history-true-story.html",
+      "target": "https://www.nytimes.com/2019/01/15/arts/television/project-blue-book-history-true-story.html",
+      "generic": false,
+      "probable_mismatch": false
+    },
+    {
+      "page": "Project_Blue_Book_82168e.md",
+      "anchor": "https://www.smithsonianmag.com/air-space-magazine/secret-government-program-track-ufos-its-not-first-180967597/",
+      "target": "https://www.smithsonianmag.com/air-space-magazine/secret-government-program-track-ufos-its-not-first-180967597/",
+      "generic": false,
+      "probable_mismatch": false
+    },
+    {
+      "page": "Project_Blue_Book_82168e.md",
+      "anchor": "https://www.smithsonianmag.com/air-space-magazine/department-of-flying-saucers-2294791/",
+      "target": "https://www.smithsonianmag.com/air-space-magazine/department-of-flying-saucers-2294791/",
+      "generic": false,
+      "probable_mismatch": false
+    },
+    {
+      "page": "Project_Blue_Book_82168e.md",
+      "anchor": "https://www.smithsonianmag.com/air-space-magazine/ufos-uapswhatever-we-call-them-why-do-we-assume-mysterious-flying-objects-are-extraterrestrial-180978374/",
+      "target": "https://www.smithsonianmag.com/air-space-magazine/ufos-uapswhatever-we-call-them-why-do-we-assume-mysterious-flying-objects-are-extraterrestrial-180978374/",
+      "generic": false,
+      "probable_mismatch": false
+    },
+    {
+      "page": "Project_Blue_Book_82168e.md",
+      "anchor": "https://www.space.com/39223-ufo-government-alien-investigations.html",
+      "target": "https://www.space.com/39223-ufo-government-alien-investigations.html",
+      "generic": false,
+      "probable_mismatch": false
+    },
+    {
+      "page": "Project_Blue_Book_82168e.md",
+      "anchor": "https://www.livescience.com/64443-project-blue-book-ufos-history-channel.html",
+      "target": "https://www.livescience.com/64443-project-blue-book-ufos-history-channel.html",
+      "generic": false,
+      "probable_mismatch": false
+    },
+    {
+      "page": "Project_Blue_Book_82168e.md",
+      "anchor": "https://www.tandfonline.com/doi/full/10.1080/07341512.2012.723340",
+      "target": "https://www.tandfonline.com/doi/full/10.1080/07341512.2012.723340",
+      "generic": false,
+      "probable_mismatch": false
+    },
+    {
+      "page": "Project_Blue_Book_82168e.md",
+      "anchor": "https://www.tandfonline.com/doi/full/10.1080/02684527.2025.2488552",
+      "target": "https://www.tandfonline.com/doi/full/10.1080/02684527.2025.2488552",
+      "generic": false,
+      "probable_mismatch": false
+    },
+    {
+      "page": "Project_Blue_Book_82168e.md",
+      "anchor": "https://science.nasa.gov/uap/",
+      "target": "https://science.nasa.gov/uap/",
+      "generic": false,
+      "probable_mismatch": false
+    },
+    {
+      "page": "Project_Blue_Book_82168e.md",
+      "anchor": "https://science.nasa.gov/wp-content/uploads/2023/09/uap-independent-study-team-final-report.pdf",
+      "target": "https://science.nasa.gov/wp-content/uploads/2023/09/uap-independent-study-team-final-report.pdf",
+      "generic": false,
+      "probable_mismatch": false
+    },
+    {
+      "page": "Project_Blue_Book_82168e.md",
+      "anchor": "https://www.govinfo.gov/app/details/CHRG-89hhrg50066O",
+      "target": "https://www.govinfo.gov/app/details/CHRG-89hhrg50066O",
+      "generic": false,
+      "probable_mismatch": false
+    },
+    {
+      "page": "Project_Blue_Book_82168e.md",
+      "anchor": "https://www.govinfo.gov/app/details/CHRG-90hhrg97818",
+      "target": "https://www.govinfo.gov/app/details/CHRG-90hhrg97818",
+      "generic": false,
+      "probable_mismatch": false
+    },
+    {
+      "page": "Project_Blue_Book_82168e.md",
+      "anchor": "https://history.house.gov/Blog/2013/June/6-13-UFO/",
+      "target": "https://history.house.gov/Blog/2013/June/6-13-UFO/",
+      "generic": false,
+      "probable_mismatch": false
+    },
+    {
+      "page": "Project_Blue_Book_82168e.md",
+      "anchor": "https://www.cia.gov/readingroom/collection/ufos-fact-or-fiction",
+      "target": "https://www.cia.gov/readingroom/collection/ufos-fact-or-fiction",
+      "generic": false,
+      "probable_mismatch": false
+    },
+    {
+      "page": "Project_Blue_Book_82168e.md",
+      "anchor": "https://www.wired.com/2007/06/flyingsaucer-anniversary/",
+      "target": "https://www.wired.com/2007/06/flyingsaucer-anniversary/",
+      "generic": false,
+      "probable_mismatch": false
+    },
+    {
+      "page": "Project_Blue_Book_82168e.md",
+      "anchor": "https://www.theverge.com/2018/7/22/17596588/comic-con-sdcc-2018-project-blue-book-history-channel",
+      "target": "https://www.theverge.com/2018/7/22/17596588/comic-con-sdcc-2018-project-blue-book-history-channel",
+      "generic": false,
+      "probable_mismatch": false
+    },
+    {
       "page": "Project_Blue_Book_82168e_condon_report_end_of_blue_book_b3dbb3.md",
       "anchor": "https://www.archives.gov/research/military/air-force/ufos",
       "target": "https://www.archives.gov/research/military/air-force/ufos",
@@ -278,6 +390,13 @@
     },
     {
       "page": "Project_Blue_Book_82168e_condon_report_end_of_blue_book_b3dbb3.md",
+      "anchor": "https://files.afu.se/Downloads/Magazines/United%20States/APRO%20Bulletin/APRO%20Bulletin%20-%201972%2005%2000%20-%20May-June.pdf",
+      "target": "https://files.afu.se/Downloads/Magazines/United%20States/APRO%20Bulletin/APRO%20Bulletin%20-%201972%2005%2000%20-%20May-June.pdf",
+      "generic": false,
+      "probable_mismatch": false
+    },
+    {
+      "page": "Project_Blue_Book_82168e_condon_report_end_of_blue_book_b3dbb3.md",
       "anchor": "https://files.ncas.org/condon/text/s5chap03.htm",
       "target": "https://files.ncas.org/condon/text/s5chap03.htm",
       "generic": false,
@@ -308,6 +427,125 @@
       "page": "Project_Blue_Book_82168e_condon_report_end_of_blue_book_b3dbb3.md",
       "anchor": "https://files.ncas.org/condon/text/s3chap03.htm",
       "target": "https://files.ncas.org/condon/text/s3chap03.htm",
+      "generic": false,
+      "probable_mismatch": false
+    },
+    {
+      "page": "Project_Blue_Book_82168e_condon_report_end_of_blue_book_b3dbb3.md",
+      "anchor": "https://www.livescience.com/64443-project-blue-book-ufos-history-channel.html",
+      "target": "https://www.livescience.com/64443-project-blue-book-ufos-history-channel.html",
+      "generic": false,
+      "probable_mismatch": false
+    },
+    {
+      "page": "Project_Blue_Book_82168e_condon_report_end_of_blue_book_b3dbb3.md",
+      "anchor": "https://www.theguardian.com/film/2020/oct/07/the-phenomenon-ufos-james-fox-documentary",
+      "target": "https://www.theguardian.com/film/2020/oct/07/the-phenomenon-ufos-james-fox-documentary",
+      "generic": false,
+      "probable_mismatch": false
+    },
+    {
+      "page": "Project_Blue_Book_82168e_condon_report_end_of_blue_book_b3dbb3.md",
+      "anchor": "https://www.bbc.com/news/magazine-30943827",
+      "target": "https://www.bbc.com/news/magazine-30943827",
+      "generic": false,
+      "probable_mismatch": false
+    },
+    {
+      "page": "Project_Blue_Book_82168e_condon_report_end_of_blue_book_b3dbb3.md",
+      "anchor": "https://www.bbc.com/future/article/20160322-my-time-as-a-ufo-investigator-for-the-government",
+      "target": "https://www.bbc.com/future/article/20160322-my-time-as-a-ufo-investigator-for-the-government",
+      "generic": false,
+      "probable_mismatch": false
+    },
+    {
+      "page": "Project_Blue_Book_82168e_condon_report_end_of_blue_book_b3dbb3.md",
+      "anchor": "https://www.npr.org/2021/06/25/1010382563/the-truth-is-still-out-there-report-says-it-didnt-find-evidence-ufos-were-aliens",
+      "target": "https://www.npr.org/2021/06/25/1010382563/the-truth-is-still-out-there-report-says-it-didnt-find-evidence-ufos-were-aliens",
+      "generic": false,
+      "probable_mismatch": false
+    },
+    {
+      "page": "Project_Blue_Book_82168e_condon_report_end_of_blue_book_b3dbb3.md",
+      "anchor": "https://www.npr.org/sections/13.7/2018/01/03/575276342/ufo-investigations-the-science-and-the-will-to-believe",
+      "target": "https://www.npr.org/sections/13.7/2018/01/03/575276342/ufo-investigations-the-science-and-the-will-to-believe",
+      "generic": false,
+      "probable_mismatch": false
+    },
+    {
+      "page": "Project_Blue_Book_82168e_condon_report_end_of_blue_book_b3dbb3.md",
+      "anchor": "https://www.tandfonline.com/doi/full/10.1080/02684527.2025.2488552",
+      "target": "https://www.tandfonline.com/doi/full/10.1080/02684527.2025.2488552",
+      "generic": false,
+      "probable_mismatch": false
+    },
+    {
+      "page": "Project_Blue_Book_82168e_condon_report_end_of_blue_book_b3dbb3.md",
+      "anchor": "https://www.tandfonline.com/doi/full/10.1080/14780038.2015.1095447",
+      "target": "https://www.tandfonline.com/doi/full/10.1080/14780038.2015.1095447",
+      "generic": false,
+      "probable_mismatch": false
+    },
+    {
+      "page": "Project_Blue_Book_82168e_condon_report_end_of_blue_book_b3dbb3.md",
+      "anchor": "https://www.govinfo.gov/app/details/CHRG-90hhrg97818",
+      "target": "https://www.govinfo.gov/app/details/CHRG-90hhrg97818",
+      "generic": false,
+      "probable_mismatch": false
+    },
+    {
+      "page": "Project_Blue_Book_82168e_condon_report_end_of_blue_book_b3dbb3.md",
+      "anchor": "https://history.house.gov/Blog/2013/June/6-13-UFO/",
+      "target": "https://history.house.gov/Blog/2013/June/6-13-UFO/",
+      "generic": false,
+      "probable_mismatch": false
+    },
+    {
+      "page": "Project_Blue_Book_82168e_condon_report_end_of_blue_book_b3dbb3.md",
+      "anchor": "https://www.cia.gov/readingroom/collection/ufos-fact-or-fiction",
+      "target": "https://www.cia.gov/readingroom/collection/ufos-fact-or-fiction",
+      "generic": false,
+      "probable_mismatch": false
+    },
+    {
+      "page": "Project_Blue_Book_82168e_condon_report_end_of_blue_book_b3dbb3.md",
+      "anchor": "https://www.dni.gov/files/ODNI/documents/assessments/Prelimary-Assessment-UAP-20210625.pdf",
+      "target": "https://www.dni.gov/files/ODNI/documents/assessments/Prelimary-Assessment-UAP-20210625.pdf",
+      "generic": false,
+      "probable_mismatch": false
+    },
+    {
+      "page": "Project_Blue_Book_82168e_condon_report_end_of_blue_book_b3dbb3.md",
+      "anchor": "https://www.aaro.mil/",
+      "target": "https://www.aaro.mil/",
+      "generic": false,
+      "probable_mismatch": false
+    },
+    {
+      "page": "Project_Blue_Book_82168e_condon_report_end_of_blue_book_b3dbb3.md",
+      "anchor": "https://www.defense.gov/News/Releases/Release/Article/3100053/dod-announces-the-establishment-of-the-all-domain-anomaly-resolution-office/",
+      "target": "https://www.defense.gov/News/Releases/Release/Article/3100053/dod-announces-the-establishment-of-the-all-domain-anomaly-resolution-office/",
+      "generic": false,
+      "probable_mismatch": false
+    },
+    {
+      "page": "Project_Blue_Book_82168e_condon_report_end_of_blue_book_b3dbb3.md",
+      "anchor": "https://www.newsweek.com/air-force-withholding-interest-ufos-715843",
+      "target": "https://www.newsweek.com/air-force-withholding-interest-ufos-715843",
+      "generic": false,
+      "probable_mismatch": false
+    },
+    {
+      "page": "Project_Blue_Book_82168e_condon_report_end_of_blue_book_b3dbb3.md",
+      "anchor": "https://www.politico.com/news/magazine/2023/11/17/us-presidents-ufo-obsession-00127519",
+      "target": "https://www.politico.com/news/magazine/2023/11/17/us-presidents-ufo-obsession-00127519",
+      "generic": false,
+      "probable_mismatch": false
+    },
+    {
+      "page": "Project_Blue_Book_82168e_condon_report_end_of_blue_book_b3dbb3.md",
+      "anchor": "https://www.vox.com/2019/9/19/20857221/storm-area-51-aliens-ufos-meme-myth-lore-history-bob-lazar-explained",
+      "target": "https://www.vox.com/2019/9/19/20857221/storm-area-51-aliens-ufos-meme-myth-lore-history-bob-lazar-explained",
       "generic": false,
       "probable_mismatch": false
     },
@@ -376,8 +614,22 @@
     },
     {
       "page": "Project_Blue_Book_82168e_how_to_read_afu_archive_c47af5.md",
+      "anchor": "https://files.afu.se/Downloads/Magazines/United%20States/APRO%20Bulletin/APRO%20Bulletin%20-%201972%2005%2000%20-%20May-June.pdf",
+      "target": "https://files.afu.se/Downloads/Magazines/United%20States/APRO%20Bulletin/APRO%20Bulletin%20-%201972%2005%2000%20-%20May-June.pdf",
+      "generic": false,
+      "probable_mismatch": false
+    },
+    {
+      "page": "Project_Blue_Book_82168e_how_to_read_afu_archive_c47af5.md",
       "anchor": "https://files.afu.se/Downloads/Magazines/United%20States/UFO%20Newsclipping%20Service/UFO%20Newsclipping%20Service%20-%201994%2004%20-%20no%20297.pdf",
       "target": "https://files.afu.se/Downloads/Magazines/United%20States/UFO%20Newsclipping%20Service/UFO%20Newsclipping%20Service%20-%201994%2004%20-%20no%20297.pdf",
+      "generic": false,
+      "probable_mismatch": false
+    },
+    {
+      "page": "Project_Blue_Book_82168e_how_to_read_afu_archive_c47af5.md",
+      "anchor": "https://files.afu.se/Downloads/Magazines/United%20States/APRO%20Bulletin/APRO%20Bulletin%20-%201971%2007%2000%20-%20July-August.pdf",
+      "target": "https://files.afu.se/Downloads/Magazines/United%20States/APRO%20Bulletin/APRO%20Bulletin%20-%201971%2007%2000%20-%20July-August.pdf",
       "generic": false,
       "probable_mismatch": false
     },
@@ -399,6 +651,118 @@
       "page": "Project_Blue_Book_82168e_how_to_read_afu_archive_c47af5.md",
       "anchor": "https://files.afu.se/Downloads/Databases/Larry%20Hatch/derivations/Larry%20Hatch%20-%20full%20text.pdf",
       "target": "https://files.afu.se/Downloads/Databases/Larry%20Hatch/derivations/Larry%20Hatch%20-%20full%20text.pdf",
+      "generic": false,
+      "probable_mismatch": false
+    },
+    {
+      "page": "Project_Blue_Book_82168e_how_to_read_afu_archive_c47af5.md",
+      "anchor": "https://www.npr.org/sections/13.7/2018/01/03/575276342/ufo-investigations-the-science-and-the-will-to-believe",
+      "target": "https://www.npr.org/sections/13.7/2018/01/03/575276342/ufo-investigations-the-science-and-the-will-to-believe",
+      "generic": false,
+      "probable_mismatch": false
+    },
+    {
+      "page": "Project_Blue_Book_82168e_how_to_read_afu_archive_c47af5.md",
+      "anchor": "https://www.muckrock.com/news/archives/2018/feb/14/ufo-photo-analysis/",
+      "target": "https://www.muckrock.com/news/archives/2018/feb/14/ufo-photo-analysis/",
+      "generic": false,
+      "probable_mismatch": false
+    },
+    {
+      "page": "Project_Blue_Book_82168e_how_to_read_afu_archive_c47af5.md",
+      "anchor": "https://prologue.blogs.archives.gov/2019/12/19/saucers-over-washington-the-history-of-project-blue-book/",
+      "target": "https://prologue.blogs.archives.gov/2019/12/19/saucers-over-washington-the-history-of-project-blue-book/",
+      "generic": false,
+      "probable_mismatch": false
+    },
+    {
+      "page": "Project_Blue_Book_82168e_how_to_read_afu_archive_c47af5.md",
+      "anchor": "https://www.scientificamerican.com/article/unidentified-aerial-phenomena-better-known-as-ufos-deserve-scientific-investigation/",
+      "target": "https://www.scientificamerican.com/article/unidentified-aerial-phenomena-better-known-as-ufos-deserve-scientific-investigation/",
+      "generic": false,
+      "probable_mismatch": false
+    },
+    {
+      "page": "Project_Blue_Book_82168e_how_to_read_afu_archive_c47af5.md",
+      "anchor": "https://www.scientificamerican.com/article/with-new-study-nasa-seeks-the-science-behind-ufos/",
+      "target": "https://www.scientificamerican.com/article/with-new-study-nasa-seeks-the-science-behind-ufos/",
+      "generic": false,
+      "probable_mismatch": false
+    },
+    {
+      "page": "Project_Blue_Book_82168e_how_to_read_afu_archive_c47af5.md",
+      "anchor": "https://www.theatlantic.com/ideas/archive/2023/11/us-government-ufo-uap-alien-cover-up/676032/",
+      "target": "https://www.theatlantic.com/ideas/archive/2023/11/us-government-ufo-uap-alien-cover-up/676032/",
+      "generic": false,
+      "probable_mismatch": false
+    },
+    {
+      "page": "Project_Blue_Book_82168e_how_to_read_afu_archive_c47af5.md",
+      "anchor": "https://www.tandfonline.com/doi/full/10.1080/14780038.2015.1095447",
+      "target": "https://www.tandfonline.com/doi/full/10.1080/14780038.2015.1095447",
+      "generic": false,
+      "probable_mismatch": false
+    },
+    {
+      "page": "Project_Blue_Book_82168e_how_to_read_afu_archive_c47af5.md",
+      "anchor": "https://scholarworks.iu.edu/dspace/items/5c0f1640-dc57-44ca-a803-368f75b1b935/full",
+      "target": "https://scholarworks.iu.edu/dspace/items/5c0f1640-dc57-44ca-a803-368f75b1b935/full",
+      "generic": false,
+      "probable_mismatch": false
+    },
+    {
+      "page": "Project_Blue_Book_82168e_how_to_read_afu_archive_c47af5.md",
+      "anchor": "https://www.cia.gov/readingroom/collection/ufos-fact-or-fiction",
+      "target": "https://www.cia.gov/readingroom/collection/ufos-fact-or-fiction",
+      "generic": false,
+      "probable_mismatch": false
+    },
+    {
+      "page": "Project_Blue_Book_82168e_how_to_read_afu_archive_c47af5.md",
+      "anchor": "https://www.dni.gov/files/ODNI/documents/assessments/Prelimary-Assessment-UAP-20210625.pdf",
+      "target": "https://www.dni.gov/files/ODNI/documents/assessments/Prelimary-Assessment-UAP-20210625.pdf",
+      "generic": false,
+      "probable_mismatch": false
+    },
+    {
+      "page": "Project_Blue_Book_82168e_how_to_read_afu_archive_c47af5.md",
+      "anchor": "https://www.aaro.mil/",
+      "target": "https://www.aaro.mil/",
+      "generic": false,
+      "probable_mismatch": false
+    },
+    {
+      "page": "Project_Blue_Book_82168e_how_to_read_afu_archive_c47af5.md",
+      "anchor": "https://www.defense.gov/News/Releases/Release/Article/3100053/dod-announces-the-establishment-of-the-all-domain-anomaly-resolution-office/",
+      "target": "https://www.defense.gov/News/Releases/Release/Article/3100053/dod-announces-the-establishment-of-the-all-domain-anomaly-resolution-office/",
+      "generic": false,
+      "probable_mismatch": false
+    },
+    {
+      "page": "Project_Blue_Book_82168e_how_to_read_afu_archive_c47af5.md",
+      "anchor": "https://www.afhra.af.mil/",
+      "target": "https://www.afhra.af.mil/",
+      "generic": false,
+      "probable_mismatch": false
+    },
+    {
+      "page": "Project_Blue_Book_82168e_how_to_read_afu_archive_c47af5.md",
+      "anchor": "https://www.vox.com/2019/9/19/20857221/storm-area-51-aliens-ufos-meme-myth-lore-history-bob-lazar-explained",
+      "target": "https://www.vox.com/2019/9/19/20857221/storm-area-51-aliens-ufos-meme-myth-lore-history-bob-lazar-explained",
+      "generic": false,
+      "probable_mismatch": false
+    },
+    {
+      "page": "Project_Blue_Book_82168e_how_to_read_afu_archive_c47af5.md",
+      "anchor": "https://slate.com/technology/2020/05/ufo-videos-pentagon-disclosures-national-security.html",
+      "target": "https://slate.com/technology/2020/05/ufo-videos-pentagon-disclosures-national-security.html",
+      "generic": false,
+      "probable_mismatch": false
+    },
+    {
+      "page": "Project_Blue_Book_82168e_how_to_read_afu_archive_c47af5.md",
+      "anchor": "https://projects.propublica.org/nonprofits/organizations/953975817",
+      "target": "https://projects.propublica.org/nonprofits/organizations/953975817",
       "generic": false,
       "probable_mismatch": false
     },
@@ -606,6 +970,118 @@
       "probable_mismatch": false
     },
     {
+      "page": "Project_Blue_Book_82168e_key_project_blue_book_cases_a1e761.md",
+      "anchor": "https://www.theatlantic.com/ideas/archive/2023/11/us-government-ufo-uap-alien-cover-up/676032/",
+      "target": "https://www.theatlantic.com/ideas/archive/2023/11/us-government-ufo-uap-alien-cover-up/676032/",
+      "generic": false,
+      "probable_mismatch": false
+    },
+    {
+      "page": "Project_Blue_Book_82168e_key_project_blue_book_cases_a1e761.md",
+      "anchor": "https://theconversation.com/pentagon-report-says-ufos-cant-be-explained-and-this-admission-is-a-big-deal-161806",
+      "target": "https://theconversation.com/pentagon-report-says-ufos-cant-be-explained-and-this-admission-is-a-big-deal-161806",
+      "generic": false,
+      "probable_mismatch": false
+    },
+    {
+      "page": "Project_Blue_Book_82168e_key_project_blue_book_cases_a1e761.md",
+      "anchor": "https://www.wired.com/story/what-the-pentagons-new-ufo-report-tells-us-about-ourselves/",
+      "target": "https://www.wired.com/story/what-the-pentagons-new-ufo-report-tells-us-about-ourselves/",
+      "generic": false,
+      "probable_mismatch": false
+    },
+    {
+      "page": "Project_Blue_Book_82168e_key_project_blue_book_cases_a1e761.md",
+      "anchor": "https://www.theverge.com/22550116/uap-ufo-pentagon-report-aliens",
+      "target": "https://www.theverge.com/22550116/uap-ufo-pentagon-report-aliens",
+      "generic": false,
+      "probable_mismatch": false
+    },
+    {
+      "page": "Project_Blue_Book_82168e_key_project_blue_book_cases_a1e761.md",
+      "anchor": "https://www.reuters.com/business/aerospace-defense/us-report-pentagon-documented-ufos-leaves-sightings-unexplained-2021-06-25/",
+      "target": "https://www.reuters.com/business/aerospace-defense/us-report-pentagon-documented-ufos-leaves-sightings-unexplained-2021-06-25/",
+      "generic": false,
+      "probable_mismatch": false
+    },
+    {
+      "page": "Project_Blue_Book_82168e_key_project_blue_book_cases_a1e761.md",
+      "anchor": "https://apnews.com/article/ufo-extraterrestrial-sightings-movies-government-57c6c3190457d5188d59745df2e0bd3c",
+      "target": "https://apnews.com/article/ufo-extraterrestrial-sightings-movies-government-57c6c3190457d5188d59745df2e0bd3c",
+      "generic": false,
+      "probable_mismatch": false
+    },
+    {
+      "page": "Project_Blue_Book_82168e_key_project_blue_book_cases_a1e761.md",
+      "anchor": "https://scholarworks.iu.edu/dspace/items/5c0f1640-dc57-44ca-a803-368f75b1b935/full",
+      "target": "https://scholarworks.iu.edu/dspace/items/5c0f1640-dc57-44ca-a803-368f75b1b935/full",
+      "generic": false,
+      "probable_mismatch": false
+    },
+    {
+      "page": "Project_Blue_Book_82168e_key_project_blue_book_cases_a1e761.md",
+      "anchor": "https://www.tandfonline.com/doi/full/10.1080/07341512.2012.723340",
+      "target": "https://www.tandfonline.com/doi/full/10.1080/07341512.2012.723340",
+      "generic": false,
+      "probable_mismatch": false
+    },
+    {
+      "page": "Project_Blue_Book_82168e_key_project_blue_book_cases_a1e761.md",
+      "anchor": "https://www.defense.gov/News/Releases/Release/Article/3100053/dod-announces-the-establishment-of-the-all-domain-anomaly-resolution-office/",
+      "target": "https://www.defense.gov/News/Releases/Release/Article/3100053/dod-announces-the-establishment-of-the-all-domain-anomaly-resolution-office/",
+      "generic": false,
+      "probable_mismatch": false
+    },
+    {
+      "page": "Project_Blue_Book_82168e_key_project_blue_book_cases_a1e761.md",
+      "anchor": "https://www.afhra.af.mil/",
+      "target": "https://www.afhra.af.mil/",
+      "generic": false,
+      "probable_mismatch": false
+    },
+    {
+      "page": "Project_Blue_Book_82168e_key_project_blue_book_cases_a1e761.md",
+      "anchor": "https://www.esd.whs.mil/FOIA/Reading-Room/Reading-Room-List\\_2/UFOsandUAPs/",
+      "target": "https://www.esd.whs.mil/FOIA/Reading-Room/Reading-Room-List_2/UFOsandUAPs/",
+      "generic": false,
+      "probable_mismatch": false
+    },
+    {
+      "page": "Project_Blue_Book_82168e_key_project_blue_book_cases_a1e761.md",
+      "anchor": "https://science.nasa.gov/uap/",
+      "target": "https://science.nasa.gov/uap/",
+      "generic": false,
+      "probable_mismatch": false
+    },
+    {
+      "page": "Project_Blue_Book_82168e_key_project_blue_book_cases_a1e761.md",
+      "anchor": "https://science.nasa.gov/wp-content/uploads/2023/09/uap-independent-study-team-final-report.pdf",
+      "target": "https://science.nasa.gov/wp-content/uploads/2023/09/uap-independent-study-team-final-report.pdf",
+      "generic": false,
+      "probable_mismatch": false
+    },
+    {
+      "page": "Project_Blue_Book_82168e_key_project_blue_book_cases_a1e761.md",
+      "anchor": "https://www.c-span.org/program/news-conference/air-force-report-on-roswell-events/65601",
+      "target": "https://www.c-span.org/program/news-conference/air-force-report-on-roswell-events/65601",
+      "generic": false,
+      "probable_mismatch": false
+    },
+    {
+      "page": "Project_Blue_Book_82168e_key_project_blue_book_cases_a1e761.md",
+      "anchor": "https://projects.propublica.org/nonprofits/organizations/953975817",
+      "target": "https://projects.propublica.org/nonprofits/organizations/953975817",
+      "generic": false,
+      "probable_mismatch": false
+    },
+    {
+      "page": "Project_Blue_Book_82168e_key_project_blue_book_cases_a1e761.md",
+      "anchor": "https://www.wired.com/2007/06/flyingsaucer-anniversary/",
+      "target": "https://www.wired.com/2007/06/flyingsaucer-anniversary/",
+      "generic": false,
+      "probable_mismatch": false
+    },
+    {
       "page": "Project_Blue_Book_82168e_nicap_civilian_critique_23433f.md",
       "anchor": "https://www.archives.gov/research/military/air-force/ufos",
       "target": "https://www.archives.gov/research/military/air-force/ufos",
@@ -698,6 +1174,13 @@
     },
     {
       "page": "Project_Blue_Book_82168e_nicap_civilian_critique_23433f.md",
+      "anchor": "https://files.afu.se/Downloads/Magazines/United%20States/APRO%20Bulletin/APRO%20Bulletin%20-%201972%2005%2000%20-%20May-June.pdf",
+      "target": "https://files.afu.se/Downloads/Magazines/United%20States/APRO%20Bulletin/APRO%20Bulletin%20-%201972%2005%2000%20-%20May-June.pdf",
+      "generic": false,
+      "probable_mismatch": false
+    },
+    {
+      "page": "Project_Blue_Book_82168e_nicap_civilian_critique_23433f.md",
       "anchor": "https://files.ncas.org/condon/text/s6chap10.htm",
       "target": "https://files.ncas.org/condon/text/s6chap10.htm",
       "generic": false,
@@ -728,6 +1211,132 @@
       "page": "Project_Blue_Book_82168e_nicap_civilian_critique_23433f.md",
       "anchor": "https://www.britannica.com/biography/J-Allen-Hynek",
       "target": "https://www.britannica.com/biography/J-Allen-Hynek",
+      "generic": false,
+      "probable_mismatch": false
+    },
+    {
+      "page": "Project_Blue_Book_82168e_nicap_civilian_critique_23433f.md",
+      "anchor": "https://apnews.com/article/ufo-extraterrestrial-sightings-movies-government-57c6c3190457d5188d59745df2e0bd3c",
+      "target": "https://apnews.com/article/ufo-extraterrestrial-sightings-movies-government-57c6c3190457d5188d59745df2e0bd3c",
+      "generic": false,
+      "probable_mismatch": false
+    },
+    {
+      "page": "Project_Blue_Book_82168e_nicap_civilian_critique_23433f.md",
+      "anchor": "https://www.usatoday.com/story/tech/2015/01/19/air-force-ufo-files/21985651/",
+      "target": "https://www.usatoday.com/story/tech/2015/01/19/air-force-ufo-files/21985651/",
+      "generic": false,
+      "probable_mismatch": false
+    },
+    {
+      "page": "Project_Blue_Book_82168e_nicap_civilian_critique_23433f.md",
+      "anchor": "https://www.latimes.com/archives/la-xpm-1986-05-01-mn-2658-story.html",
+      "target": "https://www.latimes.com/archives/la-xpm-1986-05-01-mn-2658-story.html",
+      "generic": false,
+      "probable_mismatch": false
+    },
+    {
+      "page": "Project_Blue_Book_82168e_nicap_civilian_critique_23433f.md",
+      "anchor": "https://www.latimes.com/archives/la-xpm-2003-nov-02-na-ufo2-story.html",
+      "target": "https://www.latimes.com/archives/la-xpm-2003-nov-02-na-ufo2-story.html",
+      "generic": false,
+      "probable_mismatch": false
+    },
+    {
+      "page": "Project_Blue_Book_82168e_nicap_civilian_critique_23433f.md",
+      "anchor": "https://www.newsweek.com/project-blue-book-true-story-reality-tv-show-history-channel-ufo-sightings-1288942",
+      "target": "https://www.newsweek.com/project-blue-book-true-story-reality-tv-show-history-channel-ufo-sightings-1288942",
+      "generic": false,
+      "probable_mismatch": false
+    },
+    {
+      "page": "Project_Blue_Book_82168e_nicap_civilian_critique_23433f.md",
+      "anchor": "https://www.politico.com/magazine/story/2017/12/16/pentagon-ufo-search-harry-reid-216111",
+      "target": "https://www.politico.com/magazine/story/2017/12/16/pentagon-ufo-search-harry-reid-216111",
+      "generic": false,
+      "probable_mismatch": false
+    },
+    {
+      "page": "Project_Blue_Book_82168e_nicap_civilian_critique_23433f.md",
+      "anchor": "https://www.tandfonline.com/doi/full/10.1080/07341512.2012.723340",
+      "target": "https://www.tandfonline.com/doi/full/10.1080/07341512.2012.723340",
+      "generic": false,
+      "probable_mismatch": false
+    },
+    {
+      "page": "Project_Blue_Book_82168e_nicap_civilian_critique_23433f.md",
+      "anchor": "https://www.tandfonline.com/doi/full/10.1080/02684527.2025.2488552",
+      "target": "https://www.tandfonline.com/doi/full/10.1080/02684527.2025.2488552",
+      "generic": false,
+      "probable_mismatch": false
+    },
+    {
+      "page": "Project_Blue_Book_82168e_nicap_civilian_critique_23433f.md",
+      "anchor": "https://www.afhra.af.mil/",
+      "target": "https://www.afhra.af.mil/",
+      "generic": false,
+      "probable_mismatch": false
+    },
+    {
+      "page": "Project_Blue_Book_82168e_nicap_civilian_critique_23433f.md",
+      "anchor": "https://www.esd.whs.mil/FOIA/Reading-Room/Reading-Room-List\\_2/UFOsandUAPs/",
+      "target": "https://www.esd.whs.mil/FOIA/Reading-Room/Reading-Room-List_2/UFOsandUAPs/",
+      "generic": false,
+      "probable_mismatch": false
+    },
+    {
+      "page": "Project_Blue_Book_82168e_nicap_civilian_critique_23433f.md",
+      "anchor": "https://science.nasa.gov/uap/",
+      "target": "https://science.nasa.gov/uap/",
+      "generic": false,
+      "probable_mismatch": false
+    },
+    {
+      "page": "Project_Blue_Book_82168e_nicap_civilian_critique_23433f.md",
+      "anchor": "https://science.nasa.gov/wp-content/uploads/2023/09/uap-independent-study-team-final-report.pdf",
+      "target": "https://science.nasa.gov/wp-content/uploads/2023/09/uap-independent-study-team-final-report.pdf",
+      "generic": false,
+      "probable_mismatch": false
+    },
+    {
+      "page": "Project_Blue_Book_82168e_nicap_civilian_critique_23433f.md",
+      "anchor": "https://www.govinfo.gov/app/details/CHRG-89hhrg50066O",
+      "target": "https://www.govinfo.gov/app/details/CHRG-89hhrg50066O",
+      "generic": false,
+      "probable_mismatch": false
+    },
+    {
+      "page": "Project_Blue_Book_82168e_nicap_civilian_critique_23433f.md",
+      "anchor": "https://www.govinfo.gov/app/details/CHRG-90hhrg97818",
+      "target": "https://www.govinfo.gov/app/details/CHRG-90hhrg97818",
+      "generic": false,
+      "probable_mismatch": false
+    },
+    {
+      "page": "Project_Blue_Book_82168e_nicap_civilian_critique_23433f.md",
+      "anchor": "https://history.house.gov/Blog/2013/June/6-13-UFO/",
+      "target": "https://history.house.gov/Blog/2013/June/6-13-UFO/",
+      "generic": false,
+      "probable_mismatch": false
+    },
+    {
+      "page": "Project_Blue_Book_82168e_nicap_civilian_critique_23433f.md",
+      "anchor": "https://www.theatlantic.com/science/archive/2019/04/us-military-wants-pilots-report-ufos-despite-stigma/588232/",
+      "target": "https://www.theatlantic.com/science/archive/2019/04/us-military-wants-pilots-report-ufos-despite-stigma/588232/",
+      "generic": false,
+      "probable_mismatch": false
+    },
+    {
+      "page": "Project_Blue_Book_82168e_nicap_civilian_critique_23433f.md",
+      "anchor": "https://theconversation.com/why-are-people-starting-to-believe-in-ufos-again-61717",
+      "target": "https://theconversation.com/why-are-people-starting-to-believe-in-ufos-again-61717",
+      "generic": false,
+      "probable_mismatch": false
+    },
+    {
+      "page": "Project_Blue_Book_82168e_nicap_civilian_critique_23433f.md",
+      "anchor": "https://www.politico.com/news/magazine/2023/11/17/us-presidents-ufo-obsession-00127519",
+      "target": "https://www.politico.com/news/magazine/2023/11/17/us-presidents-ufo-obsession-00127519",
       "generic": false,
       "probable_mismatch": false
     },
@@ -838,6 +1447,13 @@
     },
     {
       "page": "Project_Blue_Book_82168e_project_blue_book_faq_2d2d70.md",
+      "anchor": "https://www.afu.se/",
+      "target": "https://www.afu.se/",
+      "generic": false,
+      "probable_mismatch": false
+    },
+    {
+      "page": "Project_Blue_Book_82168e_project_blue_book_faq_2d2d70.md",
       "anchor": "https://files.ncas.org/condon/text/s5chap03.htm",
       "target": "https://files.ncas.org/condon/text/s5chap03.htm",
       "generic": false,
@@ -852,13 +1468,6 @@
     },
     {
       "page": "Project_Blue_Book_82168e_project_blue_book_faq_2d2d70.md",
-      "anchor": "https://www.afu.se/",
-      "target": "https://www.afu.se/",
-      "generic": false,
-      "probable_mismatch": false
-    },
-    {
-      "page": "Project_Blue_Book_82168e_project_blue_book_faq_2d2d70.md",
       "anchor": "https://www.nicap.org/papers/mcdonald/Science%20in%20Default-Twenty-Two\\_Years\\_aaas\\_69.pdf",
       "target": "https://www.nicap.org/papers/mcdonald/Science%20in%20Default-Twenty-Two_Years_aaas_69.pdf",
       "generic": false,
@@ -868,6 +1477,132 @@
       "page": "Project_Blue_Book_82168e_project_blue_book_faq_2d2d70.md",
       "anchor": "https://www.britannica.com/biography/J-Allen-Hynek",
       "target": "https://www.britannica.com/biography/J-Allen-Hynek",
+      "generic": false,
+      "probable_mismatch": false
+    },
+    {
+      "page": "Project_Blue_Book_82168e_project_blue_book_faq_2d2d70.md",
+      "anchor": "https://www.politico.com/magazine/story/2017/12/16/pentagon-ufo-search-harry-reid-216111",
+      "target": "https://www.politico.com/magazine/story/2017/12/16/pentagon-ufo-search-harry-reid-216111",
+      "generic": false,
+      "probable_mismatch": false
+    },
+    {
+      "page": "Project_Blue_Book_82168e_project_blue_book_faq_2d2d70.md",
+      "anchor": "https://www.vox.com/culture/2019/6/4/18632778/ufo-aliens-american-cosmic-diana-pasulka",
+      "target": "https://www.vox.com/culture/2019/6/4/18632778/ufo-aliens-american-cosmic-diana-pasulka",
+      "generic": false,
+      "probable_mismatch": false
+    },
+    {
+      "page": "Project_Blue_Book_82168e_project_blue_book_faq_2d2d70.md",
+      "anchor": "https://slate.com/technology/2023/02/ufos-uaps-shootdowns-natgeo.html",
+      "target": "https://slate.com/technology/2023/02/ufos-uaps-shootdowns-natgeo.html",
+      "generic": false,
+      "probable_mismatch": false
+    },
+    {
+      "page": "Project_Blue_Book_82168e_project_blue_book_faq_2d2d70.md",
+      "anchor": "https://time.com/archive/6874890/science-closing-the-blue-book/",
+      "target": "https://time.com/archive/6874890/science-closing-the-blue-book/",
+      "generic": false,
+      "probable_mismatch": false
+    },
+    {
+      "page": "Project_Blue_Book_82168e_project_blue_book_faq_2d2d70.md",
+      "anchor": "https://www.cnn.com/2015/01/20/us/feat-air-force-ufo-project-blue-book",
+      "target": "https://www.cnn.com/2015/01/20/us/feat-air-force-ufo-project-blue-book",
+      "generic": false,
+      "probable_mismatch": false
+    },
+    {
+      "page": "Project_Blue_Book_82168e_project_blue_book_faq_2d2d70.md",
+      "anchor": "https://www.nbcnews.com/science/weird-science/anyone-can-be-ufo-investigator-project-blue-book-files-online-n289646",
+      "target": "https://www.nbcnews.com/science/weird-science/anyone-can-be-ufo-investigator-project-blue-book-files-online-n289646",
+      "generic": false,
+      "probable_mismatch": false
+    },
+    {
+      "page": "Project_Blue_Book_82168e_project_blue_book_faq_2d2d70.md",
+      "anchor": "https://www.tandfonline.com/doi/full/10.1080/02684527.2025.2488552",
+      "target": "https://www.tandfonline.com/doi/full/10.1080/02684527.2025.2488552",
+      "generic": false,
+      "probable_mismatch": false
+    },
+    {
+      "page": "Project_Blue_Book_82168e_project_blue_book_faq_2d2d70.md",
+      "anchor": "https://www.tandfonline.com/doi/full/10.1080/14780038.2015.1095447",
+      "target": "https://www.tandfonline.com/doi/full/10.1080/14780038.2015.1095447",
+      "generic": false,
+      "probable_mismatch": false
+    },
+    {
+      "page": "Project_Blue_Book_82168e_project_blue_book_faq_2d2d70.md",
+      "anchor": "https://science.nasa.gov/wp-content/uploads/2023/09/uap-independent-study-team-final-report.pdf",
+      "target": "https://science.nasa.gov/wp-content/uploads/2023/09/uap-independent-study-team-final-report.pdf",
+      "generic": false,
+      "probable_mismatch": false
+    },
+    {
+      "page": "Project_Blue_Book_82168e_project_blue_book_faq_2d2d70.md",
+      "anchor": "https://www.govinfo.gov/app/details/CHRG-89hhrg50066O",
+      "target": "https://www.govinfo.gov/app/details/CHRG-89hhrg50066O",
+      "generic": false,
+      "probable_mismatch": false
+    },
+    {
+      "page": "Project_Blue_Book_82168e_project_blue_book_faq_2d2d70.md",
+      "anchor": "https://www.govinfo.gov/app/details/CHRG-90hhrg97818",
+      "target": "https://www.govinfo.gov/app/details/CHRG-90hhrg97818",
+      "generic": false,
+      "probable_mismatch": false
+    },
+    {
+      "page": "Project_Blue_Book_82168e_project_blue_book_faq_2d2d70.md",
+      "anchor": "https://history.house.gov/Blog/2013/June/6-13-UFO/",
+      "target": "https://history.house.gov/Blog/2013/June/6-13-UFO/",
+      "generic": false,
+      "probable_mismatch": false
+    },
+    {
+      "page": "Project_Blue_Book_82168e_project_blue_book_faq_2d2d70.md",
+      "anchor": "https://www.cia.gov/readingroom/document/cia-rdp81r00560r000100010001-0",
+      "target": "https://www.cia.gov/readingroom/document/cia-rdp81r00560r000100010001-0",
+      "generic": false,
+      "probable_mismatch": false
+    },
+    {
+      "page": "Project_Blue_Book_82168e_project_blue_book_faq_2d2d70.md",
+      "anchor": "https://www.cia.gov/readingroom/collection/ufos-fact-or-fiction",
+      "target": "https://www.cia.gov/readingroom/collection/ufos-fact-or-fiction",
+      "generic": false,
+      "probable_mismatch": false
+    },
+    {
+      "page": "Project_Blue_Book_82168e_project_blue_book_faq_2d2d70.md",
+      "anchor": "https://www.dni.gov/files/ODNI/documents/assessments/Prelimary-Assessment-UAP-20210625.pdf",
+      "target": "https://www.dni.gov/files/ODNI/documents/assessments/Prelimary-Assessment-UAP-20210625.pdf",
+      "generic": false,
+      "probable_mismatch": false
+    },
+    {
+      "page": "Project_Blue_Book_82168e_project_blue_book_faq_2d2d70.md",
+      "anchor": "https://www.wired.com/2007/06/flyingsaucer-anniversary/",
+      "target": "https://www.wired.com/2007/06/flyingsaucer-anniversary/",
+      "generic": false,
+      "probable_mismatch": false
+    },
+    {
+      "page": "Project_Blue_Book_82168e_project_blue_book_faq_2d2d70.md",
+      "anchor": "https://www.theverge.com/2018/7/22/17596588/comic-con-sdcc-2018-project-blue-book-history-channel",
+      "target": "https://www.theverge.com/2018/7/22/17596588/comic-con-sdcc-2018-project-blue-book-history-channel",
+      "generic": false,
+      "probable_mismatch": false
+    },
+    {
+      "page": "Project_Blue_Book_82168e_project_blue_book_faq_2d2d70.md",
+      "anchor": "https://www.c-span.org/program/news-conference/air-force-report-on-roswell-events/65601",
+      "target": "https://www.c-span.org/program/news-conference/air-force-report-on-roswell-events/65601",
       "generic": false,
       "probable_mismatch": false
     },
@@ -964,6 +1699,13 @@
     },
     {
       "page": "Project_Blue_Book_82168e_project_blue_book_glossary_476f0e.md",
+      "anchor": "https://files.afu.se/Downloads/Magazines/United%20States/APRO%20Bulletin/APRO%20Bulletin%20-%201972%2005%2000%20-%20May-June.pdf",
+      "target": "https://files.afu.se/Downloads/Magazines/United%20States/APRO%20Bulletin/APRO%20Bulletin%20-%201972%2005%2000%20-%20May-June.pdf",
+      "generic": false,
+      "probable_mismatch": false
+    },
+    {
+      "page": "Project_Blue_Book_82168e_project_blue_book_glossary_476f0e.md",
       "anchor": "https://files.afu.se/Downloads/Magazines/United%20States/Saucer%20News%20(James%20Moseley)/Saucer%20News%20-%20Whole%20Number%2040%20-%20Vol%2007%20No%2002%20-%201960.pdf",
       "target": "https://files.afu.se/Downloads/Magazines/United%20States/Saucer%20News%20(James%20Moseley)/Saucer%20News%20-%20Whole%20Number%2040%20-%20Vol%2007%20No%2002%20-%201960.pdf",
       "generic": false,
@@ -1008,6 +1750,125 @@
       "page": "Project_Blue_Book_82168e_project_blue_book_glossary_476f0e.md",
       "anchor": "https://cufos.org/",
       "target": "https://cufos.org/",
+      "generic": false,
+      "probable_mismatch": false
+    },
+    {
+      "page": "Project_Blue_Book_82168e_project_blue_book_glossary_476f0e.md",
+      "anchor": "https://www.nbcnews.com/science/weird-science/anyone-can-be-ufo-investigator-project-blue-book-files-online-n289646",
+      "target": "https://www.nbcnews.com/science/weird-science/anyone-can-be-ufo-investigator-project-blue-book-files-online-n289646",
+      "generic": false,
+      "probable_mismatch": false
+    },
+    {
+      "page": "Project_Blue_Book_82168e_project_blue_book_glossary_476f0e.md",
+      "anchor": "https://www.cbsnews.com/news/ufo-files-uap-pentagon-6th-release/",
+      "target": "https://www.cbsnews.com/news/ufo-files-uap-pentagon-6th-release/",
+      "generic": false,
+      "probable_mismatch": false
+    },
+    {
+      "page": "Project_Blue_Book_82168e_project_blue_book_glossary_476f0e.md",
+      "anchor": "https://www.military.com/history/first-air-force-pilot-die-chasing-ufo-was-actually-chasing-secret-balloon.html",
+      "target": "https://www.military.com/history/first-air-force-pilot-die-chasing-ufo-was-actually-chasing-secret-balloon.html",
+      "generic": false,
+      "probable_mismatch": false
+    },
+    {
+      "page": "Project_Blue_Book_82168e_project_blue_book_glossary_476f0e.md",
+      "anchor": "https://www.c-span.org/program/news-conference/air-force-report-on-roswell-events/65601",
+      "target": "https://www.c-span.org/program/news-conference/air-force-report-on-roswell-events/65601",
+      "generic": false,
+      "probable_mismatch": false
+    },
+    {
+      "page": "Project_Blue_Book_82168e_project_blue_book_glossary_476f0e.md",
+      "anchor": "https://projects.propublica.org/nonprofits/organizations/953975817",
+      "target": "https://projects.propublica.org/nonprofits/organizations/953975817",
+      "generic": false,
+      "probable_mismatch": false
+    },
+    {
+      "page": "Project_Blue_Book_82168e_project_blue_book_glossary_476f0e.md",
+      "anchor": "https://www.theatlantic.com/science/archive/2019/04/us-military-wants-pilots-report-ufos-despite-stigma/588232/",
+      "target": "https://www.theatlantic.com/science/archive/2019/04/us-military-wants-pilots-report-ufos-despite-stigma/588232/",
+      "generic": false,
+      "probable_mismatch": false
+    },
+    {
+      "page": "Project_Blue_Book_82168e_project_blue_book_glossary_476f0e.md",
+      "anchor": "https://www.tandfonline.com/doi/full/10.1080/14780038.2015.1095447",
+      "target": "https://www.tandfonline.com/doi/full/10.1080/14780038.2015.1095447",
+      "generic": false,
+      "probable_mismatch": false
+    },
+    {
+      "page": "Project_Blue_Book_82168e_project_blue_book_glossary_476f0e.md",
+      "anchor": "https://scholarworks.iu.edu/dspace/items/5c0f1640-dc57-44ca-a803-368f75b1b935/full",
+      "target": "https://scholarworks.iu.edu/dspace/items/5c0f1640-dc57-44ca-a803-368f75b1b935/full",
+      "generic": false,
+      "probable_mismatch": false
+    },
+    {
+      "page": "Project_Blue_Book_82168e_project_blue_book_glossary_476f0e.md",
+      "anchor": "https://history.house.gov/Blog/2013/June/6-13-UFO/",
+      "target": "https://history.house.gov/Blog/2013/June/6-13-UFO/",
+      "generic": false,
+      "probable_mismatch": false
+    },
+    {
+      "page": "Project_Blue_Book_82168e_project_blue_book_glossary_476f0e.md",
+      "anchor": "https://www.cia.gov/readingroom/document/cia-rdp81r00560r000100010001-0",
+      "target": "https://www.cia.gov/readingroom/document/cia-rdp81r00560r000100010001-0",
+      "generic": false,
+      "probable_mismatch": false
+    },
+    {
+      "page": "Project_Blue_Book_82168e_project_blue_book_glossary_476f0e.md",
+      "anchor": "https://www.cia.gov/readingroom/collection/ufos-fact-or-fiction",
+      "target": "https://www.cia.gov/readingroom/collection/ufos-fact-or-fiction",
+      "generic": false,
+      "probable_mismatch": false
+    },
+    {
+      "page": "Project_Blue_Book_82168e_project_blue_book_glossary_476f0e.md",
+      "anchor": "https://www.dni.gov/files/ODNI/documents/assessments/Prelimary-Assessment-UAP-20210625.pdf",
+      "target": "https://www.dni.gov/files/ODNI/documents/assessments/Prelimary-Assessment-UAP-20210625.pdf",
+      "generic": false,
+      "probable_mismatch": false
+    },
+    {
+      "page": "Project_Blue_Book_82168e_project_blue_book_glossary_476f0e.md",
+      "anchor": "https://www.aaro.mil/",
+      "target": "https://www.aaro.mil/",
+      "generic": false,
+      "probable_mismatch": false
+    },
+    {
+      "page": "Project_Blue_Book_82168e_project_blue_book_glossary_476f0e.md",
+      "anchor": "https://www.defense.gov/News/Releases/Release/Article/3100053/dod-announces-the-establishment-of-the-all-domain-anomaly-resolution-office/",
+      "target": "https://www.defense.gov/News/Releases/Release/Article/3100053/dod-announces-the-establishment-of-the-all-domain-anomaly-resolution-office/",
+      "generic": false,
+      "probable_mismatch": false
+    },
+    {
+      "page": "Project_Blue_Book_82168e_project_blue_book_glossary_476f0e.md",
+      "anchor": "https://www.newsweek.com/air-force-withholding-interest-ufos-715843",
+      "target": "https://www.newsweek.com/air-force-withholding-interest-ufos-715843",
+      "generic": false,
+      "probable_mismatch": false
+    },
+    {
+      "page": "Project_Blue_Book_82168e_project_blue_book_glossary_476f0e.md",
+      "anchor": "https://www.politico.com/news/magazine/2023/11/17/us-presidents-ufo-obsession-00127519",
+      "target": "https://www.politico.com/news/magazine/2023/11/17/us-presidents-ufo-obsession-00127519",
+      "generic": false,
+      "probable_mismatch": false
+    },
+    {
+      "page": "Project_Blue_Book_82168e_project_blue_book_glossary_476f0e.md",
+      "anchor": "https://theconversation.com/why-are-people-starting-to-believe-in-ufos-again-61717",
+      "target": "https://theconversation.com/why-are-people-starting-to-believe-in-ufos-again-61717",
       "generic": false,
       "probable_mismatch": false
     },
@@ -1099,6 +1960,13 @@
       "page": "Project_Blue_Book_82168e_project_blue_book_sources_6a8a7a.md",
       "anchor": "https://www.afu.se/",
       "target": "https://www.afu.se/",
+      "generic": false,
+      "probable_mismatch": false
+    },
+    {
+      "page": "Project_Blue_Book_82168e_project_blue_book_sources_6a8a7a.md",
+      "anchor": "https://files.afu.se/Downloads/Magazines/United%20States/APRO%20Bulletin/APRO%20Bulletin%20-%201972%2005%2000%20-%20May-June.pdf",
+      "target": "https://files.afu.se/Downloads/Magazines/United%20States/APRO%20Bulletin/APRO%20Bulletin%20-%201972%2005%2000%20-%20May-June.pdf",
       "generic": false,
       "probable_mismatch": false
     },
@@ -1201,6 +2069,111 @@
       "probable_mismatch": false
     },
     {
+      "page": "Project_Blue_Book_82168e_project_blue_book_sources_6a8a7a.md",
+      "anchor": "https://www.theatlantic.com/science/archive/2019/04/us-military-wants-pilots-report-ufos-despite-stigma/588232/",
+      "target": "https://www.theatlantic.com/science/archive/2019/04/us-military-wants-pilots-report-ufos-despite-stigma/588232/",
+      "generic": false,
+      "probable_mismatch": false
+    },
+    {
+      "page": "Project_Blue_Book_82168e_project_blue_book_sources_6a8a7a.md",
+      "anchor": "https://theconversation.com/why-are-people-starting-to-believe-in-ufos-again-61717",
+      "target": "https://theconversation.com/why-are-people-starting-to-believe-in-ufos-again-61717",
+      "generic": false,
+      "probable_mismatch": false
+    },
+    {
+      "page": "Project_Blue_Book_82168e_project_blue_book_sources_6a8a7a.md",
+      "anchor": "https://www.wired.com/2007/06/flyingsaucer-anniversary/",
+      "target": "https://www.wired.com/2007/06/flyingsaucer-anniversary/",
+      "generic": false,
+      "probable_mismatch": false
+    },
+    {
+      "page": "Project_Blue_Book_82168e_project_blue_book_sources_6a8a7a.md",
+      "anchor": "https://www.theverge.com/2018/7/22/17596588/comic-con-sdcc-2018-project-blue-book-history-channel",
+      "target": "https://www.theverge.com/2018/7/22/17596588/comic-con-sdcc-2018-project-blue-book-history-channel",
+      "generic": false,
+      "probable_mismatch": false
+    },
+    {
+      "page": "Project_Blue_Book_82168e_project_blue_book_sources_6a8a7a.md",
+      "anchor": "https://www.newsweek.com/air-force-withholding-interest-ufos-715843",
+      "target": "https://www.newsweek.com/air-force-withholding-interest-ufos-715843",
+      "generic": false,
+      "probable_mismatch": false
+    },
+    {
+      "page": "Project_Blue_Book_82168e_project_blue_book_sources_6a8a7a.md",
+      "anchor": "https://www.politico.com/news/magazine/2023/11/17/us-presidents-ufo-obsession-00127519",
+      "target": "https://www.politico.com/news/magazine/2023/11/17/us-presidents-ufo-obsession-00127519",
+      "generic": false,
+      "probable_mismatch": false
+    },
+    {
+      "page": "Project_Blue_Book_82168e_project_blue_book_sources_6a8a7a.md",
+      "anchor": "https://scholarworks.iu.edu/dspace/items/5c0f1640-dc57-44ca-a803-368f75b1b935/full",
+      "target": "https://scholarworks.iu.edu/dspace/items/5c0f1640-dc57-44ca-a803-368f75b1b935/full",
+      "generic": false,
+      "probable_mismatch": false
+    },
+    {
+      "page": "Project_Blue_Book_82168e_project_blue_book_sources_6a8a7a.md",
+      "anchor": "https://www.tandfonline.com/doi/full/10.1080/07341512.2012.723340",
+      "target": "https://www.tandfonline.com/doi/full/10.1080/07341512.2012.723340",
+      "generic": false,
+      "probable_mismatch": false
+    },
+    {
+      "page": "Project_Blue_Book_82168e_project_blue_book_sources_6a8a7a.md",
+      "anchor": "https://www.dni.gov/files/ODNI/documents/assessments/Prelimary-Assessment-UAP-20210625.pdf",
+      "target": "https://www.dni.gov/files/ODNI/documents/assessments/Prelimary-Assessment-UAP-20210625.pdf",
+      "generic": false,
+      "probable_mismatch": false
+    },
+    {
+      "page": "Project_Blue_Book_82168e_project_blue_book_sources_6a8a7a.md",
+      "anchor": "https://www.aaro.mil/",
+      "target": "https://www.aaro.mil/",
+      "generic": false,
+      "probable_mismatch": false
+    },
+    {
+      "page": "Project_Blue_Book_82168e_project_blue_book_sources_6a8a7a.md",
+      "anchor": "https://www.defense.gov/News/Releases/Release/Article/3100053/dod-announces-the-establishment-of-the-all-domain-anomaly-resolution-office/",
+      "target": "https://www.defense.gov/News/Releases/Release/Article/3100053/dod-announces-the-establishment-of-the-all-domain-anomaly-resolution-office/",
+      "generic": false,
+      "probable_mismatch": false
+    },
+    {
+      "page": "Project_Blue_Book_82168e_project_blue_book_sources_6a8a7a.md",
+      "anchor": "https://www.afhra.af.mil/",
+      "target": "https://www.afhra.af.mil/",
+      "generic": false,
+      "probable_mismatch": false
+    },
+    {
+      "page": "Project_Blue_Book_82168e_project_blue_book_sources_6a8a7a.md",
+      "anchor": "https://www.esd.whs.mil/FOIA/Reading-Room/Reading-Room-List\\_2/UFOsandUAPs/",
+      "target": "https://www.esd.whs.mil/FOIA/Reading-Room/Reading-Room-List_2/UFOsandUAPs/",
+      "generic": false,
+      "probable_mismatch": false
+    },
+    {
+      "page": "Project_Blue_Book_82168e_project_blue_book_sources_6a8a7a.md",
+      "anchor": "https://www.vox.com/2019/9/19/20857221/storm-area-51-aliens-ufos-meme-myth-lore-history-bob-lazar-explained",
+      "target": "https://www.vox.com/2019/9/19/20857221/storm-area-51-aliens-ufos-meme-myth-lore-history-bob-lazar-explained",
+      "generic": false,
+      "probable_mismatch": false
+    },
+    {
+      "page": "Project_Blue_Book_82168e_project_blue_book_sources_6a8a7a.md",
+      "anchor": "https://slate.com/technology/2020/05/ufo-videos-pentagon-disclosures-national-security.html",
+      "target": "https://slate.com/technology/2020/05/ufo-videos-pentagon-disclosures-national-security.html",
+      "generic": false,
+      "probable_mismatch": false
+    },
+    {
       "page": "Project_Blue_Book_82168e_project_blue_book_timeline_52b114.md",
       "anchor": "https://www.archives.gov/research/military/air-force/ufos",
       "target": "https://www.archives.gov/research/military/air-force/ufos",
@@ -1272,6 +2245,13 @@
     },
     {
       "page": "Project_Blue_Book_82168e_project_blue_book_timeline_52b114.md",
+      "anchor": "https://files.afu.se/Downloads/Magazines/United%20States/APRO%20Bulletin/APRO%20Bulletin%20-%201972%2005%2000%20-%20May-June.pdf",
+      "target": "https://files.afu.se/Downloads/Magazines/United%20States/APRO%20Bulletin/APRO%20Bulletin%20-%201972%2005%2000%20-%20May-June.pdf",
+      "generic": false,
+      "probable_mismatch": false
+    },
+    {
+      "page": "Project_Blue_Book_82168e_project_blue_book_timeline_52b114.md",
       "anchor": "https://files.afu.se/Downloads/Magazines/United%20States/Saucer%20News%20(James%20Moseley)/Saucer%20News%20-%20Whole%20Number%2040%20-%20Vol%2007%20No%2002%20-%201960.pdf",
       "target": "https://files.afu.se/Downloads/Magazines/United%20States/Saucer%20News%20(James%20Moseley)/Saucer%20News%20-%20Whole%20Number%2040%20-%20Vol%2007%20No%2002%20-%201960.pdf",
       "generic": false,
@@ -1302,6 +2282,111 @@
       "page": "Project_Blue_Book_82168e_project_blue_book_timeline_52b114.md",
       "anchor": "https://files.ncas.org/condon/text/s5chap01.htm",
       "target": "https://files.ncas.org/condon/text/s5chap01.htm",
+      "generic": false,
+      "probable_mismatch": false
+    },
+    {
+      "page": "Project_Blue_Book_82168e_project_blue_book_timeline_52b114.md",
+      "anchor": "https://www.politico.com/news/magazine/2023/11/17/us-presidents-ufo-obsession-00127519",
+      "target": "https://www.politico.com/news/magazine/2023/11/17/us-presidents-ufo-obsession-00127519",
+      "generic": false,
+      "probable_mismatch": false
+    },
+    {
+      "page": "Project_Blue_Book_82168e_project_blue_book_timeline_52b114.md",
+      "anchor": "https://www.vox.com/2019/9/19/20857221/storm-area-51-aliens-ufos-meme-myth-lore-history-bob-lazar-explained",
+      "target": "https://www.vox.com/2019/9/19/20857221/storm-area-51-aliens-ufos-meme-myth-lore-history-bob-lazar-explained",
+      "generic": false,
+      "probable_mismatch": false
+    },
+    {
+      "page": "Project_Blue_Book_82168e_project_blue_book_timeline_52b114.md",
+      "anchor": "https://slate.com/technology/2020/05/ufo-videos-pentagon-disclosures-national-security.html",
+      "target": "https://slate.com/technology/2020/05/ufo-videos-pentagon-disclosures-national-security.html",
+      "generic": false,
+      "probable_mismatch": false
+    },
+    {
+      "page": "Project_Blue_Book_82168e_project_blue_book_timeline_52b114.md",
+      "anchor": "https://www.nytimes.com/2019/01/15/arts/television/project-blue-book-history-true-story.html",
+      "target": "https://www.nytimes.com/2019/01/15/arts/television/project-blue-book-history-true-story.html",
+      "generic": false,
+      "probable_mismatch": false
+    },
+    {
+      "page": "Project_Blue_Book_82168e_project_blue_book_timeline_52b114.md",
+      "anchor": "https://www.smithsonianmag.com/air-space-magazine/secret-government-program-track-ufos-its-not-first-180967597/",
+      "target": "https://www.smithsonianmag.com/air-space-magazine/secret-government-program-track-ufos-its-not-first-180967597/",
+      "generic": false,
+      "probable_mismatch": false
+    },
+    {
+      "page": "Project_Blue_Book_82168e_project_blue_book_timeline_52b114.md",
+      "anchor": "https://www.smithsonianmag.com/air-space-magazine/department-of-flying-saucers-2294791/",
+      "target": "https://www.smithsonianmag.com/air-space-magazine/department-of-flying-saucers-2294791/",
+      "generic": false,
+      "probable_mismatch": false
+    },
+    {
+      "page": "Project_Blue_Book_82168e_project_blue_book_timeline_52b114.md",
+      "anchor": "https://www.tandfonline.com/doi/full/10.1080/07341512.2012.723340",
+      "target": "https://www.tandfonline.com/doi/full/10.1080/07341512.2012.723340",
+      "generic": false,
+      "probable_mismatch": false
+    },
+    {
+      "page": "Project_Blue_Book_82168e_project_blue_book_timeline_52b114.md",
+      "anchor": "https://www.tandfonline.com/doi/full/10.1080/02684527.2025.2488552",
+      "target": "https://www.tandfonline.com/doi/full/10.1080/02684527.2025.2488552",
+      "generic": false,
+      "probable_mismatch": false
+    },
+    {
+      "page": "Project_Blue_Book_82168e_project_blue_book_timeline_52b114.md",
+      "anchor": "https://www.afhra.af.mil/",
+      "target": "https://www.afhra.af.mil/",
+      "generic": false,
+      "probable_mismatch": false
+    },
+    {
+      "page": "Project_Blue_Book_82168e_project_blue_book_timeline_52b114.md",
+      "anchor": "https://www.esd.whs.mil/FOIA/Reading-Room/Reading-Room-List\\_2/UFOsandUAPs/",
+      "target": "https://www.esd.whs.mil/FOIA/Reading-Room/Reading-Room-List_2/UFOsandUAPs/",
+      "generic": false,
+      "probable_mismatch": false
+    },
+    {
+      "page": "Project_Blue_Book_82168e_project_blue_book_timeline_52b114.md",
+      "anchor": "https://science.nasa.gov/uap/",
+      "target": "https://science.nasa.gov/uap/",
+      "generic": false,
+      "probable_mismatch": false
+    },
+    {
+      "page": "Project_Blue_Book_82168e_project_blue_book_timeline_52b114.md",
+      "anchor": "https://science.nasa.gov/wp-content/uploads/2023/09/uap-independent-study-team-final-report.pdf",
+      "target": "https://science.nasa.gov/wp-content/uploads/2023/09/uap-independent-study-team-final-report.pdf",
+      "generic": false,
+      "probable_mismatch": false
+    },
+    {
+      "page": "Project_Blue_Book_82168e_project_blue_book_timeline_52b114.md",
+      "anchor": "https://www.govinfo.gov/app/details/CHRG-89hhrg50066O",
+      "target": "https://www.govinfo.gov/app/details/CHRG-89hhrg50066O",
+      "generic": false,
+      "probable_mismatch": false
+    },
+    {
+      "page": "Project_Blue_Book_82168e_project_blue_book_timeline_52b114.md",
+      "anchor": "https://www.c-span.org/program/news-conference/air-force-report-on-roswell-events/65601",
+      "target": "https://www.c-span.org/program/news-conference/air-force-report-on-roswell-events/65601",
+      "generic": false,
+      "probable_mismatch": false
+    },
+    {
+      "page": "Project_Blue_Book_82168e_project_blue_book_timeline_52b114.md",
+      "anchor": "https://projects.propublica.org/nonprofits/organizations/953975817",
+      "target": "https://projects.propublica.org/nonprofits/organizations/953975817",
       "generic": false,
       "probable_mismatch": false
     },
@@ -1363,6 +2448,13 @@
     },
     {
       "page": "Project_Blue_Book_82168e_project_sign_grudge_blue_book_comp_270067.md",
+      "anchor": "https://files.afu.se/Downloads/Magazines/United%20States/APRO%20Bulletin/APRO%20Bulletin%20-%201972%2005%2000%20-%20May-June.pdf",
+      "target": "https://files.afu.se/Downloads/Magazines/United%20States/APRO%20Bulletin/APRO%20Bulletin%20-%201972%2005%2000%20-%20May-June.pdf",
+      "generic": false,
+      "probable_mismatch": false
+    },
+    {
+      "page": "Project_Blue_Book_82168e_project_sign_grudge_blue_book_comp_270067.md",
       "anchor": "https://files.afu.se/Downloads/Magazines/United%20States/Saucer%20News%20(James%20Moseley)/Saucer%20News%20-%20Whole%20Number%2040%20-%20Vol%2007%20No%2002%20-%201960.pdf",
       "target": "https://files.afu.se/Downloads/Magazines/United%20States/Saucer%20News%20(James%20Moseley)/Saucer%20News%20-%20Whole%20Number%2040%20-%20Vol%2007%20No%2002%20-%201960.pdf",
       "generic": false,
@@ -1407,6 +2499,125 @@
       "page": "Project_Blue_Book_82168e_project_sign_grudge_blue_book_comp_270067.md",
       "anchor": "https://catalog.archives.gov/id/29000171",
       "target": "https://catalog.archives.gov/id/29000171",
+      "generic": false,
+      "probable_mismatch": false
+    },
+    {
+      "page": "Project_Blue_Book_82168e_project_sign_grudge_blue_book_comp_270067.md",
+      "anchor": "https://www.smithsonianmag.com/air-space-magazine/department-of-flying-saucers-2294791/",
+      "target": "https://www.smithsonianmag.com/air-space-magazine/department-of-flying-saucers-2294791/",
+      "generic": false,
+      "probable_mismatch": false
+    },
+    {
+      "page": "Project_Blue_Book_82168e_project_sign_grudge_blue_book_comp_270067.md",
+      "anchor": "https://www.smithsonianmag.com/air-space-magazine/ufos-uapswhatever-we-call-them-why-do-we-assume-mysterious-flying-objects-are-extraterrestrial-180978374/",
+      "target": "https://www.smithsonianmag.com/air-space-magazine/ufos-uapswhatever-we-call-them-why-do-we-assume-mysterious-flying-objects-are-extraterrestrial-180978374/",
+      "generic": false,
+      "probable_mismatch": false
+    },
+    {
+      "page": "Project_Blue_Book_82168e_project_sign_grudge_blue_book_comp_270067.md",
+      "anchor": "https://www.space.com/39223-ufo-government-alien-investigations.html",
+      "target": "https://www.space.com/39223-ufo-government-alien-investigations.html",
+      "generic": false,
+      "probable_mismatch": false
+    },
+    {
+      "page": "Project_Blue_Book_82168e_project_sign_grudge_blue_book_comp_270067.md",
+      "anchor": "https://www.livescience.com/64443-project-blue-book-ufos-history-channel.html",
+      "target": "https://www.livescience.com/64443-project-blue-book-ufos-history-channel.html",
+      "generic": false,
+      "probable_mismatch": false
+    },
+    {
+      "page": "Project_Blue_Book_82168e_project_sign_grudge_blue_book_comp_270067.md",
+      "anchor": "https://www.theguardian.com/film/2020/oct/07/the-phenomenon-ufos-james-fox-documentary",
+      "target": "https://www.theguardian.com/film/2020/oct/07/the-phenomenon-ufos-james-fox-documentary",
+      "generic": false,
+      "probable_mismatch": false
+    },
+    {
+      "page": "Project_Blue_Book_82168e_project_sign_grudge_blue_book_comp_270067.md",
+      "anchor": "https://www.bbc.com/news/magazine-30943827",
+      "target": "https://www.bbc.com/news/magazine-30943827",
+      "generic": false,
+      "probable_mismatch": false
+    },
+    {
+      "page": "Project_Blue_Book_82168e_project_sign_grudge_blue_book_comp_270067.md",
+      "anchor": "https://www.tandfonline.com/doi/full/10.1080/02684527.2025.2488552",
+      "target": "https://www.tandfonline.com/doi/full/10.1080/02684527.2025.2488552",
+      "generic": false,
+      "probable_mismatch": false
+    },
+    {
+      "page": "Project_Blue_Book_82168e_project_sign_grudge_blue_book_comp_270067.md",
+      "anchor": "https://www.tandfonline.com/doi/full/10.1080/14780038.2015.1095447",
+      "target": "https://www.tandfonline.com/doi/full/10.1080/14780038.2015.1095447",
+      "generic": false,
+      "probable_mismatch": false
+    },
+    {
+      "page": "Project_Blue_Book_82168e_project_sign_grudge_blue_book_comp_270067.md",
+      "anchor": "https://www.esd.whs.mil/FOIA/Reading-Room/Reading-Room-List\\_2/UFOsandUAPs/",
+      "target": "https://www.esd.whs.mil/FOIA/Reading-Room/Reading-Room-List_2/UFOsandUAPs/",
+      "generic": false,
+      "probable_mismatch": false
+    },
+    {
+      "page": "Project_Blue_Book_82168e_project_sign_grudge_blue_book_comp_270067.md",
+      "anchor": "https://science.nasa.gov/uap/",
+      "target": "https://science.nasa.gov/uap/",
+      "generic": false,
+      "probable_mismatch": false
+    },
+    {
+      "page": "Project_Blue_Book_82168e_project_sign_grudge_blue_book_comp_270067.md",
+      "anchor": "https://science.nasa.gov/wp-content/uploads/2023/09/uap-independent-study-team-final-report.pdf",
+      "target": "https://science.nasa.gov/wp-content/uploads/2023/09/uap-independent-study-team-final-report.pdf",
+      "generic": false,
+      "probable_mismatch": false
+    },
+    {
+      "page": "Project_Blue_Book_82168e_project_sign_grudge_blue_book_comp_270067.md",
+      "anchor": "https://www.govinfo.gov/app/details/CHRG-89hhrg50066O",
+      "target": "https://www.govinfo.gov/app/details/CHRG-89hhrg50066O",
+      "generic": false,
+      "probable_mismatch": false
+    },
+    {
+      "page": "Project_Blue_Book_82168e_project_sign_grudge_blue_book_comp_270067.md",
+      "anchor": "https://www.govinfo.gov/app/details/CHRG-90hhrg97818",
+      "target": "https://www.govinfo.gov/app/details/CHRG-90hhrg97818",
+      "generic": false,
+      "probable_mismatch": false
+    },
+    {
+      "page": "Project_Blue_Book_82168e_project_sign_grudge_blue_book_comp_270067.md",
+      "anchor": "https://history.house.gov/Blog/2013/June/6-13-UFO/",
+      "target": "https://history.house.gov/Blog/2013/June/6-13-UFO/",
+      "generic": false,
+      "probable_mismatch": false
+    },
+    {
+      "page": "Project_Blue_Book_82168e_project_sign_grudge_blue_book_comp_270067.md",
+      "anchor": "https://www.cia.gov/readingroom/document/cia-rdp81r00560r000100010001-0",
+      "target": "https://www.cia.gov/readingroom/document/cia-rdp81r00560r000100010001-0",
+      "generic": false,
+      "probable_mismatch": false
+    },
+    {
+      "page": "Project_Blue_Book_82168e_project_sign_grudge_blue_book_comp_270067.md",
+      "anchor": "https://www.theatlantic.com/science/archive/2019/04/us-military-wants-pilots-report-ufos-despite-stigma/588232/",
+      "target": "https://www.theatlantic.com/science/archive/2019/04/us-military-wants-pilots-report-ufos-despite-stigma/588232/",
+      "generic": false,
+      "probable_mismatch": false
+    },
+    {
+      "page": "Project_Blue_Book_82168e_project_sign_grudge_blue_book_comp_270067.md",
+      "anchor": "https://theconversation.com/why-are-people-starting-to-believe-in-ufos-again-61717",
+      "target": "https://theconversation.com/why-are-people-starting-to-believe-in-ufos-again-61717",
       "generic": false,
       "probable_mismatch": false
     },
@@ -1468,6 +2679,13 @@
     },
     {
       "page": "Project_Blue_Book_82168e_ruppelt_hynek_blue_book_officers_dfd9bd.md",
+      "anchor": "https://files.afu.se/Downloads/Magazines/United%20States/APRO%20Bulletin/APRO%20Bulletin%20-%201972%2005%2000%20-%20May-June.pdf",
+      "target": "https://files.afu.se/Downloads/Magazines/United%20States/APRO%20Bulletin/APRO%20Bulletin%20-%201972%2005%2000%20-%20May-June.pdf",
+      "generic": false,
+      "probable_mismatch": false
+    },
+    {
+      "page": "Project_Blue_Book_82168e_ruppelt_hynek_blue_book_officers_dfd9bd.md",
       "anchor": "https://files.afu.se/Downloads/Magazines/United%20States/Data%20Net/Data%20Net%20-%20No%2038%20-%201970.pdf",
       "target": "https://files.afu.se/Downloads/Magazines/United%20States/Data%20Net/Data%20Net%20-%20No%2038%20-%201970.pdf",
       "generic": false,
@@ -1498,6 +2716,125 @@
       "page": "Project_Blue_Book_82168e_ruppelt_hynek_blue_book_officers_dfd9bd.md",
       "anchor": "https://www.britannica.com/biography/J-Allen-Hynek",
       "target": "https://www.britannica.com/biography/J-Allen-Hynek",
+      "generic": false,
+      "probable_mismatch": false
+    },
+    {
+      "page": "Project_Blue_Book_82168e_ruppelt_hynek_blue_book_officers_dfd9bd.md",
+      "anchor": "https://www.bbc.com/news/magazine-30943827",
+      "target": "https://www.bbc.com/news/magazine-30943827",
+      "generic": false,
+      "probable_mismatch": false
+    },
+    {
+      "page": "Project_Blue_Book_82168e_ruppelt_hynek_blue_book_officers_dfd9bd.md",
+      "anchor": "https://www.bbc.com/future/article/20160322-my-time-as-a-ufo-investigator-for-the-government",
+      "target": "https://www.bbc.com/future/article/20160322-my-time-as-a-ufo-investigator-for-the-government",
+      "generic": false,
+      "probable_mismatch": false
+    },
+    {
+      "page": "Project_Blue_Book_82168e_ruppelt_hynek_blue_book_officers_dfd9bd.md",
+      "anchor": "https://www.npr.org/2021/06/25/1010382563/the-truth-is-still-out-there-report-says-it-didnt-find-evidence-ufos-were-aliens",
+      "target": "https://www.npr.org/2021/06/25/1010382563/the-truth-is-still-out-there-report-says-it-didnt-find-evidence-ufos-were-aliens",
+      "generic": false,
+      "probable_mismatch": false
+    },
+    {
+      "page": "Project_Blue_Book_82168e_ruppelt_hynek_blue_book_officers_dfd9bd.md",
+      "anchor": "https://www.npr.org/sections/13.7/2018/01/03/575276342/ufo-investigations-the-science-and-the-will-to-believe",
+      "target": "https://www.npr.org/sections/13.7/2018/01/03/575276342/ufo-investigations-the-science-and-the-will-to-believe",
+      "generic": false,
+      "probable_mismatch": false
+    },
+    {
+      "page": "Project_Blue_Book_82168e_ruppelt_hynek_blue_book_officers_dfd9bd.md",
+      "anchor": "https://www.muckrock.com/news/archives/2018/feb/14/ufo-photo-analysis/",
+      "target": "https://www.muckrock.com/news/archives/2018/feb/14/ufo-photo-analysis/",
+      "generic": false,
+      "probable_mismatch": false
+    },
+    {
+      "page": "Project_Blue_Book_82168e_ruppelt_hynek_blue_book_officers_dfd9bd.md",
+      "anchor": "https://prologue.blogs.archives.gov/2019/12/19/saucers-over-washington-the-history-of-project-blue-book/",
+      "target": "https://prologue.blogs.archives.gov/2019/12/19/saucers-over-washington-the-history-of-project-blue-book/",
+      "generic": false,
+      "probable_mismatch": false
+    },
+    {
+      "page": "Project_Blue_Book_82168e_ruppelt_hynek_blue_book_officers_dfd9bd.md",
+      "anchor": "https://www.tandfonline.com/doi/full/10.1080/14780038.2015.1095447",
+      "target": "https://www.tandfonline.com/doi/full/10.1080/14780038.2015.1095447",
+      "generic": false,
+      "probable_mismatch": false
+    },
+    {
+      "page": "Project_Blue_Book_82168e_ruppelt_hynek_blue_book_officers_dfd9bd.md",
+      "anchor": "https://scholarworks.iu.edu/dspace/items/5c0f1640-dc57-44ca-a803-368f75b1b935/full",
+      "target": "https://scholarworks.iu.edu/dspace/items/5c0f1640-dc57-44ca-a803-368f75b1b935/full",
+      "generic": false,
+      "probable_mismatch": false
+    },
+    {
+      "page": "Project_Blue_Book_82168e_ruppelt_hynek_blue_book_officers_dfd9bd.md",
+      "anchor": "https://www.govinfo.gov/app/details/CHRG-89hhrg50066O",
+      "target": "https://www.govinfo.gov/app/details/CHRG-89hhrg50066O",
+      "generic": false,
+      "probable_mismatch": false
+    },
+    {
+      "page": "Project_Blue_Book_82168e_ruppelt_hynek_blue_book_officers_dfd9bd.md",
+      "anchor": "https://www.govinfo.gov/app/details/CHRG-90hhrg97818",
+      "target": "https://www.govinfo.gov/app/details/CHRG-90hhrg97818",
+      "generic": false,
+      "probable_mismatch": false
+    },
+    {
+      "page": "Project_Blue_Book_82168e_ruppelt_hynek_blue_book_officers_dfd9bd.md",
+      "anchor": "https://history.house.gov/Blog/2013/June/6-13-UFO/",
+      "target": "https://history.house.gov/Blog/2013/June/6-13-UFO/",
+      "generic": false,
+      "probable_mismatch": false
+    },
+    {
+      "page": "Project_Blue_Book_82168e_ruppelt_hynek_blue_book_officers_dfd9bd.md",
+      "anchor": "https://www.cia.gov/readingroom/document/cia-rdp81r00560r000100010001-0",
+      "target": "https://www.cia.gov/readingroom/document/cia-rdp81r00560r000100010001-0",
+      "generic": false,
+      "probable_mismatch": false
+    },
+    {
+      "page": "Project_Blue_Book_82168e_ruppelt_hynek_blue_book_officers_dfd9bd.md",
+      "anchor": "https://www.cia.gov/readingroom/collection/ufos-fact-or-fiction",
+      "target": "https://www.cia.gov/readingroom/collection/ufos-fact-or-fiction",
+      "generic": false,
+      "probable_mismatch": false
+    },
+    {
+      "page": "Project_Blue_Book_82168e_ruppelt_hynek_blue_book_officers_dfd9bd.md",
+      "anchor": "https://www.dni.gov/files/ODNI/documents/assessments/Prelimary-Assessment-UAP-20210625.pdf",
+      "target": "https://www.dni.gov/files/ODNI/documents/assessments/Prelimary-Assessment-UAP-20210625.pdf",
+      "generic": false,
+      "probable_mismatch": false
+    },
+    {
+      "page": "Project_Blue_Book_82168e_ruppelt_hynek_blue_book_officers_dfd9bd.md",
+      "anchor": "https://www.aaro.mil/",
+      "target": "https://www.aaro.mil/",
+      "generic": false,
+      "probable_mismatch": false
+    },
+    {
+      "page": "Project_Blue_Book_82168e_ruppelt_hynek_blue_book_officers_dfd9bd.md",
+      "anchor": "https://www.wired.com/2007/06/flyingsaucer-anniversary/",
+      "target": "https://www.wired.com/2007/06/flyingsaucer-anniversary/",
+      "generic": false,
+      "probable_mismatch": false
+    },
+    {
+      "page": "Project_Blue_Book_82168e_ruppelt_hynek_blue_book_officers_dfd9bd.md",
+      "anchor": "https://www.theverge.com/2018/7/22/17596588/comic-con-sdcc-2018-project-blue-book-history-channel",
+      "target": "https://www.theverge.com/2018/7/22/17596588/comic-con-sdcc-2018-project-blue-book-history-channel",
       "generic": false,
       "probable_mismatch": false
     },
@@ -1719,6 +3056,118 @@
       "probable_mismatch": false
     },
     {
+      "page": "Project_Blue_Book_82168e_ufo_evidence_standards_de6b21.md",
+      "anchor": "https://prologue.blogs.archives.gov/2019/12/19/saucers-over-washington-the-history-of-project-blue-book/",
+      "target": "https://prologue.blogs.archives.gov/2019/12/19/saucers-over-washington-the-history-of-project-blue-book/",
+      "generic": false,
+      "probable_mismatch": false
+    },
+    {
+      "page": "Project_Blue_Book_82168e_ufo_evidence_standards_de6b21.md",
+      "anchor": "https://www.scientificamerican.com/article/unidentified-aerial-phenomena-better-known-as-ufos-deserve-scientific-investigation/",
+      "target": "https://www.scientificamerican.com/article/unidentified-aerial-phenomena-better-known-as-ufos-deserve-scientific-investigation/",
+      "generic": false,
+      "probable_mismatch": false
+    },
+    {
+      "page": "Project_Blue_Book_82168e_ufo_evidence_standards_de6b21.md",
+      "anchor": "https://www.scientificamerican.com/article/with-new-study-nasa-seeks-the-science-behind-ufos/",
+      "target": "https://www.scientificamerican.com/article/with-new-study-nasa-seeks-the-science-behind-ufos/",
+      "generic": false,
+      "probable_mismatch": false
+    },
+    {
+      "page": "Project_Blue_Book_82168e_ufo_evidence_standards_de6b21.md",
+      "anchor": "https://www.theatlantic.com/ideas/archive/2023/11/us-government-ufo-uap-alien-cover-up/676032/",
+      "target": "https://www.theatlantic.com/ideas/archive/2023/11/us-government-ufo-uap-alien-cover-up/676032/",
+      "generic": false,
+      "probable_mismatch": false
+    },
+    {
+      "page": "Project_Blue_Book_82168e_ufo_evidence_standards_de6b21.md",
+      "anchor": "https://theconversation.com/pentagon-report-says-ufos-cant-be-explained-and-this-admission-is-a-big-deal-161806",
+      "target": "https://theconversation.com/pentagon-report-says-ufos-cant-be-explained-and-this-admission-is-a-big-deal-161806",
+      "generic": false,
+      "probable_mismatch": false
+    },
+    {
+      "page": "Project_Blue_Book_82168e_ufo_evidence_standards_de6b21.md",
+      "anchor": "https://www.wired.com/story/what-the-pentagons-new-ufo-report-tells-us-about-ourselves/",
+      "target": "https://www.wired.com/story/what-the-pentagons-new-ufo-report-tells-us-about-ourselves/",
+      "generic": false,
+      "probable_mismatch": false
+    },
+    {
+      "page": "Project_Blue_Book_82168e_ufo_evidence_standards_de6b21.md",
+      "anchor": "https://scholarworks.iu.edu/dspace/items/5c0f1640-dc57-44ca-a803-368f75b1b935/full",
+      "target": "https://scholarworks.iu.edu/dspace/items/5c0f1640-dc57-44ca-a803-368f75b1b935/full",
+      "generic": false,
+      "probable_mismatch": false
+    },
+    {
+      "page": "Project_Blue_Book_82168e_ufo_evidence_standards_de6b21.md",
+      "anchor": "https://www.tandfonline.com/doi/full/10.1080/07341512.2012.723340",
+      "target": "https://www.tandfonline.com/doi/full/10.1080/07341512.2012.723340",
+      "generic": false,
+      "probable_mismatch": false
+    },
+    {
+      "page": "Project_Blue_Book_82168e_ufo_evidence_standards_de6b21.md",
+      "anchor": "https://www.cia.gov/readingroom/document/cia-rdp81r00560r000100010001-0",
+      "target": "https://www.cia.gov/readingroom/document/cia-rdp81r00560r000100010001-0",
+      "generic": false,
+      "probable_mismatch": false
+    },
+    {
+      "page": "Project_Blue_Book_82168e_ufo_evidence_standards_de6b21.md",
+      "anchor": "https://www.cia.gov/readingroom/collection/ufos-fact-or-fiction",
+      "target": "https://www.cia.gov/readingroom/collection/ufos-fact-or-fiction",
+      "generic": false,
+      "probable_mismatch": false
+    },
+    {
+      "page": "Project_Blue_Book_82168e_ufo_evidence_standards_de6b21.md",
+      "anchor": "https://www.dni.gov/files/ODNI/documents/assessments/Prelimary-Assessment-UAP-20210625.pdf",
+      "target": "https://www.dni.gov/files/ODNI/documents/assessments/Prelimary-Assessment-UAP-20210625.pdf",
+      "generic": false,
+      "probable_mismatch": false
+    },
+    {
+      "page": "Project_Blue_Book_82168e_ufo_evidence_standards_de6b21.md",
+      "anchor": "https://www.aaro.mil/",
+      "target": "https://www.aaro.mil/",
+      "generic": false,
+      "probable_mismatch": false
+    },
+    {
+      "page": "Project_Blue_Book_82168e_ufo_evidence_standards_de6b21.md",
+      "anchor": "https://www.defense.gov/News/Releases/Release/Article/3100053/dod-announces-the-establishment-of-the-all-domain-anomaly-resolution-office/",
+      "target": "https://www.defense.gov/News/Releases/Release/Article/3100053/dod-announces-the-establishment-of-the-all-domain-anomaly-resolution-office/",
+      "generic": false,
+      "probable_mismatch": false
+    },
+    {
+      "page": "Project_Blue_Book_82168e_ufo_evidence_standards_de6b21.md",
+      "anchor": "https://www.newsweek.com/air-force-withholding-interest-ufos-715843",
+      "target": "https://www.newsweek.com/air-force-withholding-interest-ufos-715843",
+      "generic": false,
+      "probable_mismatch": false
+    },
+    {
+      "page": "Project_Blue_Book_82168e_ufo_evidence_standards_de6b21.md",
+      "anchor": "https://www.politico.com/news/magazine/2023/11/17/us-presidents-ufo-obsession-00127519",
+      "target": "https://www.politico.com/news/magazine/2023/11/17/us-presidents-ufo-obsession-00127519",
+      "generic": false,
+      "probable_mismatch": false
+    },
+    {
+      "page": "Project_Blue_Book_82168e_ufo_evidence_standards_de6b21.md",
+      "anchor": "https://www.vox.com/2019/9/19/20857221/storm-area-51-aliens-ufos-meme-myth-lore-history-bob-lazar-explained",
+      "target": "https://www.vox.com/2019/9/19/20857221/storm-area-51-aliens-ufos-meme-myth-lore-history-bob-lazar-explained",
+      "generic": false,
+      "probable_mismatch": false
+    },
+    {
       "page": "Project_Blue_Book_82168e_what_was_project_blue_book_6694ce.md",
       "anchor": "https://www.archives.gov/research/military/air-force/ufos",
       "target": "https://www.archives.gov/research/military/air-force/ufos",
@@ -1790,6 +3239,13 @@
     },
     {
       "page": "Project_Blue_Book_82168e_what_was_project_blue_book_6694ce.md",
+      "anchor": "https://files.afu.se/Downloads/Magazines/United%20States/APRO%20Bulletin/APRO%20Bulletin%20-%201972%2005%2000%20-%20May-June.pdf",
+      "target": "https://files.afu.se/Downloads/Magazines/United%20States/APRO%20Bulletin/APRO%20Bulletin%20-%201972%2005%2000%20-%20May-June.pdf",
+      "generic": false,
+      "probable_mismatch": false
+    },
+    {
+      "page": "Project_Blue_Book_82168e_what_was_project_blue_book_6694ce.md",
       "anchor": "https://files.afu.se/Downloads/Magazines/United%20States/Saucer%20News%20(James%20Moseley)/Saucer%20News%20-%20Whole%20Number%2040%20-%20Vol%2007%20No%2002%20-%201960.pdf",
       "target": "https://files.afu.se/Downloads/Magazines/United%20States/Saucer%20News%20(James%20Moseley)/Saucer%20News%20-%20Whole%20Number%2040%20-%20Vol%2007%20No%2002%20-%201960.pdf",
       "generic": false,
@@ -1813,6 +3269,118 @@
       "page": "Project_Blue_Book_82168e_what_was_project_blue_book_6694ce.md",
       "anchor": "https://files.afu.se/Downloads/Magazines/United%20States/Orbit%20(CRIFO%2C%20Leonard%20Stringfield)/Orbit%20-%20Vol%202%20-%201955-1956.pdf",
       "target": "https://files.afu.se/Downloads/Magazines/United%20States/Orbit%20(CRIFO%2C%20Leonard%20Stringfield)/Orbit%20-%20Vol%202%20-%201955-1956.pdf",
+      "generic": false,
+      "probable_mismatch": false
+    },
+    {
+      "page": "Project_Blue_Book_82168e_what_was_project_blue_book_6694ce.md",
+      "anchor": "https://www.wired.com/story/what-the-pentagons-new-ufo-report-tells-us-about-ourselves/",
+      "target": "https://www.wired.com/story/what-the-pentagons-new-ufo-report-tells-us-about-ourselves/",
+      "generic": false,
+      "probable_mismatch": false
+    },
+    {
+      "page": "Project_Blue_Book_82168e_what_was_project_blue_book_6694ce.md",
+      "anchor": "https://www.theverge.com/22550116/uap-ufo-pentagon-report-aliens",
+      "target": "https://www.theverge.com/22550116/uap-ufo-pentagon-report-aliens",
+      "generic": false,
+      "probable_mismatch": false
+    },
+    {
+      "page": "Project_Blue_Book_82168e_what_was_project_blue_book_6694ce.md",
+      "anchor": "https://www.reuters.com/business/aerospace-defense/us-report-pentagon-documented-ufos-leaves-sightings-unexplained-2021-06-25/",
+      "target": "https://www.reuters.com/business/aerospace-defense/us-report-pentagon-documented-ufos-leaves-sightings-unexplained-2021-06-25/",
+      "generic": false,
+      "probable_mismatch": false
+    },
+    {
+      "page": "Project_Blue_Book_82168e_what_was_project_blue_book_6694ce.md",
+      "anchor": "https://apnews.com/article/ufo-extraterrestrial-sightings-movies-government-57c6c3190457d5188d59745df2e0bd3c",
+      "target": "https://apnews.com/article/ufo-extraterrestrial-sightings-movies-government-57c6c3190457d5188d59745df2e0bd3c",
+      "generic": false,
+      "probable_mismatch": false
+    },
+    {
+      "page": "Project_Blue_Book_82168e_what_was_project_blue_book_6694ce.md",
+      "anchor": "https://www.usatoday.com/story/tech/2015/01/19/air-force-ufo-files/21985651/",
+      "target": "https://www.usatoday.com/story/tech/2015/01/19/air-force-ufo-files/21985651/",
+      "generic": false,
+      "probable_mismatch": false
+    },
+    {
+      "page": "Project_Blue_Book_82168e_what_was_project_blue_book_6694ce.md",
+      "anchor": "https://www.latimes.com/archives/la-xpm-1986-05-01-mn-2658-story.html",
+      "target": "https://www.latimes.com/archives/la-xpm-1986-05-01-mn-2658-story.html",
+      "generic": false,
+      "probable_mismatch": false
+    },
+    {
+      "page": "Project_Blue_Book_82168e_what_was_project_blue_book_6694ce.md",
+      "anchor": "https://www.tandfonline.com/doi/full/10.1080/07341512.2012.723340",
+      "target": "https://www.tandfonline.com/doi/full/10.1080/07341512.2012.723340",
+      "generic": false,
+      "probable_mismatch": false
+    },
+    {
+      "page": "Project_Blue_Book_82168e_what_was_project_blue_book_6694ce.md",
+      "anchor": "https://www.tandfonline.com/doi/full/10.1080/02684527.2025.2488552",
+      "target": "https://www.tandfonline.com/doi/full/10.1080/02684527.2025.2488552",
+      "generic": false,
+      "probable_mismatch": false
+    },
+    {
+      "page": "Project_Blue_Book_82168e_what_was_project_blue_book_6694ce.md",
+      "anchor": "https://www.aaro.mil/",
+      "target": "https://www.aaro.mil/",
+      "generic": false,
+      "probable_mismatch": false
+    },
+    {
+      "page": "Project_Blue_Book_82168e_what_was_project_blue_book_6694ce.md",
+      "anchor": "https://www.defense.gov/News/Releases/Release/Article/3100053/dod-announces-the-establishment-of-the-all-domain-anomaly-resolution-office/",
+      "target": "https://www.defense.gov/News/Releases/Release/Article/3100053/dod-announces-the-establishment-of-the-all-domain-anomaly-resolution-office/",
+      "generic": false,
+      "probable_mismatch": false
+    },
+    {
+      "page": "Project_Blue_Book_82168e_what_was_project_blue_book_6694ce.md",
+      "anchor": "https://www.afhra.af.mil/",
+      "target": "https://www.afhra.af.mil/",
+      "generic": false,
+      "probable_mismatch": false
+    },
+    {
+      "page": "Project_Blue_Book_82168e_what_was_project_blue_book_6694ce.md",
+      "anchor": "https://www.esd.whs.mil/FOIA/Reading-Room/Reading-Room-List\\_2/UFOsandUAPs/",
+      "target": "https://www.esd.whs.mil/FOIA/Reading-Room/Reading-Room-List_2/UFOsandUAPs/",
+      "generic": false,
+      "probable_mismatch": false
+    },
+    {
+      "page": "Project_Blue_Book_82168e_what_was_project_blue_book_6694ce.md",
+      "anchor": "https://science.nasa.gov/uap/",
+      "target": "https://science.nasa.gov/uap/",
+      "generic": false,
+      "probable_mismatch": false
+    },
+    {
+      "page": "Project_Blue_Book_82168e_what_was_project_blue_book_6694ce.md",
+      "anchor": "https://www.vox.com/2019/9/19/20857221/storm-area-51-aliens-ufos-meme-myth-lore-history-bob-lazar-explained",
+      "target": "https://www.vox.com/2019/9/19/20857221/storm-area-51-aliens-ufos-meme-myth-lore-history-bob-lazar-explained",
+      "generic": false,
+      "probable_mismatch": false
+    },
+    {
+      "page": "Project_Blue_Book_82168e_what_was_project_blue_book_6694ce.md",
+      "anchor": "https://slate.com/technology/2020/05/ufo-videos-pentagon-disclosures-national-security.html",
+      "target": "https://slate.com/technology/2020/05/ufo-videos-pentagon-disclosures-national-security.html",
+      "generic": false,
+      "probable_mismatch": false
+    },
+    {
+      "page": "Project_Blue_Book_82168e_what_was_project_blue_book_6694ce.md",
+      "anchor": "https://projects.propublica.org/nonprofits/organizations/953975817",
+      "target": "https://projects.propublica.org/nonprofits/organizations/953975817",
       "generic": false,
       "probable_mismatch": false
     }

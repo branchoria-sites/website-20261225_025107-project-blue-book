@@ -14,7 +14,7 @@
   },
   "release_id": "release-b879de1e4a563c2db2a6",
   "previous_release_id": "",
-  "generated_at": "2026-12-25T22:52:16Z",
+  "generated_at": "2026-12-26T01:43:02Z",
   "entity_entrypoints": [],
   "pages": [
     {
@@ -39,7 +39,7 @@
       "geography_ids": [],
       "content_fingerprint": "sha256:0efcccd3e10312ff31185688b2ecc90642c5ba43c1fdb116cf1cc6e953e7648c",
       "reconciliation_fingerprint": "sha256:9e2c95e1c24a37c00d2266bf591adb9b9e538d4d19051425c79f41f79312353d",
-      "updated_at": "2026-12-25T22:50:13Z"
+      "updated_at": "2026-12-26T01:41:53Z"
     },
     {
       "id": "page:condon-report-end-of-blue-book",
@@ -64,7 +64,7 @@
       "geography_ids": [],
       "content_fingerprint": "sha256:cda0f96e338a81e9c89aacdefcae60ba69f668fa71e5ef1002c34c44509900fa",
       "reconciliation_fingerprint": "sha256:cf489151d99d810c8b21dd83e0311296fb631afd04a9ad3c7482a16c5da0bba0",
-      "updated_at": "2026-12-25T22:51:46Z"
+      "updated_at": "2026-12-26T01:42:44Z"
     },
     {
       "id": "page:how-to-read-afu-archive",
@@ -89,7 +89,7 @@
       "geography_ids": [],
       "content_fingerprint": "sha256:05d853cfb5b7ededf39fb4afab84bce3c63b250db5a3ff615ba33f0b328dbaa7",
       "reconciliation_fingerprint": "sha256:43f806c51a68c98439ba954e8d7f40c3b6e703fbf8f910f9feaba3fab1d288a3",
-      "updated_at": "2026-12-25T22:50:54Z"
+      "updated_at": "2026-12-26T01:42:06Z"
     },
     {
       "id": "project-blue-book-archive-guide:page:aa5947cf7c2204e234e4a952",
@@ -111,7 +111,7 @@
       "geography_ids": [],
       "content_fingerprint": "sha256:88079cf8795012a5561783db11ff7b4560b3fdacf92c04c017f92faa91668d9c",
       "reconciliation_fingerprint": "sha256:0e911f4c44e8f52de7690a1a253d9c31b8be5a36c60a8a4fa59d3fde1cb129eb",
-      "updated_at": "2026-12-25T22:47:56Z"
+      "updated_at": "2026-12-26T01:41:35Z"
     },
     {
       "id": "page:key-project-blue-book-cases",
@@ -136,7 +136,7 @@
       "geography_ids": [],
       "content_fingerprint": "sha256:2a9c6eb795d033e32eb9b169b1c287ace1b1b1b0e36196cb8ab0c069f4ef1db3",
       "reconciliation_fingerprint": "sha256:457fb35ed4afce7698cc4969af12c645c8e7c50b271bed27fc271eb0785b07db",
-      "updated_at": "2026-12-25T22:51:45Z"
+      "updated_at": "2026-12-26T01:42:40Z"
     },
     {
       "id": "page:nicap-civilian-critique",
@@ -161,7 +161,7 @@
       "geography_ids": [],
       "content_fingerprint": "sha256:cdb3138c3834ae3696fd9e1ea78f791a98a6c76c6fd530512210120b12251984",
       "reconciliation_fingerprint": "sha256:c094b73568471e28e1c39acf3fbc599dba29d9332b8d1b5d2cbb8b6cd4c6f1c5",
-      "updated_at": "2026-12-25T22:50:58Z"
+      "updated_at": "2026-12-26T01:42:12Z"
     },
     {
       "id": "page:project-blue-book-faq",
@@ -186,7 +186,7 @@
       "geography_ids": [],
       "content_fingerprint": "sha256:039b749e6b550c8d293d7db58937bd0e742f4b5da67a8d2eb3ada670dbadb492",
       "reconciliation_fingerprint": "sha256:d3f7523e22d0830ce2ab62d093b6820432d10121b712f46b9c910aef86918ebe",
-      "updated_at": "2026-12-25T22:50:13Z"
+      "updated_at": "2026-12-26T01:41:58Z"
     },
     {
       "id": "page:project-blue-book-glossary",
@@ -211,7 +211,7 @@
       "geography_ids": [],
       "content_fingerprint": "sha256:cd7716164c715a483db38261c3b4ad40fdcd93bfbede7c6342cb78c4f7b4eaa6",
       "reconciliation_fingerprint": "sha256:3a7e876c3f0963347707553c614f348359bb2a316ef3e918c599c7c882aa88f2",
-      "updated_at": "2026-12-25T22:51:15Z"
+      "updated_at": "2026-12-26T01:42:25Z"
     },
     {
       "id": "page:project-blue-book-sources",
@@ -236,7 +236,7 @@
       "geography_ids": [],
       "content_fingerprint": "sha256:2962218fb97979e428916a69e4d6a53cc5703498fa91388c5ebb12ec82c9fd1a",
       "reconciliation_fingerprint": "sha256:f303ddc662b112338393d4272304b0a8f99c34c18a8ca45dd7bdb4695245c1fc",
-      "updated_at": "2026-12-25T22:51:05Z"
+      "updated_at": "2026-12-26T01:42:18Z"
     },
     {
       "id": "page:project-blue-book-timeline",
@@ -260,7 +260,7 @@
       "geography_ids": [],
       "content_fingerprint": "sha256:c6dee141e2eb5148d9a5b4560369ae1d76712394b3ad92abb831aaa63bd64411",
       "reconciliation_fingerprint": "sha256:762827185ed1a41754f95c89225ef15510feadf4cf0eff70b139b910679fe51a",
-      "updated_at": "2026-12-25T22:51:19Z"
+      "updated_at": "2026-12-26T01:42:29Z"
     },
     {
       "id": "page:project-sign-grudge-blue-book-compared",
@@ -284,7 +284,7 @@
       "geography_ids": [],
       "content_fingerprint": "sha256:fe630b5b9a21336fe5062cbfaefea96de04eafaad21440d9a3264238b703859a",
       "reconciliation_fingerprint": "sha256:f8d1dddc7ca70f052f636f195b9c8421567b218cf2e1761e62d927439bcea895",
-      "updated_at": "2026-12-25T22:52:05Z"
+      "updated_at": "2026-12-26T01:42:58Z"
     },
     {
       "id": "page:ruppelt-hynek-blue-book-officers",
@@ -308,7 +308,7 @@
       "geography_ids": [],
       "content_fingerprint": "sha256:0ecb65694707932be8f2ebc8baec6e45e7b80bb052bd4ad33fa74ef38cfc9bfa",
       "reconciliation_fingerprint": "sha256:06706ae3ea392a6906820d85098ac1e127a58c334756dd348882999399a7d172",
-      "updated_at": "2026-12-25T22:52:01Z"
+      "updated_at": "2026-12-26T01:42:52Z"
     },
     {
       "id": "page:ufo-evidence-standards",
@@ -333,7 +333,7 @@
       "geography_ids": [],
       "content_fingerprint": "sha256:a482650cc2821e3517b338096201da706d207ac83a4fb38d65b65f38d411ae1f",
       "reconciliation_fingerprint": "sha256:d9c3fb5125f1138bea1ac5dc6a43183d4784f2ea994cc3b71ded60e49b76385f",
-      "updated_at": "2026-12-25T22:50:43Z"
+      "updated_at": "2026-12-26T01:42:03Z"
     },
     {
       "id": "page:what-was-project-blue-book",
@@ -357,7 +357,7 @@
       "geography_ids": [],
       "content_fingerprint": "sha256:af3f8f7a5969ed86f0fea89fb3ab286b50947055496c52d1ccb2d9355c799ece",
       "reconciliation_fingerprint": "sha256:7f0fe683f3a8899ae5081fe4ec3b214eca541e3f571db5847db03d974fae9c73",
-      "updated_at": "2026-12-25T22:51:39Z"
+      "updated_at": "2026-12-26T01:42:36Z"
     }
   ]
 }

@@ -5,7 +5,7 @@ page_heading_title: "Project Blue Book: The U.S. Air Force's UFO Investigation, 
 heading_title: "Project Blue Book: The U.S. Air Force's UFO Investigation, 1952\u20131969"
 permalink: /
 home: true
-last_modified_at: "2026-12-25 22:52:32"
+last_modified_at: "2026-12-26 01:43:08"
 structured_data_article: false
 homepage_audience_mode: production
 homepage_copy_policy: polished
@@ -448,36 +448,36 @@ site_identity:
 <li class="ed-home-step">
 <article class="ed-home-card">
 <figure class="ed-home-card-media">
+<img src="{{ 'assets/images/Project_Blue_Book_82168e_project_blue_book_timeline_52b114-Illustration-1-dark.svg' | relative_url }}" alt="A dated chronology of the key events in the U.S." loading="lazy" decoding="async">
+</figure>
+<div class="ed-home-card-body">
+<p class="ed-home-step-meta"><span class="ed-home-step-role">Timeline</span></p>
+<h3 class="ed-home-card-title"><a href="{{ '/timeline-of-project-blue-book-19471969/' | relative_url }}">Timeline of Project Blue Book, 1947–1969</a></h3>
+<p class="ed-home-card-summary">A dated chronology of the key events in the U.S.</p>
+</div>
+</article>
+</li>
+<li class="ed-home-step">
+<article class="ed-home-card">
+<figure class="ed-home-card-media">
+<img src="{{ 'assets/images/Project_Blue_Book_82168e_what_was_project_blue_book_6694ce-Illustration-1-dark.svg' | relative_url }}" alt="Explain what Project Blue Book was: the U.S." loading="lazy" decoding="async">
+</figure>
+<div class="ed-home-card-body">
+<p class="ed-home-step-meta"><span class="ed-home-step-role">Cause and effect</span></p>
+<h3 class="ed-home-card-title"><a href="{{ '/what-was-project-blue-book/' | relative_url }}">What Was Project Blue Book?</a></h3>
+<p class="ed-home-card-summary">Explain what Project Blue Book was: the U.S.</p>
+</div>
+</article>
+</li>
+<li class="ed-home-step">
+<article class="ed-home-card">
+<figure class="ed-home-card-media">
 <img src="{{ 'assets/images/Project_Blue_Book_82168e_key_project_blue_book_cases_a1e761-Illustration-1-dark.svg' | relative_url }}" alt="Examine the cases that defined Project Blue Book and its predecessors: the 1948 Mantell incident (Captain Thomas F." loading="lazy" decoding="async">
 </figure>
 <div class="ed-home-card-body">
 <p class="ed-home-step-meta"><span class="ed-home-step-role">Cause and effect</span></p>
 <h3 class="ed-home-card-title"><a href="{{ '/key-cases-mantell-washington-1952/' | relative_url }}">Key Cases: Mantell, Washington 1952, Levelland, Socorro and Michigan</a></h3>
 <p class="ed-home-card-summary">Examine the cases that defined Project Blue Book and its predecessors: the 1948 Mantell incident (Captain Thomas F.</p>
-</div>
-</article>
-</li>
-<li class="ed-home-step">
-<article class="ed-home-card">
-<figure class="ed-home-card-media">
-<img src="{{ 'assets/images/Project_Blue_Book_82168e_project_blue_book_faq_2d2d70-Illustration-1-dark.svg' | relative_url }}" alt="Answer the questions readers ask most about Project Blue Book: Was it a cover-up?" loading="lazy" decoding="async">
-</figure>
-<div class="ed-home-card-body">
-<p class="ed-home-step-meta"><span class="ed-home-step-role">Primary sources</span></p>
-<h3 class="ed-home-card-title"><a href="{{ '/frequently-asked-questions-about-project/' | relative_url }}">Frequently Asked Questions About Project Blue Book</a></h3>
-<p class="ed-home-card-summary">Answer the questions readers ask most about Project Blue Book: Was it a cover-up?</p>
-</div>
-</article>
-</li>
-<li class="ed-home-step">
-<article class="ed-home-card">
-<figure class="ed-home-card-media">
-<img src="{{ 'assets/images/Project_Blue_Book_82168e_ufo_evidence_standards_de6b21-Illustration-1-dark.svg' | relative_url }}" alt="Set out the evidential standards that should be applied to UFO reports and assess where Project Blue Book met or fell short…" loading="lazy" decoding="async">
-</figure>
-<div class="ed-home-card-body">
-<p class="ed-home-step-meta"><span class="ed-home-step-role">Primary sources</span></p>
-<h3 class="ed-home-card-title"><a href="{{ '/evidence-standards-for-ufo-reports/' | relative_url }}">Evidence Standards for UFO Reports</a></h3>
-<p class="ed-home-card-summary">Set out the evidential standards that should be applied to UFO reports and assess where Project Blue Book met or fell short of them: witness reliability and perception, radar and photographic evidence, base rates and confounding…</p>
 </div>
 </article>
 </li>
